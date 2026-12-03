@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {validSeats,validateNews,safeUrl,validateCsv} from "../lib/validation.mjs";
+import {snapshot,institutions,glossary,electionSets} from "../lib/knowledge.mjs";
+test("snapshot totals and unique groups",()=>{assert.equal(validSeats(snapshot,3,577),true);assert.equal(validSeats(snapshot,2,577),false);assert.equal(validSeats([...snapshot,snapshot[0]],3,577),false)});
+test("URLs only https without credentials",()=>{assert.equal(safeUrl("javascript:alert(1)"),null);assert.equal(safeUrl("https://user:pass@example.com"),null);assert.equal(safeUrl("https://example.com"),"https://example.com/")});
+const news={id:"test-1",kop:"Test",samenvatting:"Test",categorie:"politiek",gepubliceerdOp:"2026-01-01",soort:"pers",bronnen:[{naam:"Test",url:"https://example.com",datum:"2026-01-01"}],kanalen:{actueel:true,infofrankrijk:false,infopoche:true}};
+test("news honours channel flags and rejects bad schema",()=>{assert.equal(validateNews({aantal:1,berichten:[news]},"infofrankrijk").length,0);assert.equal(validateNews({aantal:1,berichten:[news]},"infopoche").length,1);assert.throws(()=>validateNews({aantal:2,berichten:[news]}));assert.throws(()=>validateNews({aantal:1,berichten:[{...news,bronnen:[]}]}));assert.equal(validateNews({aantal:1,berichten:[{...news,kanalen:{...news.kanalen,actueel:false}}]}).length,0)});
+test("knowledge references and related IDs",()=>{const all=[...institutions,...glossary];const ids=new Set(all.map(x=>x.id));assert.equal(ids.size,all.length);for(const x of all){assert.ok(safeUrl(x.source));assert.ok(x.checked);for(const r of x.related)assert.ok(ids.has(r),r)}});
+test("CSV validation",()=>{assert.throws(()=>validateCsv({errors:[{}],meta:{fields:["a","b"]},data:[{a:"a",b:"b"}]}));assert.deepEqual(validateCsv({errors:[],meta:{fields:["a","b"]},data:[{a:"a",b:"b"}]}).columns,["a","b"]);assert.equal(Object.keys(electionSets).length,3)});
