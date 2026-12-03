@@ -1,6 +1,6 @@
 // Leest COPY-blokken (PostgreSQL-dump, tab-gescheiden) uit een tekststroom.
 // Alleen de gevraagde tabellen worden bewaard; de rest wordt overgeslagen.
-// De dumps van de Sénat zijn in Windows-1252 (bv. \x92 als apostrof).
+// Codering: dosleg.sql is UTF-8, ameli.sql is Windows-1252 (gemeten, zie resultaat.json bron-metingen).
 
 function ontsnap(v) {
   if (v === '\\N') return null;
@@ -12,8 +12,8 @@ function ontsnap(v) {
  * @param {AsyncIterable<Buffer>} stroom
  * @param {Record<string,(rij:Record<string,string|null>)=>void>} verwerkers  tabelnaam -> callback per rij
  */
-export async function leesCopyBlokken(stroom, verwerkers) {
-  const dec = new TextDecoder('windows-1252');
+export async function leesCopyBlokken(stroom, verwerkers, codering = 'utf-8') {
+  const dec = new TextDecoder(codering);
   let rest = '';
   let tabel = null;
   let kolommen = null;
