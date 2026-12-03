@@ -1,13 +1,13 @@
 {
-  "gestart": "2026-12-03T16:36:23.414Z",
-  "afgerond": "2026-12-03T16:37:04.914Z",
+  "gestart": "2026-12-03T16:39:23.943Z",
+  "afgerond": "2026-12-03T16:41:16.946Z",
   "node": "v22.23.5",
   "dataVersies": {
     "dossiers": {
       "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip",
-      "bytesOpServer": 11547879,
+      "bytesOpServer": 11542021,
       "bytesGebruikt": 11547879,
-      "lastModifiedOpServer": "Thu, 03 Dec 2026 14:16:31 GMT",
+      "lastModifiedOpServer": "Thu, 03 Dec 2026 09:16:34 GMT",
       "herbruiktCache": true
     },
     "scrutins": {
@@ -95,10 +95,10 @@
       "waarde": {
         "downloadUrl": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip",
         "gevondenOpPagina": "https://data.assemblee-nationale.fr/travaux-parlementaires/dossiers-legislatifs",
-        "bytes": 11547879,
-        "lastModified": "Thu, 03 Dec 2026 14:16:31 GMT"
+        "bytes": 11542021,
+        "lastModified": "Thu, 03 Dec 2026 09:16:34 GMT"
       },
-      "tijdstip": "2026-12-03T16:36:24.626Z",
+      "tijdstip": "2026-12-03T16:39:25.185Z",
       "volledigAutomatisch": "ja",
       "bewijs": "href op https://data.assemblee-nationale.fr/travaux-parlementaires/dossiers-legislatifs",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -114,7 +114,7 @@
         "bytes": 31734331,
         "lastModified": "Thu, 03 Dec 2026 11:26:26 GMT"
       },
-      "tijdstip": "2026-12-03T16:36:25.849Z",
+      "tijdstip": "2026-12-03T16:39:27.216Z",
       "volledigAutomatisch": "ja",
       "bewijs": "href op https://data.assemblee-nationale.fr/travaux-parlementaires/votes",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -130,7 +130,7 @@
         "bytes": 378001347,
         "lastModified": "Thu, 03 Dec 2026 15:22:56 GMT"
       },
-      "tijdstip": "2026-12-03T16:36:26.201Z",
+      "tijdstip": "2026-12-03T16:39:28.344Z",
       "volledigAutomatisch": "ja",
       "bewijs": "href op https://data.assemblee-nationale.fr/travaux-parlementaires/amendements/tous-les-amendements",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -146,7 +146,7 @@
         "bytes": 13761843,
         "lastModified": "Thu, 03 Dec 2026 01:34:30 GMT"
       },
-      "tijdstip": "2026-12-03T16:36:26.498Z",
+      "tijdstip": "2026-12-03T16:39:29.213Z",
       "volledigAutomatisch": "ja",
       "bewijs": "href op https://data.assemblee-nationale.fr/acteurs/historique-des-deputes",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -162,7 +162,7 @@
         "bytes": 16416679,
         "lastModified": "Thu, 03 Dec 2026 02:42:07 GMT"
       },
-      "tijdstip": "2026-12-03T16:36:28.508Z",
+      "tijdstip": "2026-12-03T16:39:31.218Z",
       "volledigAutomatisch": "ja",
       "bewijs": "href op https://data.senat.fr/dosleg/",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -178,7 +178,7 @@
         "bytes": 267398533,
         "lastModified": "Thu, 03 Dec 2026 03:40:57 GMT"
       },
-      "tijdstip": "2026-12-03T16:36:29.312Z",
+      "tijdstip": "2026-12-03T16:39:31.947Z",
       "volledigAutomatisch": "ja",
       "bewijs": "href op https://data.senat.fr/ameli/",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -194,7 +194,7 @@
         "bytes": 567638,
         "lastModified": "Thu, 03 Dec 2026 03:05:08 GMT"
       },
-      "tijdstip": "2026-12-03T16:36:31.862Z",
+      "tijdstip": "2026-12-03T16:39:32.799Z",
       "volledigAutomatisch": "ja",
       "bewijs": "href op https://data.senat.fr/les-senateurs/",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -208,7 +208,7 @@
         "doslegUtf8_accentenCorrectGelezen": true,
         "ameliWindows1252_accentenCorrectGelezen": true
       },
-      "tijdstip": "2026-12-03T16:36:49.644Z",
+      "tijdstip": "2026-12-03T16:39:51.794Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dl.typlec \"Première lecture\" met UTF-8; ameli.sor \"Adopté\" met Windows-1252",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -247,7 +247,7 @@
           }
         }
       },
-      "tijdstip": "2026-12-03T16:36:49.754Z",
+      "tijdstip": "2026-12-03T16:39:51.911Z",
       "volledigAutomatisch": "ja",
       "bewijs": "pad dossierParlementaire.uid, .titreDossier, .procedureParlementaire",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -301,7 +301,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:49.754Z",
+      "tijdstip": "2026-12-03T16:39:51.911Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[].texteAssocie / texteAdopte / textesAssocies.texteAssocie.refTexteAssocie / texteLoiRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -409,7 +409,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:49.768Z",
+      "tijdstip": "2026-12-03T16:39:51.928Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dosleg.sql: loi.loicod, loi.signet, loi.url_an; lecture -> lecass -> texte",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -465,7 +465,7 @@
           "depotOnly": "non"
         }
       ],
-      "tijdstip": "2026-12-03T16:36:49.768Z",
+      "tijdstip": "2026-12-03T16:39:51.928Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dosleg.sql: loi -> lecture(typleccod) -> lecass(codass) -> date_seance(date_s)",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -569,7 +569,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:49.768Z",
+      "tijdstip": "2026-12-03T16:39:51.928Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[] (codeActe AN1, SN1, CMP, ANNLEC, ...), -DEC met statutConclusion.libelle en dateActe",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -666,7 +666,7 @@
           ]
         }
       },
-      "tijdstip": "2026-12-03T16:36:50.945Z",
+      "tijdstip": "2026-12-03T16:39:53.018Z",
       "volledigAutomatisch": "ja",
       "bewijs": "amendement.cycleDeVie.sort (Adopté/Rejeté/Tombé/Retiré/Non soutenu), amendement.cycleDeVie.etatDesTraitements.etat.libelle; id = amendement.uid",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -711,7 +711,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:50.953Z",
+      "tijdstip": "2026-12-03T16:39:53.024Z",
       "volledigAutomatisch": "ja",
       "bewijs": "ameli.sql: txt_ameli.doslegsignet = loi.signet; amd.txtid; amd.sorid -> sor.lib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -773,7 +773,7 @@
         "voorbeeldViaDossierRef": [],
         "opmerking": "objet.dossierLegislatif is niet in elk scrutin gevuld (zie algemeen.scrutinKoppeling); seanceRef is een groepering per zitting en kan scrutins van andere dossiers bevatten"
       },
-      "tijdstip": "2026-12-03T16:36:50.957Z",
+      "tijdstip": "2026-12-03T16:39:53.027Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "scrutin.objet.dossierLegislatif.dossierRef; dossier.actesLegislatifs[].voteRefs.voteRef; scrutin.seanceRef = acte.reunionRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -898,7 +898,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:50.958Z",
+      "tijdstip": "2026-12-03T16:39:53.028Z",
       "volledigAutomatisch": "ja",
       "bewijs": "scrutin.ventilationVotes.organe.groupes.groupe[].vote.decompteVoix{pour,contre,abstentions,nonVotants}; groep = groupe.organeRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1098,7 +1098,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:50.958Z",
+      "tijdstip": "2026-12-03T16:39:53.028Z",
       "volledigAutomatisch": "ja",
       "bewijs": "acteur.mandats.mandat[typeOrgane=GP].{organes.organeRef,dateDebut,dateFin}",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1114,7 +1114,7 @@
         "sommenKloppen": 955,
         "nominatiefKlopt": 955
       },
-      "tijdstip": "2026-12-03T16:36:50.958Z",
+      "tijdstip": "2026-12-03T16:39:53.028Z",
       "volledigAutomatisch": "ja",
       "bewijs": "zie scripts/proef-dossiers/index.mjs verwerkScrutin()",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1206,7 +1206,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:50.959Z",
+      "tijdstip": "2026-12-03T16:39:53.029Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "dosleg.sql: scr.code = date_seance.code; date_seance.lecidt = lecass.lecassidt; votsen(senmat,posvotcod); fractie via ODSEN_HISTOGROUPES (Code du groupe politique, begin/einde); het Sénat publiceert geen fractietotalen in de open data, ze zijn hier berekend",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1235,7 +1235,7 @@
           "deccoc": "partiellement conforme"
         }
       },
-      "tijdstip": "2026-12-03T16:36:50.965Z",
+      "tijdstip": "2026-12-03T16:39:53.035Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "AN: geen statusveld, wel acts; Sénat: dosleg.loi.etaloicod -> etaloi.etaloilib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1277,7 +1277,7 @@
           "date_decision": "2026-02-19"
         }
       },
-      "tijdstip": "2026-12-03T16:36:50.965Z",
+      "tijdstip": "2026-12-03T16:39:53.035Z",
       "volledigAutomatisch": "ja",
       "bewijs": "AN: acteLegislatif[codeActe=PROM-PUB].{dateActe,codeLoi,infoJO}; Sénat: loi.{numero,date_loi,loidatjo,url_jo}",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1306,7 +1306,7 @@
           }
         }
       },
-      "tijdstip": "2026-12-03T16:36:50.965Z",
+      "tijdstip": "2026-12-03T16:39:53.035Z",
       "volledigAutomatisch": "ja",
       "bewijs": "pad dossierParlementaire.uid, .titreDossier, .procedureParlementaire",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1345,7 +1345,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:50.965Z",
+      "tijdstip": "2026-12-03T16:39:53.035Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[].texteAssocie / texteAdopte / textesAssocies.texteAssocie.refTexteAssocie / texteLoiRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1356,7 +1356,7 @@
       "onderwerp": "Sénat: koppeling met dosleg",
       "bronUrl": "https://data.senat.fr/data/dosleg/dosleg.zip#loi",
       "waarde": "niet in de bron: geen loi met signet uit senatChemin en geen loi.url_an die op dit AN-dossier wijst",
-      "tijdstip": "2026-12-03T16:36:50.965Z",
+      "tijdstip": "2026-12-03T16:39:53.035Z",
       "volledigAutomatisch": "nee",
       "bewijs": "senatChemin=null",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1385,7 +1385,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:50.965Z",
+      "tijdstip": "2026-12-03T16:39:53.035Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[] (codeActe AN1, SN1, CMP, ANNLEC, ...), -DEC met statutConclusion.libelle en dateActe",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1451,7 +1451,7 @@
           ]
         }
       },
-      "tijdstip": "2026-12-03T16:36:50.989Z",
+      "tijdstip": "2026-12-03T16:39:53.063Z",
       "volledigAutomatisch": "ja",
       "bewijs": "amendement.cycleDeVie.sort (Adopté/Rejeté/Tombé/Retiré/Non soutenu), amendement.cycleDeVie.etatDesTraitements.etat.libelle; id = amendement.uid",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1462,7 +1462,7 @@
       "onderwerp": "Amendementen Sénat",
       "bronUrl": "https://data.senat.fr/data/ameli/ameli.zip",
       "waarde": "niet van toepassing: geen Sénat-dossier gekoppeld",
-      "tijdstip": "2026-12-03T16:36:50.989Z",
+      "tijdstip": "2026-12-03T16:39:53.063Z",
       "volledigAutomatisch": "nee",
       "bewijs": null,
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1489,7 +1489,7 @@
         "voorbeeldViaDossierRef": [],
         "opmerking": "objet.dossierLegislatif is niet in elk scrutin gevuld (zie algemeen.scrutinKoppeling); seanceRef is een groepering per zitting en kan scrutins van andere dossiers bevatten"
       },
-      "tijdstip": "2026-12-03T16:36:50.993Z",
+      "tijdstip": "2026-12-03T16:39:53.066Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "scrutin.objet.dossierLegislatif.dossierRef; dossier.actesLegislatifs[].voteRefs.voteRef; scrutin.seanceRef = acte.reunionRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1614,7 +1614,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:50.993Z",
+      "tijdstip": "2026-12-03T16:39:53.066Z",
       "volledigAutomatisch": "ja",
       "bewijs": "scrutin.ventilationVotes.organe.groupes.groupe[].vote.decompteVoix{pour,contre,abstentions,nonVotants}; groep = groupe.organeRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1814,7 +1814,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:50.993Z",
+      "tijdstip": "2026-12-03T16:39:53.066Z",
       "volledigAutomatisch": "ja",
       "bewijs": "acteur.mandats.mandat[typeOrgane=GP].{organes.organeRef,dateDebut,dateFin}",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1830,7 +1830,7 @@
         "sommenKloppen": 7,
         "nominatiefKlopt": 7
       },
-      "tijdstip": "2026-12-03T16:36:50.993Z",
+      "tijdstip": "2026-12-03T16:39:53.066Z",
       "volledigAutomatisch": "ja",
       "bewijs": "zie scripts/proef-dossiers/index.mjs verwerkScrutin()",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1841,7 +1841,7 @@
       "onderwerp": "Sénat-stemmingen",
       "bronUrl": "https://data.senat.fr/data/dosleg/dosleg.zip",
       "waarde": "niet van toepassing: geen Sénat-dossier gekoppeld",
-      "tijdstip": "2026-12-03T16:36:50.993Z",
+      "tijdstip": "2026-12-03T16:39:53.066Z",
       "volledigAutomatisch": "nee",
       "bewijs": null,
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1867,7 +1867,7 @@
         },
         "Senaat": "niet in de bron (geen dosleg-loi gekoppeld)"
       },
-      "tijdstip": "2026-12-03T16:36:50.993Z",
+      "tijdstip": "2026-12-03T16:39:53.066Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "AN: geen statusveld, wel acts; Sénat: dosleg.loi.etaloicod -> etaloi.etaloilib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1884,7 +1884,7 @@
         },
         "Senaat": "niet in de bron"
       },
-      "tijdstip": "2026-12-03T16:36:50.993Z",
+      "tijdstip": "2026-12-03T16:39:53.066Z",
       "volledigAutomatisch": "nee",
       "bewijs": "geen PROM-PUB-act en geen loi.date_loi: niet gepromulgeerd of niet in de bron",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1913,7 +1913,7 @@
           }
         }
       },
-      "tijdstip": "2026-12-03T16:36:50.993Z",
+      "tijdstip": "2026-12-03T16:39:53.066Z",
       "volledigAutomatisch": "ja",
       "bewijs": "pad dossierParlementaire.uid, .titreDossier, .procedureParlementaire",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1947,7 +1947,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:50.993Z",
+      "tijdstip": "2026-12-03T16:39:53.066Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[].texteAssocie / texteAdopte / textesAssocies.texteAssocie.refTexteAssocie / texteLoiRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -1983,7 +1983,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:50.998Z",
+      "tijdstip": "2026-12-03T16:39:53.069Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dosleg.sql: loi.loicod, loi.signet, loi.url_an; lecture -> lecass -> texte",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2005,7 +2005,7 @@
           "depotOnly": "non"
         }
       ],
-      "tijdstip": "2026-12-03T16:36:50.998Z",
+      "tijdstip": "2026-12-03T16:39:53.069Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dosleg.sql: loi -> lecture(typleccod) -> lecass(codass) -> date_seance(date_s)",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2025,7 +2025,7 @@
           "besluiten": []
         }
       ],
-      "tijdstip": "2026-12-03T16:36:50.998Z",
+      "tijdstip": "2026-12-03T16:39:53.069Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[] (codeActe AN1, SN1, CMP, ANNLEC, ...), -DEC met statutConclusion.libelle en dateActe",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2047,7 +2047,7 @@
           "vervallen": []
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.014Z",
+      "tijdstip": "2026-12-03T16:39:53.084Z",
       "volledigAutomatisch": "ja",
       "bewijs": "geen amendementen in de bron voor dit dossier (map ontbreekt in Amendements.json.zip); amendement.cycleDeVie.sort (Adopté/Rejeté/Tombé/Retiré/Non soutenu), amendement.cycleDeVie.etatDesTraitements.etat.libelle; id = amendement.uid",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2085,7 +2085,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.014Z",
+      "tijdstip": "2026-12-03T16:39:53.085Z",
       "volledigAutomatisch": "ja",
       "bewijs": "ameli.sql: txt_ameli.doslegsignet = loi.signet; amd.txtid; amd.sorid -> sor.lib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2104,7 +2104,7 @@
         "voorbeeldViaDossierRef": [],
         "opmerking": "objet.dossierLegislatif is niet in elk scrutin gevuld (zie algemeen.scrutinKoppeling); seanceRef is een groepering per zitting en kan scrutins van andere dossiers bevatten"
       },
-      "tijdstip": "2026-12-03T16:36:51.016Z",
+      "tijdstip": "2026-12-03T16:39:53.087Z",
       "volledigAutomatisch": "nee",
       "bewijs": "scrutin.objet.dossierLegislatif.dossierRef; dossier.actesLegislatifs[].voteRefs.voteRef; scrutin.seanceRef = acte.reunionRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2115,7 +2115,7 @@
       "onderwerp": "AN: stemtotalen per fractie voor de stemming(en) die via een besluit-act aan het dossier hangen",
       "bronUrl": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip#json/<scrutin>.json",
       "waarde": "geen stemming via voteRefs aan een besluit-act gekoppeld (niet in de bron)",
-      "tijdstip": "2026-12-03T16:36:51.016Z",
+      "tijdstip": "2026-12-03T16:39:53.087Z",
       "volledigAutomatisch": "nee",
       "bewijs": "scrutin.ventilationVotes.organe.groupes.groupe[].vote.decompteVoix{pour,contre,abstentions,nonVotants}; groep = groupe.organeRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2126,7 +2126,7 @@
       "onderwerp": "AN: lid -> fractie op de scrutindatum via AMO30-mandaten (GP) en vergelijking met gepubliceerde fractietotalen",
       "bronUrl": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip#json/acteur/*.json + https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
       "waarde": "geen hoofdstemming om te toetsen; zie algemeen.fractieOpDatum voor alle scrutins",
-      "tijdstip": "2026-12-03T16:36:51.016Z",
+      "tijdstip": "2026-12-03T16:39:53.087Z",
       "volledigAutomatisch": "ongetest",
       "bewijs": "acteur.mandats.mandat[typeOrgane=GP].{organes.organeRef,dateDebut,dateFin}",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2142,7 +2142,7 @@
         "sommenKloppen": 0,
         "nominatiefKlopt": 0
       },
-      "tijdstip": "2026-12-03T16:36:51.016Z",
+      "tijdstip": "2026-12-03T16:39:53.087Z",
       "volledigAutomatisch": "ja",
       "bewijs": "zie scripts/proef-dossiers/index.mjs verwerkScrutin()",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2157,7 +2157,7 @@
         "ensembleScrutins": 0,
         "details": []
       },
-      "tijdstip": "2026-12-03T16:36:51.016Z",
+      "tijdstip": "2026-12-03T16:39:53.087Z",
       "volledigAutomatisch": "nee",
       "bewijs": "dosleg.sql: scr.code = date_seance.code; date_seance.lecidt = lecass.lecassidt; votsen(senmat,posvotcod); fractie via ODSEN_HISTOGROUPES (Code du groupe politique, begin/einde); het Sénat publiceert geen fractietotalen in de open data, ze zijn hier berekend",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2180,7 +2180,7 @@
           "deccoc": null
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.016Z",
+      "tijdstip": "2026-12-03T16:39:53.087Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "AN: geen statusveld, wel acts; Sénat: dosleg.loi.etaloicod -> etaloi.etaloilib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2206,7 +2206,7 @@
           "date_decision": null
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.016Z",
+      "tijdstip": "2026-12-03T16:39:53.087Z",
       "volledigAutomatisch": "nee",
       "bewijs": "geen PROM-PUB-act en geen loi.date_loi: niet gepromulgeerd of niet in de bron",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2248,7 +2248,7 @@
           }
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.016Z",
+      "tijdstip": "2026-12-03T16:39:53.088Z",
       "volledigAutomatisch": "ja",
       "bewijs": "pad dossierParlementaire.uid, .titreDossier, .procedureParlementaire",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2299,7 +2299,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.016Z",
+      "tijdstip": "2026-12-03T16:39:53.088Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[].texteAssocie / texteAdopte / textesAssocies.texteAssocie.refTexteAssocie / texteLoiRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2399,7 +2399,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.023Z",
+      "tijdstip": "2026-12-03T16:39:53.097Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dosleg.sql: loi.loicod, loi.signet, loi.url_an; lecture -> lecass -> texte",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2443,7 +2443,7 @@
           "depotOnly": "non"
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.023Z",
+      "tijdstip": "2026-12-03T16:39:53.097Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dosleg.sql: loi -> lecture(typleccod) -> lecass(codass) -> date_seance(date_s)",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2510,7 +2510,7 @@
           "besluiten": []
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.023Z",
+      "tijdstip": "2026-12-03T16:39:53.097Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[] (codeActe AN1, SN1, CMP, ANNLEC, ...), -DEC met statutConclusion.libelle en dateActe",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2578,7 +2578,7 @@
           ]
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.102Z",
+      "tijdstip": "2026-12-03T16:39:53.178Z",
       "volledigAutomatisch": "ja",
       "bewijs": "amendement.cycleDeVie.sort (Adopté/Rejeté/Tombé/Retiré/Non soutenu), amendement.cycleDeVie.etatDesTraitements.etat.libelle; id = amendement.uid",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2624,7 +2624,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.103Z",
+      "tijdstip": "2026-12-03T16:39:53.179Z",
       "volledigAutomatisch": "ja",
       "bewijs": "ameli.sql: txt_ameli.doslegsignet = loi.signet; amd.txtid; amd.sorid -> sor.lib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2651,7 +2651,7 @@
         "voorbeeldViaDossierRef": [],
         "opmerking": "objet.dossierLegislatif is niet in elk scrutin gevuld (zie algemeen.scrutinKoppeling); seanceRef is een groepering per zitting en kan scrutins van andere dossiers bevatten"
       },
-      "tijdstip": "2026-12-03T16:36:51.105Z",
+      "tijdstip": "2026-12-03T16:39:53.181Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "scrutin.objet.dossierLegislatif.dossierRef; dossier.actesLegislatifs[].voteRefs.voteRef; scrutin.seanceRef = acte.reunionRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2776,7 +2776,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.105Z",
+      "tijdstip": "2026-12-03T16:39:53.181Z",
       "volledigAutomatisch": "ja",
       "bewijs": "scrutin.ventilationVotes.organe.groupes.groupe[].vote.decompteVoix{pour,contre,abstentions,nonVotants}; groep = groupe.organeRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2976,7 +2976,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.105Z",
+      "tijdstip": "2026-12-03T16:39:53.181Z",
       "volledigAutomatisch": "ja",
       "bewijs": "acteur.mandats.mandat[typeOrgane=GP].{organes.organeRef,dateDebut,dateFin}",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -2992,7 +2992,7 @@
         "sommenKloppen": 223,
         "nominatiefKlopt": 223
       },
-      "tijdstip": "2026-12-03T16:36:51.105Z",
+      "tijdstip": "2026-12-03T16:39:53.181Z",
       "volledigAutomatisch": "ja",
       "bewijs": "zie scripts/proef-dossiers/index.mjs verwerkScrutin()",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3160,7 +3160,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.107Z",
+      "tijdstip": "2026-12-03T16:39:53.182Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "dosleg.sql: scr.code = date_seance.code; date_seance.lecidt = lecass.lecassidt; votsen(senmat,posvotcod); fractie via ODSEN_HISTOGROUPES (Code du groupe politique, begin/einde); het Sénat publiceert geen fractietotalen in de open data, ze zijn hier berekend",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3189,7 +3189,7 @@
           "deccoc": null
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.107Z",
+      "tijdstip": "2026-12-03T16:39:53.182Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "AN: geen statusveld, wel acts; Sénat: dosleg.loi.etaloicod -> etaloi.etaloilib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3215,7 +3215,7 @@
           "date_decision": null
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.107Z",
+      "tijdstip": "2026-12-03T16:39:53.182Z",
       "volledigAutomatisch": "nee",
       "bewijs": "geen PROM-PUB-act en geen loi.date_loi: niet gepromulgeerd of niet in de bron",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3244,7 +3244,7 @@
           }
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.107Z",
+      "tijdstip": "2026-12-03T16:39:53.182Z",
       "volledigAutomatisch": "ja",
       "bewijs": "pad dossierParlementaire.uid, .titreDossier, .procedureParlementaire",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3295,7 +3295,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.107Z",
+      "tijdstip": "2026-12-03T16:39:53.182Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[].texteAssocie / texteAdopte / textesAssocies.texteAssocie.refTexteAssocie / texteLoiRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3387,7 +3387,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.116Z",
+      "tijdstip": "2026-12-03T16:39:53.194Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dosleg.sql: loi.loicod, loi.signet, loi.url_an; lecture -> lecass -> texte",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3425,7 +3425,7 @@
           "depotOnly": "non"
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.116Z",
+      "tijdstip": "2026-12-03T16:39:53.194Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dosleg.sql: loi -> lecture(typleccod) -> lecass(codass) -> date_seance(date_s)",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3498,7 +3498,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.116Z",
+      "tijdstip": "2026-12-03T16:39:53.194Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[] (codeActe AN1, SN1, CMP, ANNLEC, ...), -DEC met statutConclusion.libelle en dateActe",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3562,7 +3562,7 @@
           ]
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.154Z",
+      "tijdstip": "2026-12-03T16:39:53.226Z",
       "volledigAutomatisch": "ja",
       "bewijs": "amendement.cycleDeVie.sort (Adopté/Rejeté/Tombé/Retiré/Non soutenu), amendement.cycleDeVie.etatDesTraitements.etat.libelle; id = amendement.uid",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3603,7 +3603,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.155Z",
+      "tijdstip": "2026-12-03T16:39:53.227Z",
       "volledigAutomatisch": "ja",
       "bewijs": "ameli.sql: txt_ameli.doslegsignet = loi.signet; amd.txtid; amd.sorid -> sor.lib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3637,7 +3637,7 @@
         "voorbeeldViaDossierRef": [],
         "opmerking": "objet.dossierLegislatif is niet in elk scrutin gevuld (zie algemeen.scrutinKoppeling); seanceRef is een groepering per zitting en kan scrutins van andere dossiers bevatten"
       },
-      "tijdstip": "2026-12-03T16:36:51.159Z",
+      "tijdstip": "2026-12-03T16:39:53.231Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "scrutin.objet.dossierLegislatif.dossierRef; dossier.actesLegislatifs[].voteRefs.voteRef; scrutin.seanceRef = acte.reunionRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -3875,7 +3875,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.159Z",
+      "tijdstip": "2026-12-03T16:39:53.231Z",
       "volledigAutomatisch": "ja",
       "bewijs": "scrutin.ventilationVotes.organe.groupes.groupe[].vote.decompteVoix{pour,contre,abstentions,nonVotants}; groep = groupe.organeRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4263,7 +4263,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.159Z",
+      "tijdstip": "2026-12-03T16:39:53.231Z",
       "volledigAutomatisch": "ja",
       "bewijs": "acteur.mandats.mandat[typeOrgane=GP].{organes.organeRef,dateDebut,dateFin}",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4279,7 +4279,7 @@
         "sommenKloppen": 47,
         "nominatiefKlopt": 47
       },
-      "tijdstip": "2026-12-03T16:36:51.159Z",
+      "tijdstip": "2026-12-03T16:39:53.231Z",
       "volledigAutomatisch": "ja",
       "bewijs": "zie scripts/proef-dossiers/index.mjs verwerkScrutin()",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4371,7 +4371,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.159Z",
+      "tijdstip": "2026-12-03T16:39:53.231Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "dosleg.sql: scr.code = date_seance.code; date_seance.lecidt = lecass.lecassidt; votsen(senmat,posvotcod); fractie via ODSEN_HISTOGROUPES (Code du groupe politique, begin/einde); het Sénat publiceert geen fractietotalen in de open data, ze zijn hier berekend",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4402,7 +4402,7 @@
           "deccoc": "conforme"
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.160Z",
+      "tijdstip": "2026-12-03T16:39:53.231Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "AN: geen statusveld, wel acts; Sénat: dosleg.loi.etaloicod -> etaloi.etaloilib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4444,7 +4444,7 @@
           "date_decision": "2025-05-07"
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.160Z",
+      "tijdstip": "2026-12-03T16:39:53.231Z",
       "volledigAutomatisch": "ja",
       "bewijs": "AN: acteLegislatif[codeActe=PROM-PUB].{dateActe,codeLoi,infoJO}; Sénat: loi.{numero,date_loi,loidatjo,url_jo}",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4473,7 +4473,7 @@
           }
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.160Z",
+      "tijdstip": "2026-12-03T16:39:53.232Z",
       "volledigAutomatisch": "ja",
       "bewijs": "pad dossierParlementaire.uid, .titreDossier, .procedureParlementaire",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4524,7 +4524,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.160Z",
+      "tijdstip": "2026-12-03T16:39:53.232Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[].texteAssocie / texteAdopte / textesAssocies.texteAssocie.refTexteAssocie / texteLoiRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4608,7 +4608,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.170Z",
+      "tijdstip": "2026-12-03T16:39:53.247Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dosleg.sql: loi.loicod, loi.signet, loi.url_an; lecture -> lecass -> texte",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4648,7 +4648,7 @@
           "depotOnly": "non"
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.170Z",
+      "tijdstip": "2026-12-03T16:39:53.247Z",
       "volledigAutomatisch": "ja",
       "bewijs": "dosleg.sql: loi -> lecture(typleccod) -> lecass(codass) -> date_seance(date_s)",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4700,7 +4700,7 @@
           "besluiten": []
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.170Z",
+      "tijdstip": "2026-12-03T16:39:53.247Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[] (codeActe AN1, SN1, CMP, ANNLEC, ...), -DEC met statutConclusion.libelle en dateActe",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4771,7 +4771,7 @@
           ]
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.292Z",
+      "tijdstip": "2026-12-03T16:39:53.369Z",
       "volledigAutomatisch": "ja",
       "bewijs": "amendement.cycleDeVie.sort (Adopté/Rejeté/Tombé/Retiré/Non soutenu), amendement.cycleDeVie.etatDesTraitements.etat.libelle; id = amendement.uid",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4816,7 +4816,7 @@
           }
         ]
       },
-      "tijdstip": "2026-12-03T16:36:51.293Z",
+      "tijdstip": "2026-12-03T16:39:53.370Z",
       "volledigAutomatisch": "ja",
       "bewijs": "ameli.sql: txt_ameli.doslegsignet = loi.signet; amd.txtid; amd.sorid -> sor.lib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4847,7 +4847,7 @@
         ],
         "opmerking": "objet.dossierLegislatif is niet in elk scrutin gevuld (zie algemeen.scrutinKoppeling); seanceRef is een groepering per zitting en kan scrutins van andere dossiers bevatten"
       },
-      "tijdstip": "2026-12-03T16:36:51.297Z",
+      "tijdstip": "2026-12-03T16:39:53.375Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "scrutin.objet.dossierLegislatif.dossierRef; dossier.actesLegislatifs[].voteRefs.voteRef; scrutin.seanceRef = acte.reunionRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -4972,7 +4972,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.297Z",
+      "tijdstip": "2026-12-03T16:39:53.375Z",
       "volledigAutomatisch": "ja",
       "bewijs": "scrutin.ventilationVotes.organe.groupes.groupe[].vote.decompteVoix{pour,contre,abstentions,nonVotants}; groep = groupe.organeRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5172,7 +5172,7 @@
           ]
         }
       ],
-      "tijdstip": "2026-12-03T16:36:51.297Z",
+      "tijdstip": "2026-12-03T16:39:53.375Z",
       "volledigAutomatisch": "ja",
       "bewijs": "acteur.mandats.mandat[typeOrgane=GP].{organes.organeRef,dateDebut,dateFin}",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5188,7 +5188,7 @@
         "sommenKloppen": 152,
         "nominatiefKlopt": 152
       },
-      "tijdstip": "2026-12-03T16:36:51.297Z",
+      "tijdstip": "2026-12-03T16:39:53.375Z",
       "volledigAutomatisch": "ja",
       "bewijs": "zie scripts/proef-dossiers/index.mjs verwerkScrutin()",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5203,7 +5203,7 @@
         "ensembleScrutins": 0,
         "details": []
       },
-      "tijdstip": "2026-12-03T16:36:51.297Z",
+      "tijdstip": "2026-12-03T16:39:53.375Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "dosleg.sql: scr.code = date_seance.code; date_seance.lecidt = lecass.lecassidt; votsen(senmat,posvotcod); fractie via ODSEN_HISTOGROUPES (Code du groupe politique, begin/einde); het Sénat publiceert geen fractietotalen in de open data, ze zijn hier berekend",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5234,7 +5234,7 @@
           "deccoc": null
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.297Z",
+      "tijdstip": "2026-12-03T16:39:53.375Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "AN: geen statusveld, wel acts; Sénat: dosleg.loi.etaloicod -> etaloi.etaloilib",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5260,7 +5260,7 @@
           "date_decision": null
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.297Z",
+      "tijdstip": "2026-12-03T16:39:53.375Z",
       "volledigAutomatisch": "nee",
       "bewijs": "geen PROM-PUB-act en geen loi.date_loi: niet gepromulgeerd of niet in de bron",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5281,7 +5281,7 @@
         "doslegLoiKolommenMetVigueur": [],
         "conclusie": "Datum van inwerkingtreding staat niet in de bron; alleen promulgatiedatum, JO-datum en JO-nummer. Legifrance (www.legifrance.gouv.fr) valt buiten de toegestane hosts: ongetest."
       },
-      "tijdstip": "2026-12-03T16:36:51.381Z",
+      "tijdstip": "2026-12-03T16:39:53.465Z",
       "volledigAutomatisch": "nee",
       "bewijs": "sleutelinventaris over alle dossier-JSON; kolommen van dosleg.loi",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5296,7 +5296,7 @@
         "metDossierRef": 4461,
         "zonderDossierRef": 5826
       },
-      "tijdstip": "2026-12-03T16:36:51.382Z",
+      "tijdstip": "2026-12-03T16:39:53.466Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "scrutin.objet.dossierLegislatif.dossierRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5312,6 +5312,7 @@
         "fractieGelijk": 1511167,
         "fractieAfwijkend": 2287,
         "oorzaak_ventilatiegroep_bestaat_niet_als_organe_in_AMO30": 1916,
+        "aantalScrutinGroepParenMetOnbekendeGroep": 14,
         "scrutinsMetDieOnbekendeGroep": [
           "VTANR5L17V501:PO0",
           "VTANR5L17V495:PO0",
@@ -5323,6 +5324,9 @@
           "VTANR5L17V493:PO0",
           "VTANR5L17V497:PO0",
           "VTANR5L17V489:PO0"
+        ],
+        "onbekendeGroepIds": [
+          "PO0"
         ],
         "oorzaak_mandaat_van_de_ventilatiegroep_begint_of_eindigt_binnen_2_dagen_van_scrutin": 332,
         "oorzaak_overig": 39,
@@ -5504,7 +5508,7 @@
           "DecompteNominatif": 10287
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.386Z",
+      "tijdstip": "2026-12-03T16:39:53.471Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "AMO30: acteur.mandats.mandat[typeOrgane=GP]; scrutin: ventilationVotes...decompteNominatif.*.votant[].acteurRef",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5543,7 +5547,7 @@
           ]
         }
       },
-      "tijdstip": "2026-12-03T16:36:51.396Z",
+      "tijdstip": "2026-12-03T16:39:53.482Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "Afgeleid uit afwezigheid van *-DEC-acts met statutConclusion en van voteRefs; de AN-data heeft geen veld \"nog niet gestemd\". Sénat: loi.etaloicod=01 \"en cours de discussion\".",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5625,7 +5629,7 @@
           ]
         }
       },
-      "tijdstip": "2026-12-03T16:36:54.565Z",
+      "tijdstip": "2026-12-03T16:39:56.274Z",
       "volledigAutomatisch": "ja",
       "bewijs": "amendement.cycleDeVie.sort=\"Adopté\" + dossier acte *-DEBATS-DEC statutConclusion.libelle \"rejetée\" (fam_code TSORTF07)",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5740,7 +5744,7 @@
           "DLR5L16N49849 (SN1, AN1, SN2, AN2)"
         ]
       },
-      "tijdstip": "2026-12-03T16:36:54.602Z",
+      "tijdstip": "2026-12-03T16:39:56.297Z",
       "volledigAutomatisch": "ja",
       "bewijs": "actesLegislatifs.acteLegislatif[] topniveau-codes (AN1, SN1, CMP, ANNLEC, SNNLEC, ANLDEF); Sénat: lecture.typleccod (1=eerste, 2=tweede, 4=CMP, 5=nieuwe lezing, 6=definitieve lezing)",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -5940,7 +5944,7 @@
           ]
         }
       },
-      "tijdstip": "2026-12-03T16:36:55.088Z",
+      "tijdstip": "2026-12-03T16:39:56.637Z",
       "volledigAutomatisch": "ja",
       "bewijs": "AN: scrutin.ventilationVotes groepen per acteurRef op twee data, bevestigd door acteur.mandats.mandat[GP].dateDebut/dateFin; Sénat: ODSEN_HISTOGROUPES begin/einde per matricule + dosleg.votsen",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -6037,7 +6041,7 @@
         },
         "inwerkingtreding": "niet in de bron"
       },
-      "tijdstip": "2026-12-03T16:36:56.999Z",
+      "tijdstip": "2026-12-03T16:39:58.542Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "AN: CC-CONCLUSION.statutConclusion.libelle, PROM-PUB; Sénat: loi.deccoccod, loi.etaloicod. Geen veld voor inwerkingtreding of gedeeltelijke niet-inwerkingtreding per artikel.",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -6061,7 +6065,7 @@
           "eindUrl": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2026"
         }
       ],
-      "tijdstip": "2026-12-03T16:37:00.182Z",
+      "tijdstip": "2026-12-03T16:40:06.215Z",
       "volledigAutomatisch": "ja",
       "bewijs": "titreDossier.senatChemin en dosleg.loi.url_an",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -6072,7 +6076,7 @@
       "onderwerp": "Bereikbaarheid van dossierpagina's genoemd in de data (alleen statuscode)",
       "bronUrl": "geen url in de data",
       "waarde": "geen url in de data",
-      "tijdstip": "2026-12-03T16:37:00.182Z",
+      "tijdstip": "2026-12-03T16:40:06.215Z",
       "volledigAutomatisch": "ja",
       "bewijs": "titreDossier.senatChemin en dosleg.loi.url_an",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -6090,7 +6094,7 @@
           "eindUrl": "https://www.senat.fr/dossier-legislatif/pjl26-072.html"
         }
       ],
-      "tijdstip": "2026-12-03T16:37:00.328Z",
+      "tijdstip": "2026-12-03T16:40:07.241Z",
       "volledigAutomatisch": "ja",
       "bewijs": "titreDossier.senatChemin en dosleg.loi.url_an",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -6114,7 +6118,7 @@
           "eindUrl": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L16N49849"
         }
       ],
-      "tijdstip": "2026-12-03T16:37:02.312Z",
+      "tijdstip": "2026-12-03T16:40:13.895Z",
       "volledigAutomatisch": "ja",
       "bewijs": "titreDossier.senatChemin en dosleg.loi.url_an",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -6138,7 +6142,7 @@
           "eindUrl": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
         }
       ],
-      "tijdstip": "2026-12-03T16:37:03.465Z",
+      "tijdstip": "2026-12-03T16:40:34.428Z",
       "volledigAutomatisch": "ja",
       "bewijs": "titreDossier.senatChemin en dosleg.loi.url_an",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -6156,7 +6160,7 @@
           "eindUrl": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
         }
       ],
-      "tijdstip": "2026-12-03T16:37:04.399Z",
+      "tijdstip": "2026-12-03T16:41:15.617Z",
       "volledigAutomatisch": "ja",
       "bewijs": "titreDossier.senatChemin en dosleg.loi.url_an",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -6273,7 +6277,7 @@
         },
         "gelijkAlsMultiset": true
       },
-      "tijdstip": "2026-12-03T16:37:04.575Z",
+      "tijdstip": "2026-12-03T16:41:16.605Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "HTML-pagina www.senat.fr/scrutin-public (geen open-datadataset); vergelijking multiset van pour/contre/abstention per fractie",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -6390,7 +6394,7 @@
         },
         "gelijkAlsMultiset": true
       },
-      "tijdstip": "2026-12-03T16:37:04.746Z",
+      "tijdstip": "2026-12-03T16:41:16.778Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "HTML-pagina www.senat.fr/scrutin-public (geen open-datadataset); vergelijking multiset van pour/contre/abstention per fractie",
       "script": "scripts/proef-dossiers/index.mjs"
@@ -6507,7 +6511,7 @@
         },
         "gelijkAlsMultiset": true
       },
-      "tijdstip": "2026-12-03T16:37:04.914Z",
+      "tijdstip": "2026-12-03T16:41:16.946Z",
       "volledigAutomatisch": "gedeeltelijk",
       "bewijs": "HTML-pagina www.senat.fr/scrutin-public (geen open-datadataset); vergelijking multiset van pour/contre/abstention per fractie",
       "script": "scripts/proef-dossiers/index.mjs"
