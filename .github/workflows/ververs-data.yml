@@ -1,0 +1,34 @@
+name: Ververs gevalideerde data
+# Dagelijks live ophalen en alleen na een geslaagde controle bewaren in data/gevalideerd.
+# Geen handwerk nodig. Bij bronuitval blijft de vorige gevalideerde versie staan.
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ververs-data
+  cancel-in-progress: false
+jobs:
+  ververs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/ververs-gevalideerd.mjs
+      - name: Bewaar wijzigingen
+        run: |
+          if [ -n "$(git status --porcelain data/gevalideerd)" ]; then
+            git config user.name "france-politique-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add data/gevalideerd
+            git commit -m "Ververs gevalideerde data"
+            git push origin HEAD:main
+          fi

@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - run: npm install --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
       - run: npm test
       - run: npm run build
       - name: Smoke test local production build
@@ -30,4 +30,4 @@ jobs:
           curl -fsS http://127.0.0.1:3000/ | grep -q 'France Politique'
       - name: Probe upstream source contracts
         run: |
-          node --input-type=module -e 'import {getAssembly,getNews,getElection,getDeputies} from "./lib/live.mjs"; const tasks=[["assembly",getAssembly()],["deputies",getDeputies()],["news",getNews("infofrankrijk")],...["candidates","programmes","measures"].map(k=>[k,getElection(k)])]; const out=await Promise.all(tasks.map(async ([name,p])=>{const d=await p; return {name,status:d.status,count:d.rows?.length??d.items?.length??0,checked:d.checked,updated:d.updated};})); console.log(JSON.stringify(out,null,2)); if(out.some(d=>d.status==="unavailable"||d.status==="snapshot")) {console.error("One or more live sources not verified");process.exit(1)}'
+          node --input-type=module -e 'import {getAssembly,getNews,getElection,getDeputies,getEuroparl} from "./lib/live.mjs"; const tasks=[["assembly",getAssembly()],["deputies",getDeputies()],["europarl",getEuroparl()],["news",getNews("infofrankrijk")],...["candidates","programmes","measures"].map(k=>[k,getElection(k)])]; const out=await Promise.all(tasks.map(async ([name,p])=>{const d=await p; return {name,status:d.status,count:d.rows?.length??d.items?.length??0,checked:d.checked,updated:d.updated};})); console.log(JSON.stringify(out,null,2)); if(out.some(d=>d.status==="unavailable"||d.status==="snapshot")) {console.error("One or more live sources not verified");process.exit(1)}'

@@ -22,11 +22,10 @@ Geen stemadvies, zelfbedachte politieke scores, speculatieve relaties of partijp
 | Wie beslist? | President, regering, Assemblée nationale, Sénat en overige instituties |
 | Politiek ABC | Franse begrippen in begrijpelijk Nederlands |
 | Frankrijk & Europa | Europese fracties, partijstandpunten, instituties en geregistreerd stemgedrag |
-| Politiek vandaag | Actuele nieuwsberichten als ingang naar politieke achtergrondkennis |
+| Politiek vandaag | Actuele nieuwsberichten als ingang naar de Achtergrond |
 | Présidentielle 2027 | Kandidaturen, verkiezingsprogramma's, verkiezingsproces en resultaten |
-| Politieke geschiedenis | Historische machtsverhoudingen, gebeurtenissen en veranderingen |
 
-De eerste versie wordt opgebouwd rond betrouwbare kerngegevens. Tijdgebonden verkiezingsdossiers blijven daarna als historisch archief beschikbaar. Vergelijkingen tussen Frankrijk, Nederland en België dienen ter uitleg, niet als politieke beoordeling.
+De eerste versie wordt opgebouwd rond betrouwbare kerngegevens. Vergelijkingen tussen Frankrijk, Nederland en België dienen ter uitleg, niet als politieke beoordeling.
 
 ## Nieuwsvoorziening: van nieuws naar kennis
 
@@ -53,12 +52,12 @@ Onderstaande bronnen zijn geselecteerd voor nader technisch en inhoudelijk onder
 | --- | --- |
 | [Assemblée nationale](https://data.assemblee-nationale.fr/) | Afgevaardigden, fracties, mandaten en stemmingen |
 | [Sénat](https://data.senat.fr/) | Senatoren en parlementaire werkzaamheden |
-| [Vie publique](https://www.vie-publique.fr/) | Instituties, politieke geschiedenis en actualiteit |
+| [Vie publique](https://www.vie-publique.fr/) | Instituties en Achtergrond |
 | [Info.gouv.fr](https://www.info.gouv.fr/) en [Élysée](https://www.elysee.fr/) | Officiële regerings- en presidentiële communicatie |
-| [Légifrance](https://www.legifrance.gouv.fr/) | Wetgeving en juridische status |
-| [Conseil constitutionnel](https://www.conseil-constitutionnel.fr/) | Constitutionele besluiten en formele verkiezingsinformatie |
-| [Europees Parlement](https://data.europarl.europa.eu/) | Europese fracties, mandaten en stemgedrag |
-| [Swipe Your President](https://www.data.gouv.fr/organizations/swipe-your-president) | Externe datasets over de presidentsverkiezingen van 2027 |
+| [Légifrance](https://www.legifrance.gouv.fr/) | Tekst van de Grondwet |
+| [Conseil constitutionnel](https://www.conseil-constitutionnel.fr/) | Het instituut zelf, zoals beschreven in Wie beslist? |
+| [Europees Parlement](https://data.europarl.europa.eu/) | Franse leden per Europese fractie, via de Open Data API (geen HTML) |
+| [Swipe Your President](https://www.data.gouv.fr/organizations/swipe-your-president) | Externe datasets over de presidentsverkiezingen van 2027. Altijd gelabeld als externe bron, niet door de overheid gecontroleerd, met bronversie, controledatum en licentie (Licence Ouverte 2.0, zoals de bron die zelf opgeeft) |
 | [Nieuwsvoorziening](https://nieuws.infofrankrijk.com/) | Nederlandstalige politieke actualiteit |
 
 Publicatie op data.gouv.fr betekent niet automatisch dat een dataset door de overheid inhoudelijk is gevalideerd. Externe gegevens worden gecontroleerd aan de hand van hun oorspronkelijke bronnen. Officiële communicatie wordt onderscheiden van onafhankelijke journalistiek.
@@ -88,23 +87,27 @@ flowchart TD
 - Eén applicatie met een responsieve embed-weergave voor Infofrankrijk en toegang vanuit InfoPoche.
 - Bij bronuitval blijft de kennisbank bruikbaar; verouderde gegevens worden als zodanig gemarkeerd. Verwijderde nieuwsberichten worden niet blijvend getoond.
 
+## Betrouwbaarheid zonder handwerk
+
+France Politique vraagt geen terugkerend handwerk. Alle gegevens zijn automatisch opgehaalde officiële open data, of statische uitleg die één keer is geschreven en gekeurd.
+
+- **Controle per fractie.** Het aantal afgevaardigden per fractie wordt vergeleken met de officiële zeteltabel, niet alleen het totaal. Wijkt een fractie af, dan staat dat zichtbaar in beeld en in de gezondheidsroute.
+- **Laatst gevalideerde versie.** Een dagelijkse GitHub Action (`.github/workflows/ververs-data.yml`) bewaart na een geslaagde controle de data in `data/gevalideerd/`. Valt een bron uit, dan toont de app die versie met "laatst gecontroleerd op [datum]". Nieuws wordt nooit bewaard, zodat verwijderde berichten niet terugkomen.
+- **Gezondheid.** [`/api/v1/gezondheid`](https://france-politique.vercel.app/api/v1/gezondheid) toont per bron de status, de laatste geslaagde controle en de geldigheidsdatum, in JSON voor de Cockpit.
+- **Legislatuur.** Een nieuwe legislatuur van de Assemblée nationale wordt automatisch herkend; de nieuwe lijst wordt pas getoond en bewaard als hij de controle tegen de zeteltabel doorstaat.
+- **Contextregister.** [`/api/v1/context`](https://france-politique.vercel.app/api/v1/context) is een alleen-lezen register met versie: vast id, titel, herkenningstermen in het Frans en Nederlands, vaste bestemming binnen France Politique, controledatum en actief-vlag. Inhoud voorlopig alleen de instituties en het Politiek ABC. Een terugknop naar een nieuwsbericht accepteert alleen een gevalideerd id van nieuws.infofrankrijk.com, nooit een vrije url.
+
 ## Ontwikkeling en status
 
-**Projectfase: eerste werkende build (3 december 2026).** De applicatie is gebouwd en gestart in GitHub Actions. Zeven tests, productiebuild, HTTP-smoketest en zes live broncontracten zijn geslaagd in [build 47081652310](https://github.com/antonnoe/france-politique/actions/runs/47081652310). Nog geen publieke Vercel-deployment.
+**Projectfase: werkende build met automatische controle (3 december 2026).** Tests, productiebuild en live broncontracten lopen in GitHub Actions. De code staat in leesbare modules met Nederlandstalig commentaar en een lockbestand (`package-lock.json`).
 
 - [x] Projectdoel en harde eisen vastgelegd.
-- [x] GitHub-repository beschikbaar.
-- [x] Publieke nieuws-API in de bestaande broncode geïdentificeerd.
-- [x] Live broncontracten voor zetels, afgevaardigden, nieuws en drie verkiezingsdatasets testen.
+- [x] Live broncontracten voor zetels, afgevaardigden, Europees Parlement, nieuws en drie externe datasets.
+- [x] Controle per fractie, opslag van de laatst gevalideerde versie en gezondheidsroute.
+- [x] Contextregister met versie en veilige terugknop.
+- [x] Haalbaarheidsproef politieke dossiers: zie [docs/proef-dossiers.md](docs/proef-dossiers.md).
 - [ ] Alle bronlicenties, inhoudelijke dekking en individuele bronclaims verifiëren.
-- [x] Eerste versie van gegevensmodel, validatie en live bronactualisering implementeren.
-- [x] Eerste interactieve Next.js-verkenningstool ontwikkelen.
-- [x] Read-only nieuws-API met echte gegevens en kanaalcontrole testen.
-- [ ] Contextnavigatie in de browser en redactionele verwijderingen end-to-end testen.
-- [ ] Mobiele toegankelijkheid, foutafhandeling en integratie testen.
-- [ ] Vercel-preview en publieke versie afzonderlijk beoordelen.
-
-**Gemeten bij de geslaagde build:** 574 afgevaardigden, 12 zetelcategorieën (11 fracties en niet-ingeschrevenen), 10 politieke nieuwsberichten voor het Infofrankrijk-kanaal, 34 gevolgde personen, 27 programmaregistraties en 1.331 maatregelen. Verkiezingsgegevens zijn externe bronclaims in het Frans; inhoudelijke vertaling en verificatie zijn nog niet voltooid. De EU-module bevat officiële links; de live ledenlijst is niet toegankelijk vanuit CI (HTTP 403). Partijrelaties en allianties zijn nog niet volledig gemodelleerd.
+- [ ] Mobiele toegankelijkheid en integratie testen.
 
 Zie [de implementatienotities](docs/implementation.md) en [het projectkader](docs/projectkader.md) voor de technische integratiegrenzen en betrouwbaarheidsafspraken.
 

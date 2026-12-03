@@ -1,0 +1,453 @@
+{
+ "naam": "europarl",
+ "bron": "https://data.europarl.europa.eu/",
+ "gecontroleerdOp": "2026-12-03T16:18:25.246Z",
+ "geldigheidsdatum": null,
+ "data": {
+  "rows": [
+   {
+    "id": "person/256883",
+    "name": "Aleksandar NIKOLIC",
+    "group": "PfE"
+   },
+   {
+    "id": "person/5736",
+    "name": "Alexandre VARAUT",
+    "group": "PfE"
+   },
+   {
+    "id": "person/197690",
+    "name": "André ROUGÉ",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256896",
+    "name": "Angéline FURET",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256876",
+    "name": "Anne-Sophie FRIGOUT",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256910",
+    "name": "Anthony SMITH",
+    "group": "The Left"
+   },
+   {
+    "id": "person/256911",
+    "name": "Arash SAEIDI",
+    "group": "The Left"
+   },
+   {
+    "id": "person/197697",
+    "name": "Aurore LALUCQ",
+    "group": "S&D"
+   },
+   {
+    "id": "person/197543",
+    "name": "Bernard GUETTA",
+    "group": "Renew"
+   },
+   {
+    "id": "person/5565",
+    "name": "Brice HORTEFEUX",
+    "group": "PPE"
+   },
+   {
+    "id": "person/94649",
+    "name": "Catherine GRISET",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256918",
+    "name": "Céline IMART",
+    "group": "PPE"
+   },
+   {
+    "id": "person/256904",
+    "name": "Chloé RIDEL",
+    "group": "S&D"
+   },
+   {
+    "id": "person/261797",
+    "name": "Christophe BAY",
+    "group": "PfE"
+   },
+   {
+    "id": "person/245018",
+    "name": "Christophe CLERGEAU",
+    "group": "S&D"
+   },
+   {
+    "id": "person/256919",
+    "name": "Christophe GOMART",
+    "group": "PPE"
+   },
+   {
+    "id": "person/197557",
+    "name": "Christophe GRUDLER",
+    "group": "Renew"
+   },
+   {
+    "id": "person/256906",
+    "name": "Claire FITA",
+    "group": "S&D"
+   },
+   {
+    "id": "person/197574",
+    "name": "Damien CARÊME",
+    "group": "The Left"
+   },
+   {
+    "id": "person/197503",
+    "name": "David CORMAND",
+    "group": "Verts/ALE"
+   },
+   {
+    "id": "person/256913",
+    "name": "Emma FOURREAU",
+    "group": "The Left"
+   },
+   {
+    "id": "person/256902",
+    "name": "Emma RAFOWICZ",
+    "group": "S&D"
+   },
+   {
+    "id": "person/256905",
+    "name": "Eric SARGIACOMO",
+    "group": "S&D"
+   },
+   {
+    "id": "person/22858",
+    "name": "Fabienne KELLER",
+    "group": "Renew"
+   },
+   {
+    "id": "person/256872",
+    "name": "Fabrice LEGGERI",
+    "group": "PfE"
+   },
+   {
+    "id": "person/189065",
+    "name": "France JAMET",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256908",
+    "name": "François KALFON",
+    "group": "S&D"
+   },
+   {
+    "id": "person/197534",
+    "name": "François-Xavier BELLAMY",
+    "group": "PPE"
+   },
+   {
+    "id": "person/197577",
+    "name": "Gilles BOYER",
+    "group": "Renew"
+   },
+   {
+    "id": "person/126699",
+    "name": "Gilles PENNELLE",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256869",
+    "name": "Grégory ALLIONE",
+    "group": "Renew"
+   },
+   {
+    "id": "person/30123",
+    "name": "Guillaume PELTIER",
+    "group": "ECR"
+   },
+   {
+    "id": "person/256920",
+    "name": "Isabelle LE CALLENNEC",
+    "group": "PPE"
+   },
+   {
+    "id": "person/256901",
+    "name": "Jean-Marc GERMAIN",
+    "group": "S&D"
+   },
+   {
+    "id": "person/197628",
+    "name": "Jean-Paul GARRAUD",
+    "group": "PfE"
+   },
+   {
+    "id": "person/197504",
+    "name": "Jérémy DECERLE",
+    "group": "Renew"
+   },
+   {
+    "id": "person/131580",
+    "name": "Jordan BARDELLA",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256882",
+    "name": "Julie RECHAGNEUX",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256895",
+    "name": "Julien LEONARDELLI",
+    "group": "PfE"
+   },
+   {
+    "id": "person/88552",
+    "name": "Julien SANCHEZ",
+    "group": "PfE"
+   },
+   {
+    "id": "person/197589",
+    "name": "Laurence FARRENG",
+    "group": "Renew"
+   },
+   {
+    "id": "person/256925",
+    "name": "Laurence TROCHU",
+    "group": "ECR"
+   },
+   {
+    "id": "person/197529",
+    "name": "Leila CHAIBI",
+    "group": "The Left"
+   },
+   {
+    "id": "person/256917",
+    "name": "Majdouline SBAI",
+    "group": "Verts/ALE"
+   },
+   {
+    "id": "person/256871",
+    "name": "Malika SOREL",
+    "group": "NI"
+   },
+   {
+    "id": "person/197533",
+    "name": "Manon AUBRY",
+    "group": "The Left"
+   },
+   {
+    "id": "person/236050",
+    "name": "Marie DAUCHY",
+    "group": "PfE"
+   },
+   {
+    "id": "person/97236",
+    "name": "Marie TOUSSAINT",
+    "group": "Verts/ALE"
+   },
+   {
+    "id": "person/256878",
+    "name": "Marie-Luce BRASIER-CLAIN",
+    "group": "PfE"
+   },
+   {
+    "id": "person/236053",
+    "name": "Marina MESURE",
+    "group": "The Left"
+   },
+   {
+    "id": "person/256922",
+    "name": "Marion MARÉCHAL",
+    "group": "ECR"
+   },
+   {
+    "id": "person/197691",
+    "name": "Mathilde ANDROUËT",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256875",
+    "name": "Matthieu VALET",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256874",
+    "name": "Mélanie DISDIER",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256915",
+    "name": "Mélissa CAMARA",
+    "group": "Verts/ALE"
+   },
+   {
+    "id": "person/197500",
+    "name": "Mounir SATOURI",
+    "group": "Verts/ALE"
+   },
+   {
+    "id": "person/256899",
+    "name": "Murielle LAURENT",
+    "group": "S&D"
+   },
+   {
+    "id": "person/72779",
+    "name": "Nadine MORANO",
+    "group": "PPE"
+   },
+   {
+    "id": "person/197494",
+    "name": "Nathalie LOISEAU",
+    "group": "Renew"
+   },
+   {
+    "id": "person/124760",
+    "name": "Nicolas BAY",
+    "group": "ECR"
+   },
+   {
+    "id": "person/204418",
+    "name": "Nora MEBAREK",
+    "group": "S&D"
+   },
+   {
+    "id": "person/96711",
+    "name": "Pascal CANFIN",
+    "group": "Renew"
+   },
+   {
+    "id": "person/256877",
+    "name": "Pascale PIERA",
+    "group": "PfE"
+   },
+   {
+    "id": "person/197687",
+    "name": "Philippe OLIVIER",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256898",
+    "name": "Pierre JOUVET",
+    "group": "S&D"
+   },
+   {
+    "id": "person/256893",
+    "name": "Pierre PIMPIE",
+    "group": "PfE"
+   },
+   {
+    "id": "person/200345",
+    "name": "Pierre-Romain THIONNET",
+    "group": "PfE"
+   },
+   {
+    "id": "person/197694",
+    "name": "Raphaël GLUCKSMANN",
+    "group": "S&D"
+   },
+   {
+    "id": "person/256912",
+    "name": "Rima HASSAN",
+    "group": "The Left"
+   },
+   {
+    "id": "person/256888",
+    "name": "Rody TOLASSY",
+    "group": "PfE"
+   },
+   {
+    "id": "person/204419",
+    "name": "Sandro GOZI",
+    "group": "Renew"
+   },
+   {
+    "id": "person/256924",
+    "name": "Sarah KNAFO",
+    "group": "ESN"
+   },
+   {
+    "id": "person/261796",
+    "name": "Séverine WERBROUCK",
+    "group": "PfE"
+   },
+   {
+    "id": "person/197581",
+    "name": "Stéphanie YON-COURTIN",
+    "group": "Renew"
+   },
+   {
+    "id": "person/197623",
+    "name": "Thierry MARIANI",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256903",
+    "name": "Thomas PELLERIN-CARLIN",
+    "group": "S&D"
+   },
+   {
+    "id": "person/256886",
+    "name": "Valérie DELOGE",
+    "group": "PfE"
+   },
+   {
+    "id": "person/256870",
+    "name": "Valérie DEVAUX",
+    "group": "Renew"
+   },
+   {
+    "id": "person/135511",
+    "name": "Valérie HAYER",
+    "group": "Renew"
+   },
+   {
+    "id": "person/197627",
+    "name": "Virginie JORON",
+    "group": "PfE"
+   },
+   {
+    "id": "person/30482",
+    "name": "Younous OMARJEE",
+    "group": "The Left"
+   }
+  ],
+  "groups": [
+   {
+    "name": "PfE",
+    "count": 29
+   },
+   {
+    "name": "Renew",
+    "count": 13
+   },
+   {
+    "name": "S&D",
+    "count": 13
+   },
+   {
+    "name": "The Left",
+    "count": 9
+   },
+   {
+    "name": "PPE",
+    "count": 6
+   },
+   {
+    "name": "Verts/ALE",
+    "count": 5
+   },
+   {
+    "name": "ECR",
+    "count": 4
+   },
+   {
+    "name": "ESN",
+    "count": 1
+   },
+   {
+    "name": "NI",
+    "count": 1
+   }
+  ]
+ }
+}
