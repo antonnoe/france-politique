@@ -185,7 +185,8 @@ function fractieOp(acteurRef, datum) {
   const refs = [...new Set(geldig.map((x) => x.organeRef))];
   if (refs.length === 0) return { status: 'geen' };
   if (refs.length > 1) return { status: 'dubbel', refs };
-  return { status: 'ok', ref: refs[0] };
+  const m0 = geldig.find((x) => x.organeRef === refs[0]);
+  return { status: 'ok', ref: refs[0], begin: m0.begin, eind: m0.eind };
 }
 
 // ---------------------------------------------------------------------------
@@ -281,8 +282,18 @@ const POS = ['pours', 'contres', 'abstentions', 'nonVotants'];
 const POSNAAM = { pours: 'pour', contres: 'contre', abstentions: 'abstention', nonVotants: 'nonVotant' };
 const scrutinIndex = new Map(); // uid -> metadata (alle scrutins)
 const scrutinDetail = new Map(); // uid -> groepstabel (alleen geselecteerde)
-const globaal = { scrutins: 0, stemmen: 0, ok: 0, afwijking: 0, geen: 0, dubbel: 0, acteurOntbreekt: 0, voorbeeldenAfwijking: [], groepTotalenKloppen: 0, groepTotalenAfwijkend: 0, voorbeeldenTotalen: [] };
+const globaal = { oorzaakOnbekendOrgaan: 0, oorzaakGrens: 0, oorzaakOverig: 0, scrutinsOnbekendOrgaan: new Set(), voorbeeldenOverig: [], scrutins: 0, stemmen: 0, ok: 0, afwijking: 0, geen: 0, dubbel: 0, acteurOntbreekt: 0, voorbeeldenAfwijking: [], groepTotalenKloppen: 0, groepTotalenAfwijkend: 0, voorbeeldenTotalen: [] };
 const wissels = new Map(); // acteurRef -> Map(groepRef -> {n, eerste, laatste})
+
+
+// Oorzaak van een afwijking tussen "fractie volgens ventilatie van het scrutin" en "fractie volgens AMO30 op de scrutindatum".
+function classificeerAfwijking(acteurRef, ventilatieRef, datum, scrutinUid) {
+  if (!organe(ventilatieRef)) { globaal.oorzaakOnbekendOrgaan++; globaal.scrutinsOnbekendOrgaan.add(`${scrutinUid}:${ventilatieRef}`); return; }
+  const dagen = (a, b) => Math.abs((Date.parse(a) - Date.parse(b)) / 864e5);
+  const m = (fractiesVan(acteurRef) ?? []).filter((x) => x.organeRef === ventilatieRef);
+  if (m.some((x) => (x.begin && dagen(x.begin, datum) <= 2) || (x.eind && dagen(x.eind, datum) <= 2))) globaal.oorzaakGrens++;
+  else { globaal.oorzaakOverig++; if (globaal.voorbeeldenOverig.length < 5) globaal.voorbeeldenOverig.push({ scrutin: scrutinUid, datum, acteur: acteurRef, ventilatie: ventilatieRef, amoMandaten: (fractiesVan(acteurRef) ?? []).map((x) => `${x.organeRef} ${x.begin}..${x.eind}`) }); }
+}
 
 function verwerkScrutin(naam, houdDetail) {
   const s = zipScrutins.leesJson(naam).scrutin;
@@ -311,7 +322,7 @@ function verwerkScrutin(naam, houdDetail) {
         else { e.n++; if (datum < e.eerste.datum) e.eerste = { datum, uid: s.uid }; if (datum > e.laatste.datum) e.laatste = { datum, uid: s.uid }; }
         if (f.status === 'ok') {
           if (f.ref === g.organeRef) globaal.ok++;
-          else { globaal.afwijking++; if (globaal.voorbeeldenAfwijking.length < 8) globaal.voorbeeldenAfwijking.push({ scrutin: s.uid, datum, acteur: v.acteurRef, ventilatie: g.organeRef, amo: f.ref }); }
+          else { globaal.afwijking++; classificeerAfwijking(v.acteurRef, g.organeRef, datum, s.uid); if (globaal.voorbeeldenAfwijking.length < 8) globaal.voorbeeldenAfwijking.push({ scrutin: s.uid, datum, acteur: v.acteurRef, ventilatie: g.organeRef, amo: f.ref }); }
           viaAmo[f.ref] ??= { pour: 0, contre: 0, abstention: 0, nonVotant: 0 };
           viaAmo[f.ref][k]++;
         } else if (f.status === 'geen') globaal.geen++;
@@ -502,6 +513,8 @@ async function main() {
   log('ameli laden');
   await laadAmeli();
 
+  meet({ id: 'bron.codering', groep: 'bronnen', onderwerp: 'Tekstcodering van de Sénat-dumps', bron: `${bestanden.dosleg.url} + ${bestanden.ameli.url}`, waarde: { doslegUtf8_accentenCorrectGelezen: dl.typlec.some((t) => t.typleclib === 'Première lecture'), ameliWindows1252_accentenCorrectGelezen: ameli.sor.some((s) => s.lib.trim() === 'Adopté') }, auto: 'ja', bewijs: 'dl.typlec "Première lecture" met UTF-8; ameli.sor "Adopté" met Windows-1252' });
+
   const amdPerTxt = new Map();
   for (const a of ameli.amd) { const l = amdPerTxt.get(a[1]) ?? []; l.push(a); amdPerTxt.set(a[1], l); }
   const sorLabel = Object.fromEntries(ameli.sor.map((s) => [s.id, s.lib]));
@@ -568,7 +581,7 @@ async function main() {
     // Sénat-stemmingen
     if (senaat) {
       const sc = senaat.scrutins;
-      const hoofdS = sc.filter((s) => /sur l.ensemble/i.test(s.titre));
+      const hoofdS = sc.filter((s) => /sur l.{0,2}ensemble/i.test(s.titre));
       const detail = hoofdS.map((s) => {
         const rijen = votsenAlle.get(s.sleutel) ?? [];
         const perGroep = {};
@@ -614,7 +627,7 @@ async function main() {
   // scrutinkoppeling globaal
   const metRef = [...scrutinIndex.values()].filter((m) => m.dossierRef).length;
   meet({ id: 'algemeen.scrutinKoppeling', groep: 'algemeen', onderwerp: 'Scrutins met ingevulde objet.dossierLegislatif', bron: bestanden.scrutins.url, waarde: { scrutinsTotaal: scrutinIndex.size, metDossierRef: metRef, zonderDossierRef: scrutinIndex.size - metRef }, auto: 'gedeeltelijk', bewijs: 'scrutin.objet.dossierLegislatif.dossierRef' });
-  meet({ id: 'algemeen.fractieOpDatum', groep: 'algemeen', onderwerp: 'AN: alle nominatieve stemmen, fractie via AMO30 op de scrutindatum vs fractie in de ventilatie van het scrutin', bron: `${bestanden.acteurs.url} + ${bestanden.scrutins.url}`, waarde: { scrutins: globaal.scrutins, nominatieveStemmen: globaal.stemmen, fractieGelijk: globaal.ok, fractieAfwijkend: globaal.afwijking, geenFractieOpDatum: globaal.geen, meerdereFractiesOpDatum: globaal.dubbel, acteurOntbreektInAMO: globaal.acteurOntbreekt, scrutinsWaarbijAlleFractietotalenKloppen: globaal.groepTotalenKloppen, scrutinsMetAfwijkendeFractietotalen: globaal.groepTotalenAfwijkend, voorbeeldenAfwijkendeStem: globaal.voorbeeldenAfwijking, voorbeeldenAfwijkendTotaal: globaal.voorbeeldenTotalen, scrutinsDieSomVanFractiesGelijkAanSynthese: [...scrutinIndex.values()].filter((m) => m.somGroepenKloptMetSynthese).length, scrutinsDieNominatiefGelijkAanGroepsdecompte: [...scrutinIndex.values()].filter((m) => m.nominatiefKloptMetGroepsdecompte).length, publicatieWijzen: tel([...scrutinIndex.values()], (m) => m.publicatie) }, auto: globaal.afwijking === 0 && globaal.geen === 0 && globaal.dubbel === 0 && globaal.acteurOntbreekt === 0 ? 'ja' : 'gedeeltelijk', bewijs: 'AMO30: acteur.mandats.mandat[typeOrgane=GP]; scrutin: ventilationVotes...decompteNominatif.*.votant[].acteurRef' });
+  meet({ id: 'algemeen.fractieOpDatum', groep: 'algemeen', onderwerp: 'AN: alle nominatieve stemmen, fractie via AMO30 op de scrutindatum vs fractie in de ventilatie van het scrutin', bron: `${bestanden.acteurs.url} + ${bestanden.scrutins.url}`, waarde: { scrutins: globaal.scrutins, nominatieveStemmen: globaal.stemmen, fractieGelijk: globaal.ok, fractieAfwijkend: globaal.afwijking, oorzaak_ventilatiegroep_bestaat_niet_als_organe_in_AMO30: globaal.oorzaakOnbekendOrgaan, scrutinsMetDieOnbekendeGroep: [...globaal.scrutinsOnbekendOrgaan].slice(0, 10), oorzaak_mandaat_van_de_ventilatiegroep_begint_of_eindigt_binnen_2_dagen_van_scrutin: globaal.oorzaakGrens, oorzaak_overig: globaal.oorzaakOverig, voorbeeldenOverig: globaal.voorbeeldenOverig, geenFractieOpDatum: globaal.geen, meerdereFractiesOpDatum: globaal.dubbel, acteurOntbreektInAMO: globaal.acteurOntbreekt, scrutinsWaarbijAlleFractietotalenKloppen: globaal.groepTotalenKloppen, scrutinsMetAfwijkendeFractietotalen: globaal.groepTotalenAfwijkend, voorbeeldenAfwijkendeStem: globaal.voorbeeldenAfwijking, voorbeeldenAfwijkendTotaal: globaal.voorbeeldenTotalen, scrutinsDieSomVanFractiesGelijkAanSynthese: [...scrutinIndex.values()].filter((m) => m.somGroepenKloptMetSynthese).length, scrutinsDieNominatiefGelijkAanGroepsdecompte: [...scrutinIndex.values()].filter((m) => m.nominatiefKloptMetGroepsdecompte).length, publicatieWijzen: tel([...scrutinIndex.values()], (m) => m.publicatie) }, auto: globaal.afwijking === 0 && globaal.geen === 0 && globaal.dubbel === 0 && globaal.acteurOntbreekt === 0 ? 'ja' : 'gedeeltelijk', bewijs: 'AMO30: acteur.mandats.mandat[typeOrgane=GP]; scrutin: ventilationVotes...decompteNominatif.*.votant[].acteurRef' });
 
   // ===== gevallen =====
   const bronD = bestanden.dossiers.url;
@@ -654,33 +667,37 @@ async function main() {
   {
     const wisselaars = [];
     for (const [ref, m] of wissels) if (m.size > 1) wisselaars.push({ ref, groepen: [...m.entries()].map(([g, v]) => ({ groep: g, afk: afk(g), eerste: v.eerste, laatste: v.laatste, stemmen: v.n })).sort((a, b) => a.eerste.datum.localeCompare(b.eerste.datum)) });
-    // kies wisselaar met zuivere opeenvolging
-    const nette = wisselaars.filter((w) => w.groepen.length === 2 && w.groepen[0].laatste.datum < w.groepen[1].eerste.datum);
-    const k = nette.sort((a, b) => b.groepen[0].stemmen + b.groepen[1].stemmen - (a.groepen[0].stemmen + a.groepen[1].stemmen))[0];
-    let voorbeeld = null;
-    if (k) {
+    const opeenvolgend = wisselaars.filter((w) => w.groepen.length === 2 && w.groepen[0].laatste.datum < w.groepen[1].eerste.datum);
+    const echt = opeenvolgend.filter((w) => w.groepen[0].afk !== w.groepen[1].afk);
+    const herregistratie = opeenvolgend.filter((w) => w.groepen[0].afk === w.groepen[1].afk);
+    const uitleg = (k) => {
+      if (!k) return null;
       const a = zipActeurs.leesJson(`json/acteur/${k.ref}.json`).acteur;
       const mand = fractiesVan(k.ref);
       const s1 = scrutinIndex.get(k.groepen[0].laatste.uid), s2 = scrutinIndex.get(k.groepen[1].eerste.uid);
-      voorbeeld = { acteur: k.ref, naam: `${a.etatCivil?.ident?.prenom} ${a.etatCivil?.ident?.nom}`, scrutinA: { uid: s1.uid, datum: s1.datum, fractie: k.groepen[0].afk, fractieRef: k.groepen[0].groep, amoOpDatum: fractieOp(k.ref, s1.datum) }, scrutinB: { uid: s2.uid, datum: s2.datum, fractie: k.groepen[1].afk, fractieRef: k.groepen[1].groep, amoOpDatum: fractieOp(k.ref, s2.datum) }, amoGPmandaten: mand.map((x) => ({ ...x, afk: afk(x.organeRef) })) };
-    }
-    // Sénat
-    const senWissel = [...senatoren.entries()].map(([mat, l]) => ({ mat, codes: [...new Set(l.map((x) => x.code))], l })).filter((x) => x.codes.length > 1);
+      return { acteur: k.ref, naam: `${a.etatCivil?.ident?.prenom} ${a.etatCivil?.ident?.nom}`, scrutinA: { uid: s1.uid, datum: s1.datum, titre: s1.titre.slice(0, 100), fractie: k.groepen[0].afk, fractieRef: k.groepen[0].groep, amoOpDatum: fractieOp(k.ref, s1.datum) }, scrutinB: { uid: s2.uid, datum: s2.datum, titre: s2.titre.slice(0, 100), fractie: k.groepen[1].afk, fractieRef: k.groepen[1].groep, amoOpDatum: fractieOp(k.ref, s2.datum) }, amoGPmandaten: mand.map((x) => ({ ...x, afk: afk(x.organeRef) })).sort((a, b) => (a.begin ?? '').localeCompare(b.begin ?? '')) };
+    };
+    const rang = (w) => w.groepen[0].stemmen + w.groepen[1].stemmen;
+    const kies = [...echt].sort((a, b) => rang(b) - rang(a))[0];
+    // Sénat: stemmen per senator met datum
+    const scrDatum = new Map(dl.scr.map((s) => [`${s.sesann}-${s.scrnum}`, dag(s.scrdat)]));
+    const stemmenPerSenator = new Map();
+    for (const [k2, rijen] of votsenAlle) for (const [mat] of rijen) { const l = stemmenPerSenator.get(mat) ?? []; l.push([scrDatum.get(k2), k2]); stemmenPerSenator.set(mat, l); }
+    const senWissel = [...senatoren.entries()].map(([mat, l]) => ({ mat, l: [...l].sort((a, b) => (a.begin ?? '').localeCompare(b.begin ?? '')) })).filter((x) => new Set(x.l.map((y) => y.code)).size > 1);
     let senVoorbeeld = null;
-    for (const w of senWissel) {
-      const recent = w.l.filter((x) => x.begin && x.begin >= '2023-01-01').sort((a, b) => a.begin.localeCompare(b.begin));
-      for (let i = 1; i < recent.length && !senVoorbeeld; i++) {
-        const oud = recent[i - 1], nieuw = recent[i];
-        if (oud.code === nieuw.code) continue;
-        const stemmen = [...votsenAlle.entries()].filter(([, r]) => r.some(([m]) => m === w.mat));
-        const sc = (k2) => dl.scr.find((s) => `${s.sesann}-${s.scrnum}` === k2);
-        const voor = stemmen.map(([k2]) => sc(k2)).filter((s) => s && dag(s.scrdat) <= (oud.eind ?? '9999')).sort((a, b) => b.scrdat.localeCompare(a.scrdat))[0];
-        const na = stemmen.map(([k2]) => sc(k2)).filter((s) => s && dag(s.scrdat) >= nieuw.begin).sort((a, b) => a.scrdat.localeCompare(b.scrdat))[0];
-        if (voor && na) senVoorbeeld = { matricule: w.mat, scrutinA: { sleutel: `${voor.sesann}-${voor.scrnum}`, datum: dag(voor.scrdat), fractie: senaatFractieOp(w.mat, dag(voor.scrdat)) }, scrutinB: { sleutel: `${na.sesann}-${na.scrnum}`, datum: dag(na.scrdat), fractie: senaatFractieOp(w.mat, dag(na.scrdat)) }, appartenances: w.l.filter((x) => x.begin >= '2023-01-01') };
-      }
-      if (senVoorbeeld) break;
+    const kandidaten = [];
+    for (const w of senWissel) for (let i = 1; i < w.l.length; i++) if (w.l[i - 1].code !== w.l[i].code && w.l[i].begin) kandidaten.push({ mat: w.mat, oud: w.l[i - 1], nieuw: w.l[i] });
+    kandidaten.sort((a, b) => b.nieuw.begin.localeCompare(a.nieuw.begin));
+    for (const c of kandidaten) {
+      const v = (stemmenPerSenator.get(c.mat) ?? []).filter(([d]) => d);
+      const voor = v.filter(([d]) => (!c.oud.begin || d >= c.oud.begin) && (!c.oud.eind || d <= c.oud.eind)).sort((x, y) => y[0].localeCompare(x[0]))[0];
+      const na = v.filter(([d]) => d >= c.nieuw.begin && (!c.nieuw.eind || d <= c.nieuw.eind)).sort((x, y) => x[0].localeCompare(y[0]))[0];
+      const echteStem = (x) => ['1', '2', '3'].includes(votsenAlle.get(x[1]).find(([m]) => m === c.mat)[1]);
+      const voor2 = v.filter(([d]) => (!c.oud.begin || d >= c.oud.begin) && (!c.oud.eind || d <= c.oud.eind)).filter(echteStem).sort((x, y) => y[0].localeCompare(x[0]))[0];
+      const na2 = v.filter(([d]) => d >= c.nieuw.begin && (!c.nieuw.eind || d <= c.nieuw.eind)).filter(echteStem).sort((x, y) => x[0].localeCompare(y[0]))[0];
+      if (voor2 && na2) { const voor = voor2, na = na2; senVoorbeeld = { matricule: c.mat, scrutinA: { sleutel: voor[1], datum: voor[0], fractieOpDatum: senaatFractieOp(c.mat, voor[0]), positie: votsenAlle.get(voor[1]).find(([m]) => m === c.mat)[1] }, scrutinB: { sleutel: na[1], datum: na[0], fractieOpDatum: senaatFractieOp(c.mat, na[0]), positie: votsenAlle.get(na[1]).find(([m]) => m === c.mat)[1] }, appartenancesIngebruik: [c.oud, c.nieuw] }; break; }
     }
-    meet({ id: 'geval4.fractiewissel', groep: 'geval:4', onderwerp: 'Fractiewissel van een lid tussen twee stemmingen', bron: `${bestanden.scrutins.url} + ${bestanden.acteurs.url} + ${bestanden.histogroupes.url}`, waarde: { AN_leden_met_meer_dan_1_fractie_in_scrutins: wisselaars.length, AN_leden_met_net_een_wissel_A_dan_B: nette.length, voorbeeldAN: voorbeeld, Senaat_senatoren_met_meerdere_groepscodes_in_HISTOGROUPES: senWissel.length, voorbeeldSenaat: senVoorbeeld }, auto: 'ja', bewijs: 'AN: scrutin.ventilationVotes groepen per acteurRef op twee data, bevestigd door acteur.mandats.mandat[GP].dateDebut/dateFin; Sénat: ODSEN_HISTOGROUPES begin/einde per matricule + dosleg.votsen' });
+    meet({ id: 'geval4.fractiewissel', groep: 'geval:4', onderwerp: 'Fractiewissel van een lid tussen twee stemmingen', bron: `${bestanden.scrutins.url} + ${bestanden.acteurs.url} + ${bestanden.histogroupes.url}`, waarde: { AN_leden_met_meer_dan_1_fractie_in_scrutins: wisselaars.length, AN_leden_met_precies_2_fracties_in_nette_volgorde: opeenvolgend.length, daarvan_andere_afkorting: echt.length, daarvan_zelfde_afkorting_nieuw_organe_id: herregistratie.length, voorbeeldAN_andere_fractie: uitleg(kies), voorbeeldAN_zelfde_afkorting_nieuw_organe_id: uitleg(herregistratie[0]), Senaat_senatoren_met_meerdere_groepscodes_in_HISTOGROUPES: senWissel.length, voorbeeldSenaat: senVoorbeeld }, auto: 'ja', bewijs: 'AN: scrutin.ventilationVotes groepen per acteurRef op twee data, bevestigd door acteur.mandats.mandat[GP].dateDebut/dateFin; Sénat: ODSEN_HISTOGROUPES begin/einde per matricule + dosleg.votsen' });
   }
   // Geval 5: aanvaarding zonder (volledige) inwerkingtreding
   {
@@ -724,7 +741,7 @@ async function main() {
   // Sénat-HTML kruiscontrole: fractietotalen van één scrutin vs eigen berekening
   for (const g of gekozen) {
     const p = perDossier[g.id];
-    const s = p.senaat?.scrutins.find((x) => /sur l.ensemble/i.test(x.titre));
+    const s = p.senaat?.scrutins.find((x) => /sur l.{0,2}ensemble/i.test(x.titre));
     if (!s) continue;
     try {
       const r = await haalOp(s.url);
