@@ -10,7 +10,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "proef:dossiers": "node scripts/proef-dossiers/index.mjs"
   },
   "dependencies": {
     "next": "^16.4.0",
