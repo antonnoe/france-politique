@@ -28,6 +28,14 @@ jobs:
           done
           node -e 'const d=require("/tmp/knowledge.json"); if(d.version!==1 || d.institutions.length<5 || d.glossary.length<5) process.exit(1)'
           curl -fsS http://127.0.0.1:3000/ | grep -q 'France Politique'
+      - name: Inspect official source structure
+        run: |
+          node --input-type=module <<'JS'
+          import {load} from "cheerio";
+          import Papa from "papaparse";
+          const urls={assembly:"https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",deputies:"https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_csv_opendata/liste_deputes_libre_office.csv",eu:"https://www.europarl.europa.eu/meps/en/search/advanced?countryCode=FR"};
+          await Promise.all(Object.entries(urls).map(async ([name,u])=>{try{const r=await fetch(u,{signal:AbortSignal.timeout(10000)});const txt=await r.text();console.log(name,r.status,r.headers.get("content-type"));if(name==="assembly"){const $=load(txt);console.log("Tables",JSON.stringify($("table").toArray().map(t=>$(t).find("tr").toArray().map(tr=>$(tr).find("th,td").toArray().map(c=>$(c).text().replace(/\s+/g," ").trim())))).slice(0,8000));console.log("Title",$("title").text());}if(name==="deputies"){const p=Papa.parse(txt,{header:true,skipEmptyLines:"greedy"});console.log("Columns",p.meta.fields,"Count",p.data.length,"Errors",p.errors.slice(0,2));}if(name==="eu"){const $=load(txt);console.log("XML links",$("a[href]").toArray().map(a=>$(a).attr("href")).filter(h=>h.includes("xml")).slice(0,10));}}catch(e){console.log(name,e.message)} }));
+          JS
       - name: Probe upstream source contracts
         run: |
           node --input-type=module -e 'import {getAssembly,getNews,getElection} from "./lib/live.mjs"; const tasks=[["assembly",getAssembly()],["news",getNews("infofrankrijk")],...["candidates","programmes","measures"].map(k=>[k,getElection(k)])]; const out=await Promise.all(tasks.map(async ([name,p])=>{const d=await p; return {name,status:d.status,count:d.rows?.length??d.items?.length??0,checked:d.checked,updated:d.updated};})); console.log(JSON.stringify(out,null,2)); if(out.some(d=>d.status==="unavailable"||d.status==="snapshot")) {console.error("One or more live sources not verified");process.exit(1)}'
