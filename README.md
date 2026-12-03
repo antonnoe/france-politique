@@ -90,19 +90,23 @@ flowchart TD
 
 ## Ontwikkeling en status
 
-**Projectfase: ontwerp en bronverificatie (3 december 2026).** Er is nog geen werkende applicatie of deployment.
+**Projectfase: eerste werkende build (3 december 2026).** De applicatie is gebouwd en gestart in GitHub Actions. Zeven tests, productiebuild, HTTP-smoketest en zes live broncontracten zijn geslaagd in [build 47081652310](https://github.com/antonnoe/france-politique/actions/runs/47081652310). Nog geen publieke Vercel-deployment.
 
 - [x] Projectdoel en harde eisen vastgelegd.
 - [x] GitHub-repository beschikbaar.
 - [x] Publieke nieuws-API in de bestaande broncode geïdentificeerd.
-- [ ] Bronnen, licenties, live API-respons en gegevensdekking verifiëren.
-- [ ] Gegevensmodel, validatie en actualisering implementeren.
-- [ ] Interactieve Next.js-verkenningstool ontwikkelen.
-- [ ] Read-only nieuwskoppeling en contextnavigatie testen.
+- [x] Live broncontracten voor zetels, afgevaardigden, nieuws en drie verkiezingsdatasets testen.
+- [ ] Alle bronlicenties, inhoudelijke dekking en individuele bronclaims verifiëren.
+- [x] Eerste versie van gegevensmodel, validatie en live bronactualisering implementeren.
+- [x] Eerste interactieve Next.js-verkenningstool ontwikkelen.
+- [x] Read-only nieuws-API met echte gegevens en kanaalcontrole testen.
+- [ ] Contextnavigatie in de browser en redactionele verwijderingen end-to-end testen.
 - [ ] Mobiele toegankelijkheid, foutafhandeling en integratie testen.
 - [ ] Vercel-preview en publieke versie afzonderlijk beoordelen.
 
-Zie [het projectkader](docs/projectkader.md) voor de technische integratiegrenzen en betrouwbaarheidsafspraken.
+**Gemeten bij de geslaagde build:** 574 afgevaardigden, 12 zetelcategorieën (11 fracties en niet-ingeschrevenen), 10 politieke nieuwsberichten voor het Infofrankrijk-kanaal, 34 gevolgde personen, 27 programmaregistraties en 1.331 maatregelen. Verkiezingsgegevens zijn externe bronclaims in het Frans; inhoudelijke vertaling en verificatie zijn nog niet voltooid. De EU-module bevat officiële links; de live ledenlijst is niet toegankelijk vanuit CI (HTTP 403). Partijrelaties en allianties zijn nog niet volledig gemodelleerd.
+
+Zie [de implementatienotities](docs/implementation.md) en [het projectkader](docs/projectkader.md) voor de technische integratiegrenzen en betrouwbaarheidsafspraken.
 
 ## Regie en afbakening
 
