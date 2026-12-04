@@ -45,3 +45,7 @@ B = per fractie alleen de letterlijke stemaankondiging (met spreker, verslaglink
 
 ## Uitvoering besluit B (04-12-2026, avond)
 Regelversie 5: per fractie alleen de letterlijke stemaankondiging (spreker, verslaglink met anker, vertaling); geen kernzin, onderwerpzin of terugvalzin. "pour nous, c'est non/oui" telt, een vraag niet. Alle 45 aankondigingen vertaald. noindex eraf (alleen /api houdt noindex), canonical per pagina naar nieuws.infofrankrijk.com/politiek, sitemap op /politiek/sitemap.xml. `VOOR_TEGEN_AAN` blijft `false` tot de keuring door de regisseur.
+
+## Besluit 04-12-2026, 22:58 (letterlijk: "ja, beide A zijn ok")
+1. Inkorten: A = nooit inkorten; elke aankondiging als volledige zin in de eigen woorden van de fractie.
+2. Wat telt: A = alleen zinnen over het eigen stemgedrag; bij meerdere telt de eerste.
