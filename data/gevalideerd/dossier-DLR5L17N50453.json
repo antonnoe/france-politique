@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N50453",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T18:26:03.503Z",
+ "gecontroleerdOp": "2026-12-04T20:37:34.014Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -10,6 +10,8 @@
   "titelFr": "Restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l'âge de départ et le nombre d'annuités",
   "titelNl": "Wetsvoorstel over de pensioenleeftijd en het aantal bijdragejaren (annulering van de laatste hervormingen)",
   "procedure": "Proposition de loi ordinaire",
+  "soortNl": "wetsvoorstel (parlementslid)",
+  "jaar": 2024,
   "oorsprong": {
    "soort": "parlementslid",
    "procedureFr": "Proposition de loi ordinaire",
@@ -222,7 +224,10 @@
         "fractie": {
          "id": "PO845413",
          "afkorting": "LFI-NFP",
-         "naam": "La France insoumise - Nouveau Front Populaire"
+         "naam": "La France insoumise - Nouveau Front Populaire",
+         "naamVoluit": "La France insoumise - Nouveau Front Populaire",
+         "statusOfficieel": null,
+         "statusOfficieelBron": null
         },
         "leden": 71,
         "nietStemmend": 0
@@ -239,7 +244,10 @@
        "fractie": {
         "id": "PO845401",
         "afkorting": "RN",
-        "naam": "Rassemblement National"
+        "naam": "Rassemblement National",
+        "naamVoluit": "Rassemblement National",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 118,
        "tegen": 0,
@@ -256,7 +264,10 @@
        "fractie": {
         "id": "PO845407",
         "afkorting": "EPR",
-        "naam": "Ensemble pour la République"
+        "naam": "Ensemble pour la République",
+        "naamVoluit": "Ensemble pour la République",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 0,
        "tegen": 58,
@@ -273,7 +284,10 @@
        "fractie": {
         "id": "PO845413",
         "afkorting": "LFI-NFP",
-        "naam": "La France insoumise - Nouveau Front Populaire"
+        "naam": "La France insoumise - Nouveau Front Populaire",
+        "naamVoluit": "La France insoumise - Nouveau Front Populaire",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 0,
        "tegen": 0,
@@ -290,7 +304,10 @@
        "fractie": {
         "id": "PO845419",
         "afkorting": "SOC",
-        "naam": "Socialistes et apparentés"
+        "naam": "Socialistes et apparentés",
+        "naamVoluit": "Socialistes et apparentés",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 1,
        "tegen": 51,
@@ -307,7 +324,10 @@
        "fractie": {
         "id": "PO845425",
         "afkorting": "DR",
-        "naam": "Droite Républicaine"
+        "naam": "Droite Républicaine",
+        "naamVoluit": "Droite Républicaine",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 0,
        "tegen": 13,
@@ -324,7 +344,10 @@
        "fractie": {
         "id": "PO845439",
         "afkorting": "ECOS",
-        "naam": "Écologiste et Social"
+        "naam": "Écologiste et Social",
+        "naamVoluit": "Écologiste et Social",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 0,
        "tegen": 26,
@@ -341,7 +364,10 @@
        "fractie": {
         "id": "PO845454",
         "afkorting": "DEM",
-        "naam": "Les Démocrates"
+        "naam": "Les Démocrates",
+        "naamVoluit": "Les Démocrates",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 0,
        "tegen": 17,
@@ -358,7 +384,10 @@
        "fractie": {
         "id": "PO845470",
         "afkorting": "HOR",
-        "naam": "Horizons & Indépendants"
+        "naam": "Horizons & Indépendants",
+        "naamVoluit": "Horizons & Indépendants",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 0,
        "tegen": 19,
@@ -375,7 +404,10 @@
        "fractie": {
         "id": "PO845485",
         "afkorting": "LIOT",
-        "naam": "Libertés, Indépendants, Outre-mer et Territoires"
+        "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+        "naamVoluit": "Libertés, Indépendants, Outre-mer et Territoires",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 0,
        "tegen": 2,
@@ -392,7 +424,10 @@
        "fractie": {
         "id": "PO845514",
         "afkorting": "GDR",
-        "naam": "Gauche Démocrate et Républicaine"
+        "naam": "Gauche Démocrate et Républicaine",
+        "naamVoluit": "Gauche Démocrate et Républicaine",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 0,
        "tegen": 9,
@@ -409,7 +444,10 @@
        "fractie": {
         "id": "PO847173",
         "afkorting": "UDR",
-        "naam": "Union des droites pour la République"
+        "naam": "Union des droites pour la République",
+        "naamVoluit": "Union des droites pour la République",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 0,
        "tegen": 0,
@@ -426,7 +464,10 @@
        "fractie": {
         "id": "PO840056",
         "afkorting": "NI",
-        "naam": "Non inscrit"
+        "naam": "Non inscrit",
+        "naamVoluit": "Non inscrit",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
        },
        "voor": 0,
        "tegen": 2,
@@ -441,7 +482,8 @@
       }
      ],
      "omvang": "geheel",
-     "opschriftNl": "Eindstemming over het hele wetsvoorstel, eerste lezing, Nationale Assemblee"
+     "opschriftNl": "Eindstemming over het hele wetsvoorstel, eerste lezing, Nationale Assemblee",
+     "onderwerpNl": "Of de Nationale Assemblee het hele wetsvoorstel aanneemt, in eerste lezing."
     }
    ]
   },
@@ -521,7 +563,7 @@
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
   "stemverklaringen": {
    "VTANR5L17V217": {
-    "regelVersie": 2,
+    "regelVersie": 3,
     "verslag": {
      "id": "CRSANR5L17S2025O1N030",
      "datum": "2024-10-31",
@@ -534,30 +576,35 @@
       "naam": "Rassemblement National",
       "fractieInStemming": true,
       "richting": "voor",
-      "letterlijkeStemaankondiging": true,
-      "citaatSoort": "stemaankondiging",
-      "aangekondigd": [
-       "voor"
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "onderwerp-zin",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de zin van de spreker met de meeste woorden over het onderwerp van de wet, gekozen door een vaste regel en niet door een oordeel over de inhoud. Een zin met een stemwerkwoord is niet gebruikt: die gaat over een andere tekst, een ander moment of is hypothetisch.",
+      "afgewezenAankondigingen": [
+       {
+        "tekst": "La France insoumise compte faire examiner en novembre une proposition de loi visant également à abroger la réforme : parce que nous considérons avant tout l’intérêt des travailleurs français, nous serons capables, pour notre part, de voter en faveur de ce texte.",
+        "reden": "verwijst naar een ander moment (novembre)"
+       }
       ],
-      "komtOvereenMetStemming": true,
-      "opmerkingNl": null,
+      "onderwerpScore": 3,
       "spreker": {
        "naam": "M. Gaëtan Dussausaye",
        "id": "842073"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "La France insoumise compte faire examiner en novembre une proposition de loi visant également à abroger la réforme : parce que nous considérons avant tout l’intérêt des travailleurs français, nous serons capables, pour notre part, de voter en faveur de ce texte.",
-      "kernzin": "Pour nous, seuls importent la France et les Français.",
-      "tekstFr": "Pour nous, seuls importent la France et les Français. La France insoumise compte faire examiner en novembre une proposition de loi visant également à abroger la réforme : parce que nous considérons avant tout l’intérêt des travailleurs français, nous serons capables, pour notre part, de voter en faveur de ce texte.",
+      "aankondiging": null,
+      "kernzin": null,
+      "tekstFr": "Demain, dans vos circonscriptions, il vous faudra expliquer à vos électeurs […] pourquoi ils devront continuer de travailler deux années supplémentaires, expliquer aux femmes, dont les carrières hachées font les premières victimes de cette réforme injuste, pourquoi, par votre faute, elle n’a pas été abrogée !",
       "paragraaf": {
-       "aankondiging": "3546955",
-       "kernzin": "3546955",
-       "citaat": "3546955"
+       "aankondiging": null,
+       "kernzin": null,
+       "citaat": "3546951"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030",
-      "vertalingNl": "Voor ons zijn alleen Frankrijk en de Fransen van belang. La France insoumise is van plan in november een wetsvoorstel te laten behandelen dat eveneens de hervorming wil afschaffen: omdat wij in de eerste plaats het belang van de Franse werknemers zien, zullen wij van onze kant in staat zijn om voor deze tekst te stemmen.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3546951",
+      "vertalingNl": "Morgen zult u in uw kiesdistricten aan uw kiezers moeten uitleggen […] waarom zij twee extra jaren zullen moeten blijven werken, en aan de vrouwen, van wie de gefragmenteerde loopbanen de eerste slachtoffers van deze onrechtvaardige hervorming vormen, waarom zij door uw schuld niet is afgeschaft!",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "33bca00fa40dbd4f4bb5cb1fe17cf667"
+      "vertalingHash": "aa28054b3fcc71ec0a1595dfde7de46e"
      },
      {
       "afkorting": "EPR",
@@ -584,8 +631,8 @@
        "kernzin": null,
        "citaat": "3548166"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030",
-      "vertalingNl": "De fractie Ensemble pour la République, voorgezeten door Gabriel Attal, zal tegen de tekst stemmen.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3548166",
+      "vertalingNl": "De fractie Ensemble pour la République, onder voorzitterschap van Gabriel Attal, zal tegen de tekst stemmen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "a573b5c63e6b7e1bc5d155dc2a9567ca"
      },
@@ -595,10 +642,11 @@
       "fractieInStemming": true,
       "richting": null,
       "letterlijkeStemaankondiging": false,
-      "citaatSoort": "eerste-zin",
+      "citaatSoort": "onderwerp-zin",
       "aangekondigd": [],
       "komtOvereenMetStemming": null,
-      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de zin van de spreker met de meeste woorden over het onderwerp van de wet, gekozen door een vaste regel en niet door een oordeel over de inhoud.",
+      "onderwerpScore": 4,
       "spreker": {
        "naam": "M. Hadrien Clouet",
        "id": "793736"
@@ -606,16 +654,16 @@
       "aantalInterventiesVanGroep": 1,
       "aankondiging": null,
       "kernzin": null,
-      "tekstFr": "Cela nous a tout de même permis d’apprendre que Mme Le Pen est ouverte à l’idée d’un départ à la retraite à 66 ans.",
+      "tekstFr": "Vous nous avez également parlé des manifestations qui ont eu lieu l’an dernier contre la réforme des retraites – pour les critiquer, les traiter de bazar ou de violences.",
       "paragraaf": {
        "aankondiging": null,
        "kernzin": null,
-       "citaat": "3546963"
+       "citaat": "3546967"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030",
-      "vertalingNl": "Dit heeft ons er toch maar mooi toe in staat gesteld te vernemen dat mevrouw Le Pen openstaat voor het idee van pensionering op 66-jarige leeftijd.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3546967",
+      "vertalingNl": "U heeft ons ook gesproken over de betogingen van vorig jaar tegen de pensioenhervorming – om ze te bekritiseren, om ze af te doen als een janboel of als geweld.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "f245d95b991c1fbf12a952eefefe2a32"
+      "vertalingHash": "e5c9c47680dfe1334088effac4fd9e26"
      },
      {
       "afkorting": "SOC",
@@ -642,8 +690,8 @@
        "kernzin": "3547058",
        "citaat": "3547058"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030",
-      "vertalingNl": "Integendeel, u bent de vijanden van de sociale Republiek, zoals u de vijanden van de Republiek bent! De socialisten zullen dan ook tegen deze hervorming stemmen – en u mag mijn naam en die van velen anderen hier toevoegen aan de lange lijst van vijanden van extreemrechts, van hen die nooit iets zullen toegeven en het volk nooit zullen voorliegen.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3547058",
+      "vertalingNl": "Integendeel, u bent de vijanden van de sociale Republiek, zoals u de vijanden van de Republiek bent! De socialisten zullen daarom tegen deze hervorming stemmen – en u mag mijn naam en de naam van vele anderen hier toevoegen aan de lange lijst van de vijanden van extreemrechts , degenen die nooit iets zullen toegeven en die het volk nooit zullen voorliegen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "b54bcb5c93fb07c17a48b07b2a2fd5ef"
      },
@@ -653,10 +701,11 @@
       "fractieInStemming": true,
       "richting": "tegen",
       "letterlijkeStemaankondiging": false,
-      "citaatSoort": "eerste-zin",
+      "citaatSoort": "onderwerp-zin",
       "aangekondigd": [],
       "komtOvereenMetStemming": null,
-      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de zin van de spreker met de meeste woorden over het onderwerp van de wet, gekozen door een vaste regel en niet door een oordeel over de inhoud.",
+      "onderwerpScore": 4,
       "spreker": {
        "naam": "M. Thibault Bazin",
        "id": "642847"
@@ -664,16 +713,16 @@
       "aantalInterventiesVanGroep": 1,
       "aankondiging": null,
       "kernzin": null,
-      "tekstFr": "Avant d’en venir au fond – c’est tellement difficile depuis ce matin –, permettez-moi de déplorer le climat entretenu dans cet hémicycle et les attaques personnelles infondées sur des sujets aussi graves, aussi complexes, qui mériteraient pourtant moins d’hystérie.",
+      "tekstFr": "Soyons clairs : il en résulterait soit une baisse des pensions pour les retraités, soit une augmentation des cotisations, c’est-à-dire une baisse du pouvoir d’achat, pour les actifs.",
       "paragraaf": {
        "aankondiging": null,
        "kernzin": null,
-       "citaat": "3547063"
+       "citaat": "3547074"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030",
-      "vertalingNl": "Voordat ik tot de kern kom – dat is sinds vanochtend zo moeilijk –, sta mij toe het klimaat te betreuren dat in deze zaal wordt aangewakkerd, en de ongegronde persoonlijke aanvallen over zo ernstige en zo complexe onderwerpen, die nochtans minder hysterie verdienen.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3547074",
+      "vertalingNl": "Laten we duidelijk zijn: het zou leiden tot ofwel een daling van de pensioenen voor de gepensioneerden, ofwel een stijging van de bijdragen, dat wil zeggen een daling van de koopkracht, voor de werkenden.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "77f0dd70342ad72100aa735eecebcaee"
+      "vertalingHash": "bf1e2b3e509c2af79b0193f95330f7ca"
      },
      {
       "afkorting": "ECOS",
@@ -692,18 +741,18 @@
        "id": "795636"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "Nous ne voterons donc pas ce non-texte, parce qu’il ment aux Français sur ses intentions,…",
+      "aankondiging": "Nous ne voterons donc pas ce non-texte, parce qu’il ment aux Français sur ses intentions, […] comme vous mentez sur l’ensemble de votre œuvre.",
       "kernzin": "Une fois encore, la vérité éclaire nos débats.",
-      "tekstFr": "Une fois encore, la vérité éclaire nos débats. […] Nous ne voterons donc pas ce non-texte, parce qu’il ment aux Français sur ses intentions,…",
+      "tekstFr": "Une fois encore, la vérité éclaire nos débats. […] Nous ne voterons donc pas ce non-texte, parce qu’il ment aux Français sur ses intentions, […] comme vous mentez sur l’ensemble de votre œuvre.",
       "paragraaf": {
        "aankondiging": "3547094",
        "kernzin": "3547089",
        "citaat": "3547094"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030",
-      "vertalingNl": "Eens te meer werpt de waarheid licht op onze debatten. […] Wij zullen dan ook niet voor deze niet-tekst stemmen, omdat hij de Fransen voorliegt over zijn bedoelingen,…",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3547094",
+      "vertalingNl": "Eens te meer werpt de waarheid licht op onze debatten. […] Wij zullen deze niet-tekst dus niet stemmen, omdat zij de Fransen voorliegt over haar bedoelingen, […] zoals u liegt over het geheel van uw werk.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "4dadab5a0d413243f0a3b1f6823b733b"
+      "vertalingHash": "e35dbb5e505cc217cf7f50639ca34864"
      },
      {
       "afkorting": "DEM",
@@ -730,8 +779,8 @@
        "kernzin": "3547112",
        "citaat": "3547112"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030",
-      "vertalingNl": "We hebben dus vuurwerk zien omslaan in bengaals vuur, met Thomas Ménagé als vuurwerkmaker voor één dag. De fractie Les Démocrates zal uw hervorming niet goedkeuren en ik ga u uitleggen waarom.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3547112",
+      "vertalingNl": "Wij hebben dus getuige mogen zijn van dit vuurwerk dat verandert in bengaals vuur, met Thomas Ménagé als vuurwerkmaker voor een dag. De fractie Les Démocrates zal niet stemmen voor uw hervorming en ik ga u uitleggen waarom.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "068c652192d98a87312ddc4c70b2021d"
      },
@@ -754,16 +803,16 @@
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Comme de nombreux autres groupes, nous voterons contre ce texte, pour des raisons de fond et par responsabilité, contrairement aux collègues du NFP qui voteront contre pour des raisons politiques – afin de se réserver la primeur d’une abrogation irresponsable et délétère.",
       "kernzin": "Grâce aux travaux de la commission, ce texte n’est plus – c’est heureux.",
-      "tekstFr": "Grâce aux travaux de la commission, ce texte n’est plus – c’est heureux. Comme de nombreux autres groupes, nous voterons contre ce texte, pour des raisons de fond et par responsabilité, contrairement aux collègues du NFP qui voteront contre pour des raisons politiques – afin de se réserver la primeur d’une abrogation irresponsable et délétère.",
+      "tekstFr": "Grâce aux travaux de la commission, ce texte n’est plus – c’est heureux. […] Comme de nombreux autres groupes, nous voterons contre ce texte, pour des raisons de fond et par responsabilité, contrairement aux collègues du NFP qui voteront contre pour des raisons politiques – afin de se réserver la primeur d’une abrogation irresponsable et délétère.",
       "paragraaf": {
        "aankondiging": "3548160",
        "kernzin": "3548158",
        "citaat": "3548160"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030",
-      "vertalingNl": "Dankzij het werk van de commissie is deze tekst niet meer wat hij was – dat is een goede zaak. Zoals veel andere fracties zullen wij tegen deze tekst stemmen, om inhoudelijke redenen en uit verantwoordelijkheid, anders dan de collega’s van het NFP, die om politieke redenen tegen zullen stemmen – om zich de eer van een onverantwoorde en schadelijke afschaffing voor te behouden.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3548160",
+      "vertalingNl": "Dankzij de werkzaamheden van de commissie bestaat deze tekst niet meer – gelukkig maar. […] Zoals vele andere fracties zullen wij tegen deze tekst stemmen, om inhoudelijke redenen en uit verantwoordelijkheid, in tegenstelling tot de collega's van het NFP die om politieke redenen tegen zullen stemmen – om zich de primeur van een onverantwoorde en schadelijke afschaffing voor te behouden.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "fe82b2cb4a9f44f27fc667555760c041"
+      "vertalingHash": "160ace866e3d6c4cf1f595e8ead9685b"
      },
      {
       "afkorting": "LIOT",
@@ -771,10 +820,11 @@
       "fractieInStemming": true,
       "richting": "tegen",
       "letterlijkeStemaankondiging": false,
-      "citaatSoort": "eerste-zin",
+      "citaatSoort": "onderwerp-zin",
       "aangekondigd": [],
       "komtOvereenMetStemming": null,
-      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de zin van de spreker met de meeste woorden over het onderwerp van de wet, gekozen door een vaste regel en niet door een oordeel over de inhoud.",
+      "onderwerpScore": 3,
       "spreker": {
        "naam": "M. Stéphane Viry",
        "id": "721474"
@@ -788,8 +838,8 @@
        "kernzin": null,
        "citaat": "3548162"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030",
-      "vertalingNl": "In de vijf uur discussie – vijf uur hiervoor – is er maar heel weinig gesproken over het pensioenstelsel en helemaal niet over de gepensioneerden, hun situatie, hun leven, hun rechten en wat wij nu gezamenlijk voor hen zouden kunnen opbouwen.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3548162",
+      "vertalingNl": "Tijdens de vijf uur discussie – vijf uur hiervoor –, was er heel weinig sprake van het pensioenstelsel en absoluut niet van de gepensioneerden, van hun situatie, van hun leven, van hun rechten en van wat wij vandaag gezamenlijk voor hen konden opbouwen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "780479e021b7cbd422de4b705d67dea7"
      }
@@ -815,6 +865,19 @@
     "status": "ok",
     "sectieRef": "3546942"
    }
-  }
+  },
+  "voorTegenKeuze": {
+   "stemmingId": "VTANR5L17V217",
+   "opschriftNl": "Eindstemming over het hele wetsvoorstel, eerste lezing, Nationale Assemblee",
+   "datum": "2024-10-31",
+   "datumNl": "31 oktober 2024",
+   "kamerNl": "Nationale Assemblee",
+   "isHoofdstemming": true,
+   "hoofdstemmingId": "VTANR5L17V217",
+   "meldingNl": null
+  },
+  "standMelding": null,
+  "standMeldingRedenen": [],
+  "standMeldingNieuws": null
  }
 }

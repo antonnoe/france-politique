@@ -32,7 +32,7 @@ test("API zonder basePath blijft werken via vercel.json; de root stuurt door naa
 test("register: dossiers actief, bestemming relatief aan basis /politiek", () => {
   const reg = bouwRegister();
   assert.equal(reg.basis, "/politiek");
-  assert.equal(reg.items.filter(i => i.type === "dossier").length, 5); // actief tot afronding plus 6 maanden, zie dossiers.test.mjs
+  assert.equal(reg.items.filter(i => i.type === "dossier").length, 7); // vijf van versie 1 plus PLF 2027 en PLFSS 2027; actief tot afronding plus 6 maanden, zie dossiers.test.mjs
 });
 
 test("terugweg: parameter bericht=<id> (en oud terug=<id>), alleen een bevestigd id, hetzelfde tabblad via #uitleg", async () => {

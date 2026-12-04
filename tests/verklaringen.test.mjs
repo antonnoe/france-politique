@@ -103,7 +103,7 @@ test("controle weigert een verklaring die niet bij de stemming past; een vertali
   const vreemd = structuredClone(sv); vreemd.fracties[0].afkorting = "XX";
   assert.match(valideerStemverklaringen(vreemd, stemming).join(), /fractie niet in de stemming/);
   assert.match(valideerStemverklaringen({ ...sv, regelVersie: 99 }, stemming).join(), /regelversie/);
-  assert.equal(REGEL_VERSIE, 2);
+  assert.equal(REGEL_VERSIE, 3);
 });
 
 test("vertaling: gekoppeld aan de hash van de Franse tekst; nieuwe of gewijzigde tekst geeft vertaling volgt (null)", () => {
@@ -141,8 +141,8 @@ for (const [naam, xmlNaam, stemNaam, verwachtOntbreekt] of [
     }
     assert.deepEqual(r.ontbreekt.map((o) => o.afkorting).sort(), [...verwachtOntbreekt].sort());
     for (const e of r.fracties) {
-      assert.ok(e.spreker.naam && e.verslagUrl === r.verslag.url && e.tekstFr && e.paragraaf.citaat !== undefined, e.afkorting);
-      if (e.citaatSoort === "eerste-zin") { assert.equal(e.letterlijkeStemaankondiging, false); assert.ok(e.opmerkingNl); assert.ok(e.tekstFr.split(/\s+/).length >= 12); assert.equal(e.aankondiging, null); }
+      assert.ok(e.spreker.naam && e.verslagUrl.startsWith(r.verslag.url) && e.tekstFr && e.paragraaf.citaat !== undefined, e.afkorting);
+      if (e.citaatSoort === "onderwerp-zin") { assert.equal(e.letterlijkeStemaankondiging, false); assert.ok(e.opmerkingNl); assert.ok(e.tekstFr.split(/\s+/).length >= 12); assert.equal(e.aankondiging, null); }
       else assert.equal(e.letterlijkeStemaankondiging, true);
     }
   });
@@ -151,7 +151,10 @@ for (const [naam, xmlNaam, stemNaam, verwachtOntbreekt] of [
 test("pensioenen: voor en tegen allebei zichtbaar, RN (indiener), DR en LIOT staan er nu in; de begroting heeft RN, LFI-NFP, GDR, DEM en UDR", () => {
   const p = bouwStemverklaringen(fx("verslag-CRSANR5L17S2025O1N030-explications-pensioenen.xml"), vaste("stemming-VTANR5L17V217-pensioenen.json"));
   const pa = (a) => p.fracties.find((f) => f.afkorting === a);
-  assert.equal(pa("RN").spreker.naam, "M. Gaëtan Dussausaye"); assert.equal(pa("RN").richting, "voor"); assert.match(pa("RN").tekstFr, /voter en faveur de ce texte/);
+  assert.equal(pa("RN").spreker.naam, "M. Gaëtan Dussausaye"); assert.equal(pa("RN").richting, "voor");
+  // Z2: "voter en faveur de ce texte" gaat over de proposition die LFI "en novembre" laat bespreken: geen aankondiging voor deze stemming
+  assert.equal(pa("RN").letterlijkeStemaankondiging, false); assert.doesNotMatch(pa("RN").tekstFr, /voter en faveur de ce texte/);
+  assert.match(pa("RN").afgewezenAankondigingen[0].tekst, /voter en faveur de ce texte/); assert.match(pa("RN").afgewezenAankondigingen[0].reden, /ander moment/);
   assert.equal(pa("DR").spreker.naam, "M. Thibault Bazin"); assert.equal(pa("LIOT").spreker.naam, "M. Stéphane Viry");
   assert.ok(p.fracties.some((f) => f.richting === "voor") && p.fracties.some((f) => f.richting === "tegen"));
   const b = bouwStemverklaringen(fx("verslag-CRSANR5L17S2026O1N066-explications-begroting.xml"), vaste("stemming-VTANR5L17V4241-begroting.json"));
@@ -196,4 +199,72 @@ test("opgeslagen dossiers: alle stemverklaringen voldoen aan de controle en per 
     if (verwacht[cat.id]) assert.equal(Object.values(d.stemverklaringen).filter((v) => v.status === "ok").reduce((n, v) => n + v.fracties.length, 0) >= verwacht[cat.id], true, cat.id);
   }
   assert.equal(verslagKop(xml).seanceRef, "RUANR5L17S2027IDS31064");
+});
+
+// ---- Regelversie 3 (04-12-2026, avond): Z1, Z2, M1, M2 en het paragraafanker, met de echte verslagen ----
+import { interventieZinnen, aankondigingAfwijzing, onderwerpPrefixen, verslagUrlMetAnker } from "../lib/dossiers/verklaringen.mjs";
+const begrotingXml = fx("verslag-CRSANR5L17S2026O1N066-explications-begroting.xml"), begrotingSt = vaste("stemming-VTANR5L17V4241-begroting.json");
+const pensioenXml = fx("verslag-CRSANR5L17S2025O1N030-explications-pensioenen.xml"), pensioenSt = vaste("stemming-VTANR5L17V217-pensioenen.json");
+
+test("Z1: begroting DEM (Fesneau): de interventie is door de voorzitter en een tussenwerpsel in meerdere paragrafen gesplitst; 'nous nous abstiendrons' wordt gevonden", () => {
+  const r = bouwStemverklaringen(begrotingXml, begrotingSt, { onderwerp: [] });
+  const dem = r.fracties.find((f) => f.afkorting === "DEM");
+  assert.equal(dem.citaatSoort, "stemaankondiging"); assert.equal(dem.letterlijkeStemaankondiging, true);
+  assert.deepEqual(dem.aangekondigd, ["onthouding"]); assert.equal(dem.richting, "onthouding"); assert.equal(dem.komtOvereenMetStemming, true);
+  assert.match(dem.aankondiging, /par cohérence et par responsabilité, nous nous abstiendrons\.$/);
+  assert.equal(dem.paragraaf.aankondiging, "3937852"); // de vervolgparagraaf na de onderbreking
+  assert.equal(dem.spreker.naam, "M. Marc Fesneau");
+  assert.match(dem.kernzin, /^Cependant, ce texte est le produit de notre travail collectif/); // M2: de zin direct vóór de aankondiging
+  assert.ok(!/\[…\]/.test(dem.tekstFr)); // zelfde alinea: geen weglating
+  assert.deepEqual(valideerStemverklaringen(r, begrotingSt), []);
+});
+
+test("Z2: pensioenen RN: 'voter en faveur de ce texte' gaat over een andere proposition (LFI, en novembre); geen aankondiging, wel zichtbaar afgewezen", () => {
+  const rn = bouwStemverklaringen(pensioenXml, pensioenSt, {}).fracties.find((f) => f.afkorting === "RN");
+  assert.equal(rn.letterlijkeStemaankondiging, false); assert.equal(rn.citaatSoort, "onderwerp-zin");
+  assert.equal(rn.afgewezenAankondigingen.length, 1);
+  assert.match(rn.afgewezenAankondigingen[0].tekst, /voter en faveur de ce texte/); assert.match(rn.afgewezenAankondigingen[0].reden, /ander moment \(novembre\)/);
+  assert.match(rn.opmerkingNl, /^Geen letterlijke stemaankondiging in het verslag/); assert.match(rn.opmerkingNl, /andere tekst, een ander moment/);
+  assert.doesNotMatch(rn.opmerkingNl, /eerste volledige zin/);
+  // de toets zelf: andere tekst, ander moment, hypothetisch; de maand van de stemming zelf is geen afwijzing
+  assert.match(aankondigingAfwijzing("La France insoumise compte faire examiner une proposition de loi : nous voterons pour ce texte.", {}), /andere of toekomstige tekst/);
+  assert.match(aankondigingAfwijzing("Voter contre ce texte reviendrait à dire que nous ne voulons plus discuter.", {}), /hypothetisch/);
+  assert.equal(aankondigingAfwijzing("Nous voterons pour ce texte en novembre, comme prévu.", { datum: "2026-11-24" }), null);
+  assert.match(aankondigingAfwijzing("Nous voterons pour ce texte en novembre.", { datum: "2024-10-31" }), /ander moment/);
+});
+
+test("M1: de terugvalzin is de zin met de meeste onderwerpwoorden, niet de eerste zin, geen persoon genoemd; documentatie klopt met de werking", () => {
+  const x = bouwStemverklaringen(pensioenXml, pensioenSt, { onderwerp: [["retraite", "retraites", "réforme", "cotisation"]] });
+  for (const f of x.fracties.filter((e) => e.citaatSoort === "onderwerp-zin")) {
+    assert.ok(f.onderwerpScore >= 1, f.afkorting);
+    assert.doesNotMatch(f.tekstFr, /\b(?:M\.|Mme)\s+\p{Lu}|Le Pen|Macron/u, f.afkorting + ": geen persoonsnaam in de terugvalzin");
+    assert.doesNotMatch(f.opmerkingNl, /eerste volledige zin/);
+    assert.match(f.opmerkingNl, /meeste woorden over het onderwerp/);
+  }
+  assert.ok(onderwerpPrefixen("l'ensemble de la proposition de loi visant à restaurer un système de retraite plus juste").some((p) => "retraite".startsWith(p)));
+  assert.ok(!onderwerpPrefixen("projet de loi de finances pour 2026").some((p) => /^\d/.test(p)));
+});
+
+test("M2: kernzin is de zin direct vóór de aankondiging; fragmenten over een onderbreking heen krijgen […]", () => {
+  const alineas = [{ ref: "1", tekst: "Nous avons examiné ce texte pendant des semaines de débats difficiles et longs…", naOnderbreking: false }, { ref: "2", tekst: "…et nous ne pouvons pas le voter en l’état. Voilà.", naOnderbreking: true }];
+  const l = interventieZinnen({ alineas });
+  assert.equal(l[0].tekst, "Nous avons examiné ce texte pendant des semaines de débats difficiles et longs […] et nous ne pouvons pas le voter en l’état.");
+  assert.equal(l[1].tekst, "Voilà.");
+  const r = bouwStemverklaringen(begrotingXml, begrotingSt, {});
+  for (const f of r.fracties.filter((e) => e.kernzin)) {
+    const naast = f.tekstFr === `${f.kernzin} ${f.aankondiging}` || f.tekstFr === `${f.kernzin} […] ${f.aankondiging}`;
+    assert.ok(naast, f.afkorting);
+  }
+  // de zin direct vóór de aankondiging, dus voor ECOS en SOC (merge over onderbreking) een tekst met […] binnen de zin of kernzin
+  assert.ok(r.fracties.some((f) => /\[…\]/.test(f.tekstFr)));
+});
+
+test("paragraafanker: verslagUrl wijst naar de paragraaf (id_syceron) van het citaat; het anker bestaat als element-id op de verslagpagina van de Assemblée", () => {
+  const r = bouwStemverklaringen(begrotingXml, begrotingSt, {});
+  const dem = r.fracties.find((f) => f.afkorting === "DEM");
+  assert.equal(dem.verslagUrl, "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3937852");
+  assert.equal(r.verslag.url, "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066"); // zonder anker
+  assert.equal(verslagUrlMetAnker("https://x", null), "https://x");
+  // elk anker verwijst naar een paragraaf-id die in het verslag voorkomt
+  for (const f of r.fracties) assert.ok(begrotingXml.includes(`id_syceron="${f.verslagUrl.split("#")[1]}"`), f.afkorting);
 });

@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N55122",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T18:25:31.712Z",
+ "gecontroleerdOp": "2026-12-04T20:33:28.972Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -10,6 +10,8 @@
   "titelFr": "Projet de loi portant diverses dispositions relatives au secteur nucléaire",
   "titelNl": "Wetsontwerp met diverse bepalingen over de kernenergiesector",
   "procedure": "Projet de loi ordinaire",
+  "soortNl": "wetsontwerp (regering)",
+  "jaar": 2026,
   "oorsprong": {
    "soort": "regering",
    "procedureFr": "Projet de loi ordinaire",
@@ -178,6 +180,17 @@
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
   },
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
-  "stemverklaringen": {}
+  "stemverklaringen": {},
+  "voorTegenKeuze": {
+   "stemmingId": null,
+   "isHoofdstemming": null,
+   "reden": "Het dossier heeft geen hoofdstemming in de bron.",
+   "meldingNl": null
+  },
+  "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 4 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar gegevens heeft bijgewerkt.",
+  "standMeldingRedenen": [
+   "lopende-stap"
+  ],
+  "standMeldingNieuws": null
  }
 }

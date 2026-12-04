@@ -114,7 +114,7 @@ test("onbekend-markering: wat niet in de bron staat blijft expliciet onbekend (i
   assert.equal(b.conseilConstitutionnel.datum, "2025-05-07");
   assert.equal(b.inwerkingtreding.onbekend, true); // ook bij een afgekondigde wet
   const stappen = bouwProcedure(wet).map((s) => s.code);
-  assert.deepEqual(stappen, ["AN1", "SN1", "CMP", "CC", "PROM"]);
+  assert.deepEqual(stappen, ["AN1", "SN1", "CMP", "CMPTEKST", "CC", "PROM"]); // M4: akkoord van de CMP en de stemmingen over haar tekst zijn twee stappen
   assert.match(bouwStatus({ procedure: bouwProcedure(wet), afkondiging: b.afkondiging, senaat: null }).nl, /Afgekondigd als wet nr\. 2025-412/);
 });
 
@@ -182,11 +182,11 @@ test("gezondheid van een dossier: ok, afwijking, terugval (verouderd of mislukt)
 });
 
 // --- register en API ---
-test("contextregister: de vijf dossiers staan erin als actief item met specifieke termen en een stabiel pad", () => {
+test("contextregister: de zeven dossiers staan erin als actief item met specifieke termen en een stabiel pad", () => {
   const reg = bouwRegister(NU);
   assert.equal(controleerRegister(reg), null);
   const dossiers = reg.items.filter((i) => i.type === "dossier");
-  assert.equal(dossiers.length, 5);
+  assert.equal(dossiers.length, 7);
   assert.deepEqual(dossiers.map((i) => i.id).sort(), [...DOSSIER_IDS].sort());
   for (const i of dossiers) {
     assert.equal(i.actief, i.actiefTot === null || "2026-12-04" <= i.actiefTot); // actief tot afronding plus 6 maanden
@@ -239,10 +239,10 @@ test("woningbouw: de bron kent de CMP-uitkomst (geen akkoord) en de nieuwe lezin
   assert.equal(d.procedureStand.mogelijkVerouderd, false);
   assert.equal(d.status.onzeker, false);
   const cmp = d.procedurestappen.find((x) => x.code === "CMP");
-  assert.deepEqual(cmp.besluiten.map((b) => [b.act, b.datum, b.uitkomstFr]), [["CMP-DEC", "2026-12-04", "Désaccord"]]);
+  assert.deepEqual(cmp.besluiten.map((b) => [b.act, b.datum, b.uitkomstFr]), [["CMP-DEC", "2026-12-03", "Désaccord"]]); // Z3: datum van het CMP-rapport (3 december), niet de registratie van de uitkomst (4 december)
   assert.ok(d.procedurestappen.some((x) => x.code === "ANNLEC"));
   for (const st of d.procedurestappen) { assert.match(st.stapDatum, /^\d{4}-\d{2}-\d{2}$/); assert.ok(!/^\d{4}-/.test(st.stapDatumNl)); }
-  assert.equal(cmp.stapDatum, "2026-12-04"); // niet 26 november: één datum per stap
+  assert.equal(cmp.stapDatum, "2026-12-03"); // niet 26 november: één datum per stap
   const g = dossierGezondheid({ x: { laatsteGeslaagdeControle: NU.toISOString(), geldigheidsdatum: "2026-12-04", controleStatus: "ok", afwijkingen: 0, mogelijkVerouderd: true, laatsteStapInBron: { code: "CMP", datum: "2026-12-03" } } }, "x", NU);
   assert.equal(g.status, "afwijking");
   assert.match(g.toelichting, /mogelijk verouderd/);
@@ -322,7 +322,7 @@ test("Sénat-uitkomst: alleen uit het besluit van dezelfde datum en niet tegenst
   const m = opgeslagen("DLR5L17N51039");
   const sn = m.stemmingen.lijst.find((s) => s.id === "senat-2024-248");
   assert.equal(sn.uitkomstNl, uitkomstNl(sn.uitkomstFr)); assert.match(sn.uitkomstNl, /aangenomen/);
-  assert.deepEqual(m.besluitenTijdlijn.filter((b) => b.stap === "CMP").map((b) => [b.datum, b.kamerCode]), [["2025-04-01", "CMP"], ["2025-04-03", "SN"], ["2025-04-08", "AN"]]);
+  assert.deepEqual(m.besluitenTijdlijn.filter((b) => b.stap === "CMP" || b.stap === "CMPTEKST").map((b) => [b.datum, b.kamerCode]), [["2025-04-01", "CMP"], ["2025-04-03", "SN"], ["2025-04-08", "AN"]]);
 });
 
 test("UDR: volledige fractienaam uit het opvolgende organ van dezelfde afkorting (echte AMO30-organen)", () => {

@@ -11,6 +11,7 @@ import { haalEnBouwDossiers } from "../lib/dossiers/ververs.mjs";
 import { verwerkResultaten } from "../lib/dossiers/verwerk.mjs";
 import { DOSSIER_CATALOGUS } from "../lib/dossiers/catalogus.mjs";
 import { leesGevalideerd } from "../lib/opslag/gevalideerd.mjs";
+import { haalNieuws } from "../lib/dossiers/standmelding.mjs";
 
 const uit = [];
 
@@ -38,7 +39,8 @@ if (process.env.DOSSIERS !== "0") {
   let resultaten, bronVersie = {};
   try { ({ resultaten, bronVersie } = await haalEnBouwDossiers()); }
   catch (e) { resultaten = Object.fromEntries(DOSSIER_CATALOGUS.map((c) => [c.id, { fout: "bronnen niet beschikbaar: " + (e?.message ?? e) }])); }
-  uit.push(...verwerkResultaten({ resultaten, catalogus: DOSSIER_CATALOGUS, bronVersie, opslag: { lees: leesGevalideerd, schrijf: schrijfGevalideerd } }));
+  const nieuws = await haalNieuws(); // optioneel: bij storing alleen de andere aanwijzingen voor een achterlopende bron
+  uit.push(...verwerkResultaten({ resultaten, catalogus: DOSSIER_CATALOGUS, bronVersie, nieuws, opslag: { lees: leesGevalideerd, schrijf: schrijfGevalideerd } }));
 }
 
 console.log(uit.join("\n"));
