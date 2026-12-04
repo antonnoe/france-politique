@@ -98,7 +98,7 @@ export default async function DossierPagina({ params, searchParams }) {
           <div><dt>Stand</dt><dd>{kort.stand}{kort.via493 && <span className="art493-regel"> {art493Tekst(d)} <a href={eigen("/#abc/artikel-49-3")}>Uitleg bij artikel 49.3</a></span>}</dd></div>
         </dl>
         <div className="sprong" role="navigation" aria-label="Op deze pagina">
-          <a href="#procedure">Procedure</a><a href="#stemming">Stemming</a>{voorTegen(d, hoofd[0]) && <a href="#voor-tegen">Voor en tegen</a>}<a href="#wie">Wie beslist</a><a href="#onbekend">Wat we (nog) niet weten</a><a href="#bronnen">Bronnen</a>
+          <a href="#procedure">Procedure</a><a href="#stemming">Stemming</a><a href="#wie">Wie beslist</a><a href="#onbekend">Wat we (nog) niet weten</a><a href="#bronnen">Bronnen</a>
         </div>
       </section>
 

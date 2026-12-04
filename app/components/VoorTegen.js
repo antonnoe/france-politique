@@ -2,7 +2,11 @@
 // naar het verslag. Geen samenvatting, geen eigen argumenten. Zonder vertaling staat er "vertaling volgt".
 import { voorTegen, datumNl } from "../../lib/dossiers/weergave.mjs";
 
+/** Hoofdschakelaar (regie 04-12-2026): uit tot een nieuwe keuring de selectie en vertaling goedkeurt (zie REGIE.md, bevindingen Z1, Z2, M1-M3). */
+export const VOOR_TEGEN_AAN = false;
+
 export default function VoorTegen({ dossier, stemming, anker = false }) {
+  if (!VOOR_TEGEN_AAN) return voorTegen(dossier, stemming) ? <p className="klein" id={anker ? "voor-tegen" : undefined}>De stemverklaringen van de fracties tonen we tijdelijk niet: de selectie en vertaling worden nog gekeurd.</p> : null;
   const vt = voorTegen(dossier, stemming);
   if (!vt) return null;
   const verslag = vt.verslag;

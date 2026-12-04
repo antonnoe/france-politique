@@ -22,3 +22,9 @@ Versie 1 is af als punt 15 van docs/ambitie.md werkt voor de vijf testonderwerpe
 | T4 | Link "uitleg" in Nieuwsvoorziening (register importeren, alleen bij geldige bestemming, nieuws blijft werken als France Politique uitvalt) | T2 + akkoord | wacht |
 | T5 | Eisenkeuring en reiskeuring live | T3, T4 | wacht |
 | T6 | Live: adres, noindex eraf, sitemap, abonneepagina-verwijzing controleren | T5 + adreskeuze | wacht |
+
+## Stand 04-12-2026, einde regie-sessie
+- Eindkeuring (eisen en reis) niet geslaagd na twee herstelrondes. noindex blijft aan.
+- Blok "Voor en tegen" uitgezet (VOOR_TEGEN_AAN in app/components/VoorTegen.js): bevindingen Z1 (begroting DEM: aankondiging "nous nous abstiendrons" gemist), Z2 (pensioenen RN: citaat gaat over een andere tekst), M1 (terugvalregel levert polemische zinnen in plaats van argumenten), M2 (kernzinregel niet consequent), M3 (4 van 21 getoetste vertalingen fout of ingekleurd).
+- Open voor een volgende ronde: Z3 woningbouw CMP-datum (bron: 3 december, tool: 4 december), M4 Mayotte CMP-akkoord niet zichtbaar, verslaglinks zonder paragraafanker, intro "vlak voor de eindstemming" bij begroting, startpagina "Vijf wetten".
+- Reiskeuring: begroting toont de verworpen deelstemming als hoofduitslag boven de 49.3-uitleg; fractieafkortingen zonder omschrijving; pensioendossier (2024) leest als actuele pensioenkwestie.
