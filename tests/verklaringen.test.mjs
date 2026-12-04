@@ -448,5 +448,5 @@ test("weergave regelversie 6: tweede aankondiging (SOC wonen) met vertaling; kno
   assert.match(css, /\.zonderaank > summary \.knop:before \{ content: "Bekijk in het verslag"/);
   assert.match(css, /\.sw\.n, \.seg\.n \{ background: repeating-linear-gradient/); assert.doesNotMatch(css, /\.sw\.n \{ background: #fff/);
   assert.match(scherm, /melding\.includes\(stemOpschrift\(stemming, dossier\)\)/); // de stemming staat niet nog eens als eigen regel als de melding haar al noemt
-  assert.match(scherm, /zonderaank/); assert.equal((scherm.match(/VOOR_TEGEN_AAN = false/g) ?? []).length, 1);
+  assert.match(scherm, /zonderaank/); assert.equal((scherm.match(/VOOR_TEGEN_AAN = true/g) ?? []).length, 1);
 });
