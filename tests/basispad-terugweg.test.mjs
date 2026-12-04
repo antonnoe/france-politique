@@ -77,7 +77,10 @@ test("dossierscherm: drie regels, stappenlijn met grijze vervolgstappen, hoofdst
   assert.match(k.stand, /^Nog geen wet\./);
   assert.match(k.stand, /recentere stappen kunnen nog ontbreken/);
   const st = stappenlijn(d);
-  assert.deepEqual(st.map(s => s.soort).slice(0, 3), ["klaar", "klaar", "nu"]);
+  // Stand onzeker (mogelijkVerouderd): nooit "Loopt" tonen, alleen de laatste stap uit de bron.
+  assert.deepEqual(st.map(s => s.soort).slice(0, 3), ["klaar", "klaar", "onzeker"]);
+  assert.ok(!st.some(s => /Loopt/.test(s.sub)));
+  assert.match(k.stand, /stand is onzeker/);
   assert.ok(st.some(s => s.soort === "later" && /artikel 45/.test(s.sub)));
   const hoofd = hoofdStemmingen(d);
   assert.equal(hoofd.length, 1);
@@ -92,4 +95,17 @@ test("dossierscherm: drie regels, stappenlijn met grijze vervolgstappen, hoofdst
   assert.equal(datumNl("2026-12-04"), "4 december 2026");
   // Begroting: de motie van wantrouwen is geen hoofdstemming.
   assert.ok(hoofdStemmingen(laad("DLR5L17N52428")).every(s => !/motion/i.test(s.titelFr)));
+});
+
+test("schermen: kamerwoorden, Nederlandse namen, opschrift uit kamer en lezing, Senaat-noot, wat zonder herhaling", async () => {
+  const w = await import("../lib/dossiers/weergave.mjs");
+  assert.equal(w.ledenWoord({ kamer: "Sénat" }), "senatoren");
+  assert.equal(w.ledenWoord({ kamer: "Assemblée nationale" }), "afgevaardigden");
+  assert.equal(w.kamerNl("Assemblée nationale"), "Nationale Assemblee");
+  const d = laad("DLR5L17N54608");
+  assert.equal(w.stemOpschrift(hoofdStemmingen(d)[0], d), "Eindstemming over het hele wetsontwerp, eerste lezing, Nationale Assemblee");
+  assert.match(w.senaatNoot(d), /senatoren per fractie/);
+  assert.ok(w.onbekendLijst(d).some(t => /senatoren per fractie/.test(t)));
+  assert.notEqual(w.watZonderHerhaling(d, "Een wetsontwerp over de relance en de decentralisatie van het wonen.", "woningbouw"), "Een wetsontwerp over de relance en de decentralisatie van het wonen.");
+  assert.match(w.kortStand(d), /stand onzeker/);
 });

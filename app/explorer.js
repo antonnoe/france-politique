@@ -12,6 +12,9 @@ import Verkiezingen from "./components/schermen/Verkiezingen.js";
 import Nieuws from "./components/schermen/Nieuws.js";
 import Abc from "./components/schermen/Abc.js";
 import Bronnen from "./components/schermen/Bronnen.js";
+import Achtergrond from "./components/Achtergrond.js";
+import { institutions, glossary } from "../lib/knowledge.mjs";
+import { metBasis } from "../lib/pad.mjs";
 
 // [sleutel, titel, ondertitel]
 const tabs = [
@@ -27,7 +30,7 @@ const tabs = [
 ];
 const labels = Object.fromEntries(tabs.map(([id, title]) => [id, title]));
 
-export default function Explorer() {
+export default function Explorer({ dossiers = [] }) {
   const [tab, T] = useState("home"), [query, Q] = useState(""), [focus, F] = useState(""), [channel, C] = useState(""), [embed, E] = useState(false), [selected, S] = useState(""), [terug, Terug] = useState("");
 
   // Lees het scherm uit de url (#scherm/onderdeel), de embedvariant en het kanaal.
@@ -48,13 +51,22 @@ export default function Explorer() {
   const [seats, refreshSeats] = useData("assembly", tab === "landschap" || tab === "politici");
   const [news, refreshNews] = useData("news", tab === "home" || tab === "nieuws" || tab === "landschap", channel);
 
+  // Bij een bericht dat alleen een instelling of begrip als bestemming heeft: het scherm "Achtergrond bij het nieuws".
+  const achtergrond = terug && (tab === "instituties" || tab === "abc") && [...institutions, ...glossary].some(x => x.id === focus);
+  const dossierHref = (id) => metBasis("/dossier/" + id) + (terug ? "?bericht=" + encodeURIComponent(terug) : "");
+
   return <><Terugknop id={terug} /><main className={embed ? "shell embed" : "shell"}>
     <header>
       <a href="#home" className="brand"><span className="emblem">FP</span><span>France Politique<small>De Franse politiek begrijpen</small></span></a>
       <span className="edition">FR · EU</span>
     </header>
+    {tab === "home" && dossiers.length > 0 && <section className="wetsdossiers" aria-labelledby="wd-kop">
+      <h2 id="wd-kop">Wetsdossiers</h2>
+      <p className="small">Vijf wetten die in het nieuws zijn, met de procedure, de stemmingen per fractie en de argumenten in de woorden van de fracties.</p>
+      <div className="wdlijst">{dossiers.map(d => <a key={d.id} className="wdkaart" href={dossierHref(d.id)}><b>{d.titel}</b><span>{d.stand}</span></a>)}</div>
+    </section>}
     <nav aria-label="Hoofdnavigatie">{tabs.map(([id, title]) => <a key={id} href={"#" + id} aria-current={tab === id ? "page" : undefined}>{title}</a>)}</nav>
-    {tab === "home" ? <Start tabs={tabs} news={news} refreshNews={refreshNews} /> : <>
+    {achtergrond ? <div className="fp achtergrond"><Achtergrond id={focus} /></div> : tab === "home" ? <Start tabs={tabs} news={news} refreshNews={refreshNews} /> : <>
       <div className="heading"><a href="#home" className="small">← Start</a><h1>{labels[tab]}</h1></div>
       {tab === "landschap" && <Landschap seats={seats} refreshSeats={refreshSeats} news={news} selected={selected} setSelected={S} />}
       {tab === "instituties" && <Instituties />}

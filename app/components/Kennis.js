@@ -7,8 +7,8 @@ import { date, normal } from "./hulp.js";
 export default function Knowledge({ items, query }) {
   return <div className="cards">{items.filter(i => normal(i.title + " " + i.fr + " " + i.body).includes(normal(query))).map(i =>
     <article className="panel" key={i.id} id={i.id}>
-      <p className="eyebrow">{i.fr}</p>
       <h3>{i.title}</h3>
+      <p className="frnaam" lang="fr">{i.fr}</p>
       <p>{i.body}</p>
       <p className="small"><Source href={i.source}>{i.article ? "Grondwet, art. " + i.article : "Assemblée nationale"}</Source> · gecontroleerd {date(i.checked)}</p>
       <div className="chips">{i.related.map(id => {

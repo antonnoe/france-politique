@@ -10,7 +10,7 @@ const cardLinks = (n) => contextItemsVoor(n.title + " " + n.summary)
 
 export default function NewsList({ items }) {
   return items.map(n => <article className="panel news" key={n.id}>
-    <p className="eyebrow">{date(n.date)} · {n.kind === "overheid" ? "Overheidsbericht" : "Persbericht"}</p>
+    <p className="eyebrow">{date(n.date)} · {n.kind === "overheid" ? "Overheidsbericht" : "Nieuws"}</p>
     <h3><Source href={n.url}>{n.title}</Source></h3>
     <p>{n.summary}</p>
     <div className="chips">{cardLinks(n)}</div>

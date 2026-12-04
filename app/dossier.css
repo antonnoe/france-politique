@@ -125,3 +125,46 @@ main.fpmain { max-width: 1180px; margin: 0 auto; padding: 8px 32px 40px; }
 .citaat blockquote { margin: 8px 0 6px; font-size: 15.5px; line-height: 1.6; }
 .citaat .vertaling { font-size: 13px; color: #665f60; font-style: italic; margin: 2px 0 6px; }
 .citaat .klein { margin: 4px 0 0; }
+
+/* Laptopindeling dossier: hoofdkolom met de procedure, zijkolom met "Wie beslist?" en "Wat we (nog) niet weten" (mock-up scherm 2, laptop) */
+.fpraster { display: flex; flex-direction: column; }
+.hoofdkolom, .zijkolom { display: contents; }
+.hoofdkolom > .kortweg { order: 1; } .hoofdkolom > #procedure { order: 2; } .hoofdkolom > #stemming { order: 3; } .zijkolom > #wie { order: 4; } .zijkolom > #onbekend { order: 5; } .hoofdkolom > #bronnen { order: 6; }
+@media (min-width: 1000px) {
+  .fpraster { display: grid; grid-template-columns: minmax(0, 1fr) 340px; column-gap: 28px; align-items: start; }
+  .hoofdkolom { display: block; min-width: 0; grid-column: 1; grid-row: 1; }
+  .zijkolom { display: block; grid-column: 2; grid-row: 1; margin-top: 16px; }
+  .zijkolom .blok { margin-top: 0; }
+  .zijkolom .insts { grid-template-columns: 1fr; }
+  .hoofdkolom > * { order: 0; } .zijkolom > * { order: 0; }
+}
+.insts .inst { display: block; }
+.fp .frnaam, .panel .frnaam { color: #665f60; font-style: italic; font-size: 14px; margin: -6px 0 10px; text-transform: none; letter-spacing: 0; }
+.begrippen { margin: 0 0 8px; } .begrippen div { padding: 8px 0; border-top: 1px solid #f0e9e8; } .begrippen dt { font-weight: 800; color: #800000; } .begrippen dd { margin: 2px 0 0; font-size: 15px; }
+.stappen small { max-width: 70ch; }
+.stappen .onzeker .stip { background: #fff; border-color: #95631b; color: #95631b; box-shadow: 0 0 0 4px #95631b22; }
+.stappen .onzeker b { color: #95631b; }
+.inst.groot { background: #fff; padding: 14px 16px; }
+.achtergrond { background: transparent; max-width: 1180px; margin: 0 auto; }
+.achtergrond .blok, .achtergrond .kortweg { margin-left: 0; margin-right: 0; }
+.achtergrond .kortweg h1 { font-size: 30px; color: #252324; }
+
+/* Ingang Wetsdossiers op de startpagina */
+.wetsdossiers { margin: 14px 0 6px; padding: 16px 18px; background: #fff; border: 1px solid var(--line, #e6dedd); border-left: 4px solid var(--accent, #800000); border-radius: 14px; }
+.wetsdossiers h2 { margin: 0 0 4px; font: 600 20px Poppins, sans-serif; color: #800000; }
+.wetsdossiers .small { margin: 0 0 10px; }
+.wdlijst { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.wdkaart { display: block; border: 1px solid #80000030; background: #80000006; border-radius: 10px; padding: 10px 12px; text-decoration: none; color: #252324; min-height: 44px; }
+.wdkaart b { display: block; color: #800000; font: 600 14.5px/1.3 Poppins, sans-serif; margin-bottom: 4px; }
+.wdkaart span { display: block; font-size: 13px; color: #665f60; line-height: 1.4; }
+
+/* Voor en tegen: ingeklapt per fractie */
+.citaat.fr-uitklap { padding: 0; }
+.citaat.fr-uitklap > summary { list-style: none; cursor: pointer; padding: 10px 14px; min-height: 48px; font-size: 14.5px; }
+.citaat.fr-uitklap > summary::-webkit-details-marker { display: none; }
+.citaat.fr-uitklap > summary:after { content: "▾"; float: right; color: #800000; }
+.citaat.fr-uitklap[open] > summary:after { content: "▴"; }
+.citaat.fr-uitklap > summary small { display: block; color: #665f60; font-size: 13px; font-weight: 400; }
+.citaat.fr-uitklap > :not(summary) { margin-left: 14px; margin-right: 14px; }
+.citaat.fr-uitklap > :last-child { margin-bottom: 12px; }
+.citaat blockquote { overflow-wrap: anywhere; }
