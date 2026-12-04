@@ -1,0 +1,58 @@
+{
+ "naam": "dossiers",
+ "bron": "Assemblée nationale en Sénat, open data",
+ "gecontroleerdOp": "2026-12-04T17:07:58.475Z",
+ "geldigheidsdatum": "2026-12-04",
+ "data": {
+  "dossiers": {
+   "DLR5L17N52428": {
+    "laatsteGeslaagdeControle": "2026-12-04T17:07:58.475Z",
+    "geldigheidsdatum": "2026-12-04",
+    "laatsteVerversing": "geslaagd",
+    "controleStatus": "ok",
+    "afwijkingen": 0,
+    "stemmingen": 69,
+    "inhoudGewijzigdOp": "2026-12-04T17:07:58.475Z"
+   },
+   "DLR5L17N50453": {
+    "laatsteGeslaagdeControle": "2026-12-04T17:07:58.475Z",
+    "geldigheidsdatum": "2026-12-04",
+    "laatsteVerversing": "geslaagd",
+    "controleStatus": "ok",
+    "afwijkingen": 0,
+    "stemmingen": 1,
+    "inhoudGewijzigdOp": "2026-12-04T17:07:58.475Z"
+   },
+   "DLR5L17N55122": {
+    "laatsteGeslaagdeControle": "2026-12-04T17:07:58.475Z",
+    "geldigheidsdatum": "2026-12-04",
+    "laatsteVerversing": "geslaagd",
+    "controleStatus": "ok",
+    "afwijkingen": 0,
+    "stemmingen": 0,
+    "inhoudGewijzigdOp": "2026-12-04T17:07:58.475Z"
+   },
+   "DLR5L17N51039": {
+    "laatsteGeslaagdeControle": "2026-12-04T17:07:58.475Z",
+    "geldigheidsdatum": "2026-12-04",
+    "laatsteVerversing": "geslaagd",
+    "controleStatus": "ok",
+    "afwijkingen": 0,
+    "stemmingen": 3,
+    "inhoudGewijzigdOp": "2026-12-04T17:07:58.475Z"
+   },
+   "DLR5L17N54608": {
+    "laatsteGeslaagdeControle": "2026-12-04T17:07:58.475Z",
+    "geldigheidsdatum": "2026-12-04",
+    "laatsteVerversing": "geslaagd",
+    "controleStatus": "ok",
+    "afwijkingen": 0,
+    "stemmingen": 142,
+    "inhoudGewijzigdOp": "2026-12-04T17:07:58.475Z"
+   }
+  },
+  "bronVersie": {
+   "dossiers": "Fri, 04 Dec 2026 11:16:26 GMT"
+  }
+ }
+}

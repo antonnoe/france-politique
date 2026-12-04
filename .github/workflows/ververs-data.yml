@@ -13,7 +13,8 @@ concurrency:
 jobs:
   ververs:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # De dossiers halen circa 700 MB open data op (AN en Sénat); de rest van de run duurt enkele seconden.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,6 +24,8 @@ jobs:
           node-version: '24'
       - run: npm ci --no-audit --no-fund
       - run: node scripts/ververs-gevalideerd.mjs
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
       - name: Bewaar wijzigingen
         run: |
           if [ -n "$(git status --porcelain data/gevalideerd)" ]; then

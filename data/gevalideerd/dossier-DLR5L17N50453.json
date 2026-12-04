@@ -1,0 +1,376 @@
+{
+ "naam": "dossier-DLR5L17N50453",
+ "bron": "Assemblée nationale en Sénat, open data",
+ "gecontroleerdOp": "2026-12-04T17:07:58.475Z",
+ "geldigheidsdatum": "2026-12-04",
+ "data": {
+  "schemaVersie": 1,
+  "id": "DLR5L17N50453",
+  "thema": "pensioenen",
+  "titelFr": "Restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l'âge de départ et le nombre d'annuités",
+  "titelNl": "Wetsvoorstel over de pensioenleeftijd en het aantal bijdragejaren (annulering van de laatste hervormingen)",
+  "procedure": "Proposition de loi ordinaire",
+  "oorsprong": {
+   "soort": "parlementslid",
+   "procedureFr": "Proposition de loi ordinaire",
+   "depotDatum": "2024-09-18",
+   "indieners": [
+    {
+     "naam": "Thomas Ménagé",
+     "acteurId": "PA794322",
+     "fractie": {
+      "id": "PO845401",
+      "afkorting": "RN",
+      "naam": "Rassemblement National"
+     }
+    }
+   ],
+   "bron": {
+    "naam": "Assemblée nationale, dossier législatif en mandaten",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/restaurer_systeme_retraite_juste_annulation_dernieres_reformes"
+   }
+  },
+  "procedurestappen": [
+   {
+    "code": "AN1",
+    "naamFr": "1ère lecture (1ère assemblée saisie)",
+    "naamNl": "Eerste lezing, Assemblée nationale",
+    "instelling": "Assemblée nationale",
+    "depotDatum": "2024-09-18",
+    "eersteDatum": "2024-09-18",
+    "laatsteDatum": "2024-10-31",
+    "besluiten": [
+     {
+      "act": "AN1-DEBATS-DEC",
+      "datum": "2024-10-31",
+      "uitkomstFr": "rejetée",
+      "uitkomstNl": "verworpen",
+      "stemmingen": [
+       "VTANR5L17V217"
+      ]
+     }
+    ],
+    "bron": {
+     "naam": "Assemblée nationale, dossier législatif",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/restaurer_systeme_retraite_juste_annulation_dernieres_reformes"
+    }
+   }
+  ],
+  "status": {
+   "fr": "1ère lecture (1ère assemblée saisie): rejetée",
+   "senaatFr": null,
+   "nl": "Laatste vastgelegde besluit: Eerste lezing, Assemblée nationale, verworpen op 2024-10-31. Niet afgekondigd in de bron.",
+   "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
+   "bron": {
+    "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/restaurer_systeme_retraite_juste_annulation_dernieres_reformes"
+   }
+  },
+  "procedureStand": {
+   "bronversie": "2026-12-04",
+   "laatsteStapInBron": {
+    "code": "AN1",
+    "datum": "2024-10-31"
+   },
+   "mogelijkVerouderd": false,
+   "toelichting": null
+  },
+  "amendementen": {
+   "assembleeNationale": {
+    "totaal": 72,
+    "perStatus": [
+     {
+      "fr": "Irrecevable",
+      "nl": "onontvankelijk",
+      "aantal": 17
+     },
+     {
+      "fr": "Adopté",
+      "nl": "aangenomen",
+      "aantal": 15
+     },
+     {
+      "fr": "Rejeté",
+      "nl": "verworpen",
+      "aantal": 14
+     },
+     {
+      "fr": "Retiré",
+      "nl": "ingetrokken",
+      "aantal": 11
+     },
+     {
+      "fr": "Irrecevable 40",
+      "nl": "onontvankelijk (artikel 40)",
+      "aantal": 8
+     },
+     {
+      "fr": "Tombé",
+      "nl": "vervallen",
+      "aantal": 6
+     },
+     {
+      "fr": "Non soutenu",
+      "nl": "niet verdedigd",
+      "aantal": 1
+     }
+    ],
+    "somKlopt": true,
+    "bron": {
+     "naam": "Assemblée nationale, open data amendementen",
+     "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/amendements_div_legis/Amendements.json.zip"
+    }
+   },
+   "senat": {
+    "onbekend": true,
+    "reden": "Geen Sénat-dossier gekoppeld of geen amendementen in de bron."
+   }
+  },
+  "stemmingen": {
+   "aantal": 1,
+   "afwijkingen": 0,
+   "lijst": [
+    {
+     "id": "VTANR5L17V217",
+     "kamer": "Assemblée nationale",
+     "datum": "2024-10-31",
+     "titelFr": "l'ensemble de la proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités (première lecture).",
+     "rol": "besluit",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 119,
+      "tegen": 197,
+      "onthouding": 18,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "fractieOpStemdatum": {
+      "status": "bevestigd",
+      "bevestigd": 12,
+      "afwijkend": 0,
+      "onbekend": 0,
+      "nietGecontroleerd": 0
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217"
+     },
+     "fracties": [
+      {
+       "fractie": {
+        "id": "PO845401",
+        "afkorting": "RN",
+        "naam": "Rassemblement National"
+       },
+       "voor": 118,
+       "tegen": 0,
+       "onthouding": 3,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845407",
+        "afkorting": "EPR",
+        "naam": "Ensemble pour la République"
+       },
+       "voor": 0,
+       "tegen": 58,
+       "onthouding": 0,
+       "nietStemmend": 1,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845413",
+        "afkorting": "LFI-NFP",
+        "naam": "La France insoumise - Nouveau Front Populaire"
+       },
+       "voor": 0,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845419",
+        "afkorting": "SOC",
+        "naam": "Socialistes et apparentés"
+       },
+       "voor": 1,
+       "tegen": 51,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845425",
+        "afkorting": "DR",
+        "naam": "Droite Républicaine"
+       },
+       "voor": 0,
+       "tegen": 13,
+       "onthouding": 0,
+       "nietStemmend": 1,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845439",
+        "afkorting": "ECOS",
+        "naam": "Écologiste et Social"
+       },
+       "voor": 0,
+       "tegen": 26,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845454",
+        "afkorting": "DEM",
+        "naam": "Les Démocrates"
+       },
+       "voor": 0,
+       "tegen": 17,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845470",
+        "afkorting": "HOR",
+        "naam": "Horizons & Indépendants"
+       },
+       "voor": 0,
+       "tegen": 19,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845485",
+        "afkorting": "LIOT",
+        "naam": "Libertés, Indépendants, Outre-mer et Territoires"
+       },
+       "voor": 0,
+       "tegen": 2,
+       "onthouding": 1,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845514",
+        "afkorting": "GDR",
+        "naam": "Gauche Démocrate et Républicaine"
+       },
+       "voor": 0,
+       "tegen": 9,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO847173",
+        "afkorting": "UDR",
+        "naam": "UDR"
+       },
+       "voor": 0,
+       "tegen": 0,
+       "onthouding": 12,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO840056",
+        "afkorting": "NI",
+        "naam": "Non inscrit"
+       },
+       "voor": 0,
+       "tegen": 2,
+       "onthouding": 2,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "uitkomst": {
+   "fr": "rejetée",
+   "nl": "Verworpen in de stap «Eerste lezing, Assemblée nationale» op 2024-10-31; geen verdere lezing in de bron.",
+   "definitief": false,
+   "bron": {
+    "naam": "Afgeleid uit dossier législatif (AN)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/restaurer_systeme_retraite_juste_annulation_dernieres_reformes"
+   }
+  },
+  "afkondiging": {
+   "onbekend": true,
+   "reden": "Niet afgekondigd, of nog niet in de bron (geen PROM-PUB-act)."
+  },
+  "conseilConstitutionnel": {
+   "onbekend": true,
+   "reden": "Geen uitspraak van het Conseil constitutionnel in de bron."
+  },
+  "inwerkingtreding": {
+   "onbekend": true,
+   "reden": "De datum van inwerkingtreding staat niet in de open data van de Assemblée nationale of het Sénat."
+  },
+  "senaat": {
+   "onbekend": true,
+   "reden": "Geen gekoppeld Sénat-dossier in de bron."
+  },
+  "bronnen": {
+   "dossierenAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip",
+   "scrutinsAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
+   "amendementenAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/amendements_div_legis/Amendements.json.zip",
+   "mandatenAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
+   "doslegSenaat": "https://data.senat.fr/data/dosleg/dosleg.zip",
+   "ameliSenaat": "https://data.senat.fr/data/ameli/ameli.zip",
+   "groepenSenaat": "https://data.senat.fr/data/senateurs/ODSEN_HISTOGROUPES.csv",
+   "dossierAN": "https://www.assemblee-nationale.fr/dyn/17/dossiers/restaurer_systeme_retraite_juste_annulation_dernieres_reformes"
+  },
+  "controleStatus": "ok",
+  "titelBron": {
+   "naam": "Assemblée nationale, dossier législatif",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/restaurer_systeme_retraite_juste_annulation_dernieres_reformes"
+  }
+ }
+}

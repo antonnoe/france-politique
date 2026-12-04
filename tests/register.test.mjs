@@ -10,8 +10,11 @@ test("contextregister: versie, vaste id's, bestemmingen en termen in twee talen"
   assert.equal(reg.version, 1);
   assert.match(reg.registerVersie, /^\d+\.\d+\.\d+$/);
   assert.equal(controleerRegister(reg), null);
-  assert.equal(reg.items.length, institutions.length + glossary.length);
-  assert.ok(reg.items.every(i => i.actief === true && i.bestemming.startsWith("/#")));
+  const kennis = reg.items.filter(i => i.type !== "dossier");
+  assert.equal(kennis.length, institutions.length + glossary.length);
+  assert.ok(kennis.every(i => i.actief === true && i.bestemming.startsWith("/#")));
+  // De dossiers staan er ook in, maar inactief tot het dossierscherm (T3) bestaat; zie tests/dossiers.test.mjs.
+  assert.ok(reg.items.filter(i => i.type === "dossier").every(i => i.actief === false && i.bestemming.startsWith("/dossier/")));
 });
 
 test("terugknop: alleen een gevalideerd nieuws-id, nooit een vrije url", async () => {

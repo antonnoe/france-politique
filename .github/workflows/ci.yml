@@ -27,6 +27,8 @@ jobs:
             sleep 2
           done
           node -e 'const d=require("/tmp/knowledge.json"); if(d.version!==1 || d.institutions.length<5 || d.glossary.length<5) process.exit(1)'
+          curl -fsS http://127.0.0.1:3000/api/v1/dossiers > /tmp/dossiers.json
+          node -e 'const d=require("/tmp/dossiers.json"); if(d.version!==1 || d.dossiers.length!==5) process.exit(1)'
           curl -fsS http://127.0.0.1:3000/ | grep -q 'France Politique'
       - name: Probe upstream source contracts
         run: |

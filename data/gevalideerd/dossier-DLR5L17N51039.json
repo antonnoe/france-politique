@@ -1,0 +1,849 @@
+{
+ "naam": "dossier-DLR5L17N51039",
+ "bron": "Assemblée nationale en Sénat, open data",
+ "gecontroleerdOp": "2026-12-04T17:07:58.475Z",
+ "geldigheidsdatum": "2026-12-04",
+ "data": {
+  "schemaVersie": 1,
+  "id": "DLR5L17N51039",
+  "thema": "immigratie",
+  "titelFr": "Renforcer les conditions d'accès à la nationalité française à Mayotte",
+  "titelNl": "Wetsvoorstel over de toegang tot de Franse nationaliteit op Mayotte",
+  "procedure": "Proposition de loi ordinaire",
+  "oorsprong": {
+   "soort": "parlementslid",
+   "procedureFr": "Proposition de loi ordinaire",
+   "depotDatum": "2024-12-03",
+   "indieners": [
+    {
+     "naam": "Philippe Gosselin",
+     "acteurId": "PA266797",
+     "fractie": {
+      "id": "PO845425",
+      "afkorting": "DR",
+      "naam": "Droite Républicaine"
+     }
+    }
+   ],
+   "bron": {
+    "naam": "Assemblée nationale, dossier législatif en mandaten",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+   }
+  },
+  "procedurestappen": [
+   {
+    "code": "AN1",
+    "naamFr": "1ère lecture (1ère assemblée saisie)",
+    "naamNl": "Eerste lezing, Assemblée nationale",
+    "instelling": "Assemblée nationale",
+    "depotDatum": "2024-12-03",
+    "eersteDatum": "2024-12-03",
+    "laatsteDatum": "2025-02-06",
+    "besluiten": [
+     {
+      "act": "AN1-DEBATS-DEC",
+      "datum": "2025-02-06",
+      "uitkomstFr": "adoptée",
+      "uitkomstNl": "aangenomen",
+      "stemmingen": [
+       "VTANR5L17V738"
+      ]
+     }
+    ],
+    "bron": {
+     "naam": "Assemblée nationale, dossier législatif",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+    }
+   },
+   {
+    "code": "SN1",
+    "naamFr": "1ère lecture (2ème assemblée saisie)",
+    "naamNl": "Eerste lezing, Sénat",
+    "instelling": "Sénat",
+    "depotDatum": "2025-02-06",
+    "eersteDatum": "2025-02-06",
+    "laatsteDatum": "2025-03-25",
+    "besluiten": [
+     {
+      "act": "SN1-DEBATS-DEC",
+      "datum": "2025-03-25",
+      "uitkomstFr": "modifiée",
+      "uitkomstNl": "gewijzigd aangenomen",
+      "stemmingen": []
+     }
+    ],
+    "bron": {
+     "naam": "Assemblée nationale, dossier législatif",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+    }
+   },
+   {
+    "code": "CMP",
+    "naamFr": "Commission Mixte Paritaire",
+    "naamNl": "Commission mixte paritaire (gezamenlijke commissie van beide kamers)",
+    "instelling": "Commission mixte paritaire",
+    "depotDatum": "2025-03-26",
+    "eersteDatum": "2025-03-26",
+    "laatsteDatum": "2025-04-08",
+    "besluiten": [
+     {
+      "act": "CMP-DEBATS-SN-DEC",
+      "datum": "2025-04-03",
+      "uitkomstFr": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
+      "uitkomstNl": null,
+      "stemmingen": []
+     },
+     {
+      "act": "CMP-DEBATS-AN-DEC",
+      "datum": "2025-04-08",
+      "uitkomstFr": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
+      "uitkomstNl": null,
+      "stemmingen": [
+       "VTANR5L17V1308"
+      ]
+     },
+     {
+      "act": "CMP-DEC",
+      "datum": "2025-04-01",
+      "uitkomstFr": "Accord",
+      "uitkomstNl": "akkoord",
+      "stemmingen": []
+     }
+    ],
+    "bron": {
+     "naam": "Assemblée nationale, dossier législatif",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+    }
+   },
+   {
+    "code": "CC",
+    "naamFr": "Conseil constitutionnel",
+    "naamNl": "Toetsing door het Conseil constitutionnel",
+    "instelling": "Conseil constitutionnel",
+    "depotDatum": null,
+    "eersteDatum": "2025-04-10",
+    "laatsteDatum": "2025-05-07",
+    "besluiten": [],
+    "bron": {
+     "naam": "Assemblée nationale, dossier législatif",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+    }
+   },
+   {
+    "code": "PROM",
+    "naamFr": "Promulgation de la loi",
+    "naamNl": "Afkondiging en publicatie",
+    "instelling": "Président van de Republiek",
+    "depotDatum": null,
+    "eersteDatum": "2025-05-12",
+    "laatsteDatum": "2025-05-12",
+    "besluiten": [],
+    "bron": {
+     "naam": "Assemblée nationale, dossier législatif",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+    }
+   }
+  ],
+  "status": {
+   "fr": "Promulgué: loi n° 2025-412",
+   "senaatFr": "promulgué ou adopté (ppr)",
+   "nl": "Afgekondigd als wet nr. 2025-412 op 2025-05-12, gepubliceerd in het Journal officiel van 2025-05-13.",
+   "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
+   "bron": {
+    "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+   }
+  },
+  "procedureStand": {
+   "bronversie": "2026-12-04",
+   "laatsteStapInBron": {
+    "code": "PROM",
+    "datum": "2025-05-12"
+   },
+   "mogelijkVerouderd": false,
+   "toelichting": null
+  },
+  "amendementen": {
+   "assembleeNationale": {
+    "totaal": 470,
+    "perStatus": [
+     {
+      "fr": "Irrecevable",
+      "nl": "onontvankelijk",
+      "aantal": 326
+     },
+     {
+      "fr": "Rejeté",
+      "nl": "verworpen",
+      "aantal": 82
+     },
+     {
+      "fr": "Tombé",
+      "nl": "vervallen",
+      "aantal": 47
+     },
+     {
+      "fr": "Retiré",
+      "nl": "ingetrokken",
+      "aantal": 7
+     },
+     {
+      "fr": "Non soutenu",
+      "nl": "niet verdedigd",
+      "aantal": 5
+     },
+     {
+      "fr": "Adopté",
+      "nl": "aangenomen",
+      "aantal": 3
+     }
+    ],
+    "somKlopt": true,
+    "bron": {
+     "naam": "Assemblée nationale, open data amendementen",
+     "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/amendements_div_legis/Amendements.json.zip"
+    }
+   },
+   "senat": {
+    "totaal": 25,
+    "perStatus": [
+     {
+      "fr": "Rejeté",
+      "nl": "verworpen",
+      "aantal": 12
+     },
+     {
+      "fr": "zonder sort",
+      "nl": "nog geen uitkomst vastgelegd",
+      "aantal": 7
+     },
+     {
+      "fr": "Adopté",
+      "nl": "aangenomen",
+      "aantal": 3
+     },
+     {
+      "fr": "Retiré",
+      "nl": "ingetrokken",
+      "aantal": 3
+     }
+    ],
+    "somKlopt": true,
+    "bron": {
+     "naam": "Sénat, Ameli",
+     "url": "https://data.senat.fr/data/ameli/ameli.zip"
+    }
+   }
+  },
+  "stemmingen": {
+   "aantal": 3,
+   "afwijkingen": 0,
+   "lijst": [
+    {
+     "id": "VTANR5L17V738",
+     "kamer": "Assemblée nationale",
+     "datum": "2025-02-06",
+     "titelFr": "l'ensemble de la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte (première lecture).",
+     "rol": "besluit",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 162,
+      "tegen": 93,
+      "onthouding": 3,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "fractieOpStemdatum": {
+      "status": "bevestigd",
+      "bevestigd": 12,
+      "afwijkend": 0,
+      "onbekend": 0,
+      "nietGecontroleerd": 0
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/738"
+     },
+     "fracties": [
+      {
+       "fractie": {
+        "id": "PO845401",
+        "afkorting": "RN",
+        "naam": "Rassemblement National"
+       },
+       "voor": 88,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845407",
+        "afkorting": "EPR",
+        "naam": "Ensemble pour la République"
+       },
+       "voor": 18,
+       "tegen": 2,
+       "onthouding": 0,
+       "nietStemmend": 2,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845413",
+        "afkorting": "LFI-NFP",
+        "naam": "La France insoumise - Nouveau Front Populaire"
+       },
+       "voor": 0,
+       "tegen": 32,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845419",
+        "afkorting": "SOC",
+        "naam": "Socialistes et apparentés"
+       },
+       "voor": 0,
+       "tegen": 38,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845425",
+        "afkorting": "DR",
+        "naam": "Droite Républicaine"
+       },
+       "voor": 28,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845439",
+        "afkorting": "ECOS",
+        "naam": "Écologiste et Social"
+       },
+       "voor": 0,
+       "tegen": 12,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845454",
+        "afkorting": "DEM",
+        "naam": "Les Démocrates"
+       },
+       "voor": 8,
+       "tegen": 2,
+       "onthouding": 3,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845470",
+        "afkorting": "HOR",
+        "naam": "Horizons & Indépendants"
+       },
+       "voor": 12,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845485",
+        "afkorting": "LIOT",
+        "naam": "Libertés, Indépendants, Outre-mer et Territoires"
+       },
+       "voor": 2,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845514",
+        "afkorting": "GDR",
+        "naam": "Gauche Démocrate et Républicaine"
+       },
+       "voor": 0,
+       "tegen": 4,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO847173",
+        "afkorting": "UDR",
+        "naam": "UDR"
+       },
+       "voor": 6,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO840056",
+        "afkorting": "NI",
+        "naam": "Non inscrit"
+       },
+       "voor": 0,
+       "tegen": 3,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      }
+     ]
+    },
+    {
+     "id": "senat-2024-248",
+     "kamer": "Sénat",
+     "datum": "2025-04-03",
+     "titelFr": "sur l'ensemble du texte élaboré par la commission mixte paritaire sur la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte",
+     "rol": "besluit",
+     "totaal": {
+      "voor": 204,
+      "tegen": 121,
+      "onthouding": 20,
+      "nietStemmend": null
+     },
+     "bron": {
+      "naam": "Sénat, scrutins publics",
+      "url": "https://www.senat.fr/scrutin-public/2024/scr2024-248.html"
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "fractieOpStemdatum": {
+      "status": "bevestigd",
+      "senatorenZonderFractieOpDatum": 0
+     },
+     "berekend": true,
+     "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
+     "fracties": [
+      {
+       "fractie": {
+        "id": "UMP",
+        "afkorting": "UMP",
+        "naam": "Groupe Les Républicains"
+       },
+       "voor": 129,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 1
+      },
+      {
+       "fractie": {
+        "id": "SOC",
+        "afkorting": "SOC",
+        "naam": "Groupe Socialiste, Écologiste et Républicain"
+       },
+       "voor": 0,
+       "tegen": 65,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "UC",
+        "afkorting": "UC",
+        "naam": "Groupe Union Centriste et Indépendants"
+       },
+       "voor": 39,
+       "tegen": 6,
+       "onthouding": 13,
+       "nietStemmend": 1
+      },
+      {
+       "fractie": {
+        "id": "RTLI",
+        "afkorting": "RTLI",
+        "naam": "Groupe Les Indépendants - République et Territoires"
+       },
+       "voor": 19,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 1
+      },
+      {
+       "fractie": {
+        "id": "LREM",
+        "afkorting": "LREM",
+        "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants"
+       },
+       "voor": 17,
+       "tegen": 2,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "CRC",
+        "afkorting": "CRC",
+        "naam": "Groupe CRCE - Kanaky"
+       },
+       "voor": 0,
+       "tegen": 18,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "RDSE",
+        "afkorting": "RDSE",
+        "naam": "Groupe du RDSE"
+       },
+       "voor": 0,
+       "tegen": 14,
+       "onthouding": 3,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "GEST",
+        "afkorting": "GEST",
+        "naam": "Groupe Écologiste - Solidarité et Territoires"
+       },
+       "voor": 0,
+       "tegen": 16,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "NI",
+        "afkorting": "NI",
+        "naam": "Réunion administrative des non-inscrits"
+       },
+       "voor": 0,
+       "tegen": 0,
+       "onthouding": 4,
+       "nietStemmend": 0
+      }
+     ]
+    },
+    {
+     "id": "VTANR5L17V1308",
+     "kamer": "Assemblée nationale",
+     "datum": "2025-04-08",
+     "titelFr": "l'ensemble de la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte (texte de la commission mixte paritaire).",
+     "rol": "besluit",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 339,
+      "tegen": 174,
+      "onthouding": 11,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "fractieOpStemdatum": {
+      "status": "bevestigd",
+      "bevestigd": 12,
+      "afwijkend": 0,
+      "onbekend": 0,
+      "nietGecontroleerd": 0
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1308"
+     },
+     "fracties": [
+      {
+       "fractie": {
+        "id": "PO845401",
+        "afkorting": "RN",
+        "naam": "Rassemblement National"
+       },
+       "voor": 122,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845407",
+        "afkorting": "EPR",
+        "naam": "Ensemble pour la République"
+       },
+       "voor": 73,
+       "tegen": 0,
+       "onthouding": 4,
+       "nietStemmend": 2,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845413",
+        "afkorting": "LFI-NFP",
+        "naam": "La France insoumise - Nouveau Front Populaire"
+       },
+       "voor": 0,
+       "tegen": 65,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845419",
+        "afkorting": "SOC",
+        "naam": "Socialistes et apparentés"
+       },
+       "voor": 0,
+       "tegen": 61,
+       "onthouding": 3,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845425",
+        "afkorting": "DR",
+        "naam": "Droite Républicaine"
+       },
+       "voor": 47,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845439",
+        "afkorting": "ECOS",
+        "naam": "Écologiste et Social"
+       },
+       "voor": 0,
+       "tegen": 32,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845454",
+        "afkorting": "DEM",
+        "naam": "Les Démocrates"
+       },
+       "voor": 30,
+       "tegen": 1,
+       "onthouding": 3,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845470",
+        "afkorting": "HOR",
+        "naam": "Horizons & Indépendants"
+       },
+       "voor": 32,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845485",
+        "afkorting": "LIOT",
+        "naam": "Libertés, Indépendants, Outre-mer et Territoires"
+       },
+       "voor": 13,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845514",
+        "afkorting": "GDR",
+        "naam": "Gauche Démocrate et Républicaine"
+       },
+       "voor": 0,
+       "tegen": 13,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO847173",
+        "afkorting": "UDR",
+        "naam": "UDR"
+       },
+       "voor": 15,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO840056",
+        "afkorting": "NI",
+        "naam": "Non inscrit"
+       },
+       "voor": 7,
+       "tegen": 2,
+       "onthouding": 1,
+       "nietStemmend": 0,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "uitkomst": {
+   "fr": "Loi promulguée",
+   "nl": "Aangenomen en afgekondigd als wet.",
+   "definitief": true,
+   "bron": {
+    "naam": "Afgeleid uit dossier législatif (AN)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+   }
+  },
+  "afkondiging": {
+   "datum": "2025-05-12",
+   "wetNummer": "2025-412",
+   "titelFr": "visant à renforcer les conditions d'accès à la nationalité française à Mayotte",
+   "jo": {
+    "datum": "2025-05-13",
+    "nummer": "111",
+    "nor": "MOMX2503465L",
+    "url": "http://www.legifrance.gouv.fr/WAspad/UnTexteDeJorf?numjo=MOMX2503465L"
+   },
+   "bron": {
+    "naam": "Assemblée nationale, dossier législatif (PROM-PUB)",
+    "url": "http://www.legifrance.gouv.fr/WAspad/UnTexteDeJorf?numjo=MOMX2503465L"
+   }
+  },
+  "conseilConstitutionnel": {
+   "datum": "2025-05-07",
+   "uitspraakFr": "Conforme avec réserve",
+   "uitspraakNl": "in overeenstemming met de Grondwet, onder voorbehoud",
+   "nummer": "881",
+   "jaar": "2025",
+   "url": "http://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm",
+   "bron": {
+    "naam": "Conseil constitutionnel",
+    "url": "http://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm"
+   }
+  },
+  "inwerkingtreding": {
+   "onbekend": true,
+   "reden": "De datum van inwerkingtreding staat niet in de open data van de Assemblée nationale of het Sénat."
+  },
+  "senaat": {
+   "status": {
+    "fr": "promulgué ou adopté (ppr)",
+    "code": "04",
+    "nl": "afgekondigd of aangenomen"
+   },
+   "conseilConstitutionnel": {
+    "fr": "conforme",
+    "code": "01"
+   },
+   "afkondiging": {
+    "datum": "2025-05-12",
+    "wetNummer": "2025-412",
+    "joDatum": "2025-05-13"
+   },
+   "dossierUrl": "https://www.senat.fr/dossier-legislatif/ppl24-315.html",
+   "koppeling": "senatChemin",
+   "bron": {
+    "naam": "Sénat, dosleg",
+    "url": "https://www.senat.fr/dossier-legislatif/ppl24-315.html"
+   }
+  },
+  "bronnen": {
+   "dossierenAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip",
+   "scrutinsAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
+   "amendementenAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/amendements_div_legis/Amendements.json.zip",
+   "mandatenAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
+   "doslegSenaat": "https://data.senat.fr/data/dosleg/dosleg.zip",
+   "ameliSenaat": "https://data.senat.fr/data/ameli/ameli.zip",
+   "groepenSenaat": "https://data.senat.fr/data/senateurs/ODSEN_HISTOGROUPES.csv",
+   "dossierAN": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+  },
+  "controleStatus": "ok",
+  "titelBron": {
+   "naam": "Assemblée nationale, dossier législatif",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+  }
+ }
+}

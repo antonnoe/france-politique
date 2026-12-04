@@ -7,6 +7,10 @@ import { getAssembly, getDeputies, getEuroparl, getElection } from "../lib/live.
 import { schrijfGevalideerd } from "../lib/opslag/gevalideerd.mjs";
 import { alleenDatum } from "../lib/gedeeld/http.mjs";
 import { electionSets } from "../lib/kennis/verkiezingsdatasets.mjs";
+import { haalEnBouwDossiers } from "../lib/dossiers/ververs.mjs";
+import { verwerkResultaten } from "../lib/dossiers/verwerk.mjs";
+import { DOSSIER_CATALOGUS } from "../lib/dossiers/catalogus.mjs";
+import { leesGevalideerd } from "../lib/opslag/gevalideerd.mjs";
 
 const uit = [];
 
@@ -26,5 +30,15 @@ bewaar("deputies", afgevaardigden, ["live"], ["rows", "legislatuur", "updated", 
 bewaar("europarl", await getEuroparl(), ["live"], ["rows", "groups"]);
 for (const sleutel of Object.keys(electionSets))
   bewaar(sleutel, await getElection(sleutel), ["external"], ["columns", "rows", "updated", "licence"]);
+
+// Wetgevingsdossiers (AN en Sénat): zware download, daarom apart afgevangen. Een fout hier raakt de andere datasets niet
+// en laat de bestaande dossierbestanden staan (verwerkResultaten schrijft alleen na een geslaagde controle).
+// DOSSIERS=0 slaat deze stap over (bijvoorbeeld voor een snelle lokale run).
+if (process.env.DOSSIERS !== "0") {
+  let resultaten, bronVersie = {};
+  try { ({ resultaten, bronVersie } = await haalEnBouwDossiers()); }
+  catch (e) { resultaten = Object.fromEntries(DOSSIER_CATALOGUS.map((c) => [c.id, { fout: "bronnen niet beschikbaar: " + (e?.message ?? e) }])); }
+  uit.push(...verwerkResultaten({ resultaten, catalogus: DOSSIER_CATALOGUS, bronVersie, opslag: { lees: leesGevalideerd, schrijf: schrijfGevalideerd } }));
+}
 
 console.log(uit.join("\n"));

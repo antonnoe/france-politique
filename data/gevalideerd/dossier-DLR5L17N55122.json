@@ -1,0 +1,142 @@
+{
+ "naam": "dossier-DLR5L17N55122",
+ "bron": "Assemblée nationale en Sénat, open data",
+ "gecontroleerdOp": "2026-12-04T17:07:58.475Z",
+ "geldigheidsdatum": "2026-12-04",
+ "data": {
+  "schemaVersie": 1,
+  "id": "DLR5L17N55122",
+  "thema": "kernenergie",
+  "titelFr": "Projet de loi portant diverses dispositions relatives au secteur nucléaire",
+  "titelNl": "Wetsontwerp met diverse bepalingen over de kernenergiesector",
+  "procedure": "Projet de loi ordinaire",
+  "oorsprong": {
+   "soort": "regering",
+   "procedureFr": "Projet de loi ordinaire",
+   "depotDatum": "2026-10-14",
+   "indieners": [
+    {
+     "naam": "Sébastien Lecornu",
+     "acteurId": "PA643210"
+    }
+   ],
+   "bron": {
+    "naam": "Assemblée nationale, dossier législatif en mandaten",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
+   }
+  },
+  "procedurestappen": [
+   {
+    "code": "SN1",
+    "naamFr": "1ère lecture (1ère assemblée saisie)",
+    "naamNl": "Eerste lezing, Sénat",
+    "instelling": "Sénat",
+    "depotDatum": "2026-10-14",
+    "eersteDatum": "2026-10-14",
+    "laatsteDatum": "2026-12-02",
+    "besluiten": [],
+    "bron": {
+     "naam": "Assemblée nationale, dossier législatif",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
+    }
+   }
+  ],
+  "status": {
+   "fr": "1ère lecture (1ère assemblée saisie)",
+   "senaatFr": "en cours de discussion",
+   "nl": "Laatste vastgelegde stap: Eerste lezing, Sénat (2026-12-02); nog geen besluit in de bron. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
+   "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
+   "bron": {
+    "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
+   }
+  },
+  "procedureStand": {
+   "bronversie": "2026-12-04",
+   "laatsteStapInBron": {
+    "code": "SN1",
+    "datum": "2026-12-02"
+   },
+   "mogelijkVerouderd": true,
+   "toelichting": "De laatste stap in de open data heeft nog geen besluit; de dossierpagina van de Assemblée nationale kan nieuwer zijn dan dit bestand. Controleer de bronlink."
+  },
+  "amendementen": {
+   "assembleeNationale": {
+    "onbekend": true,
+    "reden": "Geen amendementen in de bron voor dit dossier."
+   },
+   "senat": {
+    "totaal": 6,
+    "perStatus": [
+     {
+      "fr": "Adopté",
+      "nl": "aangenomen",
+      "aantal": 5
+     },
+     {
+      "fr": "zonder sort",
+      "nl": "nog geen uitkomst vastgelegd",
+      "aantal": 1
+     }
+    ],
+    "somKlopt": true,
+    "bron": {
+     "naam": "Sénat, Ameli",
+     "url": "https://data.senat.fr/data/ameli/ameli.zip"
+    }
+   }
+  },
+  "stemmingen": {
+   "aantal": 0,
+   "afwijkingen": 0,
+   "lijst": [],
+   "opmerking": "Geen stemmingen in de bron voor dit dossier."
+  },
+  "uitkomst": {
+   "onbekend": true,
+   "reden": "Nog geen definitieve uitkomst in de bron."
+  },
+  "afkondiging": {
+   "onbekend": true,
+   "reden": "Niet afgekondigd, of nog niet in de bron (geen PROM-PUB-act)."
+  },
+  "conseilConstitutionnel": {
+   "onbekend": true,
+   "reden": "Geen uitspraak van het Conseil constitutionnel in de bron."
+  },
+  "inwerkingtreding": {
+   "onbekend": true,
+   "reden": "De datum van inwerkingtreding staat niet in de open data van de Assemblée nationale of het Sénat."
+  },
+  "senaat": {
+   "status": {
+    "fr": "en cours de discussion",
+    "code": "01",
+    "nl": "wordt behandeld"
+   },
+   "conseilConstitutionnel": null,
+   "afkondiging": null,
+   "dossierUrl": "https://www.senat.fr/dossier-legislatif/pjl26-072.html",
+   "koppeling": "senatChemin",
+   "bron": {
+    "naam": "Sénat, dosleg",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl26-072.html"
+   }
+  },
+  "bronnen": {
+   "dossierenAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip",
+   "scrutinsAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
+   "amendementenAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/amendements_div_legis/Amendements.json.zip",
+   "mandatenAN": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
+   "doslegSenaat": "https://data.senat.fr/data/dosleg/dosleg.zip",
+   "ameliSenaat": "https://data.senat.fr/data/ameli/ameli.zip",
+   "groepenSenaat": "https://data.senat.fr/data/senateurs/ODSEN_HISTOGROUPES.csv",
+   "dossierAN": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
+  },
+  "controleStatus": "ok",
+  "titelBron": {
+   "naam": "Assemblée nationale, dossier législatif",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
+  }
+ }
+}
