@@ -14820,7 +14820,7 @@
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
   "stemverklaringen": {
    "VTANR5L17V4241": {
-    "regelVersie": 3,
+    "regelVersie": 4,
     "verslag": {
      "id": "CRSANR5L17S2026O1N066",
      "datum": "2025-11-21",
@@ -14846,17 +14846,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Ce budget ne sera pas voté.",
-      "kernzin": "Mais il est vrai que vous rendez toujours service à l’oligarchie qui vous a fait élire !",
-      "tekstFr": "Mais il est vrai que vous rendez toujours service à l’oligarchie qui vous a fait élire ! Ce budget ne sera pas voté.",
+      "kernzin": null,
+      "kernzinPositie": null,
+      "geenArgument": true,
+      "tekstFr": "Ce budget ne sera pas voté.",
       "paragraaf": {
        "aankondiging": "3938182",
-       "kernzin": "3938182",
+       "kernzin": null,
        "citaat": "3938182"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938182",
-      "vertalingNl": "Maar het is waar dat u altijd een dienst bewijst aan de oligarchie die u heeft laten kiezen! Deze begroting zal niet worden aangenomen.",
+      "vertalingNl": "Deze begroting zal niet worden gestemd.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "efb4da4046a213ab6ce7984297c7cc1b"
+      "vertalingHash": "f31a0dbf0dfc59cd2471bad67c559bdb"
      },
      {
       "afkorting": "EPR",
@@ -14876,46 +14878,51 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Pour toutes ces raisons, nous nous abstiendrons.",
-      "kernzin": "S’il doit ne rester qu’un seul groupe pour construire le compromis, ce sera le nôtre.",
-      "tekstFr": "S’il doit ne rester qu’un seul groupe pour construire le compromis, ce sera le nôtre. Pour toutes ces raisons, nous nous abstiendrons.",
+      "kernzin": null,
+      "kernzinPositie": null,
+      "geenArgument": true,
+      "tekstFr": "Pour toutes ces raisons, nous nous abstiendrons.",
       "paragraaf": {
        "aankondiging": "3938197",
-       "kernzin": "3938197",
+       "kernzin": null,
        "citaat": "3938197"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938197",
-      "vertalingNl": "Als er maar één fractie moet overblijven om het compromis op te bouwen, dan zal dat de onze zijn. Om al deze redenen zullen wij ons onthouden.",
+      "vertalingNl": "Om al deze redenen zullen wij ons onthouden.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "ea46891782b466abd6ffc5caa525fbb4"
+      "vertalingHash": "ca564d1257c8885fcc8cdd134bc1ff99"
      },
      {
       "afkorting": "LFI-NFP",
       "naam": "La France insoumise - Nouveau Front Populaire",
       "fractieInStemming": true,
       "richting": "tegen",
-      "letterlijkeStemaankondiging": false,
-      "citaatSoort": "onderwerp-zin",
-      "aangekondigd": [],
-      "komtOvereenMetStemming": null,
-      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de zin van de spreker met de meeste woorden over het onderwerp van de wet, gekozen door een vaste regel en niet door een oordeel over de inhoud.",
-      "onderwerpScore": 3,
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "Mme Mathilde Feld",
        "id": "841251"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": null,
+      "aankondiging": "Ce budget est dangereux ; il mérite d’être rejeté.",
       "kernzin": null,
-      "tekstFr": "Car nous ne sommes pas dupes : cette assemblée, malgré sa bonne volonté, ne décidera pas du budget, puisque nous ne pourrons même pas discuter de la deuxième partie relative aux dépenses.",
+      "kernzinPositie": null,
+      "geenArgument": true,
+      "tekstFr": "Ce budget est dangereux ; il mérite d’être rejeté.",
       "paragraaf": {
-       "aankondiging": null,
+       "aankondiging": "3938199",
        "kernzin": null,
        "citaat": "3938199"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938199",
-      "vertalingNl": "Want wij laten ons niet misleiden: deze vergadering zal, ondanks haar goede wil, niet over de begroting beslissen, aangezien wij het tweede deel, over de uitgaven, niet eens zullen kunnen bespreken.",
+      "vertalingNl": "Deze begroting is gevaarlijk; ze verdient het om te worden verworpen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "226ad259f5418e03330ba438415dd46f"
+      "vertalingHash": "39b73d3935c82c4dc54440456692d8c4"
      },
      {
       "afkorting": "SOC",
@@ -14935,17 +14942,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Mercredi, à l’issue de son examen en commission, cette seconde partie n’a pas recueilli une seule voix en sa faveur ; et puisqu’il n’est pas une voix, dans le camp du gouvernement, en faveur de la première partie du texte, les socialistes voteront contre.",
-      "kernzin": "Ce soir, force est de constater que nous ne disposons pas des recettes suffisantes pour effacer l’ardoise de la seconde partie du budget de l’État, […] c’est-à-dire toutes les économies que vous comptez faire sur les politiques publiques, sur l’éducation, sur les services publics, l’écologie, l’agriculture, les collectivités locales, les territoires d’outre-mer.",
-      "tekstFr": "Ce soir, force est de constater que nous ne disposons pas des recettes suffisantes pour effacer l’ardoise de la seconde partie du budget de l’État, […] c’est-à-dire toutes les économies que vous comptez faire sur les politiques publiques, sur l’éducation, sur les services publics, l’écologie, l’agriculture, les collectivités locales, les territoires d’outre-mer. Mercredi, à l’issue de son examen en commission, cette seconde partie n’a pas recueilli une seule voix en sa faveur ; et puisqu’il n’est pas une voix, dans le camp du gouvernement, en faveur de la première partie du texte, les socialistes voteront contre.",
+      "kernzin": null,
+      "kernzinPositie": null,
+      "geenArgument": true,
+      "tekstFr": "Mercredi, à l’issue de son examen en commission, cette seconde partie n’a pas recueilli une seule voix en sa faveur ; et puisqu’il n’est pas une voix, dans le camp du gouvernement, en faveur de la première partie du texte, les socialistes voteront contre.",
       "paragraaf": {
        "aankondiging": "3938239",
-       "kernzin": "3938237",
+       "kernzin": null,
        "citaat": "3938239"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938239",
-      "vertalingNl": "Vanavond moeten wij vaststellen dat wij niet over voldoende inkomsten beschikken om de rekening van het tweede deel van de staatsbegroting te vereffenen, […] dat wil zeggen alle bezuinigingen die u van plan bent door te voeren op het overheidsbeleid, op het onderwijs, op de openbare diensten, op het milieu, de landbouw, de lokale overheden en de overzeese gebieden. Woensdag, na de behandeling in de commissie, heeft dit tweede deel geen enkele stem vóór gekregen; en aangezien er in het kamp van de regering geen enkele stem is voor het eerste deel van de tekst, zullen de socialisten tegen stemmen.",
+      "vertalingNl": "Woensdag, na de behandeling in de commissie, heeft dit tweede deel niet één stem vóór gekregen; en aangezien er in het kamp van de regering geen enkele stem is voor het eerste deel van de tekst, zullen de socialisten tegen stemmen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "b80daa3c1995d4fa115d3ae73255ddae"
+      "vertalingHash": "3d1caf949ea402931c15850b79b46970"
      },
      {
       "afkorting": "DR",
@@ -14966,6 +14975,8 @@
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Pour toutes ces raisons, le groupe Droite républicaine votera contre la première partie de ce PLF ; pour autant, nous resterons, lors de la deuxième lecture et de la commission mixte paritaire, au rendez-vous de la responsabilité en vue de donner, d’ici à la fin de l’année, un budget juste et sérieux à la France et aux Français.",
       "kernzin": "Enfin, ce budget est dangereux, car ces nouvelles taxes vont pénaliser nos entreprises, asphyxier notre économie.",
+      "kernzinPositie": "voor",
+      "geenArgument": false,
       "tekstFr": "Enfin, ce budget est dangereux, car ces nouvelles taxes vont pénaliser nos entreprises, asphyxier notre économie. Pour toutes ces raisons, le groupe Droite républicaine votera contre la première partie de ce PLF ; pour autant, nous resterons, lors de la deuxième lecture et de la commission mixte paritaire, au rendez-vous de la responsabilité en vue de donner, d’ici à la fin de l’année, un budget juste et sérieux à la France et aux Français.",
       "paragraaf": {
        "aankondiging": "3938260",
@@ -14973,7 +14984,7 @@
        "citaat": "3938260"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938260",
-      "vertalingNl": "Tot slot is deze begroting gevaarlijk, want deze nieuwe belastingen zullen onze bedrijven benadelen en onze economie verstikken. Om al deze redenen zal de fractie Droite républicaine tegen het eerste deel van deze PLF stemmen; toch zullen wij bij de tweede lezing en in de gezamenlijke commissie (commission mixte paritaire) aanwezig blijven op de afspraak met de verantwoordelijkheid, om Frankrijk en de Fransen vóór het einde van het jaar een rechtvaardige en degelijke begroting te geven.",
+      "vertalingNl": "Ten slotte is deze begroting gevaarlijk, want deze nieuwe belastingen zullen onze bedrijven benadelen en onze economie verstikken. Om al die redenen zal de fractie Droite républicaine tegen het eerste deel van deze begrotingswet (het PLF, projet de loi de finances) stemmen; toch zullen wij bij de tweede lezing en in de gezamenlijke commissie van beide kamers (commission mixte paritaire) onze verantwoordelijkheid blijven nemen, om Frankrijk en de Fransen uiterlijk aan het einde van het jaar een rechtvaardige en serieuze begroting te geven.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "6290d2d4ed502d4ef1251ea92d45e6be"
      },
@@ -14995,17 +15006,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Conscients de la responsabilité qui est la nôtre, nous voterons contre ce texte, tout en appelant le gouvernement et ceux qui le soutiennent à prendre également conscience de la gravité de la situation – à se ressaisir.",
-      "kernzin": "Nous avons mis sur la table la taxe Zucman, le CIR, le pacte Dutreil : nous n’avons pas reçu, je le répète, les réponses attendues, qui nous auraient permis de discuter des politiques relatives à l’éducation, à l’action sociale, aux transitions économique et écologique.",
-      "tekstFr": "Nous avons mis sur la table la taxe Zucman, le CIR, le pacte Dutreil : nous n’avons pas reçu, je le répète, les réponses attendues, qui nous auraient permis de discuter des politiques relatives à l’éducation, à l’action sociale, aux transitions économique et écologique. Conscients de la responsabilité qui est la nôtre, nous voterons contre ce texte, tout en appelant le gouvernement et ceux qui le soutiennent à prendre également conscience de la gravité de la situation – à se ressaisir.",
+      "kernzin": "Nous n’avons en effet pas les moyens d’accompagner la croissance naturelle de la dépense publique, croissance qui, sans modification du périmètre de la protection sociale ou des services publics, représente à elle seule 35 milliards d’euros supplémentaires !",
+      "kernzinPositie": "voor",
+      "geenArgument": false,
+      "tekstFr": "Nous n’avons en effet pas les moyens d’accompagner la croissance naturelle de la dépense publique, croissance qui, sans modification du périmètre de la protection sociale ou des services publics, représente à elle seule 35 milliards d’euros supplémentaires ! […] Conscients de la responsabilité qui est la nôtre, nous voterons contre ce texte, tout en appelant le gouvernement et ceux qui le soutiennent à prendre également conscience de la gravité de la situation – à se ressaisir.",
       "paragraaf": {
        "aankondiging": "3938274",
        "kernzin": "3938274",
        "citaat": "3938274"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938274",
-      "vertalingNl": "Wij hebben de taxe Zucman, het CIR en het pacte Dutreil op tafel gelegd: wij hebben, ik herhaal het, niet de verwachte antwoorden gekregen, die ons in staat zouden hebben gesteld te spreken over het beleid inzake onderwijs, sociale actie, en de economische en ecologische transities. Ons bewust van de verantwoordelijkheid die op ons rust, zullen wij tegen deze tekst stemmen, terwijl wij de regering en degenen die haar steunen oproepen zich eveneens bewust te worden van de ernst van de situatie – zich te herpakken.",
+      "vertalingNl": "Wij hebben in feite niet de middelen om de natuurlijke groei van de overheidsuitgaven te volgen, een groei die, zonder wijziging van de reikwijdte van de sociale bescherming of van de openbare diensten, alleen al 35 miljard euro extra bedraagt! […] Bewust van onze verantwoordelijkheid zullen wij tegen deze tekst stemmen, terwijl wij de regering en degenen die haar steunen oproepen zich ook bewust te worden van de ernst van de situatie en zich te herpakken.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "d0676754fb1cf36170727ed413c61a71"
+      "vertalingHash": "cbcb0cee83edfd35dcc09a6cbe00497b"
      },
      {
       "afkorting": "DEM",
@@ -15031,17 +15044,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Aussi, parce que nous avons de la considération pour le travail parlementaire – celui de tous – et que nous ne pensons pas qu’il s’agisse d’un jeu de postures ni d’un jeu tout court, par cohérence et par responsabilité, nous nous abstiendrons.",
-      "kernzin": "Cependant, ce texte est le produit de notre travail collectif – certes imparfait.",
-      "tekstFr": "Cependant, ce texte est le produit de notre travail collectif – certes imparfait. Aussi, parce que nous avons de la considération pour le travail parlementaire – celui de tous – et que nous ne pensons pas qu’il s’agisse d’un jeu de postures ni d’un jeu tout court, par cohérence et par responsabilité, nous nous abstiendrons.",
+      "kernzin": null,
+      "kernzinPositie": null,
+      "geenArgument": true,
+      "tekstFr": "Aussi, parce que nous avons de la considération pour le travail parlementaire – celui de tous – et que nous ne pensons pas qu’il s’agisse d’un jeu de postures ni d’un jeu tout court, par cohérence et par responsabilité, nous nous abstiendrons.",
       "paragraaf": {
        "aankondiging": "3937852",
-       "kernzin": "3937852",
+       "kernzin": null,
        "citaat": "3937852"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3937852",
-      "vertalingNl": "Deze tekst is echter het product van ons gezamenlijke werk – weliswaar onvolmaakt. Daarom zullen wij ons, omdat wij respect hebben voor het parlementaire werk – dat van allen – en omdat wij niet denken dat het gaat om een spel van houdingen, noch om een spel zonder meer, uit consistentie en uit verantwoordelijkheid onthouden.",
+      "vertalingNl": "Daarom, omdat wij respect hebben voor het parlementaire werk, dat van iedereen, en niet denken dat het een spel van poses is, of überhaupt een spel, zullen wij ons uit consequentie en uit verantwoordelijkheid onthouden.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "0244fe4d9b012d64b8a7e74522385533"
+      "vertalingHash": "9e61b185dbac3d377e8067d8cd59d943"
      },
      {
       "afkorting": "HOR",
@@ -15061,17 +15076,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Pour toutes ces raisons, le groupe Horizons & indépendants votera contre la première partie du projet de loi de finances pour 2026 telle que notre assemblée l’a modifiée.",
-      "kernzin": "Nous ne pouvons approuver un texte devenu irresponsable et matériellement impossible à exécuter.",
-      "tekstFr": "Nous ne pouvons approuver un texte devenu irresponsable et matériellement impossible à exécuter. Pour toutes ces raisons, le groupe Horizons & indépendants votera contre la première partie du projet de loi de finances pour 2026 telle que notre assemblée l’a modifiée.",
+      "kernzin": "Un budget doit dire où va la France ; celui-ci ne dit rien.",
+      "kernzinPositie": "voor",
+      "geenArgument": false,
+      "tekstFr": "Un budget doit dire où va la France ; celui-ci ne dit rien. […] Pour toutes ces raisons, le groupe Horizons & indépendants votera contre la première partie du projet de loi de finances pour 2026 telle que notre assemblée l’a modifiée.",
       "paragraaf": {
        "aankondiging": "3937869",
        "kernzin": "3937869",
        "citaat": "3937869"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3937869",
-      "vertalingNl": "Wij kunnen geen tekst goedkeuren die onverantwoord is geworden en materieel onuitvoerbaar. Om al deze redenen zal de fractie Horizons & indépendants tegen het eerste deel van het begrotingsontwerp (projet de loi de finances) voor 2026 stemmen, zoals onze vergadering het heeft gewijzigd.",
+      "vertalingNl": "Een begroting moet zeggen waar Frankrijk naartoe gaat; deze zegt niets. […] Om al die redenen zal de fractie Horizons & indépendants tegen het eerste deel van het wetsontwerp op de begroting voor 2026 stemmen, zoals onze Assemblée het heeft gewijzigd.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "ef74f1801f7e99b795dcdcf43c87d7d8"
+      "vertalingHash": "09951f649806c2c77e6947ef55e7063c"
      },
      {
       "afkorting": "LIOT",
@@ -15091,17 +15108,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Face à ce constat, le groupe LIOT votera très majoritairement contre la première partie du projet de loi de finances pour 2026.",
-      "kernzin": "Je pense aux collègues ultramarins qui seront privés, pour la deuxième année consécutive, du débat sur la mission Outre-mer : leur permettre de mener leur combat difficile, à la fois si lointain et si proche, était pourtant pour nous une priorité",
-      "tekstFr": "Je pense aux collègues ultramarins qui seront privés, pour la deuxième année consécutive, du débat sur la mission Outre-mer : leur permettre de mener leur combat difficile, à la fois si lointain et si proche, était pourtant pour nous une priorité Face à ce constat, le groupe LIOT votera très majoritairement contre la première partie du projet de loi de finances pour 2026.",
+      "kernzin": "En rejetant la première partie, nous ne pourrons examiner la partie consacrée aux dépenses, alors qu’elle devait être l’occasion d’un débat au moins aussi important que celui sur les recettes.",
+      "kernzinPositie": "voor",
+      "geenArgument": false,
+      "tekstFr": "En rejetant la première partie, nous ne pourrons examiner la partie consacrée aux dépenses, alors qu’elle devait être l’occasion d’un débat au moins aussi important que celui sur les recettes. […] Face à ce constat, le groupe LIOT votera très majoritairement contre la première partie du projet de loi de finances pour 2026.",
       "paragraaf": {
        "aankondiging": "3937875",
        "kernzin": "3937875",
        "citaat": "3937875"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3937875",
-      "vertalingNl": "Ik denk aan de collega's uit de overzeese gebieden die, voor het tweede jaar op rij, verstoken zullen blijven van het debat over de missie Overzee: hun de kans geven hun moeilijke strijd te voeren, die tegelijk zo ver weg en zo dichtbij is, was voor ons nochtans een prioriteit. Gezien deze vaststelling zal de fractie LIOT in zeer grote meerderheid tegen het eerste deel van het begrotingsontwerp voor 2026 stemmen.",
+      "vertalingNl": "Door het eerste deel te verwerpen kunnen wij het deel over de uitgaven niet behandelen, terwijl dat de gelegenheid had moeten zijn voor een debat dat minstens zo belangrijk is als dat over de ontvangsten. […] Gezien deze vaststelling zal de fractie LIOT voor het overgrote deel tegen het eerste deel van het wetsontwerp op de begroting voor 2026 stemmen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "06a9a482232c6760c11fdb42c7f195a7"
+      "vertalingHash": "75edaf8edba95b36bebb3b419417f4db"
      },
      {
       "afkorting": "GDR",
@@ -15128,7 +15147,7 @@
        "citaat": "3938124"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938124",
-      "vertalingNl": "Allereerst hebben wij ons ingespannen om een beetje fiscale rechtvaardigheid terug te brengen na zeven jaar van een beleid waarin wie weinig heeft veel betaalde en wie veel heeft weinig betaalde.",
+      "vertalingNl": "Allereerst hebben wij ons ingespannen om weer wat fiscale rechtvaardigheid terug te brengen na zeven jaar beleid waarin wie weinig heeft veel betaalde en wie veel heeft weinig betaalde.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "85aa1c1326ef2200ed0df21c0f4b0093"
      },
@@ -15157,7 +15176,7 @@
        "citaat": "3938142"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938142",
-      "vertalingNl": "Welnu, het eerste deel van het begrotingsontwerp (projet de loi de finances) vergrendelt dit model en bestendigt een niveau van heffingen dat nu al het hoogste is van de ontwikkelde wereld.",
+      "vertalingNl": "Het eerste deel van het wetsontwerp op de begroting zet dit model echter vast en bevestigt een niveau van verplichte heffingen dat nu al het hoogste van de ontwikkelde wereld is.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "2c1c1afc5c2f6fe472123c1c73e23ab9"
      }

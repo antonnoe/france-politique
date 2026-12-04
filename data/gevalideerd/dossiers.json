@@ -21,7 +21,8 @@
      "code": "PROM",
      "datum": "2026-02-19"
     },
-    "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z"
+    "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z",
+    "laatsteStapDatum": "2026-02-19"
    },
    "DLR5L17N50453": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -39,7 +40,8 @@
      "code": "AN1",
      "datum": "2024-10-31"
     },
-    "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z"
+    "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z",
+    "laatsteStapDatum": "2024-10-31"
    },
    "DLR5L17N55122": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -57,7 +59,8 @@
      "code": "SN1",
      "datum": "2026-12-02"
     },
-    "inhoudGewijzigdOp": "2026-12-04T20:33:28.972Z"
+    "inhoudGewijzigdOp": "2026-12-04T20:33:28.972Z",
+    "laatsteStapDatum": "2026-12-02"
    },
    "DLR5L17N51039": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -75,7 +78,8 @@
      "code": "PROM",
      "datum": "2025-05-12"
     },
-    "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z"
+    "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z",
+    "laatsteStapDatum": "2025-05-12"
    },
    "DLR5L17N54608": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -93,7 +97,8 @@
      "code": "ANNLEC",
      "datum": "2026-12-04"
     },
-    "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z"
+    "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z",
+    "laatsteStapDatum": "2026-12-04"
    },
    "DLR5L17N54629": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -111,7 +116,8 @@
      "code": "SN1",
      "datum": "2026-11-19"
     },
-    "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z"
+    "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z",
+    "laatsteStapDatum": "2026-11-19"
    },
    "DLR5L17N54951": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -129,7 +135,8 @@
      "code": "ANNLEC",
      "datum": "2026-12-02"
     },
-    "inhoudGewijzigdOp": "2026-12-04T20:34:44.687Z"
+    "inhoudGewijzigdOp": "2026-12-04T20:34:44.687Z",
+    "laatsteStapDatum": "2026-12-02"
    }
   },
   "bronVersie": {

@@ -1374,7 +1374,7 @@
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
   "stemverklaringen": {
    "VTANR5L17V738": {
-    "regelVersie": 3,
+    "regelVersie": 4,
     "verslag": {
      "id": "CRSANR5L17S2025O1N094",
      "datum": "2025-02-06",
@@ -1400,17 +1400,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Notre groupe votera sans hésiter pour ce texte.",
-      "kernzin": "J’ai bien compris que l’on « blablate » sur Mayotte et que l’on ne veut pas s’attaquer franchement à ses problèmes.",
-      "tekstFr": "J’ai bien compris que l’on « blablate » sur Mayotte et que l’on ne veut pas s’attaquer franchement à ses problèmes. […] Notre groupe votera sans hésiter pour ce texte.",
+      "kernzin": null,
+      "kernzinPositie": null,
+      "geenArgument": true,
+      "tekstFr": "Notre groupe votera sans hésiter pour ce texte.",
       "paragraaf": {
        "aankondiging": "3623978",
-       "kernzin": "3623975",
+       "kernzin": null,
        "citaat": "3623978"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623978",
-      "vertalingNl": "Ik heb goed begrepen dat men over Mayotte « blablaat » en dat men de problemen daar niet ronduit wil aanpakken. […] Onze fractie zal zonder aarzelen vóór deze tekst stemmen.",
+      "vertalingNl": "Onze fractie zal zonder aarzelen voor deze tekst stemmen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "9688b877c7e4fecccb98b0ea37f4c28d"
+      "vertalingHash": "e0ec4b1dabd49ff03d3c3b645662fa1e"
      },
      {
       "afkorting": "EPR",
@@ -1430,17 +1432,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Nous voterons pour cette proposition, puisque le ministre s’est engagé à faire en sorte que le texte retourne pour une deuxième lecture à l’Assemblée.",
-      "kernzin": "La proposition de loi a été profondément dénaturée par l’adoption d’un amendement grâce à l’apport de voix communistes, écologistes et socialistes, […] et si elle n’a pas été réécrite à l’occasion d’une seconde délibération, c’est parce que […] vous avez été responsables tout au long de la journée d’une obstruction délibérée.",
-      "tekstFr": "La proposition de loi a été profondément dénaturée par l’adoption d’un amendement grâce à l’apport de voix communistes, écologistes et socialistes, […] et si elle n’a pas été réécrite à l’occasion d’une seconde délibération, c’est parce que […] vous avez été responsables tout au long de la journée d’une obstruction délibérée. […] Nous voterons pour cette proposition, puisque le ministre s’est engagé à faire en sorte que le texte retourne pour une deuxième lecture à l’Assemblée.",
+      "kernzin": "Nous partageons tous le constat d’une situation hors-norme à Mayotte, en termes migratoires et d’évolution démographique.",
+      "kernzinPositie": "voor",
+      "geenArgument": false,
+      "tekstFr": "Nous partageons tous le constat d’une situation hors-norme à Mayotte, en termes migratoires et d’évolution démographique. […] Nous voterons pour cette proposition, puisque le ministre s’est engagé à faire en sorte que le texte retourne pour une deuxième lecture à l’Assemblée.",
       "paragraaf": {
        "aankondiging": "3623989",
        "kernzin": "3623982",
        "citaat": "3623989"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623989",
-      "vertalingNl": "Het wetsvoorstel is ingrijpend vervormd door de aanneming van een amendement dankzij de steun van communistische, ecologistische en socialistische stemmen, […] en dat het niet is herschreven bij een tweede beraadslaging, komt doordat […] u de hele dag verantwoordelijk bent geweest voor opzettelijke obstructie. […] Wij zullen voor dit voorstel stemmen, aangezien de minister zich ertoe heeft verbonden ervoor te zorgen dat de tekst voor een tweede lezing naar de Assemblée terugkeert.",
+      "vertalingNl": "Wij delen allemaal de vaststelling dat de situatie op Mayotte buitengewoon is, wat migratie en demografische ontwikkeling betreft. […] Wij zullen voor dit voorstel stemmen, omdat de minister zich ertoe heeft verbonden ervoor te zorgen dat de tekst voor een tweede lezing naar de Assemblée terugkeert.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "a90e17a0fe16d9f734978f75b9a1ee2c"
+      "vertalingHash": "9780cc8173017df8702fbd4ebeea3d28"
      },
      {
       "afkorting": "LFI-NFP",
@@ -1467,7 +1471,7 @@
        "citaat": "3624003"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3624003",
-      "vertalingNl": "Enerzijds zijn er degenen voor wie het feit dat Mayotte […] nu al op veel gebieden uitzonderingen kent, zou rechtvaardigen dat het droit du sol daarin wordt opgenomen.",
+      "vertalingNl": "Enerzijds zijn er mensen voor wie het feit dat Mayotte […] op veel terreinen al uitzonderingen kent, zou rechtvaardigen dat ook het droit du sol bij die uitzonderingen wordt gevoegd.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "6c27b76a1d0d3382c15b7ad089c13a7b"
      },
@@ -1490,6 +1494,8 @@
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Notre groupe votera contre ce texte et le combattra jusqu’au bout de la procédure législative, soyez-en assurés.",
       "kernzin": null,
+      "kernzinPositie": null,
+      "geenArgument": true,
       "tekstFr": "Notre groupe votera contre ce texte et le combattra jusqu’au bout de la procédure législative, soyez-en assurés.",
       "paragraaf": {
        "aankondiging": "3624021",
@@ -1497,7 +1503,7 @@
        "citaat": "3624021"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3624021",
-      "vertalingNl": "Onze fractie zal tegen deze tekst stemmen en zal hem tot het einde van de wetgevingsprocedure bestrijden, daar kunt u zeker van zijn.",
+      "vertalingNl": "Onze fractie zal tegen deze tekst stemmen en zal haar tot het einde van de wetgevingsprocedure bestrijden, wees daar zeker van.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "fa769421d15df5df89cf4897bef1b980"
      },
@@ -1526,7 +1532,7 @@
        "citaat": "3623869"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623869",
-      "vertalingNl": "Onze fractie heeft er prijs op gesteld deze tekst op de agenda te plaatsen in het belang van de Mahorezen en van de Fransen.",
+      "vertalingNl": "Onze fractie heeft er waarde aan gehecht deze tekst op de agenda te laten zetten, in het belang van de inwoners van Mayotte en van de Fransen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "00e37bae1dafc986b2ac2f7fee1bb9f5"
      },
@@ -1548,16 +1554,16 @@
       "aantalInterventiesVanGroep": 1,
       "aankondiging": null,
       "kernzin": null,
-      "tekstFr": "Pauvre Mayotte, pauvres Mahorais, […] otages de l’extrême droite qui a fait de l’île aux parfums son terrain de chasse et qui manipule l’opinion depuis des années !",
+      "tekstFr": "Pendant ces périodes de fermeture, de nombreux usagers n’ont pas pu déposer leur demande de renouvellement de titre de séjour, ce qui fait mécaniquement baisser le nombre de titres délivrés.",
       "paragraaf": {
        "aankondiging": null,
        "kernzin": null,
-       "citaat": "3623873"
+       "citaat": "3623885"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623873",
-      "vertalingNl": "Arm Mayotte, arme Mahorezen, […] gijzelaars van extreemrechts dat van het parfumeiland zijn jachtterrein heeft gemaakt en dat de publieke opinie al jaren manipuleert!",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623885",
+      "vertalingNl": "Tijdens deze sluitingsperiodes konden veel gebruikers hun aanvraag om verlenging van een verblijfstitel niet indienen, wat er vanzelf toe leidt dat er minder titels worden afgegeven.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "9a041321d84652efc6bcaef16c77ab49"
+      "vertalingHash": "399fd4c9a8c5b2bb63c080a98c97ef0d"
      },
      {
       "afkorting": "DEM",
@@ -1577,17 +1583,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "En cela la proposition de loi va dans le bon sens et c’est pourquoi nous la voterons, en attendant la seconde lecture à l’occasion de laquelle, j’y insiste, nous serons très vigilants.",
-      "kernzin": "En ce qui concerne la question migratoire, nous ne céderons ni au diktat ou aux solutions des extrêmes, ni à l’aveuglement face à la réalité.",
-      "tekstFr": "En ce qui concerne la question migratoire, nous ne céderons ni au diktat ou aux solutions des extrêmes, ni à l’aveuglement face à la réalité. En cela la proposition de loi va dans le bon sens et c’est pourquoi nous la voterons, en attendant la seconde lecture à l’occasion de laquelle, j’y insiste, nous serons très vigilants.",
+      "kernzin": null,
+      "kernzinPositie": null,
+      "geenArgument": true,
+      "tekstFr": "En cela la proposition de loi va dans le bon sens et c’est pourquoi nous la voterons, en attendant la seconde lecture à l’occasion de laquelle, j’y insiste, nous serons très vigilants.",
       "paragraaf": {
        "aankondiging": "3623905",
-       "kernzin": "3623905",
+       "kernzin": null,
        "citaat": "3623905"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623905",
-      "vertalingNl": "Wat de migratievraag betreft, zullen wij niet zwichten voor het dictaat of de oplossingen van de uitersten, noch voor blindheid voor de werkelijkheid. In dat opzicht gaat het wetsvoorstel in de goede richting en daarom zullen wij ervoor stemmen, in afwachting van de tweede lezing waarbij wij, ik benadruk het, zeer waakzaam zullen zijn.",
+      "vertalingNl": "Zo gaat het wetsvoorstel in de goede richting en daarom zullen wij ervoor stemmen, in afwachting van de tweede lezing, waarbij wij, ik benadruk het, zeer waakzaam zullen zijn.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "f4ec2ff36b2233038ce48dd50c783d93"
+      "vertalingHash": "9accf79ae9333896bf44d7518952c6b9"
      },
      {
       "afkorting": "HOR",
@@ -1607,17 +1615,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Le groupe Horizons & indépendants votera le texte.",
-      "kernzin": null,
-      "tekstFr": "Le groupe Horizons & indépendants votera le texte.",
+      "kernzin": "Et ce que nous voyons concernant Mayotte, c’est un territoire qui suffoque, qui subit une pression migratoire terrible.",
+      "kernzinPositie": "na",
+      "geenArgument": false,
+      "tekstFr": "Le groupe Horizons & indépendants votera le texte. […] Et ce que nous voyons concernant Mayotte, c’est un territoire qui suffoque, qui subit une pression migratoire terrible.",
       "paragraaf": {
        "aankondiging": "3623909",
-       "kernzin": null,
+       "kernzin": "3623911",
        "citaat": "3623909"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623909",
-      "vertalingNl": "De fractie Horizons & indépendants zal vóór de tekst stemmen.",
+      "vertalingNl": "De fractie Horizons & indépendants zal voor de tekst stemmen. […] En wat wij op Mayotte zien, is een gebied dat naar adem snakt en onder verschrikkelijke migratiedruk staat.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "90692286e49316516489b4c2b4df85ce"
+      "vertalingHash": "0479d2a3893799353be854abe39fa0fb"
      },
      {
       "afkorting": "LIOT",
@@ -1638,6 +1648,8 @@
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Le groupe LIOT votera pour la limitation du droit du sol à Mayotte.",
       "kernzin": null,
+      "kernzinPositie": null,
+      "geenArgument": true,
       "tekstFr": "Le groupe LIOT votera pour la limitation du droit du sol à Mayotte.",
       "paragraaf": {
        "aankondiging": "3623923",
@@ -1645,7 +1657,7 @@
        "citaat": "3623923"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623923",
-      "vertalingNl": "De fractie LIOT zal stemmen voor de beperking van het droit du sol op Mayotte.",
+      "vertalingNl": "De fractie LIOT zal stemmen voor de beperking van het droit du sol (het recht op de Franse nationaliteit voor wie op Frans grondgebied is geboren, onder voorwaarden) op Mayotte.",
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "02abb7ac3d0c45e7ac563b657d867cc8"
      },
@@ -1667,17 +1679,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Nous voterons bien évidemment contre cette proposition de loi mais sachez que nous ne le faisons pas pour des raisons purement idéologiques, […] mais parce que nous sommes convaincus, au plus profond de nous-mêmes, chiffres à l’appui, que ce texte est inutile et qu’il ne résoudra, je le répète, aucun problème à Mayotte.",
-      "kernzin": "Vous serez alors bien obligés d’admettre qu’il faut pour Mayotte bien plus qu’une modification du droit du sol ; il lui faut un projet d’ampleur, non pas pour empêcher que des étrangers ne viennent dans l’île mais pour espérer que les Mahorais puissent y rester en vivant dignement, alors qu’ils sont contraints, pour ceux qui sont Français, à fuir leur propre département pour aller chercher ailleurs des conditions de vie décentes.",
-      "tekstFr": "Vous serez alors bien obligés d’admettre qu’il faut pour Mayotte bien plus qu’une modification du droit du sol ; il lui faut un projet d’ampleur, non pas pour empêcher que des étrangers ne viennent dans l’île mais pour espérer que les Mahorais puissent y rester en vivant dignement, alors qu’ils sont contraints, pour ceux qui sont Français, à fuir leur propre département pour aller chercher ailleurs des conditions de vie décentes. […] Nous voterons bien évidemment contre cette proposition de loi mais sachez que nous ne le faisons pas pour des raisons purement idéologiques, […] mais parce que nous sommes convaincus, au plus profond de nous-mêmes, chiffres à l’appui, que ce texte est inutile et qu’il ne résoudra, je le répète, aucun problème à Mayotte.",
+      "kernzin": null,
+      "kernzinPositie": null,
+      "geenArgument": true,
+      "tekstFr": "Nous voterons bien évidemment contre cette proposition de loi mais sachez que nous ne le faisons pas pour des raisons purement idéologiques, […] mais parce que nous sommes convaincus, au plus profond de nous-mêmes, chiffres à l’appui, que ce texte est inutile et qu’il ne résoudra, je le répète, aucun problème à Mayotte.",
       "paragraaf": {
        "aankondiging": "3623946",
-       "kernzin": "3623942",
+       "kernzin": null,
        "citaat": "3623946"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623946",
-      "vertalingNl": "U zult dan wel gedwongen zijn toe te geven dat Mayotte veel meer nodig heeft dan een wijziging van het droit du sol; het heeft een project van formaat nodig, niet om te verhinderen dat vreemdelingen op het eiland komen maar om te kunnen hopen dat de Mahorezen daar waardig kunnen blijven wonen, terwijl zij, voor degenen die Frans zijn, gedwongen zijn hun eigen departement te ontvluchten om elders fatsoenlijke levensomstandigheden te zoeken. […] Wij zullen uiteraard tegen dit wetsvoorstel stemmen, maar weet dat wij dat niet doen om louter ideologische redenen, […] maar omdat wij er diep van overtuigd zijn, cijfers ter ondersteuning, dat deze tekst nutteloos is en dat hij, ik herhaal het, geen enkel probleem op Mayotte zal oplossen.",
+      "vertalingNl": "Wij zullen vanzelfsprekend tegen dit wetsvoorstel stemmen, maar weet dat wij dat niet doen om louter ideologische redenen, […] maar omdat wij diep van binnen overtuigd zijn, cijfers in de hand, dat deze tekst nutteloos is en, ik herhaal het, geen enkel probleem op Mayotte zal oplossen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "edc1934fb702196137042bac48ca1615"
+      "vertalingHash": "7169053bbe6b248219e7c01ae8867bfa"
      },
      {
       "afkorting": "UDR",
@@ -1697,17 +1711,19 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Nous voterons cette proposition de loi, malgré son manque d’ambition.",
-      "kernzin": "Une petite action valant mieux que le statu quo, tout ce qui est à même de soulager le fardeau de nos compatriotes mahorais est bon à prendre.",
-      "tekstFr": "Une petite action valant mieux que le statu quo, tout ce qui est à même de soulager le fardeau de nos compatriotes mahorais est bon à prendre. Nous voterons cette proposition de loi, malgré son manque d’ambition.",
+      "kernzin": "Ce n’est pas l’objet de notre débat, mais le droit du sol devra être rapidement remis en cause dans l’Hexagone, […] faute de quoi, nous subirons le même chaos que nos compatriotes mahorais.",
+      "kernzinPositie": "voor",
+      "geenArgument": false,
+      "tekstFr": "Ce n’est pas l’objet de notre débat, mais le droit du sol devra être rapidement remis en cause dans l’Hexagone, […] faute de quoi, nous subirons le même chaos que nos compatriotes mahorais. […] Nous voterons cette proposition de loi, malgré son manque d’ambition.",
       "paragraaf": {
        "aankondiging": "3623961",
-       "kernzin": "3623961",
+       "kernzin": "3623956",
        "citaat": "3623961"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623961",
-      "vertalingNl": "Omdat een kleine actie beter is dan de status quo, is alles wat de last van onze Mahorese landgenoten kan verlichten meegenomen. Wij zullen voor dit wetsvoorstel stemmen, ondanks het gebrek aan ambitie.",
+      "vertalingNl": "Dat is niet het onderwerp van ons debat, maar het droit du sol moet snel opnieuw ter discussie worden gesteld op het Franse vasteland (de Hexagone), […] zo niet, dan zullen wij dezelfde chaos ondergaan als onze landgenoten op Mayotte. […] Wij zullen voor dit wetsvoorstel stemmen, ondanks het gebrek aan ambitie.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "a2903158e532283669e2d043dab68cbb"
+      "vertalingHash": "40c6764197889331f0c4339a120423df"
      }
     ],
     "ontbreekt": [
@@ -1722,7 +1738,7 @@
     "sectieRef": "3623867"
    },
    "VTANR5L17V1308": {
-    "regelVersie": 3,
+    "regelVersie": 4,
     "verslag": {
      "id": "CRSANR5L17S2025O1N164",
      "datum": "2025-04-08",
