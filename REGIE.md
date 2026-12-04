@@ -10,13 +10,14 @@ Versie 1 is af als punt 15 van docs/ambitie.md werkt voor de vijf testonderwerpe
 2. Kader voor de link "uitleg" bij politieke nieuwsberichten: "een staatsrechtelijke duiding, nooit een politieke mening". En: "de tool wordt juist interessant als we voor en tegen-argumenten op een neutrale manier kunnen weergeven."
 3. "Audits door Claude." (Vervangt voor deze ronde de rol van ChatGPT als auditor uit punt 14 van docs/ambitie.md.)
 4. "Volledig zelfstandige uitvoering."
-5. Adres (nieuws.infofrankrijk.com/politiek of politiek.infofrankrijk.com): nog open bij de opdrachtgever; pas nodig bij live zetten.
+5. Adres: "nieuws.infofrankrijk.com/politiek" (04-12-2026). France Politique blijft een eigen app en deploy, de nieuwssite toont hem onder /politiek (multi-zones/rewrite).
+6. Mock-up (/home/claude/mockup-france-politique-v1.html, kopie in docs/mockup-v1.html) goedgekeurd 04-12-2026: "wow als het een restaurant was 5 Michelin stars". De drie ontwerpkeuzes zijn uitgevoerd zoals in de mock-up (Poppins en Mulish met netwerkbalk en witte kop; per fractie stemaankondiging plus kernzin letterlijk met Franse tekst en verslaglink; link uitleg alleen onder de tekst en op laptop in de zijkolom). Aanname regisseur: akkoord op de mock-up geldt ook voor deze drie keuzes.
 
 ## Taken
 | # | Taak | Hangt af van | Status |
 |---|---|---|---|
 | T1 | Dossiergegevens: automatisch, gevalideerd, dagelijks ververst, API /api/v1/dossiers en /api/v1/dossiers/[id] voor de vijf dossiers uit docs/proef-dossiers.md | - | klaar 04-12-2026 (zie docs/implementation.md, Dossiers); live te controleren op /api/v1/dossiers |
-| T2 | Gebruiksontwerp en mock-up: link "uitleg" in een nieuwsbericht, dossierscherm, terugweg (390 px en laptop) | - | loopt |
+| T2 | Gebruiksontwerp en mock-up: link "uitleg" in een nieuwsbericht, dossierscherm, terugweg (390 px en laptop) | - | klaar, goedgekeurd |
 | T3 | Dossierscherm bouwen volgens goedgekeurde mock-up | T1, T2 + akkoord | wacht |
 | T4 | Link "uitleg" in Nieuwsvoorziening (register importeren, alleen bij geldige bestemming, nieuws blijft werken als France Politique uitvalt) | T2 + akkoord | wacht |
 | T5 | Eisenkeuring en reiskeuring live | T3, T4 | wacht |

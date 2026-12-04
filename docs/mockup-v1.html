@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up France Politique versie 1, van nieuws naar uitleg en terug</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Mulish:wght@400;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#800000;--voor:#2a6bb0;--tegen:#c0632e;--onth:#b9b1ae}
+*{box-sizing:border-box}
+body{margin:0;background:#e9e6e2;color:#1f1a18;font:15px/1.6 Mulish,system-ui,sans-serif}
+.kijker{max-width:1900px;margin:0 auto;padding:28px 28px 80px}
+.kijker>header h1{font:600 28px/1.2 Poppins,sans-serif;color:var(--maroon);margin:0 0 6px}
+.kijker>header p{max-width:900px;margin:4px 0}
+.rij{margin-top:44px}
+.rij>h2{font:600 21px Poppins,sans-serif;margin:0 0 4px;color:#1f1a18}
+.rij>p.toel{max-width:980px;margin:0 0 14px;color:#4b4441}
+.duo{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap}
+.kader{background:#fff;border:1px solid #cfc8c2;box-shadow:0 2px 14px #0000001a}
+.kader .label{font:700 12px Mulish,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6f6660;padding:6px 12px;border-bottom:1px solid #e7dfd8;background:#f6f3f0}
+.tel{width:392px;border-radius:26px;overflow:hidden}
+.tel .scherm{width:390px;height:780px;overflow:auto}
+.lap{border-radius:10px;overflow:hidden}
+.lap .scherm{width:1280px;height:860px;overflow:auto}
+.lapzoom{zoom:.66}
+.scherm{container-type:inline-size;position:relative;scroll-behavior:smooth}
+.noot{font-size:13px;color:#4b4441;max-width:390px;margin-top:8px}
+
+/* ---------- nieuwssite (huisstijl B) ---------- */
+.nws{background:#faf7f4;color:#1f1a18;font-family:Manrope,system-ui,sans-serif;font-size:16px;line-height:1.6;min-height:100%}
+.nws a{color:inherit;text-decoration:none}
+.nws .serif{font-family:"Source Serif 4",Georgia,serif}
+.nws .wrap,.fp .net .wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.net{background:#800000;color:#fff;font:13px Manrope,system-ui,sans-serif}
+.net .wrap{display:flex;justify-content:space-between;align-items:center;height:38px}
+.net nav{display:flex;gap:26px}
+.net a{opacity:.78}.net a.hier{opacity:1;font-weight:700;border-bottom:2px solid #fff;padding:8px 0 6px}
+.net .ca{opacity:.78}
+.nws .kop{background:#fff;border-bottom:1px solid #e7dfd8}
+.nws .kop .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:18px}
+.nws .kop h1{font:700 28px/1.1 "Source Serif 4",Georgia,serif;margin:0}
+.nws .kop h1 span{color:#800000}
+.nws .links{display:flex;gap:28px;align-items:center;font-weight:600;font-size:15px}
+.nws .knop{display:inline-block;background:#800000;color:#fff;border-radius:999px;padding:11px 22px;font-weight:700}
+.nws .kruimel{padding:26px 0 0;font-size:13.5px;color:#6f6660}.nws .kruimel b{color:#800000}
+.nws .art{display:grid;grid-template-columns:minmax(0,720px) 340px;gap:72px;padding:22px 0 56px;align-items:start}
+.nws h2.titel{font-weight:600;font-size:46px;line-height:1.14;margin:10px 0 16px}
+.nws .meta{font-size:13.5px;color:#6f6660}
+.nws .intro{font-size:22px;line-height:1.5;color:#3b3430;margin:18px 0 26px}
+.nws .beeld{background:linear-gradient(135deg,#efe8e1,#e6dcd2);display:flex;align-items:center;justify-content:center;color:#a2968c;font-size:13px}
+.nws .groot{height:400px;border-radius:18px;margin-bottom:30px}
+.nws .tekst p{font-size:18px;line-height:1.75;margin:0 0 22px;color:#2a2421}
+.nws .tekst p.herformulering{font-size:14px;color:#6f6660}
+.nws .deel{display:flex;gap:10px;flex-wrap:wrap}
+.nws .pil{border:1px solid #e7dfd8;background:#fff;border-radius:999px;padding:9px 18px;font-weight:600;font-size:14.5px}
+.nws .zij{display:flex;flex-direction:column;gap:20px}
+.nws .paneel{background:#fff;border:1px solid #e7dfd8;border-radius:18px;padding:22px 24px}
+.nws .paneel h4{font:600 20px "Source Serif 4",Georgia,serif;margin:0 0 10px}
+.nws .paneel p{margin:0;font-size:14.5px}
+.nws .paneel ol{margin:0;padding:0;list-style:none}
+.nws .paneel li{font-size:14px;padding:10px 0;border-top:1px solid #e7dfd8}
+.nws .paneel li small{display:block;color:#6f6660;font-size:12.5px}
+.nws .paneel .link{display:block;margin-top:12px;color:#800000;font-weight:700;font-size:14px}
+.nws .totstand{font-size:14px;color:#3b3430}
+/* het nieuwe onderdeel: uitlegblok */
+.nws .uitleg{border-left:3px solid #800000;background:#fff;border-radius:0 18px 18px 0;padding:18px 22px 16px;margin:6px 0 28px}
+.nws .uitleg>b{display:block;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#800000;margin-bottom:6px}
+.nws .uitleg .ukop{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 6px!important;color:#1f1a18!important}
+.nws .uitleg .usub{font-size:15.5px!important;line-height:1.55!important;color:#3b3430!important;margin:0 0 14px!important}
+.nws .uitleg .uvoet{font-size:13px!important;color:#6f6660!important;margin:12px 0 0!important;line-height:1.45!important}
+.nws .uitleg.terugkomst{box-shadow:0 0 0 3px #80000033}
+@container (max-width:720px){
+ .nws .wrap,.fp .net .wrap{padding:0 18px}
+ .net nav{gap:20px;overflow-x:auto;white-space:nowrap}.net .ca{display:none}
+ .nws .kop h1{font-size:21px}.nws .links a:not(.knop){display:none}.nws .links .knop{padding:9px 18px}
+ .nws .kruimel{padding-top:18px}
+ .nws .art{grid-template-columns:1fr;gap:28px;padding:12px 0 36px}
+ .nws h2.titel{font-size:31px}.nws .intro{font-size:19px}.nws .groot{height:220px;border-radius:16px}
+ .nws .tekst p{font-size:17px}
+ .nws .zijuitleg{display:none}
+ .nws .uitleg{padding:16px 18px 14px}.nws .uitleg .ukop{font-size:20px}
+ .nws .uitleg .knop{display:block;text-align:center;padding:13px 18px;font-size:16px}
+}
+
+/* ---------- France Politique (Poppins, Mulish, #800000) ---------- */
+.fp{background:#fbf9f7;color:#252324;font:16px/1.7 Mulish,Arial,sans-serif;min-height:100%}
+.fp a{color:#800000;text-underline-offset:3px}
+.fp .net a{color:#fff}
+.fp h1,.fp h2,.fp h3{font-family:Poppins,Arial,sans-serif;line-height:1.28;color:#800000;margin:0 0 .5em}
+.fp h1{font-size:34px;letter-spacing:-.02em;color:#252324}
+.fp h2{font-size:22px}.fp h3{font-size:17px;color:#252324;margin-top:18px}
+.fp main{max-width:1180px;margin:0 auto;padding:8px 32px 40px}
+.terugbalk{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e6dedd;box-shadow:0 2px 8px #0000000d}
+.terugbalk a{display:flex;gap:12px;align-items:center;max-width:1180px;margin:0 auto;padding:10px 32px;min-height:56px;text-decoration:none;color:#800000}
+.terugbalk .pijl{font-size:24px;line-height:1}
+.terugbalk b{display:block;font:600 15px Poppins,sans-serif}
+.terugbalk small{display:block;color:#665f60;font-size:13px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:900px}
+.fpkop{max-width:1180px;margin:0 auto;padding:14px 32px 4px}
+.fp .brand{display:flex;gap:12px;align-items:center;font:600 19px/1.25 Poppins,sans-serif;color:#800000;text-decoration:none}
+.fp .brand small{display:block;color:#665f60;font:600 12px Mulish,sans-serif}
+.fp .emblem{display:grid;place-items:center;background:#800000;color:#fff;width:42px;height:42px;border-radius:11px;font-size:16px}
+.fp .eyebrow{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:#665f60}
+.kortweg{padding:14px 0 8px}
+.kortweg h1{margin-top:4px}
+.frtitel{color:#665f60;font-style:italic;margin:-4px 0 14px}
+.kortweg dl{background:#fff;border:1px solid #e6dedd;border-radius:14px;padding:6px 18px;margin:0 0 14px}
+.kortweg dl div{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:10px 0;border-top:1px solid #f0e9e8}
+.kortweg dl div:first-child{border-top:0}
+.kortweg dt{font-weight:800;color:#800000}.kortweg dd{margin:0}
+.sprong{display:flex;gap:8px;flex-wrap:wrap}
+.sprong a{font-size:14px;padding:6px 12px;border-radius:8px;text-decoration:none;background:#80000009;border:1px solid #80000020}
+.blok{background:#fff;border:1px solid #e6dedd;border-radius:14px;padding:20px 22px;margin:16px 0}
+.klein{font-size:13.5px;color:#665f60;margin:4px 0 12px}
+.bronregel{font-size:13px;color:#665f60;border-top:1px solid #f0e9e8;padding-top:10px;margin:14px 0 0}
+.stappen{list-style:none;margin:6px 0 0;padding:0}
+.stappen li{display:flex;gap:14px;position:relative;padding:0 0 16px}
+.stappen li:not(:last-child):before{content:"";position:absolute;left:13px;top:28px;bottom:0;width:2px;background:#e6dedd}
+.stappen .stip{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;border:2px solid #cfc5c3;background:#fff;color:#665f60;z-index:1}
+.stappen .klaar .stip{background:#252324;border-color:#252324;color:#fff}
+.stappen .mis .stip{border-color:#252324;color:#252324}
+.stappen .nu .stip{background:#800000;border-color:#800000;color:#fff;box-shadow:0 0 0 5px #80000022}
+.stappen .nu b{color:#800000}
+.stappen .later b{color:#665f60;font-weight:700}
+.stappen small{display:block;color:#665f60;font-size:13.5px;line-height:1.4}
+details summary{cursor:pointer;color:#800000;font-weight:700}
+details.meer,details.tabel{margin-top:10px}
+details.meer p{font-size:15px}
+.totaal{background:#fbf9f7;border-radius:12px;padding:14px 16px;margin:6px 0 10px}
+.uitslag{font:600 20px Poppins,sans-serif;color:#252324;margin-bottom:8px}
+.uitslag .vink{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#252324;color:#fff;font-size:14px;margin-right:6px}
+.totbalk .baan{height:22px}
+.totcijfers{display:flex;gap:6px 16px;flex-wrap:wrap;margin:8px 0 2px;font-size:15px}
+.totcijfers b{font-size:18px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.sw.v,.seg.v{background:var(--voor)}.sw.t,.seg.t{background:var(--tegen)}.sw.o,.seg.o{background:var(--onth)}
+.seg.n{background:#fff;box-shadow:inset 0 0 0 1px #9d9391}
+.baan{display:flex;gap:2px;height:14px;min-width:6px}
+.seg{display:block;height:100%}
+.baan .seg:first-child{border-radius:4px 0 0 4px}.baan .seg:last-child{border-radius:0 4px 4px 0}.baan .seg:only-child{border-radius:4px}
+.seg:hover{filter:brightness(.88)}
+.frij{display:grid;grid-template-columns:230px 1fr;gap:12px;align-items:center;padding:7px 0;border-top:1px solid #f0e9e8}
+.flabel b{font-family:Poppins,sans-serif;font-size:14px}
+.flabel small{display:block;font-size:12px;color:#665f60;line-height:1.3}
+.fbar{display:flex;flex-direction:column;gap:3px}
+.fwaarde{font-size:13px;color:#252324}
+table{border-collapse:collapse;font-size:14px;margin-top:8px;width:100%}
+td,th{border-bottom:1px solid #f0e9e8;padding:5px 8px;text-align:right}td:first-child,th:first-child{text-align:left}
+.senaat{margin-top:14px;background:#f8edda;border-left:3px solid #95631b;border-radius:6px;padding:10px 14px;font-size:14.5px}
+.pgroep{border-top:1px solid #f0e9e8;padding:10px 0}
+.pgroep>summary{font:600 17px Poppins,sans-serif;color:#252324;list-style:none;display:flex;align-items:center;gap:4px;min-height:36px}
+.pgroep>summary::-webkit-details-marker{display:none}
+.pgroep>summary:after{content:"▾";margin-left:auto;color:#800000}
+.pgroep[open]>summary:after{content:"▴"}
+.teller{font:600 13px Mulish,sans-serif;color:#665f60;margin-left:6px}
+.citaat{margin:12px 0 0;padding:12px 14px;border-radius:10px;background:#fbf9f7;border-left:4px solid var(--onth)}
+.citaat.v{border-left-color:var(--voor)}.citaat.t{border-left-color:var(--tegen)}
+.citaat figcaption{font-size:14px}.citaat figcaption small{display:block;color:#665f60;font-size:13px}
+.citaat blockquote{margin:8px 0 6px;font-size:15.5px;line-height:1.6}
+.frans summary{font-size:13px;font-weight:700}
+.frans p{font-size:14px;color:#4b4441;font-style:italic}
+.insts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.inst{display:block;border:1px solid #80000030;background:#80000006;border-radius:10px;padding:10px 12px;text-decoration:none;color:#252324!important}
+.inst b{color:#800000;font-family:Poppins,sans-serif;font-size:15px}
+.inst small{display:block;color:#665f60;font-style:italic;font-size:12.5px}
+.inst span{display:block;font-size:13.5px;line-height:1.45;margin-top:4px}
+.inst.groot{padding:16px 18px}.inst.groot span{font-size:15px}
+.onbekend{background:#fffaf2;border-color:#ead9bd}
+.onbekend ul{margin:6px 0 8px;padding-left:20px}.onbekend li{margin:4px 0}
+.bronnen summary{list-style:none}.bronnen summary::-webkit-details-marker{display:none}
+.bronnen summary h2{display:inline;font-size:18px}
+.bronnen summary:after{content:" ▾";color:#800000}
+.bronnen ol{padding-left:20px;font-size:14.5px}.bronnen li small{display:block;color:#665f60;font-size:12.5px;overflow-wrap:anywhere}
+.geendossier{background:#f8edda;border-left:3px solid #95631b;border-radius:6px;padding:12px 14px;font-size:15px}
+.grootterug{display:block;text-align:center;background:#800000;color:#fff!important;text-decoration:none;font:600 16px Poppins,sans-serif;padding:14px 20px;border-radius:12px;margin:22px 0 6px}
+.neutraal{text-align:center;font-size:12.5px;color:#665f60}
+.fpraster{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.zijkolom{position:sticky;top:70px}
+.zijkolom .insts{grid-template-columns:1fr}
+.link{font-weight:700}
+@container (max-width:720px){
+ .fp main{padding:4px 14px 30px}
+ .terugbalk a{padding:8px 14px}.terugbalk small{max-width:300px}
+ .fpkop{padding:10px 14px 0}
+ .fp h1{font-size:25px}.fp h2{font-size:19px}
+ .kortweg dl{padding:4px 14px}.kortweg dl div{grid-template-columns:1fr;gap:0}
+ .blok{padding:16px 14px;border-radius:12px}
+ .frij{grid-template-columns:1fr;gap:4px}
+ .flabel{display:flex;gap:8px;align-items:baseline}.flabel small{display:inline}
+ .insts{grid-template-columns:1fr}
+}
+</style></head>
+<body><div class="kijker">
+<header><h1>France Politique versie 1, van nieuws naar uitleg en terug</h1>
+<p>Mock-up voor taak T2. Echte gegevens: het bericht van 24 november 2026 op de nieuwssite, het wetsdossier DLR5L17N54608 met stemming nr. 10102 van de Assemblée nationale, en de stemverklaringen uit het officiële verslag van die zitting. Links in de schermen werken: tik op "Lees de uitleg" en daarna op "Terug naar het bericht".</p>
+<p>Links steeds de telefoon (390 px), rechts de laptop (1280 px, verkleind weergegeven). Kleuren in de stemming: blauw voor, grijs onthouden, oranje tegen, wit niet gestemd; altijd met getal en woord erbij.</p></header>
+
+<section class="rij"><h2>1. Het nieuwsbericht, met de link uitleg</h2>
+<p class="toel">Het blok "Uitleg" staat direct na de laatste alinea, waar de lezer het bericht net heeft gelezen. Op de laptop staat het ook bovenaan de zijkolom, zodat het zichtbaar is zonder scrollen. Het blok verschijnt alleen als France Politique een geldige bestemming voor dit bericht heeft; anders is er niets te zien. Rode lijn links, geen groen: groen blijft voor PEIL.</p>
+<div class="duo"><div class="kader tel"><div class="label">Telefoon, nieuwsbericht (scrol naar het blok)</div><div class="scherm" data-start="t-uitleg">
+<div class="nws"><div class="net"><div class="wrap"><nav><a class="">Infofrankrijk</a><a class="hier">Nieuws</a><a class="">Nederlanders.fr</a><a class="">Infopoche</a><a class="">Dossier Frankrijk</a><a class="">Café Claude</a><a class="">Nedergids</a></nav><span class="ca">Een uitgave van Communities Abroad</span></div></div><header class="kop klein"><div class="wrap"><h1 class="serif">Nieuws<span>.</span></h1><div class="links"><a>PEIL</a><a>Forum</a><a class="knop">Nieuwsbrief</a></div></div></header>
+<main class="wrap">
+<div class="kruimel">Nieuws › <b>Politiek</b></div>
+<div class="art"><article>
+<h2 class="titel serif">Nationale Assemblee schrapt verhuurverbod voor energieslurpende woningen uit woonwet</h2>
+<span class="meta">24 november 2026 · 1 min leestijd · 2 bronnen</span>
+<p class="intro serif">De Nationale Assemblee nam het wetsontwerp ter stimulering van de woningbouw aan, inclusief schrapping van het stapsgewijze verhuurverbod voor slecht geïsoleerde woningen.</p>
+<div class="beeld groot">Parlement · illustratie Communities Abroad</div>
+<div class="tekst">
+<p>De Nationale Assemblee, het Franse lagerhuis, heeft op dinsdag 24 november in eerste lezing het wetsontwerp ter stimulering van de woningmarkt aangenomen, met 362 stemmen voor en 118 tegen. Het ontwerp was al door de Senaat goedgekeurd en mikt op de bouw van 400.000 woningen per jaar. Ook wordt een belastingvoordeel uitgebreid voor particulieren die een woning kopen om die te verhuren.</p>
+<p>Opvallend is dat de afgevaardigden een amendement aannamen dat het stapsgewijze verhuurverbod voor energieslurpende woningen volledig schrapt. […]</p>
+<p>Wat betekent dit voor u: op het Franse vasteland geldt sinds 2025 een verhuurverbod voor woningen met energielabel G, de slechtste score van het energieprestatiecertificaat (DPE). […] Of die geleidelijke aanscherping blijft bestaan, hangt af van de paritaire commissie en de definitieve stemming.</p>
+<aside class="uitleg" id="t-uitleg"><b>Uitleg</b><p class="serif ukop">Hoe het parlement over deze woonwet beslist, en wie wat stemde</p><p class="usub">Waar het wetsontwerp nu staat, de stemming per fractie en wat de fracties er zelf over zeiden.</p><a class="knop" href="#t-dossier">Lees de uitleg</a><p class="uvoet">Door France Politique. Een staatsrechtelijke duiding, nooit een politieke mening.</p></aside>
+<p class="herformulering">Dit bericht is een eigen herformulering en vertaling van berichtgeving uit de bronnen hieronder.</p>
+</div>
+<div class="deel"><a class="pil">Deel dit bericht</a><a class="pil">Praat mee op het Forum</a><a class="pil">Meld een fout</a></div>
+</article>
+<aside class="zij"><div class="paneel zijuitleg"><h4>Uitleg</h4><p>Hoe het parlement over deze woonwet beslist, en wie wat stemde.</p><a class="link" href="#t-dossier">Lees de uitleg</a></div>
+<div class="paneel"><h4>Over dit bericht</h4><p class="totstand">Door ons geplaatst op 24 november 2026.</p></div>
+<div class="paneel"><h4>Bronnen</h4><ol><li>Sud Ouest<small>Crise du logement : l’Assemblée nationale adopte en première lecture le projet de loi de relance</small></li><li>Midi Libre<small>Loi logement : les députés adoptent en première lecture le nouveau texte […]</small></li></ol></div>
+</aside></div></main></div></div></div><div class="lapzoom"><div class="kader lap"><div class="label">Laptop, nieuwsbericht</div><div class="scherm">
+<div class="nws"><div class="net"><div class="wrap"><nav><a class="">Infofrankrijk</a><a class="hier">Nieuws</a><a class="">Nederlanders.fr</a><a class="">Infopoche</a><a class="">Dossier Frankrijk</a><a class="">Café Claude</a><a class="">Nedergids</a></nav><span class="ca">Een uitgave van Communities Abroad</span></div></div><header class="kop klein"><div class="wrap"><h1 class="serif">Nieuws<span>.</span></h1><div class="links"><a>PEIL</a><a>Forum</a><a class="knop">Nieuwsbrief</a></div></div></header>
+<main class="wrap">
+<div class="kruimel">Nieuws › <b>Politiek</b></div>
+<div class="art"><article>
+<h2 class="titel serif">Nationale Assemblee schrapt verhuurverbod voor energieslurpende woningen uit woonwet</h2>
+<span class="meta">24 november 2026 · 1 min leestijd · 2 bronnen</span>
+<p class="intro serif">De Nationale Assemblee nam het wetsontwerp ter stimulering van de woningbouw aan, inclusief schrapping van het stapsgewijze verhuurverbod voor slecht geïsoleerde woningen.</p>
+<div class="beeld groot">Parlement · illustratie Communities Abroad</div>
+<div class="tekst">
+<p>De Nationale Assemblee, het Franse lagerhuis, heeft op dinsdag 24 november in eerste lezing het wetsontwerp ter stimulering van de woningmarkt aangenomen, met 362 stemmen voor en 118 tegen. Het ontwerp was al door de Senaat goedgekeurd en mikt op de bouw van 400.000 woningen per jaar. Ook wordt een belastingvoordeel uitgebreid voor particulieren die een woning kopen om die te verhuren.</p>
+<p>Opvallend is dat de afgevaardigden een amendement aannamen dat het stapsgewijze verhuurverbod voor energieslurpende woningen volledig schrapt. […]</p>
+<p>Wat betekent dit voor u: op het Franse vasteland geldt sinds 2025 een verhuurverbod voor woningen met energielabel G, de slechtste score van het energieprestatiecertificaat (DPE). […] Of die geleidelijke aanscherping blijft bestaan, hangt af van de paritaire commissie en de definitieve stemming.</p>
+<aside class="uitleg" id="l-uitleg"><b>Uitleg</b><p class="serif ukop">Hoe het parlement over deze woonwet beslist, en wie wat stemde</p><p class="usub">Waar het wetsontwerp nu staat, de stemming per fractie en wat de fracties er zelf over zeiden.</p><a class="knop" href="#l-dossier">Lees de uitleg</a><p class="uvoet">Door France Politique. Een staatsrechtelijke duiding, nooit een politieke mening.</p></aside>
+<p class="herformulering">Dit bericht is een eigen herformulering en vertaling van berichtgeving uit de bronnen hieronder.</p>
+</div>
+<div class="deel"><a class="pil">Deel dit bericht</a><a class="pil">Praat mee op het Forum</a><a class="pil">Meld een fout</a></div>
+</article>
+<aside class="zij"><div class="paneel zijuitleg"><h4>Uitleg</h4><p>Hoe het parlement over deze woonwet beslist, en wie wat stemde.</p><a class="link" href="#l-dossier">Lees de uitleg</a></div>
+<div class="paneel"><h4>Over dit bericht</h4><p class="totstand">Door ons geplaatst op 24 november 2026.</p></div>
+<div class="paneel"><h4>Bronnen</h4><ol><li>Sud Ouest<small>Crise du logement : l’Assemblée nationale adopte en première lecture le projet de loi de relance</small></li><li>Midi Libre<small>Loi logement : les députés adoptent en première lecture le nouveau texte […]</small></li></ol></div>
+</aside></div></main></div></div></div></div></div></section>
+
+<section class="rij"><h2>2. Het dossierscherm in France Politique</h2>
+<p class="toel">Bovenaan in drie regels het antwoord op de vraag "wat is dit en waar staat het". Daaronder, van eenvoudig naar uitgebreid: de procedure als stappenlijn, de stemming (eerst de uitslag, dan per fractie), de argumenten voor en tegen in de eigen woorden van de fracties, wie beslist, wat onbekend is en de bronnen. Uitleg en details zitten achter een tik. De terugknop blijft bovenaan staan tijdens het scrollen.</p>
+<div class="duo"><div class="kader tel" id="t-dossier"><div class="label">Telefoon, dossier</div><div class="scherm"><div class="fp"><div class="net"><div class="wrap"><nav><a class="">Infofrankrijk</a><a class="">Nieuws</a><a class="">Nederlanders.fr</a><a class="">Infopoche</a><a class="">Dossier Frankrijk</a><a class="">Café Claude</a><a class="">Nedergids</a></nav><span class="ca">Een uitgave van Communities Abroad</span></div></div><div class="terugbalk"><a href="#t-terug"><span class="pijl" aria-hidden="true">←</span><span><b>Terug naar het bericht</b><small>Nationale Assemblee schrapt verhuurverbod voor energieslurpende woningen uit woonwet</small></span></a></div><header class="fpkop"><a class="brand"><span class="emblem">FP</span><span>France Politique<small>De Franse politiek begrijpen</small></span></a></header>
+<main>
+<section class="kortweg">
+<span class="eyebrow">Wetsdossier</span>
+<h1>Wetsontwerp voor de relance en decentralisatie van de woningbouw</h1>
+<p class="frtitel" lang="fr">Projet de loi visant la relance et la décentralisation du logement</p>
+<dl>
+<div><dt>Wat</dt><dd>Een wetsontwerp van de regering over woningbouw, de rol van gemeenten en verhuur.</dd></div>
+<div><dt>Van wie</dt><dd>De regering, ondertekend door premier Sébastien Lecornu en de minister van Stad en Wonen, Vincent Jeanbrun. Ingediend in de Senaat op 25 juni 2026.</dd></div>
+<div><dt>Stand</dt><dd>Nog geen wet. De Assemblée nationale behandelt het ontwerp opnieuw, sinds 4 december 2026.</dd></div>
+</dl>
+<nav class="sprong"><a href="#t-procedure">Procedure</a><a href="#t-stemming">Stemming</a><a href="#t-standpunten">Voor en tegen</a><a href="#t-onbekend">Onbekend</a><a href="#t-bronnen">Bronnen</a></nav>
+</section>
+<section class="blok" id="t-procedure">
+<h2>Waar staat het nu?</h2>
+<ol class="stappen"><li class="klaar"><span class="stip">✓</span><span><b>Senaat, eerste lezing</b><small>Aangenomen, 8 juli 2026</small></span></li><li class="klaar"><span class="stip">✓</span><span><b>Assemblée nationale, eerste lezing</b><small>Aangenomen met wijzigingen, 24 november 2026</small></span></li><li class="mis"><span class="stip">×</span><span><b>Paritaire commissie</b><small>Geen akkoord, 26 november 2026</small></span></li><li class="nu"><span class="stip">●</span><span><b>Assemblée nationale, nieuwe lezing</b><small>Loopt, sinds 4 december 2026</small></span></li><li class="later"><span class="stip"></span><span><b>Senaat, nieuwe lezing</b><small>Volgende stap volgens de grondwet</small></span></li><li class="later"><span class="stip"></span><span><b>Eventueel: laatste woord voor de Assemblée</b><small>Als de kamers het oneens blijven, kan de regering dat vragen</small></span></li><li class="later"><span class="stip"></span><span><b>Eventueel: toetsing door de Grondwettelijke raad</b><small>Alleen als die wordt ingeschakeld</small></span></li><li class="later"><span class="stip"></span><span><b>Afkondiging door de president en publicatie</b><small>Daarna pas is het wet</small></span></li></ol>
+<details class="meer"><summary>Waarom deze stappen?</summary>
+<p>Een wet moet in dezelfde tekst door beide kamers worden aangenomen. De regering heeft voor dit ontwerp de versnelde procedure gekozen (procédure accélérée, 25 juni 2026): na één lezing per kamer mag een paritaire commissie van zeven afgevaardigden en zeven senatoren een gezamenlijke tekst zoeken. Lukt dat niet, dan volgt een nieuwe lezing in beide kamers. Blijven ze het oneens, dan kan de regering de Assemblée nationale het laatste woord geven (grondwet, artikel 45).</p>
+<p>Tijdens de eerste lezing in de Assemblée werden 1.914 amendementen ingediend, waarvan er 179 werden aangenomen (stand open data 3 december 2026).</p></details>
+<p class="bronregel">Bron: Assemblée nationale, dossierpagina en open data dossiers législatifs; stand 4 december 2026.</p>
+</section>
+<section class="blok" id="t-stemming">
+<h2>Hoe stemde de Assemblée nationale?</h2>
+<p class="klein">Eindstemming over het hele wetsontwerp, eerste lezing, 24 november 2026.</p>
+<div class="totaal">
+ <div class="uitslag"><span class="vink">✓</span> Aangenomen</div>
+ <div class="totbalk"><span class="baan" style="width:100.0%"><span class="seg v" style="flex:362" title="362 voor"></span><span class="seg o" style="flex:50" title="50 onthouden"></span><span class="seg t" style="flex:118" title="118 tegen"></span></span></div>
+ <div class="totcijfers"><span><i class="sw v"></i><b>362</b> voor</span><span><i class="sw o"></i><b>50</b> onthouden</span><span><i class="sw t"></i><b>118</b> tegen</span></div>
+ <p class="klein">Nodig: een meerderheid van de uitgebrachte stemmen, dus 241 van de 480. In totaal namen 530 afgevaardigden deel.</p>
+</div>
+<h3>Per fractie</h3>
+<p class="klein">Gesorteerd op het aantal deelnemende leden, groot naar klein. De lengte van de balk is het aantal leden dat meestemde.</p>
+<div class="frijen"><div class="frij"><div class="flabel"><b>RN</b><small>Rassemblement National</small></div><div class="fbar"><span class="baan" style="width:100.0%"><span class="seg v" style="flex:116" title="116 voor"></span></span><span class="fwaarde">116 voor</span></div></div><div class="frij"><div class="flabel"><b>EPR</b><small>Ensemble pour la République</small></div><div class="fbar"><span class="baan" style="width:74.1%"><span class="seg v" style="flex:84" title="84 voor"></span><span class="seg o" style="flex:1" title="1 onthouden"></span><span class="seg n" style="flex:1" title="1 niet gestemd"></span></span><span class="fwaarde">84 voor, 1 onthouden, 1 niet gestemd</span></div></div><div class="frij"><div class="flabel"><b>LFI-NFP</b><small>La France insoumise, Nouveau Front Populaire</small></div><div class="fbar"><span class="baan" style="width:56.0%"><span class="seg t" style="flex:65" title="65 tegen"></span></span><span class="fwaarde">65 tegen</span></div></div><div class="frij"><div class="flabel"><b>SOC</b><small>Socialistes et apparentés</small></div><div class="fbar"><span class="baan" style="width:46.6%"><span class="seg v" style="flex:11" title="11 voor"></span><span class="seg o" style="flex:42" title="42 onthouden"></span><span class="seg t" style="flex:1" title="1 tegen"></span></span><span class="fwaarde">11 voor, 1 tegen, 42 onthouden</span></div></div><div class="frij"><div class="flabel"><b>DR</b><small>Droite Républicaine</small></div><div class="fbar"><span class="baan" style="width:38.8%"><span class="seg v" style="flex:45" title="45 voor"></span></span><span class="fwaarde">45 voor</span></div></div><div class="frij"><div class="flabel"><b>ECOS</b><small>Écologiste et Social</small></div><div class="fbar"><span class="baan" style="width:31.9%"><span class="seg t" style="flex:37" title="37 tegen"></span></span><span class="fwaarde">37 tegen</span></div></div><div class="frij"><div class="flabel"><b>DEM</b><small>Les Démocrates</small></div><div class="fbar"><span class="baan" style="width:30.2%"><span class="seg v" style="flex:35" title="35 voor"></span></span><span class="fwaarde">35 voor</span></div></div><div class="frij"><div class="flabel"><b>HOR</b><small>Horizons &amp; Indépendants</small></div><div class="fbar"><span class="baan" style="width:28.4%"><span class="seg v" style="flex:31" title="31 voor"></span><span class="seg o" style="flex:2" title="2 onthouden"></span></span><span class="fwaarde">31 voor, 2 onthouden</span></div></div><div class="frij"><div class="flabel"><b>LIOT</b><small>Libertés, Indépendants, Outre-mer et Territoires</small></div><div class="fbar"><span class="baan" style="width:19.0%"><span class="seg v" style="flex:18" title="18 voor"></span><span class="seg o" style="flex:4" title="4 onthouden"></span></span><span class="fwaarde">18 voor, 4 onthouden</span></div></div><div class="frij"><div class="flabel"><b>GDR</b><small>Gauche Démocrate et Républicaine</small></div><div class="fbar"><span class="baan" style="width:12.9%"><span class="seg t" style="flex:15" title="15 tegen"></span></span><span class="fwaarde">15 tegen</span></div></div><div class="frij"><div class="flabel"><b>UDR</b><small>Union des droites pour la République</small></div><div class="fbar"><span class="baan" style="width:12.9%"><span class="seg v" style="flex:15" title="15 voor"></span></span><span class="fwaarde">15 voor</span></div></div><div class="frij"><div class="flabel"><b>NI</b><small>Niet-ingeschreven leden (non-inscrits)</small></div><div class="fbar"><span class="baan" style="width:6.9%"><span class="seg v" style="flex:7" title="7 voor"></span><span class="seg o" style="flex:1" title="1 onthouden"></span></span><span class="fwaarde">7 voor, 1 onthouden</span></div></div></div>
+<details class="tabel"><summary>Toon als tabel</summary>
+<table><thead><tr><th>Fractie</th><th>Voor</th><th>Tegen</th><th>Onthouden</th><th>Niet gestemd</th></tr></thead><tbody><tr><td>RN</td><td>116</td><td>0</td><td>0</td><td>0</td></tr><tr><td>EPR</td><td>84</td><td>0</td><td>1</td><td>1</td></tr><tr><td>LFI-NFP</td><td>0</td><td>65</td><td>0</td><td>0</td></tr><tr><td>SOC</td><td>11</td><td>1</td><td>42</td><td>0</td></tr><tr><td>DR</td><td>45</td><td>0</td><td>0</td><td>0</td></tr><tr><td>ECOS</td><td>0</td><td>37</td><td>0</td><td>0</td></tr><tr><td>DEM</td><td>35</td><td>0</td><td>0</td><td>0</td></tr><tr><td>HOR</td><td>31</td><td>0</td><td>2</td><td>0</td></tr><tr><td>LIOT</td><td>18</td><td>0</td><td>4</td><td>0</td></tr><tr><td>GDR</td><td>0</td><td>15</td><td>0</td><td>0</td></tr><tr><td>UDR</td><td>15</td><td>0</td><td>0</td><td>0</td></tr><tr><td>NI</td><td>7</td><td>0</td><td>1</td><td>0</td></tr></tbody></table></details>
+<p class="bronregel">Bron: Assemblée nationale, open data scrutins, stemming nr. 10102 (VTANR5L17V10102). Fractie op de stemdatum gecontroleerd: telling klopt per fractie.</p>
+<div class="senaat"><b>En de Senaat?</b> De Senaat nam het ontwerp op 8 juli 2026 in eerste lezing aan. Hoe de senatoren per fractie stemden, staat niet in de open gegevens van de Senaat. Dat tonen we dus niet.</div>
+</section>
+<section class="blok" id="t-standpunten">
+<h2>Argumenten voor en tegen, in de woorden van de fracties</h2>
+<p class="klein">Vlak voor de eindstemming legt elke fractie in de Assemblée uit hoe en waarom zij stemt. Hieronder staan die stemverklaringen, letterlijk en toegeschreven. France Politique voegt geen eigen argumenten toe en weegt niet.</p>
+<div class="pgroepen"><details class="pgroep"><summary><i class="sw v"></i>Stemden voor <span class="teller">7 fracties</span></summary><figure class="citaat v"><figcaption><b>RN</b> Rassemblement National<small>Frédéric Falcon, namens de fractie</small></figcaption><blockquote>“Het schrappen van de DPE-verplichtingen, die het aanbod van huurwoningen in vijf jaar hebben gehalveerd, brengt honderdduizenden woningen terug op de markt. […] In de huidige vorm stemt de fractie Rassemblement National voor deze tekst, maar wij waarschuwen de fracties die de DPE-verplichtingen in de paritaire commissie opnieuw willen invoeren.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« La suppression des contraintes liées au DPE, qui ont contribué à réduire de moitié les annonces locatives en cinq ans, remettra des centaines de milliers de logements sur le marché. […] En l’état, sans nouvelle délibération, le groupe Rassemblement national votera pour ce texte, mais nous mettons en garde les groupes qui seraient tentés de réintroduire les contraintes du DPE en commission mixte paritaire. »</p></details></figure><figure class="citaat v"><figcaption><b>EPR</b> Ensemble pour la République<small>Marie Lebec, namens de fractie</small></figcaption><blockquote>“Ons doel blijft duidelijk: meer bouwen, woningen voor alle Fransen toegankelijker maken en hen eigenaar laten worden als ze dat willen. In die geest […] stemt de fractie Ensemble pour la République voor deze tekst.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Notre objectif reste clair : construire davantage, faciliter l’accès au logement pour tous les Français et leur permettre de devenir propriétaires s’ils le souhaitent. C’est dans cet esprit […] que le groupe Ensemble pour la République votera en faveur de ce texte. »</p></details></figure><figure class="citaat v"><figcaption><b>DR</b> Droite Républicaine<small>Emeline Rey-Rinchet, namens de fractie</small></figcaption><blockquote>“De woningmarkt nieuw leven inblazen om de koopkracht van de Fransen te verbeteren: dat was de lijn van de fractie Droite Républicaine […]. […] De fractie stemt voor uw wetsontwerp.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Relancer le marché du logement pour améliorer le pouvoir d’achat des Français : telle a été la ligne de conduite du groupe de la Droite républicaine […]. […] Le groupe de la Droite républicaine votera pour votre projet de loi. »</p></details></figure><figure class="citaat v"><figcaption><b>DEM</b> Les Démocrates<small>Romain Daubié, namens de fractie</small></figcaption><blockquote>“Wij stemmen voor deze tekst, omdat hij de bouw weer op gang brengt, vertrouwen geeft aan lokale bestuurders en projecten vrijmaakt die al te lang vastzitten. […] Artikel 6 kan niet blijven zoals het is; ik reken op de paritaire commissie om het evenwicht terug te vinden.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Nous voterons ce texte, parce qu’il relance la construction, fait confiance aux élus locaux et libère des projets bloqués depuis trop longtemps. […] L’article 6 ne peut pas demeurer en l’état ; je compte sur la commission mixte paritaire pour retrouver le chemin de l’équilibre. »</p></details></figure><figure class="citaat v"><figcaption><b>HOR</b> Horizons &amp; Indépendants<small>François Jolivet, namens de fractie</small></figcaption><blockquote>“Mijn eerste overtuiging: er moet meer, sneller en overal gebouwd worden. […] De fractie Horizons &amp; Indépendants stemt voor dit wetsontwerp.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« J’ai une première conviction : il faut construire plus, plus vite et partout. […] Le groupe Horizons &amp; indépendants votera pour ce projet de loi. »</p></details></figure><figure class="citaat v"><figcaption><b>LIOT</b> Libertés, Indépendants, Outre-mer et Territoires<small>Valérie Létard, namens de fractie</small></figcaption><blockquote>“Deze tekst is geen grote ommekeer, maar geeft wel antwoorden waarop gewacht werd. Wij hebben allemaal bijgedragen aan verbeteringen. Onze fractie stemt grotendeels voor; sommigen onthouden zich.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Ce texte n’annonce pas le Grand Soir mais il apporte des réponses attendues. Nous avons tous contribué à l’améliorer. Notre groupe votera majoritairement pour ; certains s’abstiendront. »</p></details></figure><figure class="citaat v"><figcaption><b>UDR</b> Union des droites pour la République<small>Olivier Fayssat, namens de fractie</small></figcaption><blockquote>“Omdat de Assemblée de tekst heeft verbeterd, en niet omdat de tekortkomingen verdwenen zijn, stemt de fractie UDR voor.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Parce que l’Assemblée a fait progresser le texte et non parce que ses insuffisances auraient disparu, le groupe UDR votera en sa faveur. »</p></details></figure></details><details class="pgroep"><summary><i class="sw t"></i>Stemden tegen <span class="teller">3 fracties</span></summary><figure class="citaat t"><figcaption><b>LFI-NFP</b> La France insoumise, Nouveau Front Populaire<small>Sandrine Nosbé, namens de fractie</small></figcaption><blockquote>“Laten we het beestje bij de naam noemen: deze tekst is een wet voor particuliere verhuurders. […] Wij stemmen uiteraard tegen uw tekst.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Appelons donc les choses par leur nom : ce texte est une loi pour les bailleurs privés. […] Nous voterons bien évidemment contre votre texte. »</p></details></figure><figure class="citaat t"><figcaption><b>ECOS</b> Écologiste et Social<small>Boris Tavernier, namens de fractie</small></figcaption><blockquote>“En nu de winter begint: verlaagt uw tekst de stookrekening? Nee. Hij doet zelfs het omgekeerde. […] Deze tekst lost niets op en wij stemmen tegen.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Enfin, alors que nous entrons dans l’hiver, votre texte réduira-t-il la facture de chauffage ? Non. Il fait même tout l’inverse. […] Ce texte ne résoudra rien et nous voterons contre. »</p></details></figure><figure class="citaat t"><figcaption><b>GDR</b> Gauche Démocrate et Républicaine<small>Stéphane Peu, namens de fractie</small></figcaption><blockquote>“Op grote schaal sociale huurwoningen bouwen voor de minst draagkrachtigen, de huren beheersen, starters helpen, renovatie steunen […]: dat zijn de eisen die wij in het debat hebben verdedigd. […] Om al die redenen stemt onze fractie tegen dit wetsontwerp.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Construire massivement des logements HLM accessibles aux plus modestes, maîtriser les loyers, aider les primo-accédants, soutenir la rénovation […] : voilà les exigences que nous avons défendues au cours des débats. […] Pour toutes ces raisons, notre groupe votera contre ce projet de loi. »</p></details></figure></details><details class="pgroep"><summary><i class="sw o"></i>Onthielden zich <span class="teller">1 fractie</span></summary><figure class="citaat o"><figcaption><b>SOC</b> Socialistes et apparentés<small>Iñaki Echaniz, namens de fractie</small></figcaption><blockquote>“Deze tekst was nodig en werd verwacht […]. Ondanks die urgentie moeten we vaststellen dat hij niet opgewassen is tegen de opgave. […] De rest van onze fractie geeft de paritaire commissie een kans om de tekst te verbeteren en de meest problematische bepalingen te schrappen, en onthoudt zich daarom in dit stadium.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Ce texte était nécessaire et attendu […]. Malgré cette urgence, force est de constater qu’il n’est pas à la hauteur des enjeux. […] Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade. »</p></details></figure></details></div>
+<p class="klein">Niet-ingeschreven leden (NI) vormen geen fractie en gaven geen stemverklaring. Citaten ingekort waar […] staat; vertaling France Politique.</p>
+<p class="bronregel">Bron: <a href="https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073">Assemblée nationale, verslag van de zitting van 24 november 2026, stemverklaringen</a>.</p>
+</section>
+<section class="blok" id="t-wie">
+<h2>Wie beslist?</h2>
+<div class="insts"><a class="inst"><b>Nationale vergadering</b><small lang="fr">Assemblée nationale</small><span>Rechtstreeks gekozen. Stemt nu opnieuw over de tekst en kan het laatste woord krijgen.</span></a><a class="inst"><b>Senaat</b><small lang="fr">Sénat</small><span>Indirect gekozen. Heeft het ontwerp als eerste behandeld en krijgt de nieuwe versie terug.</span></a><a class="inst"><b>Regering</b><small lang="fr">Gouvernement</small><span>Heeft het ontwerp ingediend en bepaalt of de Assemblée het laatste woord krijgt.</span></a><a class="inst"><b>Grondwettelijke raad</b><small lang="fr">Conseil constitutionnel</small><span>Toetst de wet aan de grondwet, als hij wordt ingeschakeld.</span></a></div>
+<p class="klein">Tik op een instelling voor de uitleg in Wie beslist?</p>
+</section>
+<section class="blok onbekend" id="t-onbekend">
+<h2>Wat we (nog) niet weten</h2>
+<ul>
+<li>Of en wanneer het ontwerp wet wordt.</li>
+<li>Hoe de senatoren per fractie stemden: dat staat niet in de open gegevens van de Senaat.</li>
+<li>Hoe de fracties stemden over het amendement dat het verhuurverbod schrapt (artikel 6): die stemming tonen we in deze versie nog niet.</li>
+<li>Wanneer de regels ingaan: de bronnen noemen geen datum van inwerkingtreding.</li>
+</ul>
+<p class="klein">We vatten de wettekst zelf niet samen. De officiële tekst staat bij de bronnen.</p>
+</section>
+<section class="blok" id="t-bronnen">
+<details class="bronnen"><summary><h2>Bronnen en controle</h2></summary>
+<ol><li>Assemblée nationale, wetsdossier<small>assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2</small></li><li>Assemblée nationale, stemming nr. 10102<small>assemblee-nationale.fr/dyn/17/scrutins/10102</small></li><li>Assemblée nationale, verslag zitting 24 november 2026<small>assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073</small></li><li>Senaat, wetsdossier<small>senat.fr/dossier-legislatif/pjl25-801.html</small></li><li>Grondwet, artikel 45<small>legifrance.gouv.fr</small></li></ol>
+<p class="klein">Gegevens automatisch opgehaald en gecontroleerd op 4 december 2026. Fout gezien? Meld het, dan kijken we het na.</p>
+</details></section>
+<a class="grootterug" href="#t-terug">← Terug naar het bericht</a>
+<p class="neutraal">France Politique · politiek neutraal · geen stemadvies</p></main></div></div></div><div class="lapzoom"><div class="kader lap" id="l-dossier"><div class="label">Laptop, dossier</div><div class="scherm"><div class="fp"><div class="net"><div class="wrap"><nav><a class="">Infofrankrijk</a><a class="">Nieuws</a><a class="">Nederlanders.fr</a><a class="">Infopoche</a><a class="">Dossier Frankrijk</a><a class="">Café Claude</a><a class="">Nedergids</a></nav><span class="ca">Een uitgave van Communities Abroad</span></div></div><div class="terugbalk"><a href="#l-terug"><span class="pijl" aria-hidden="true">←</span><span><b>Terug naar het bericht</b><small>Nationale Assemblee schrapt verhuurverbod voor energieslurpende woningen uit woonwet</small></span></a></div><header class="fpkop"><a class="brand"><span class="emblem">FP</span><span>France Politique<small>De Franse politiek begrijpen</small></span></a></header>
+<main><div class="fpraster"><div class="hoofdkolom">
+<section class="kortweg">
+<span class="eyebrow">Wetsdossier</span>
+<h1>Wetsontwerp voor de relance en decentralisatie van de woningbouw</h1>
+<p class="frtitel" lang="fr">Projet de loi visant la relance et la décentralisation du logement</p>
+<dl>
+<div><dt>Wat</dt><dd>Een wetsontwerp van de regering over woningbouw, de rol van gemeenten en verhuur.</dd></div>
+<div><dt>Van wie</dt><dd>De regering, ondertekend door premier Sébastien Lecornu en de minister van Stad en Wonen, Vincent Jeanbrun. Ingediend in de Senaat op 25 juni 2026.</dd></div>
+<div><dt>Stand</dt><dd>Nog geen wet. De Assemblée nationale behandelt het ontwerp opnieuw, sinds 4 december 2026.</dd></div>
+</dl>
+<nav class="sprong"><a href="#l-procedure">Procedure</a><a href="#l-stemming">Stemming</a><a href="#l-standpunten">Voor en tegen</a><a href="#l-onbekend">Onbekend</a><a href="#l-bronnen">Bronnen</a></nav>
+</section>
+<section class="blok" id="l-procedure">
+<h2>Waar staat het nu?</h2>
+<ol class="stappen"><li class="klaar"><span class="stip">✓</span><span><b>Senaat, eerste lezing</b><small>Aangenomen, 8 juli 2026</small></span></li><li class="klaar"><span class="stip">✓</span><span><b>Assemblée nationale, eerste lezing</b><small>Aangenomen met wijzigingen, 24 november 2026</small></span></li><li class="mis"><span class="stip">×</span><span><b>Paritaire commissie</b><small>Geen akkoord, 26 november 2026</small></span></li><li class="nu"><span class="stip">●</span><span><b>Assemblée nationale, nieuwe lezing</b><small>Loopt, sinds 4 december 2026</small></span></li><li class="later"><span class="stip"></span><span><b>Senaat, nieuwe lezing</b><small>Volgende stap volgens de grondwet</small></span></li><li class="later"><span class="stip"></span><span><b>Eventueel: laatste woord voor de Assemblée</b><small>Als de kamers het oneens blijven, kan de regering dat vragen</small></span></li><li class="later"><span class="stip"></span><span><b>Eventueel: toetsing door de Grondwettelijke raad</b><small>Alleen als die wordt ingeschakeld</small></span></li><li class="later"><span class="stip"></span><span><b>Afkondiging door de president en publicatie</b><small>Daarna pas is het wet</small></span></li></ol>
+<details class="meer"><summary>Waarom deze stappen?</summary>
+<p>Een wet moet in dezelfde tekst door beide kamers worden aangenomen. De regering heeft voor dit ontwerp de versnelde procedure gekozen (procédure accélérée, 25 juni 2026): na één lezing per kamer mag een paritaire commissie van zeven afgevaardigden en zeven senatoren een gezamenlijke tekst zoeken. Lukt dat niet, dan volgt een nieuwe lezing in beide kamers. Blijven ze het oneens, dan kan de regering de Assemblée nationale het laatste woord geven (grondwet, artikel 45).</p>
+<p>Tijdens de eerste lezing in de Assemblée werden 1.914 amendementen ingediend, waarvan er 179 werden aangenomen (stand open data 3 december 2026).</p></details>
+<p class="bronregel">Bron: Assemblée nationale, dossierpagina en open data dossiers législatifs; stand 4 december 2026.</p>
+</section>
+<section class="blok" id="l-stemming">
+<h2>Hoe stemde de Assemblée nationale?</h2>
+<p class="klein">Eindstemming over het hele wetsontwerp, eerste lezing, 24 november 2026.</p>
+<div class="totaal">
+ <div class="uitslag"><span class="vink">✓</span> Aangenomen</div>
+ <div class="totbalk"><span class="baan" style="width:100.0%"><span class="seg v" style="flex:362" title="362 voor"></span><span class="seg o" style="flex:50" title="50 onthouden"></span><span class="seg t" style="flex:118" title="118 tegen"></span></span></div>
+ <div class="totcijfers"><span><i class="sw v"></i><b>362</b> voor</span><span><i class="sw o"></i><b>50</b> onthouden</span><span><i class="sw t"></i><b>118</b> tegen</span></div>
+ <p class="klein">Nodig: een meerderheid van de uitgebrachte stemmen, dus 241 van de 480. In totaal namen 530 afgevaardigden deel.</p>
+</div>
+<h3>Per fractie</h3>
+<p class="klein">Gesorteerd op het aantal deelnemende leden, groot naar klein. De lengte van de balk is het aantal leden dat meestemde.</p>
+<div class="frijen"><div class="frij"><div class="flabel"><b>RN</b><small>Rassemblement National</small></div><div class="fbar"><span class="baan" style="width:100.0%"><span class="seg v" style="flex:116" title="116 voor"></span></span><span class="fwaarde">116 voor</span></div></div><div class="frij"><div class="flabel"><b>EPR</b><small>Ensemble pour la République</small></div><div class="fbar"><span class="baan" style="width:74.1%"><span class="seg v" style="flex:84" title="84 voor"></span><span class="seg o" style="flex:1" title="1 onthouden"></span><span class="seg n" style="flex:1" title="1 niet gestemd"></span></span><span class="fwaarde">84 voor, 1 onthouden, 1 niet gestemd</span></div></div><div class="frij"><div class="flabel"><b>LFI-NFP</b><small>La France insoumise, Nouveau Front Populaire</small></div><div class="fbar"><span class="baan" style="width:56.0%"><span class="seg t" style="flex:65" title="65 tegen"></span></span><span class="fwaarde">65 tegen</span></div></div><div class="frij"><div class="flabel"><b>SOC</b><small>Socialistes et apparentés</small></div><div class="fbar"><span class="baan" style="width:46.6%"><span class="seg v" style="flex:11" title="11 voor"></span><span class="seg o" style="flex:42" title="42 onthouden"></span><span class="seg t" style="flex:1" title="1 tegen"></span></span><span class="fwaarde">11 voor, 1 tegen, 42 onthouden</span></div></div><div class="frij"><div class="flabel"><b>DR</b><small>Droite Républicaine</small></div><div class="fbar"><span class="baan" style="width:38.8%"><span class="seg v" style="flex:45" title="45 voor"></span></span><span class="fwaarde">45 voor</span></div></div><div class="frij"><div class="flabel"><b>ECOS</b><small>Écologiste et Social</small></div><div class="fbar"><span class="baan" style="width:31.9%"><span class="seg t" style="flex:37" title="37 tegen"></span></span><span class="fwaarde">37 tegen</span></div></div><div class="frij"><div class="flabel"><b>DEM</b><small>Les Démocrates</small></div><div class="fbar"><span class="baan" style="width:30.2%"><span class="seg v" style="flex:35" title="35 voor"></span></span><span class="fwaarde">35 voor</span></div></div><div class="frij"><div class="flabel"><b>HOR</b><small>Horizons &amp; Indépendants</small></div><div class="fbar"><span class="baan" style="width:28.4%"><span class="seg v" style="flex:31" title="31 voor"></span><span class="seg o" style="flex:2" title="2 onthouden"></span></span><span class="fwaarde">31 voor, 2 onthouden</span></div></div><div class="frij"><div class="flabel"><b>LIOT</b><small>Libertés, Indépendants, Outre-mer et Territoires</small></div><div class="fbar"><span class="baan" style="width:19.0%"><span class="seg v" style="flex:18" title="18 voor"></span><span class="seg o" style="flex:4" title="4 onthouden"></span></span><span class="fwaarde">18 voor, 4 onthouden</span></div></div><div class="frij"><div class="flabel"><b>GDR</b><small>Gauche Démocrate et Républicaine</small></div><div class="fbar"><span class="baan" style="width:12.9%"><span class="seg t" style="flex:15" title="15 tegen"></span></span><span class="fwaarde">15 tegen</span></div></div><div class="frij"><div class="flabel"><b>UDR</b><small>Union des droites pour la République</small></div><div class="fbar"><span class="baan" style="width:12.9%"><span class="seg v" style="flex:15" title="15 voor"></span></span><span class="fwaarde">15 voor</span></div></div><div class="frij"><div class="flabel"><b>NI</b><small>Niet-ingeschreven leden (non-inscrits)</small></div><div class="fbar"><span class="baan" style="width:6.9%"><span class="seg v" style="flex:7" title="7 voor"></span><span class="seg o" style="flex:1" title="1 onthouden"></span></span><span class="fwaarde">7 voor, 1 onthouden</span></div></div></div>
+<details class="tabel"><summary>Toon als tabel</summary>
+<table><thead><tr><th>Fractie</th><th>Voor</th><th>Tegen</th><th>Onthouden</th><th>Niet gestemd</th></tr></thead><tbody><tr><td>RN</td><td>116</td><td>0</td><td>0</td><td>0</td></tr><tr><td>EPR</td><td>84</td><td>0</td><td>1</td><td>1</td></tr><tr><td>LFI-NFP</td><td>0</td><td>65</td><td>0</td><td>0</td></tr><tr><td>SOC</td><td>11</td><td>1</td><td>42</td><td>0</td></tr><tr><td>DR</td><td>45</td><td>0</td><td>0</td><td>0</td></tr><tr><td>ECOS</td><td>0</td><td>37</td><td>0</td><td>0</td></tr><tr><td>DEM</td><td>35</td><td>0</td><td>0</td><td>0</td></tr><tr><td>HOR</td><td>31</td><td>0</td><td>2</td><td>0</td></tr><tr><td>LIOT</td><td>18</td><td>0</td><td>4</td><td>0</td></tr><tr><td>GDR</td><td>0</td><td>15</td><td>0</td><td>0</td></tr><tr><td>UDR</td><td>15</td><td>0</td><td>0</td><td>0</td></tr><tr><td>NI</td><td>7</td><td>0</td><td>1</td><td>0</td></tr></tbody></table></details>
+<p class="bronregel">Bron: Assemblée nationale, open data scrutins, stemming nr. 10102 (VTANR5L17V10102). Fractie op de stemdatum gecontroleerd: telling klopt per fractie.</p>
+<div class="senaat"><b>En de Senaat?</b> De Senaat nam het ontwerp op 8 juli 2026 in eerste lezing aan. Hoe de senatoren per fractie stemden, staat niet in de open gegevens van de Senaat. Dat tonen we dus niet.</div>
+</section>
+<section class="blok" id="l-standpunten">
+<h2>Argumenten voor en tegen, in de woorden van de fracties</h2>
+<p class="klein">Vlak voor de eindstemming legt elke fractie in de Assemblée uit hoe en waarom zij stemt. Hieronder staan die stemverklaringen, letterlijk en toegeschreven. France Politique voegt geen eigen argumenten toe en weegt niet.</p>
+<div class="pgroepen"><details class="pgroep" open><summary><i class="sw v"></i>Stemden voor <span class="teller">7 fracties</span></summary><figure class="citaat v"><figcaption><b>RN</b> Rassemblement National<small>Frédéric Falcon, namens de fractie</small></figcaption><blockquote>“Het schrappen van de DPE-verplichtingen, die het aanbod van huurwoningen in vijf jaar hebben gehalveerd, brengt honderdduizenden woningen terug op de markt. […] In de huidige vorm stemt de fractie Rassemblement National voor deze tekst, maar wij waarschuwen de fracties die de DPE-verplichtingen in de paritaire commissie opnieuw willen invoeren.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« La suppression des contraintes liées au DPE, qui ont contribué à réduire de moitié les annonces locatives en cinq ans, remettra des centaines de milliers de logements sur le marché. […] En l’état, sans nouvelle délibération, le groupe Rassemblement national votera pour ce texte, mais nous mettons en garde les groupes qui seraient tentés de réintroduire les contraintes du DPE en commission mixte paritaire. »</p></details></figure><figure class="citaat v"><figcaption><b>EPR</b> Ensemble pour la République<small>Marie Lebec, namens de fractie</small></figcaption><blockquote>“Ons doel blijft duidelijk: meer bouwen, woningen voor alle Fransen toegankelijker maken en hen eigenaar laten worden als ze dat willen. In die geest […] stemt de fractie Ensemble pour la République voor deze tekst.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Notre objectif reste clair : construire davantage, faciliter l’accès au logement pour tous les Français et leur permettre de devenir propriétaires s’ils le souhaitent. C’est dans cet esprit […] que le groupe Ensemble pour la République votera en faveur de ce texte. »</p></details></figure><figure class="citaat v"><figcaption><b>DR</b> Droite Républicaine<small>Emeline Rey-Rinchet, namens de fractie</small></figcaption><blockquote>“De woningmarkt nieuw leven inblazen om de koopkracht van de Fransen te verbeteren: dat was de lijn van de fractie Droite Républicaine […]. […] De fractie stemt voor uw wetsontwerp.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Relancer le marché du logement pour améliorer le pouvoir d’achat des Français : telle a été la ligne de conduite du groupe de la Droite républicaine […]. […] Le groupe de la Droite républicaine votera pour votre projet de loi. »</p></details></figure><figure class="citaat v"><figcaption><b>DEM</b> Les Démocrates<small>Romain Daubié, namens de fractie</small></figcaption><blockquote>“Wij stemmen voor deze tekst, omdat hij de bouw weer op gang brengt, vertrouwen geeft aan lokale bestuurders en projecten vrijmaakt die al te lang vastzitten. […] Artikel 6 kan niet blijven zoals het is; ik reken op de paritaire commissie om het evenwicht terug te vinden.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Nous voterons ce texte, parce qu’il relance la construction, fait confiance aux élus locaux et libère des projets bloqués depuis trop longtemps. […] L’article 6 ne peut pas demeurer en l’état ; je compte sur la commission mixte paritaire pour retrouver le chemin de l’équilibre. »</p></details></figure><figure class="citaat v"><figcaption><b>HOR</b> Horizons &amp; Indépendants<small>François Jolivet, namens de fractie</small></figcaption><blockquote>“Mijn eerste overtuiging: er moet meer, sneller en overal gebouwd worden. […] De fractie Horizons &amp; Indépendants stemt voor dit wetsontwerp.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« J’ai une première conviction : il faut construire plus, plus vite et partout. […] Le groupe Horizons &amp; indépendants votera pour ce projet de loi. »</p></details></figure><figure class="citaat v"><figcaption><b>LIOT</b> Libertés, Indépendants, Outre-mer et Territoires<small>Valérie Létard, namens de fractie</small></figcaption><blockquote>“Deze tekst is geen grote ommekeer, maar geeft wel antwoorden waarop gewacht werd. Wij hebben allemaal bijgedragen aan verbeteringen. Onze fractie stemt grotendeels voor; sommigen onthouden zich.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Ce texte n’annonce pas le Grand Soir mais il apporte des réponses attendues. Nous avons tous contribué à l’améliorer. Notre groupe votera majoritairement pour ; certains s’abstiendront. »</p></details></figure><figure class="citaat v"><figcaption><b>UDR</b> Union des droites pour la République<small>Olivier Fayssat, namens de fractie</small></figcaption><blockquote>“Omdat de Assemblée de tekst heeft verbeterd, en niet omdat de tekortkomingen verdwenen zijn, stemt de fractie UDR voor.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Parce que l’Assemblée a fait progresser le texte et non parce que ses insuffisances auraient disparu, le groupe UDR votera en sa faveur. »</p></details></figure></details><details class="pgroep" open><summary><i class="sw t"></i>Stemden tegen <span class="teller">3 fracties</span></summary><figure class="citaat t"><figcaption><b>LFI-NFP</b> La France insoumise, Nouveau Front Populaire<small>Sandrine Nosbé, namens de fractie</small></figcaption><blockquote>“Laten we het beestje bij de naam noemen: deze tekst is een wet voor particuliere verhuurders. […] Wij stemmen uiteraard tegen uw tekst.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Appelons donc les choses par leur nom : ce texte est une loi pour les bailleurs privés. […] Nous voterons bien évidemment contre votre texte. »</p></details></figure><figure class="citaat t"><figcaption><b>ECOS</b> Écologiste et Social<small>Boris Tavernier, namens de fractie</small></figcaption><blockquote>“En nu de winter begint: verlaagt uw tekst de stookrekening? Nee. Hij doet zelfs het omgekeerde. […] Deze tekst lost niets op en wij stemmen tegen.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Enfin, alors que nous entrons dans l’hiver, votre texte réduira-t-il la facture de chauffage ? Non. Il fait même tout l’inverse. […] Ce texte ne résoudra rien et nous voterons contre. »</p></details></figure><figure class="citaat t"><figcaption><b>GDR</b> Gauche Démocrate et Républicaine<small>Stéphane Peu, namens de fractie</small></figcaption><blockquote>“Op grote schaal sociale huurwoningen bouwen voor de minst draagkrachtigen, de huren beheersen, starters helpen, renovatie steunen […]: dat zijn de eisen die wij in het debat hebben verdedigd. […] Om al die redenen stemt onze fractie tegen dit wetsontwerp.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Construire massivement des logements HLM accessibles aux plus modestes, maîtriser les loyers, aider les primo-accédants, soutenir la rénovation […] : voilà les exigences que nous avons défendues au cours des débats. […] Pour toutes ces raisons, notre groupe votera contre ce projet de loi. »</p></details></figure></details><details class="pgroep" open><summary><i class="sw o"></i>Onthielden zich <span class="teller">1 fractie</span></summary><figure class="citaat o"><figcaption><b>SOC</b> Socialistes et apparentés<small>Iñaki Echaniz, namens de fractie</small></figcaption><blockquote>“Deze tekst was nodig en werd verwacht […]. Ondanks die urgentie moeten we vaststellen dat hij niet opgewassen is tegen de opgave. […] De rest van onze fractie geeft de paritaire commissie een kans om de tekst te verbeteren en de meest problematische bepalingen te schrappen, en onthoudt zich daarom in dit stadium.”</blockquote><details class="frans"><summary>Franse tekst</summary><p lang="fr">« Ce texte était nécessaire et attendu […]. Malgré cette urgence, force est de constater qu’il n’est pas à la hauteur des enjeux. […] Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade. »</p></details></figure></details></div>
+<p class="klein">Niet-ingeschreven leden (NI) vormen geen fractie en gaven geen stemverklaring. Citaten ingekort waar […] staat; vertaling France Politique.</p>
+<p class="bronregel">Bron: <a href="https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073">Assemblée nationale, verslag van de zitting van 24 november 2026, stemverklaringen</a>.</p>
+</section>
+<section class="blok" id="l-bronnen">
+<details class="bronnen"><summary><h2>Bronnen en controle</h2></summary>
+<ol><li>Assemblée nationale, wetsdossier<small>assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2</small></li><li>Assemblée nationale, stemming nr. 10102<small>assemblee-nationale.fr/dyn/17/scrutins/10102</small></li><li>Assemblée nationale, verslag zitting 24 november 2026<small>assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073</small></li><li>Senaat, wetsdossier<small>senat.fr/dossier-legislatif/pjl25-801.html</small></li><li>Grondwet, artikel 45<small>legifrance.gouv.fr</small></li></ol>
+<p class="klein">Gegevens automatisch opgehaald en gecontroleerd op 4 december 2026. Fout gezien? Meld het, dan kijken we het na.</p>
+</details></section></div><aside class="zijkolom">
+<section class="blok" id="l-wie">
+<h2>Wie beslist?</h2>
+<div class="insts"><a class="inst"><b>Nationale vergadering</b><small lang="fr">Assemblée nationale</small><span>Rechtstreeks gekozen. Stemt nu opnieuw over de tekst en kan het laatste woord krijgen.</span></a><a class="inst"><b>Senaat</b><small lang="fr">Sénat</small><span>Indirect gekozen. Heeft het ontwerp als eerste behandeld en krijgt de nieuwe versie terug.</span></a><a class="inst"><b>Regering</b><small lang="fr">Gouvernement</small><span>Heeft het ontwerp ingediend en bepaalt of de Assemblée het laatste woord krijgt.</span></a><a class="inst"><b>Grondwettelijke raad</b><small lang="fr">Conseil constitutionnel</small><span>Toetst de wet aan de grondwet, als hij wordt ingeschakeld.</span></a></div>
+<p class="klein">Tik op een instelling voor de uitleg in Wie beslist?</p>
+</section>
+<section class="blok onbekend" id="l-onbekend">
+<h2>Wat we (nog) niet weten</h2>
+<ul>
+<li>Of en wanneer het ontwerp wet wordt.</li>
+<li>Hoe de senatoren per fractie stemden: dat staat niet in de open gegevens van de Senaat.</li>
+<li>Hoe de fracties stemden over het amendement dat het verhuurverbod schrapt (artikel 6): die stemming tonen we in deze versie nog niet.</li>
+<li>Wanneer de regels ingaan: de bronnen noemen geen datum van inwerkingtreding.</li>
+</ul>
+<p class="klein">We vatten de wettekst zelf niet samen. De officiële tekst staat bij de bronnen.</p>
+</section></aside></div>
+<a class="grootterug" href="#l-terug">← Terug naar het bericht</a>
+<p class="neutraal">France Politique · politiek neutraal · geen stemadvies</p></main></div></div></div></div></div></section>
+
+<section class="rij"><h2>3. De terugweg</h2>
+<p class="toel">"Terug naar het bericht" opent hetzelfde bericht in hetzelfde tabblad, op de plek van het uitlegblok (anker #uitleg). Het blok licht even op, zodat de lezer ziet waar hij was. De knop verschijnt alleen als het bericht-id door de nieuwssite is bevestigd; de terugweg gebruikt nooit een vrije url. De gewone terugknop van de browser werkt ook, omdat er geen nieuw tabblad wordt geopend.</p>
+<div class="duo"><div class="kader tel" id="t-terug"><div class="label">Telefoon, terug bij het bericht</div><div class="scherm" data-start="t-uitleg-t">
+<div class="nws"><div class="net"><div class="wrap"><nav><a class="">Infofrankrijk</a><a class="hier">Nieuws</a><a class="">Nederlanders.fr</a><a class="">Infopoche</a><a class="">Dossier Frankrijk</a><a class="">Café Claude</a><a class="">Nedergids</a></nav><span class="ca">Een uitgave van Communities Abroad</span></div></div><header class="kop klein"><div class="wrap"><h1 class="serif">Nieuws<span>.</span></h1><div class="links"><a>PEIL</a><a>Forum</a><a class="knop">Nieuwsbrief</a></div></div></header>
+<main class="wrap">
+<div class="kruimel">Nieuws › <b>Politiek</b></div>
+<div class="art"><article>
+<h2 class="titel serif">Nationale Assemblee schrapt verhuurverbod voor energieslurpende woningen uit woonwet</h2>
+<span class="meta">24 november 2026 · 1 min leestijd · 2 bronnen</span>
+<p class="intro serif">De Nationale Assemblee nam het wetsontwerp ter stimulering van de woningbouw aan, inclusief schrapping van het stapsgewijze verhuurverbod voor slecht geïsoleerde woningen.</p>
+<div class="beeld groot">Parlement · illustratie Communities Abroad</div>
+<div class="tekst">
+<p>De Nationale Assemblee, het Franse lagerhuis, heeft op dinsdag 24 november in eerste lezing het wetsontwerp ter stimulering van de woningmarkt aangenomen, met 362 stemmen voor en 118 tegen. Het ontwerp was al door de Senaat goedgekeurd en mikt op de bouw van 400.000 woningen per jaar. Ook wordt een belastingvoordeel uitgebreid voor particulieren die een woning kopen om die te verhuren.</p>
+<p>Opvallend is dat de afgevaardigden een amendement aannamen dat het stapsgewijze verhuurverbod voor energieslurpende woningen volledig schrapt. […]</p>
+<p>Wat betekent dit voor u: op het Franse vasteland geldt sinds 2025 een verhuurverbod voor woningen met energielabel G, de slechtste score van het energieprestatiecertificaat (DPE). […] Of die geleidelijke aanscherping blijft bestaan, hangt af van de paritaire commissie en de definitieve stemming.</p>
+<aside class="uitleg terugkomst" id="t-uitleg-t"><b>Uitleg</b><p class="serif ukop">Hoe het parlement over deze woonwet beslist, en wie wat stemde</p><p class="usub">Waar het wetsontwerp nu staat, de stemming per fractie en wat de fracties er zelf over zeiden.</p><a class="knop" href="#t-dossier">Lees de uitleg</a><p class="uvoet">Door France Politique. Een staatsrechtelijke duiding, nooit een politieke mening.</p></aside>
+<p class="herformulering">Dit bericht is een eigen herformulering en vertaling van berichtgeving uit de bronnen hieronder.</p>
+</div>
+<div class="deel"><a class="pil">Deel dit bericht</a><a class="pil">Praat mee op het Forum</a><a class="pil">Meld een fout</a></div>
+</article>
+<aside class="zij"><div class="paneel zijuitleg"><h4>Uitleg</h4><p>Hoe het parlement over deze woonwet beslist, en wie wat stemde.</p><a class="link" href="#t-dossier">Lees de uitleg</a></div>
+<div class="paneel"><h4>Over dit bericht</h4><p class="totstand">Door ons geplaatst op 24 november 2026.</p></div>
+<div class="paneel"><h4>Bronnen</h4><ol><li>Sud Ouest<small>Crise du logement : l’Assemblée nationale adopte en première lecture le projet de loi de relance</small></li><li>Midi Libre<small>Loi logement : les députés adoptent en première lecture le nouveau texte […]</small></li></ol></div>
+</aside></div></main></div></div></div><div class="lapzoom"><div class="kader lap" id="l-terug"><div class="label">Laptop, terug bij het bericht</div><div class="scherm" data-start="l-uitleg-t">
+<div class="nws"><div class="net"><div class="wrap"><nav><a class="">Infofrankrijk</a><a class="hier">Nieuws</a><a class="">Nederlanders.fr</a><a class="">Infopoche</a><a class="">Dossier Frankrijk</a><a class="">Café Claude</a><a class="">Nedergids</a></nav><span class="ca">Een uitgave van Communities Abroad</span></div></div><header class="kop klein"><div class="wrap"><h1 class="serif">Nieuws<span>.</span></h1><div class="links"><a>PEIL</a><a>Forum</a><a class="knop">Nieuwsbrief</a></div></div></header>
+<main class="wrap">
+<div class="kruimel">Nieuws › <b>Politiek</b></div>
+<div class="art"><article>
+<h2 class="titel serif">Nationale Assemblee schrapt verhuurverbod voor energieslurpende woningen uit woonwet</h2>
+<span class="meta">24 november 2026 · 1 min leestijd · 2 bronnen</span>
+<p class="intro serif">De Nationale Assemblee nam het wetsontwerp ter stimulering van de woningbouw aan, inclusief schrapping van het stapsgewijze verhuurverbod voor slecht geïsoleerde woningen.</p>
+<div class="beeld groot">Parlement · illustratie Communities Abroad</div>
+<div class="tekst">
+<p>De Nationale Assemblee, het Franse lagerhuis, heeft op dinsdag 24 november in eerste lezing het wetsontwerp ter stimulering van de woningmarkt aangenomen, met 362 stemmen voor en 118 tegen. Het ontwerp was al door de Senaat goedgekeurd en mikt op de bouw van 400.000 woningen per jaar. Ook wordt een belastingvoordeel uitgebreid voor particulieren die een woning kopen om die te verhuren.</p>
+<p>Opvallend is dat de afgevaardigden een amendement aannamen dat het stapsgewijze verhuurverbod voor energieslurpende woningen volledig schrapt. […]</p>
+<p>Wat betekent dit voor u: op het Franse vasteland geldt sinds 2025 een verhuurverbod voor woningen met energielabel G, de slechtste score van het energieprestatiecertificaat (DPE). […] Of die geleidelijke aanscherping blijft bestaan, hangt af van de paritaire commissie en de definitieve stemming.</p>
+<aside class="uitleg terugkomst" id="l-uitleg-t"><b>Uitleg</b><p class="serif ukop">Hoe het parlement over deze woonwet beslist, en wie wat stemde</p><p class="usub">Waar het wetsontwerp nu staat, de stemming per fractie en wat de fracties er zelf over zeiden.</p><a class="knop" href="#l-dossier">Lees de uitleg</a><p class="uvoet">Door France Politique. Een staatsrechtelijke duiding, nooit een politieke mening.</p></aside>
+<p class="herformulering">Dit bericht is een eigen herformulering en vertaling van berichtgeving uit de bronnen hieronder.</p>
+</div>
+<div class="deel"><a class="pil">Deel dit bericht</a><a class="pil">Praat mee op het Forum</a><a class="pil">Meld een fout</a></div>
+</article>
+<aside class="zij"><div class="paneel zijuitleg"><h4>Uitleg</h4><p>Hoe het parlement over deze woonwet beslist, en wie wat stemde.</p><a class="link" href="#l-dossier">Lees de uitleg</a></div>
+<div class="paneel"><h4>Over dit bericht</h4><p class="totstand">Door ons geplaatst op 24 november 2026.</p></div>
+<div class="paneel"><h4>Bronnen</h4><ol><li>Sud Ouest<small>Crise du logement : l’Assemblée nationale adopte en première lecture le projet de loi de relance</small></li><li>Midi Libre<small>Loi logement : les députés adoptent en première lecture le nouveau texte […]</small></li></ol></div>
+</aside></div></main></div></div></div></div></div></section>
+
+<section class="rij"><h2>4. Er is (nog) geen dossier</h2>
+<p class="toel">Voorbeeld: het bericht over acht extra kernreactoren (2 december 2026). Er is geen wetsdossier dat aantoonbaar bij dit bericht hoort, dus geen dossier. Het register herkent wel de Grondwettelijke raad in de tekst, dus de link leidt naar uitleg over die instelling en naar de algemene weg van een wet. Herkent het register niets, dan verschijnt er geen link.</p>
+<div class="duo"><div class="kader tel" id="t-terugk"><div class="label">Telefoon, bericht zonder dossier</div><div class="scherm" data-start="t-uitleg-k">
+<div class="nws"><div class="net"><div class="wrap"><nav><a class="">Infofrankrijk</a><a class="hier">Nieuws</a><a class="">Nederlanders.fr</a><a class="">Infopoche</a><a class="">Dossier Frankrijk</a><a class="">Café Claude</a><a class="">Nedergids</a></nav><span class="ca">Een uitgave van Communities Abroad</span></div></div><header class="kop klein"><div class="wrap"><h1 class="serif">Nieuws<span>.</span></h1><div class="links"><a>PEIL</a><a>Forum</a><a class="knop">Nieuwsbrief</a></div></div></header>
+<main class="wrap">
+<div class="kruimel">Nieuws › <b>Politiek</b></div>
+<div class="art"><article>
+<h2 class="titel serif">Macron kondigt binnen enkele dagen acht extra kernreactoren aan</h2>
+<span class="meta">2 december 2026 · 1 min leestijd · 2 bronnen</span>
+<div class="tekst">
+<p>[…] Ook zei hij erop te rekenen dat er een wet komt die sociale media verbiedt voor kinderen onder de 13, met bepaalde beperkingen tussen 13 en 15 jaar. Eerder werd een wet voor kinderen onder de 15 door de grondwettelijke raad (Conseil constitutionnel) afgewezen.</p>
+<aside class="uitleg" id="t-uitleg-k"><b>Uitleg</b><p class="serif ukop">Wat doet de Grondwettelijke raad?</p><p class="usub">Achtergrond bij de instelling die in dit bericht wordt genoemd.</p><a class="knop" href="#t-context">Lees de uitleg</a><p class="uvoet">Door France Politique. Een staatsrechtelijke duiding, nooit een politieke mening.</p></aside>
+<p class="herformulering">Dit bericht is een eigen herformulering en vertaling van berichtgeving uit de bronnen hieronder.</p>
+</div></article><aside class="zij"></aside></div></main></div></div></div><div class="kader tel" id="t-context"><div class="label">Telefoon, alleen institutionele context</div><div class="scherm"><div class="fp"><div class="net"><div class="wrap"><nav><a class="">Infofrankrijk</a><a class="">Nieuws</a><a class="">Nederlanders.fr</a><a class="">Infopoche</a><a class="">Dossier Frankrijk</a><a class="">Café Claude</a><a class="">Nedergids</a></nav><span class="ca">Een uitgave van Communities Abroad</span></div></div><div class="terugbalk"><a href="#t-terugk"><span class="pijl" aria-hidden="true">←</span><span><b>Terug naar het bericht</b><small>Macron kondigt binnen enkele dagen acht extra kernreactoren aan</small></span></a></div><header class="fpkop"><a class="brand"><span class="emblem">FP</span><span>France Politique<small>De Franse politiek begrijpen</small></span></a></header>
+<main>
+<section class="kortweg">
+<span class="eyebrow">Achtergrond bij het nieuws</span>
+<h1>Wat doet de Grondwettelijke raad?</h1>
+<p class="frtitel" lang="fr">Conseil constitutionnel</p>
+<div class="geendossier"><b>Bij dit bericht hoort (nog) geen wetsdossier.</b> We koppelen een dossier alleen als het verband vaststaat in de officiële gegevens. Een vermoed of verzonnen dossier tonen we niet. Hieronder staat uitleg over de instelling die in het bericht wordt genoemd.</div>
+</section>
+<section class="blok">
+<h2>De instelling</h2>
+<div class="inst groot"><b>Grondwettelijke raad</b><small lang="fr">Conseil constitutionnel</small>
+<span>De raad controleert onder meer de grondwettigheid van wetten en ziet toe op het regelmatige verloop van de presidentsverkiezingen; hij stelt de uitslag vast.</span>
+<span class="klein">Grondwet, artikelen 58, 61 en 61-1.</span></div>
+<p><a class="link">Meer in Wie beslist?</a></p>
+</section>
+<section class="blok">
+<h2>Zo komt een Franse wet tot stand</h2>
+<ol class="stappen"><li class="later"><span class="stip"></span><span><b>Indiening</b><small>Door de regering (projet de loi) of door parlementsleden (proposition de loi).</small></span></li><li class="later"><span class="stip"></span><span><b>Behandeling</b><small>In beide kamers, eerst in een commissie en dan in de plenaire zitting.</small></span></li><li class="later"><span class="stip"></span><span><b>Overeenstemming</b><small>Beide kamers moeten dezelfde tekst aannemen; anders kan de Assemblée nationale het laatste woord krijgen.</small></span></li><li class="later"><span class="stip"></span><span><b>Toetsing</b><small>Eventueel door de Grondwettelijke raad.</small></span></li><li class="later"><span class="stip"></span><span><b>Afkondiging</b><small>Door de president, en publicatie in het Journal officiel.</small></span></li></ol>
+</section>
+<section class="blok"><details class="bronnen"><summary><h2>Bronnen en controle</h2></summary><ol><li>Grondwet van de Vijfde Republiek<small>legifrance.gouv.fr</small></li><li>Conseil constitutionnel<small>conseil-constitutionnel.fr</small></li></ol><p class="klein">Laatst gecontroleerd op 3 december 2026.</p></details></section>
+<a class="grootterug" href="#t-terugk">← Terug naar het bericht</a>
+</main></div></div></div><div class="lapzoom"><div class="kader lap" id="l-context"><div class="label">Laptop, alleen institutionele context</div><div class="scherm"><div class="fp"><div class="net"><div class="wrap"><nav><a class="">Infofrankrijk</a><a class="">Nieuws</a><a class="">Nederlanders.fr</a><a class="">Infopoche</a><a class="">Dossier Frankrijk</a><a class="">Café Claude</a><a class="">Nedergids</a></nav><span class="ca">Een uitgave van Communities Abroad</span></div></div><div class="terugbalk"><a href="#l-terugk"><span class="pijl" aria-hidden="true">←</span><span><b>Terug naar het bericht</b><small>Macron kondigt binnen enkele dagen acht extra kernreactoren aan</small></span></a></div><header class="fpkop"><a class="brand"><span class="emblem">FP</span><span>France Politique<small>De Franse politiek begrijpen</small></span></a></header>
+<main>
+<section class="kortweg">
+<span class="eyebrow">Achtergrond bij het nieuws</span>
+<h1>Wat doet de Grondwettelijke raad?</h1>
+<p class="frtitel" lang="fr">Conseil constitutionnel</p>
+<div class="geendossier"><b>Bij dit bericht hoort (nog) geen wetsdossier.</b> We koppelen een dossier alleen als het verband vaststaat in de officiële gegevens. Een vermoed of verzonnen dossier tonen we niet. Hieronder staat uitleg over de instelling die in het bericht wordt genoemd.</div>
+</section>
+<section class="blok">
+<h2>De instelling</h2>
+<div class="inst groot"><b>Grondwettelijke raad</b><small lang="fr">Conseil constitutionnel</small>
+<span>De raad controleert onder meer de grondwettigheid van wetten en ziet toe op het regelmatige verloop van de presidentsverkiezingen; hij stelt de uitslag vast.</span>
+<span class="klein">Grondwet, artikelen 58, 61 en 61-1.</span></div>
+<p><a class="link">Meer in Wie beslist?</a></p>
+</section>
+<section class="blok">
+<h2>Zo komt een Franse wet tot stand</h2>
+<ol class="stappen"><li class="later"><span class="stip"></span><span><b>Indiening</b><small>Door de regering (projet de loi) of door parlementsleden (proposition de loi).</small></span></li><li class="later"><span class="stip"></span><span><b>Behandeling</b><small>In beide kamers, eerst in een commissie en dan in de plenaire zitting.</small></span></li><li class="later"><span class="stip"></span><span><b>Overeenstemming</b><small>Beide kamers moeten dezelfde tekst aannemen; anders kan de Assemblée nationale het laatste woord krijgen.</small></span></li><li class="later"><span class="stip"></span><span><b>Toetsing</b><small>Eventueel door de Grondwettelijke raad.</small></span></li><li class="later"><span class="stip"></span><span><b>Afkondiging</b><small>Door de president, en publicatie in het Journal officiel.</small></span></li></ol>
+</section>
+<section class="blok"><details class="bronnen"><summary><h2>Bronnen en controle</h2></summary><ol><li>Grondwet van de Vijfde Republiek<small>legifrance.gouv.fr</small></li><li>Conseil constitutionnel<small>conseil-constitutionnel.fr</small></li></ol><p class="klein">Laatst gecontroleerd op 3 december 2026.</p></details></section>
+<a class="grootterug" href="#l-terugk">← Terug naar het bericht</a>
+</main></div></div></div></div></div>
+<p class="noot">De laptopweergave van het bericht zelf is gelijk aan scherm 1.</p></section>
+</div>
+<script>
+// Zet de schermen die halverwege beginnen op de goede plek (alleen voor de mock-up).
+document.querySelectorAll('[data-start]').forEach(function(s){
+  var d=s.querySelector('#'+s.dataset.start); if(d) s.scrollTop=d.offsetTop-40;
+});
+// Links tussen schermen: scrol de pagina naar het doelscherm.
+document.querySelectorAll('.scherm a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var id=a.getAttribute('href').slice(1), doel=document.getElementById(id);
+    if(!doel) return;
+    var binnen=a.closest('.scherm').querySelector('#'+CSS.escape(id));
+    e.preventDefault();
+    if(binnen){ a.closest('.scherm').scrollTo({top:binnen.offsetTop-70,behavior:'smooth'}); return; }
+    doel.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+</script>
+</body></html>
