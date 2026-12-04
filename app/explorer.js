@@ -64,9 +64,9 @@ export default function Explorer({ dossiers = [] }) {
       <span className="edition">FR · EU</span>
     </header>
     {tab === "home" && dossiers.length > 0 && <section className="wetsdossiers" aria-labelledby="wd-kop">
-      <h2 id="wd-kop">Vijf voorbeelddossiers</h2>
-      <p className="small">Vijf wetten uit de afgelopen jaren, gekozen als voorbeeld van hoe een wet verloopt. Per dossier staat de procedure, de stemmingen per fractie en de argumenten in de woorden van de fracties. Het zijn geen actuele aanbevelingen en geen selectie van wat nu het belangrijkst is.</p>
-      <div className="wdlijst">{dossiers.map(d => <a key={d.id} className="wdkaart" href={dossierHref(d.id)}><span className="soort">{d.soort}{d.jaar ? ` · ${d.jaar}` : ""}</span><b>{d.titel}</b><span>{d.stand}</span></a>)}</div>
+      <h2 id="wd-kop">Wetsdossiers</h2>
+      <p className="small">Wetten die nu lopen en wetten uit de afgelopen jaren, als voorbeeld van hoe een wet verloopt. Per dossier staat de procedure en de stemmingen per fractie. Lopende dossiers staan bovenaan. Het is geen selectie van wat het belangrijkst is en geen advies.</p>
+      <div className="wdlijst">{dossiers.map(d => <a key={d.id} className="wdkaart" href={dossierHref(d.id)}><span className="soort">{d.soort}{d.jaar ? ` · ${d.jaar}` : ""}</span><b>{d.titel}</b><span>{d.stand}</span>{d.label && <em className="wdlabel">{d.label}</em>}</a>)}</div>
     </section>}
     <nav aria-label="Hoofdnavigatie">{tabs.map(([id, title]) => <a key={id} href={"#" + id} aria-current={tab === id ? "page" : undefined}>{title}</a>)}</nav>
     {achtergrond ? <div className="fp achtergrond"><Achtergrond id={focus} dossier={herkomst} /></div> : tab === "home" ? <Start tabs={tabs} news={news} refreshNews={refreshNews} /> : <>

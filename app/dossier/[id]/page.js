@@ -3,7 +3,7 @@
 import { notFound } from "next/navigation";
 import { leesDossier } from "../../../lib/dossiers/lezen.mjs";
 import { DOSSIER_CATALOGUS } from "../../../lib/dossiers/catalogus.mjs";
-import { kamerNl, kamerFr, ledenWoord, stemOpschrift, senaatNoot, hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheidTekst, nietGestemd, via493, art493Tekst, art493Deel, senaatHoofd, stappenlijn, drieRegels, voorTegen, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
+import { kamerNl, kamerFr, ledenWoord, stemOpschrift, senaatNoot, hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheidTekst, nietGestemd, via493, art493Tekst, art493Deel, senaatHoofd, stappenlijn, drieRegels, voorTegen, stemKop, uitkomstBovenaan, fractieLegenda, standMelding, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
 import { valideerTerugknop, leesTerugId } from "../../../lib/context/terugknop.mjs";
 import { TerugBalk, GrootTerug } from "../../components/TerugBalk.js";
 import StemmingenLijst from "../../components/StemmingenLijst.js";
@@ -32,14 +32,14 @@ function Baan({ v = 0, o = 0, t = 0, n = 0, breedte = 100 }) {
   </span>;
 }
 
-function Stemming({ s, dossier, anker = false, noot = null, abc493 = "" }) {
-  const t = s.totaal, rijen = fractieRijen(s), ng = nietGestemd(s);
+function Stemming({ s, dossier, anker = false, noot = null, abc493 = "", ondergeschikt = false }) {
+  const t = s.totaal, rijen = fractieRijen(s), ng = nietGestemd(s), legenda = fractieLegenda(s);
   const tegen493 = abc493 ? art493Deel(dossier) : "";
   const uitslag = s.uitkomstNl ? s.uitkomstNl[0].toUpperCase() + s.uitkomstNl.slice(1) : null;
   const goed = s.uitkomstCode === "adopté";
   return <div className="totaal">
-    <p className="klein">{stemOpschrift(s, dossier)}, {datumNl(s.datum)}.</p>
-    {uitslag ? <div className="uitslag"><span className="vink">{goed ? "✓" : "×"}</span> {uitslag}</div> : <div className="uitslag">Uitkomst niet vermeld in de bron</div>}
+    {ondergeschikt ? <><h3 className="stemkop">{stemKop(s, dossier)}</h3><p className="klein">{kamerNl(s.kamer)}, {datumNl(s.datum)}.</p></> : <p className="klein">{stemOpschrift(s, dossier)}, {datumNl(s.datum)}.</p>}
+    {uitslag ? <div className="uitslag"><span className="vink">{goed ? "✓" : "×"}</span> {ondergeschikt ? "Uitslag van deze stemming: " + uitslag[0].toLowerCase() + uitslag.slice(1) : uitslag}</div> : <div className="uitslag">Uitkomst niet vermeld in de bron</div>}
     <div className="totbalk"><Baan v={t.voor} o={t.onthouding} t={t.tegen} n={ng?.aantal ?? 0} /></div>
     <div className="totcijfers"><span><i className="sw v" /><b>{t.voor}</b> voor</span><span><i className="sw o" /><b>{t.onthouding}</b> onthouden</span><span><i className="sw t" /><b>{t.tegen}</b> tegen</span>{ng && <span><i className="sw n" /><b>{ng.aantal}</b> niet gestemd</span>}</div>
     <p className="klein">{meerderheidTekst(s)}</p>
@@ -55,6 +55,9 @@ function Stemming({ s, dossier, anker = false, noot = null, abc493 = "" }) {
       <details className="tabel"><summary>Toon als tabel</summary>
         <table><thead><tr><th>Fractie</th><th>Voor</th><th>Tegen</th><th>Onthouden</th><th>Niet gestemd (leden)</th></tr></thead>
           <tbody>{rijen.map(r => <tr key={r.afkorting + r.naam}><td>{r.afkorting}</td><td>{r.voor}</td><td>{r.tegen}</td><td>{r.onthouding}</td><td>{r.nietStemmend}</td></tr>)}</tbody></table></details>
+      {legenda.length > 0 && <details className="tabel legenda"><summary>Wie zijn deze fracties?</summary>
+        <ul>{legenda.map((l) => <li key={l.afkorting + l.naam}><b>{l.afkorting}</b> {l.naam}{l.leden != null ? <span>, {l.leden} leden</span> : null}{l.status ? <span>. Officiële status: {l.status}</span> : null}</li>)}</ul>
+        <p className="klein">Geordend op de grootte van de fractie bij deze stemming, niet op politieke richting.</p></details>}
     </> : <p className="senaat">{kamerNl(s.kamer) === "Senaat" ? "Hoe de senatoren per fractie stemden, staat niet in de open gegevens van de Senaat. Dat tonen we dus niet." : "De verdeling per fractie is voor deze stemming niet beschikbaar of niet gecontroleerd. Dat tonen we dus niet."}</p>}
     <p className="bronregel">Bron: {kamerNl(s.kamer)} ({kamerFr(s.kamer)}), open data{s.bron?.naam && !/open data|Assemblée|Sénat/.test(s.bron.naam) ? `, ${s.bron.naam}` : ""}{s.bron?.url ? <>, <a href={s.bron.url}>stemming {s.id}</a></> : null}.{s.fractieOpStemdatum?.status === "bevestigd" ? " Fractie op de stemdatum gecontroleerd: telling klopt per fractie." : ""}</p>
     {noot && <div className="senaat"><b>En de Senaat?</b> {noot}</div>}
@@ -78,6 +81,8 @@ export default async function DossierPagina({ params, searchParams }) {
   const hoofd = hoofdStemmingen(d);
   const sn = senaatHoofd(d);
   const regels = stemmingRegels(d);
+  const uitk = hoofd.length ? uitkomstBovenaan(d, hoofd[0]) : null;
+  const melding = standMelding(d);
   const onbekend = onbekendLijst(d);
   const bronnen = bronnenLijst(d);
   const controleDatum = datumNl(d.controle?.laatsteGeslaagdeControle);
@@ -97,6 +102,7 @@ export default async function DossierPagina({ params, searchParams }) {
           <div><dt>Van wie</dt><dd>{kort.vanWie}</dd></div>
           <div><dt>Stand</dt><dd>{kort.stand}{kort.via493 && <span className="art493-regel"> {art493Tekst(d)} <a href={eigen("/#abc/artikel-49-3")}>Uitleg bij artikel 49.3</a></span>}</dd></div>
         </dl>
+        {melding && <p className="standmelding"><b>Over de stand van dit dossier.</b> {melding.tekst}</p>}
         <div className="sprong" role="navigation" aria-label="Op deze pagina">
           <a href="#procedure">Procedure</a><a href="#stemming">Stemming</a><a href="#wie">Wie beslist</a><a href="#onbekend">Wat we (nog) niet weten</a><a href="#bronnen">Bronnen</a>
         </div>
@@ -122,7 +128,8 @@ export default async function DossierPagina({ params, searchParams }) {
       <section className="blok" id="stemming">
         {hoofd.length ? <>
           <h2>{hoofd.length === 1 ? `Hoe stemde de ${kamerNl(hoofd[0].kamer)}?` : "Hoe is er gestemd?"}</h2>
-          <Stemming s={hoofd[0]} dossier={d} anker noot={noot} abc493={eigen("/#abc/artikel-49-3")} />
+          {uitk && <div className="uitkomst"><span className="eyebrow">Uitkomst</span><p className="uitkomstkop">{uitk.kop}</p><p className="klein">{uitk.uitleg}</p></div>}
+          <Stemming s={hoofd[0]} dossier={d} anker noot={noot} abc493={eigen("/#abc/artikel-49-3")} ondergeschikt={!!uitk} />
           {sn && !sn.alBijHoofd && <details className="meer stemextra" open><summary>{kamerNl(sn.stemming.kamer)} ({kamerFr(sn.stemming.kamer)}), {datumNl(sn.stemming.datum)}: {sn.stemming.uitkomstNl ?? "stemming over het eerste deel"}</summary>{sn.reden && <p className="klein">{sn.reden}</p>}<Stemming s={sn.stemming} dossier={d} /></details>}
           {hoofd.slice(1).map(s => <details className="meer stemextra" key={s.id}><summary>{kamerNl(s.kamer)} ({kamerFr(s.kamer)}), {datumNl(s.datum)}: {s.uitkomstNl ?? "uitkomst niet vermeld"}</summary><Stemming s={s} dossier={d} /></details>)}
           {d.stemmingen.aantal > hoofd.length && <details className="meer"><summary>Alle {d.stemmingen.aantal} stemmingen over dit dossier (ook amendementen en moties)</summary>

@@ -180,3 +180,35 @@ main.fpmain { max-width: 1180px; margin: 0 auto; padding: 8px 32px 40px; }
 .citaat .frans p { font-style: italic; line-height: 1.55; overflow-wrap: anywhere; }
 .terugbalk .dubbel { display: flex; flex-wrap: wrap; gap: 6px 8px; }
 .wdkaart .soort { display: block; font: 700 12px Mulish, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: #95631b; margin-bottom: 3px; }
+
+/* Ronde 2 schermen: stand-melding, uitkomst bovenaan, legenda, duidelijke knoppen in het voor-en-tegenblok */
+.standmelding { margin: 12px 0 0; padding: 10px 14px; border-radius: 10px; background: #f6f3f1; border-left: 3px solid #b9b0ae; font-size: 14.5px; line-height: 1.55; color: #3b3637; }
+.standmelding b { color: #252324; }
+.uitkomst { margin: 4px 0 12px; padding: 14px 16px; border-radius: 12px; background: #fff; border: 1px solid #80000030; }
+.uitkomst .uitkomstkop { font: 600 19px/1.35 Poppins, sans-serif; color: #252324; margin: 2px 0 6px; }
+.uitkomst .klein { margin: 0; }
+.stemkop { font: 600 16px/1.35 Poppins, sans-serif; margin: 10px 0 2px; }
+.legenda ul { list-style: none; margin: 8px 0; padding: 0; }
+.legenda li { padding: 6px 0; border-top: 1px solid #f0e9e8; font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; }
+.legenda li:first-child { border-top: 0; }
+.wdlabel { display: inline-block; margin-top: 6px; padding: 2px 9px; border-radius: 999px; background: #f6f3f1; border: 1px solid #d9d1cf; font-style: normal; font-size: 12.5px; color: #4a4445; }
+.waarover { font-size: 14px; }
+.citaat.fr-uitklap > summary { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 10px; }
+.citaat.fr-uitklap > summary:after { content: none; }
+.citaat.fr-uitklap > summary .fkop, .citaat.fr-uitklap > summary small { grid-column: 1; }
+.citaat.fr-uitklap > summary .knop { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
+.citaat.fr-uitklap > summary .knop:before { content: "Lees de verklaring"; display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 2px solid #800000; border-radius: 999px; color: #800000; font: 700 13.5px Mulish, sans-serif; white-space: nowrap; background: #fff; }
+.citaat.fr-uitklap[open] > summary .knop:before { content: "Sluiten"; background: #800000; color: #fff; }
+.citaat .frans > summary { list-style: none; }
+.citaat .frans > summary::-webkit-details-marker { display: none; }
+.citaat .frans > summary .knop2 { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 2px solid #800000; border-radius: 999px; color: #800000; font: 700 13.5px Mulish, sans-serif; background: #fff; }
+.citaat .frans > summary .knop2:after { content: " ▾"; margin-left: 6px; }
+.citaat .frans[open] > summary .knop2:after { content: " ▴"; }
+.fstatus { display: block; }
+@media (max-width: 480px) { .citaat.fr-uitklap > summary { grid-template-columns: 1fr; } .citaat.fr-uitklap > summary .knop { grid-column: 1; grid-row: auto; margin-top: 8px; } }
+.pgroep > summary { min-height: 48px; }
+.pgroep > summary:after { content: "Toon"; margin-left: auto; padding: 4px 12px; border: 2px solid #800000; border-radius: 999px; font: 700 13px Mulish, sans-serif; color: #800000; }
+.pgroep[open] > summary:after { content: "Verberg"; }
+.citaat.fr-uitklap[open] > summary:after, .citaat.fr-uitklap > summary:after { content: none !important; float: none; }
+.standmelding { margin-bottom: 14px; }
+.pgroep > summary .teller { white-space: nowrap; }
