@@ -5,7 +5,7 @@ import fs from "node:fs";
 import config from "../next.config.mjs";
 import { BASIS, metBasis } from "../lib/pad.mjs";
 import { leesTerugId, valideerTerugknop } from "../lib/context/terugknop.mjs";
-import { onbekendLijst, hoofdStemmingen, fractieRijen, fractieTekst, stappenlijn, drieRegels, stemmingRegels, datumNl } from "../lib/dossiers/weergave.mjs";
+import { keuzeVoorTegen, onbekendLijst, hoofdStemmingen, fractieRijen, fractieTekst, stappenlijn, drieRegels, stemmingRegels, datumNl } from "../lib/dossiers/weergave.mjs";
 import { DOSSIER_IDS } from "../lib/dossiers/catalogus.mjs";
 import { bouwRegister } from "../lib/context/register.mjs";
 
@@ -67,8 +67,9 @@ test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; al
     assert.equal(/inwerkingtreding/.test(l), !nvt, id);
     if (nvt) assert.doesNotMatch(l, /afkondiging|Grondwettelijke raad|Of en wanneer|Wat de Senaat met dit dossier/, id);
     // De regel over ontbrekende stemverklaringen staat er alleen als het blok "Voor en tegen" voor de hoofdstemming niet gevuld is.
-    const d = laad(id), hoofd = hoofdStemmingen(d), gevuld = hoofd.length > 0 && d.stemverklaringen?.[hoofd[0].id]?.status === "ok";
-    assert.equal(/stemverklaringen/.test(l), hoofd.length > 0 && !gevuld, id);
+    // De stemming komt uit voorTegenKeuze (ronde 2); zonder stemming wordt het ontbreken gemeld zodra er stemmingen zijn.
+    const d = laad(id), k = keuzeVoorTegen(d), gevuld = !!k.stemming && d.stemverklaringen?.[k.stemming.id]?.status === "ok";
+    assert.equal(/stemverklaringen/.test(l), !gevuld && (k.stemming ? true : d.stemmingen.aantal > 0), id);
   }
   // Sinds herstelronde 2 is een lopende stap zonder besluit normaal; "onzeker" (mogelijkVerouderd) geldt alleen bij een te oud bronbestand.
   assert.equal(laad("DLR5L17N54608").procedureStand.mogelijkVerouderd, false);
