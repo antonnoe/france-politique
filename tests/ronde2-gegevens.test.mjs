@@ -10,6 +10,7 @@ import { DOSSIER_CATALOGUS, DOSSIER_IDS } from "../lib/dossiers/catalogus.mjs";
 import { contextItemsVoor } from "../lib/context/koppeling.mjs";
 import { leesGevalideerd } from "../lib/opslag/gevalideerd.mjs";
 import { bouwStemverklaringen } from "../lib/dossiers/verklaringen.mjs";
+import { stappenlijn } from "../lib/dossiers/weergave.mjs";
 
 const fx = (n) => JSON.parse(fs.readFileSync(new URL("./fixtures/" + n, import.meta.url), "utf8"));
 const NU = new Date("2026-12-04T22:00:00Z");
@@ -99,4 +100,32 @@ test("nieuwe dossiers: PLF 2027 (DLR5L17N54629) en PLFSS 2027 (DLR5L17N54951) me
   assert.deepEqual(treft("Le projet de loi de finances pour 2027 est rejeté"), ["DLR5L17N54629"]);
   assert.deepEqual(treft("Le projet de loi de financement de la sécurité sociale pour 2027 revient en nouvelle lecture"), ["DLR5L17N54951"]);
   assert.deepEqual(treft("de Franse begroting voor 2026 is afgekondigd"), []); // afgerond meer dan 6 maanden geleden: geen contextlink meer
+});
+
+test("Herstelronde 2: CMP-datum is de rapportdatum, de tekst zegt dat eerlijk (vergaderdatum niet in de open data)", () => {
+  const p = bouwProcedure(fx("dossier-DLR5L17N54608.json").dossierParlementaire, NU);
+  const dec = p.find((s) => s.code === "CMP").besluiten.find((b) => b.act === "CMP-DEC");
+  assert.equal(dec.datumSoort, "rapport");
+  assert.match(dec.nl, /geen akkoord \(rapport van 3 december 2026\)$/);
+  assert.match(dec.datumReden, /vergadering zelf staat niet in de open data/);
+  assert.doesNotMatch(dec.datumReden, /\(de vergadering\)/);
+});
+
+test("Herstelronde 2: begroting 2027: stemming nieuwer dan de laatste stap geeft standMelding (stemming-recenter), stand en tijdlijn noemen de datum", () => {
+  const d = structuredClone(leesGevalideerd("dossier-DLR5L17N54629").data);
+  const r = bepaalStandMelding(d, { nu: NU });
+  assert.ok(r.standMeldingRedenen.includes("stemming-recenter"));
+  assert.match(r.standMelding, /haar website heeft bijgewerkt/);
+  assert.match(r.standMelding, /laatste vastgelegde stemming is van 3 december 2026/);
+  assert.match(d.stand, /\(laatste stemming 3 december 2026\)$/);
+  assert.equal(d.tijdlijn.find((t) => t.soort === "stap-loopt").laatsteStemming.datumNl, "3 december 2026");
+  assert.match(stappenlijn(d).find((s) => s.soort === "nu").sub, /laatste vastgelegde stemming op 3 december 2026/);
+  assert.equal(bepaalStandMelding({ ...d, stemmingen: { ...d.stemmingen, lijst: [] } }, { nu: NU }).standMeldingRedenen.includes("stemming-recenter"), false);
+});
+
+test("Herstelronde 2: toelichtingen staan niet in het citaat maar apart (toelichtingNl)", () => {
+  const v = JSON.parse(fs.readFileSync(new URL("../data/vertalingen/citaten.json", import.meta.url), "utf8")).vertalingen;
+  const met = Object.values(v).filter((x) => x.toelichtingNl);
+  assert.equal(met.length, 6);
+  for (const x of Object.values(v)) assert.doesNotMatch(x.vertalingNl, /\(/, x.vertalingNl.slice(0, 60));
 });

@@ -32,6 +32,7 @@ export default function VoorTegen({ dossier, stemming, anker = false, melding = 
         {g.richting === "geen" && <p className="klein geenletterlijk">Deze fractie bracht bij deze stemming geen enkele stem uit.</p>}
         {f.geenCitaat ? ((f.verslagUrl ?? verslag?.url) ? <p className="klein"><a href={f.verslagUrl ?? verslag.url}>Verslag van de zitting van {datumNl(verslag?.datum)}</a> (compte rendu {verslag?.id})</p> : null) : f.vertalingNl ? <>
           <blockquote>“{f.vertalingNl}”</blockquote>
+          {f.toelichtingNl && <p className="klein toelichting"><b>Toelichting:</b> {f.toelichtingNl}</p>}
           <p className="vertaling">Vertaald door Claude (AI); de Franse tekst is leidend.</p>
           <details className="frans"><summary><span className="knop2">Franse tekst</span></summary>
             <p lang="fr">« {f.tekstFr} »</p>

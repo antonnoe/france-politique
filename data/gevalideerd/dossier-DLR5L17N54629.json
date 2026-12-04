@@ -102,7 +102,7 @@
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
    }
   },
-  "stand": "Nog geen wet: eerste lezing in de Senaat",
+  "stand": "Nog geen wet: eerste lezing in de Senaat (laatste stemming 3 december 2026)",
   "afgerondOp": null,
   "actiefTot": null,
   "procedureStand": {
@@ -40070,7 +40070,12 @@
     "kamerFr": "Sénat",
     "tekstNl": "Eerste lezing, Senaat",
     "uitkomstFr": null,
-    "uitkomstNl": null
+    "uitkomstNl": null,
+    "laatsteStemming": {
+     "datum": "2026-12-03",
+     "datumNl": "3 december 2026",
+     "kamer": "Senaat"
+    }
    }
   ],
   "afkondiging": {
@@ -40499,8 +40504,16 @@
    "hoofdstemmingId": "VTANR5L17V9759",
    "meldingNl": null
   },
-  "standMelding": null,
-  "standMeldingRedenen": [],
-  "standMeldingNieuws": null
+  "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 4 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt. De laatste vastgelegde stemming is van 3 december 2026 (Senaat); de procedurestappen lopen daarop achter.",
+  "standMeldingRedenen": [
+   "stemming-recenter"
+  ],
+  "standMeldingNieuws": null,
+  "laatsteStemming": {
+   "datum": "2026-12-03",
+   "datumNl": "3 december 2026",
+   "kamer": "Senaat",
+   "kamerCode": "SN"
+  }
  }
 }

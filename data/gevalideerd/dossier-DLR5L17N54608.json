@@ -115,12 +115,13 @@
       "kamerCode": "CMP",
       "kamer": "Gezamenlijke commissie van beide kamers",
       "kamerFr": "Commission mixte paritaire",
-      "nl": "Gezamenlijke commissie van beide kamers: geen akkoord",
+      "nl": "Gezamenlijke commissie van beide kamers: geen akkoord (rapport van 3 december 2026)",
       "uitkomstFr": "Désaccord",
       "uitkomstNl": "geen akkoord",
       "stemmingen": [],
       "datumBron": "2026-12-04",
-      "datumReden": "Datum van het rapport van de gezamenlijke commissie (de vergadering); de open data registreren de uitkomst later."
+      "datumReden": "Datum van het rapport van de gezamenlijke commissie. De datum van de vergadering zelf staat niet in de open data; de uitkomst is op 4 december 2026 geregistreerd.",
+      "datumSoort": "rapport"
      }
     ],
     "bron": {
@@ -211,12 +212,13 @@
     "kamerCode": "CMP",
     "kamer": "Gezamenlijke commissie van beide kamers",
     "kamerFr": "Commission mixte paritaire",
-    "nl": "Gezamenlijke commissie van beide kamers: geen akkoord",
+    "nl": "Gezamenlijke commissie van beide kamers: geen akkoord (rapport van 3 december 2026)",
     "uitkomstFr": "Désaccord",
     "uitkomstNl": "geen akkoord",
     "stemmingen": [],
     "datumBron": "2026-12-04",
-    "datumReden": "Datum van het rapport van de gezamenlijke commissie (de vergadering); de open data registreren de uitkomst later."
+    "datumReden": "Datum van het rapport van de gezamenlijke commissie. De datum van de vergadering zelf staat niet in de open data; de uitkomst is op 4 december 2026 geregistreerd.",
+    "datumSoort": "rapport"
    }
   ],
   "amendementen": {
@@ -43381,9 +43383,10 @@
        "citaat": "4238373"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4238373",
-      "vertalingNl": "Frankrijk heeft op alle niveaus een aanbodschok nodig, zowel op de huurmarkt als voor de bouw. In de huidige stand, zonder nieuwe beraadslaging, zal de fractie Rassemblement national voor deze tekst stemmen, maar wij waarschuwen de fracties die in de verleiding zouden komen de verplichtingen rond het DPE (diagnostic de performance énergétique, het energielabel van een woning) opnieuw in te voeren in de gezamenlijke commissie van beide kamers (commission mixte paritaire).",
+      "vertalingNl": "Frankrijk heeft op alle niveaus een aanbodschok nodig, zowel op de huurmarkt als voor de bouw. In de huidige stand, zonder nieuwe beraadslaging, zal de fractie Rassemblement national voor deze tekst stemmen, maar wij waarschuwen de fracties die in de verleiding zouden komen de verplichtingen rond het DPE opnieuw in te voeren in de gezamenlijke commissie van beide kamers.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "f3f938c5c3c1354cbf902e3abc9a117c"
+      "vertalingHash": "f3f938c5c3c1354cbf902e3abc9a117c",
+      "toelichtingNl": "DPE (diagnostic de performance énergétique) is het energielabel van een woning; de gezamenlijke commissie (commission mixte paritaire) is een commissie van beide kamers die een tekst probeert te verzoenen."
      },
      {
       "afkorting": "EPR",
@@ -43477,9 +43480,10 @@
        "citaat": "4237961"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4237961",
-      "vertalingNl": "De rest van onze fractie zal de gezamenlijke commissie van beide kamers (CMP) de kans geven de tekst te verbeteren en de meest problematische bepalingen te schrappen, en zal zich daarom in dit stadium onthouden. In elk geval zullen wij blijven strijden voor een waardig, duurzaam en toegankelijk woonbeleid.",
+      "vertalingNl": "De rest van onze fractie zal de gezamenlijke commissie van beide kamers de kans geven de tekst te verbeteren en de meest problematische bepalingen te schrappen, en zal zich daarom in dit stadium onthouden. In elk geval zullen wij blijven strijden voor een waardig, duurzaam en toegankelijk woonbeleid.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "482e0ed1ff32d0bed83032a4e58958cf"
+      "vertalingHash": "482e0ed1ff32d0bed83032a4e58958cf",
+      "toelichtingNl": "CMP is de commission mixte paritaire: een commissie van beide kamers die een tekst probeert te verzoenen."
      },
      {
       "afkorting": "DR",
@@ -43605,9 +43609,10 @@
        "citaat": "4238211"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4238211",
-      "vertalingNl": "Als de begrotingswet zou worden aangenomen via een 49.3 (artikel 49, lid 3 van de Grondwet: de regering laat een tekst zonder stemming aannemen, tenzij een motie van wantrouwen slaagt), dan zouden de bepalingen over wonen die wij hebben besproken moeten worden overgenomen in de tekst van de regering. U zult het begrepen hebben: de fractie Horizons & indépendants zal voor dit wetsontwerp stemmen.",
+      "vertalingNl": "Als de begrotingswet zou worden aangenomen via een 49.3, dan zouden de bepalingen over wonen die wij hebben besproken moeten worden overgenomen in de tekst van de regering. U zult het begrepen hebben: de fractie Horizons & indépendants zal voor dit wetsontwerp stemmen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "feb5a4a0151be060dbd84c58e243199a"
+      "vertalingHash": "feb5a4a0151be060dbd84c58e243199a",
+      "toelichtingNl": "49.3 is artikel 49, lid 3 van de Grondwet: de regering laat een tekst zonder stemming aannemen, tenzij een motie van wantrouwen slaagt."
      },
      {
       "afkorting": "LIOT",
@@ -43729,7 +43734,7 @@
    "hoofdstemmingId": "VTANR5L17V10102",
    "meldingNl": null
   },
-  "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 4 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar gegevens heeft bijgewerkt.",
+  "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 4 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
   "standMeldingRedenen": [
    "lopende-stap"
   ],

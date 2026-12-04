@@ -123,12 +123,13 @@
       "kamerCode": "CMP",
       "kamer": "Gezamenlijke commissie van beide kamers",
       "kamerFr": "Commission mixte paritaire",
-      "nl": "Gezamenlijke commissie van beide kamers: geen akkoord",
+      "nl": "Gezamenlijke commissie van beide kamers: geen akkoord (rapport van 19 december 2025)",
       "uitkomstFr": "Désaccord",
       "uitkomstNl": "geen akkoord",
       "stemmingen": [],
       "datumBron": "2026-01-02",
-      "datumReden": "Datum van het rapport van de gezamenlijke commissie (de vergadering); de open data registreren de uitkomst later."
+      "datumReden": "Datum van het rapport van de gezamenlijke commissie. De datum van de vergadering zelf staat niet in de open data; de uitkomst is op 2 januari 2026 geregistreerd.",
+      "datumSoort": "rapport"
      }
     ],
     "bron": {
@@ -335,12 +336,13 @@
     "kamerCode": "CMP",
     "kamer": "Gezamenlijke commissie van beide kamers",
     "kamerFr": "Commission mixte paritaire",
-    "nl": "Gezamenlijke commissie van beide kamers: geen akkoord",
+    "nl": "Gezamenlijke commissie van beide kamers: geen akkoord (rapport van 19 december 2025)",
     "uitkomstFr": "Désaccord",
     "uitkomstNl": "geen akkoord",
     "stemmingen": [],
     "datumBron": "2026-01-02",
-    "datumReden": "Datum van het rapport van de gezamenlijke commissie (de vergadering); de open data registreren de uitkomst later."
+    "datumReden": "Datum van het rapport van de gezamenlijke commissie. De datum van de vergadering zelf staat niet in de open data; de uitkomst is op 2 januari 2026 geregistreerd.",
+    "datumSoort": "rapport"
    },
    {
     "stap": "ANNLEC",
@@ -14984,9 +14986,10 @@
        "citaat": "3938260"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938260",
-      "vertalingNl": "Ten slotte is deze begroting gevaarlijk, want deze nieuwe belastingen zullen onze bedrijven benadelen en onze economie verstikken. Om al die redenen zal de fractie Droite républicaine tegen het eerste deel van deze begrotingswet (het PLF, projet de loi de finances) stemmen; toch zullen wij bij de tweede lezing en in de gezamenlijke commissie van beide kamers (commission mixte paritaire) onze verantwoordelijkheid blijven nemen, om Frankrijk en de Fransen uiterlijk aan het einde van het jaar een rechtvaardige en serieuze begroting te geven.",
+      "vertalingNl": "Ten slotte is deze begroting gevaarlijk, want deze nieuwe belastingen zullen onze bedrijven benadelen en onze economie verstikken. Om al die redenen zal de fractie Droite républicaine tegen het eerste deel van deze begrotingswet stemmen; toch zullen wij bij de tweede lezing en in de gezamenlijke commissie van beide kamers onze verantwoordelijkheid blijven nemen, om Frankrijk en de Fransen uiterlijk aan het einde van het jaar een rechtvaardige en serieuze begroting te geven.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "6290d2d4ed502d4ef1251ea92d45e6be"
+      "vertalingHash": "6290d2d4ed502d4ef1251ea92d45e6be",
+      "toelichtingNl": "PLF (projet de loi de finances) is het wetsontwerp op de begroting; de gezamenlijke commissie (commission mixte paritaire) is een commissie van beide kamers die een tekst probeert te verzoenen."
      },
      {
       "afkorting": "ECOS",
