@@ -9,9 +9,10 @@ export function Source({ href, children }) {
 /** Statusbalk boven gegevens uit een bron. */
 export function Status({ data, retry }) {
   if (!data) return <p role="status">Bron wordt gecontroleerd…</p>;
-  const warn = ["unavailable", "snapshot", "afwijking"].includes(data.status);
+  const warn = !data.bijwerken && ["unavailable", "snapshot", "afwijking"].includes(data.status);
   let tekst;
-  if (data.status === "unavailable") tekst = "Bron momenteel niet beschikbaar. Er worden geen onbevestigde gegevens getoond.";
+  if (data.bijwerken) tekst = "Laatst bekende stand, gecontroleerd op " + date(data.checked || data.updated) + ". De bron wordt nu opnieuw gecontroleerd…";
+  else if (data.status === "unavailable") tekst = "Bron momenteel niet beschikbaar. Er worden geen onbevestigde gegevens getoond.";
   else if (data.status === "snapshot") tekst = "Bron niet bereikbaar. Laatst gevalideerde versie, laatst gecontroleerd op " + date(data.checked) + ".";
   else if (data.status === "afwijking") tekst = "Let op: bronnen spreken elkaar tegen. " + data.fractiecontrole.afwijkingen.map(a => `${a.fractie}: zeteltabel ${a.zeteltabel ?? "ontbreekt"}, ledenlijst ${a.ledenlijst ?? "ontbreekt"}`).join("; ") + ". Gecontroleerd op " + date(data.checked) + ".";
   else if (data.status === "external") tekst = "Externe bron, niet door de overheid gecontroleerd. Bronversie " + date(data.updated);

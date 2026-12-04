@@ -56,7 +56,7 @@ test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; al
     const l = onbekendLijst(laad(id)).join("\n");
     assert.match(l, /inwerkingtreding/);
     // De regel over ontbrekende stemverklaringen staat er alleen als het blok "Voor en tegen" voor de hoofdstemming niet gevuld is.
-    const d = laad(id), hoofd = hoofdStemmingen(d), gevuld = hoofd.some((s) => d.stemverklaringen?.[s.id]?.status === "ok");
+    const d = laad(id), hoofd = hoofdStemmingen(d), gevuld = hoofd.length > 0 && d.stemverklaringen?.[hoofd[0].id]?.status === "ok";
     assert.equal(/stemverklaringen/.test(l), hoofd.length > 0 && !gevuld, id);
   }
   const lopend = laad("DLR5L17N54608");
@@ -108,4 +108,13 @@ test("schermen: kamerwoorden, Nederlandse namen, opschrift uit kamer en lezing, 
   assert.ok(w.onbekendLijst(d).some(t => /senatoren per fractie/.test(t)));
   assert.notEqual(w.watZonderHerhaling(d, "Een wetsontwerp over de relance en de decentralisatie van het wonen.", "woningbouw"), "Een wetsontwerp over de relance en de decentralisatie van het wonen.");
   assert.match(w.kortStand(d), /stand onzeker/);
+});
+
+test("herstelronde 2: 49.3-markering, meerderheidstekst, grammatica Senaatsnoot, themaweergave", async () => {
+  const w = await import("../lib/dossiers/weergave.mjs");
+  assert.equal(w.via493(laad("DLR5L17N52428")), true);
+  assert.equal(w.via493(laad("DLR5L17N50453")), false);
+  assert.match(w.meerderheidTekst({ totaal: { voor: 1, tegen: 404, onthouding: 84 }, kamer: "Nationale Assemblee" }), /Nodig: 203 van de 405 uitgebrachte stemmen.*Onthoudingen tellen niet mee/);
+  assert.equal(w.isoNl("op 2026-02-19 en 2026-02-20"), "op 19 februari 2026 en 20 februari 2026");
+  assert.doesNotMatch(w.drieRegels(laad("DLR5L17N51039"), "x", "immigratie").wat, /immigratie/);
 });

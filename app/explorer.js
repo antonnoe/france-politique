@@ -31,7 +31,7 @@ const tabs = [
 const labels = Object.fromEntries(tabs.map(([id, title]) => [id, title]));
 
 export default function Explorer({ dossiers = [] }) {
-  const [tab, T] = useState("home"), [query, Q] = useState(""), [focus, F] = useState(""), [channel, C] = useState(""), [embed, E] = useState(false), [selected, S] = useState(""), [terug, Terug] = useState("");
+  const [tab, T] = useState("home"), [query, Q] = useState(""), [focus, F] = useState(""), [channel, C] = useState(""), [embed, E] = useState(false), [selected, S] = useState(""), [terug, Terug] = useState(""), [vanDossier, VanDossier] = useState("");
 
   // Lees het scherm uit de url (#scherm/onderdeel), de embedvariant en het kanaal.
   useEffect(() => {
@@ -44,6 +44,8 @@ export default function Explorer({ dossiers = [] }) {
     if (["infofrankrijk", "infopoche"].includes(c)) C(c);
     // Alleen een id wordt overgenomen; de server bevestigt of het een nieuwsbericht is.
     Terug(p.get("bericht") || p.get("terug") || "");
+    // Alleen een id uit onze eigen catalogus wordt overgenomen (nooit vrije invoer).
+    VanDossier(p.get("dossier") || "");
     return () => window.removeEventListener("hashchange", read);
   }, []);
   useEffect(() => { if (focus) document.getElementById(focus)?.scrollIntoView({ block: "start" }); }, [tab, focus]);
@@ -53,20 +55,21 @@ export default function Explorer({ dossiers = [] }) {
 
   // Bij een bericht dat alleen een instelling of begrip als bestemming heeft: het scherm "Achtergrond bij het nieuws".
   const achtergrond = terug && (tab === "instituties" || tab === "abc") && [...institutions, ...glossary].some(x => x.id === focus);
+  const herkomst = dossiers.find(d => d.id === vanDossier) || null;
   const dossierHref = (id) => metBasis("/dossier/" + id) + (terug ? "?bericht=" + encodeURIComponent(terug) : "");
 
-  return <><Terugknop id={terug} /><main className={embed ? "shell embed" : "shell"}>
+  return <><Terugknop id={terug} dossier={herkomst} /><main className={embed ? "shell embed" : "shell"}>
     <header>
       <a href="#home" className="brand"><span className="emblem">FP</span><span>France Politique<small>De Franse politiek begrijpen</small></span></a>
       <span className="edition">FR · EU</span>
     </header>
     {tab === "home" && dossiers.length > 0 && <section className="wetsdossiers" aria-labelledby="wd-kop">
-      <h2 id="wd-kop">Wetsdossiers</h2>
-      <p className="small">Vijf wetten die in het nieuws zijn, met de procedure, de stemmingen per fractie en de argumenten in de woorden van de fracties.</p>
-      <div className="wdlijst">{dossiers.map(d => <a key={d.id} className="wdkaart" href={dossierHref(d.id)}><b>{d.titel}</b><span>{d.stand}</span></a>)}</div>
+      <h2 id="wd-kop">Vijf voorbeelddossiers</h2>
+      <p className="small">Vijf wetten uit de afgelopen jaren, gekozen als voorbeeld van hoe een wet verloopt. Per dossier staat de procedure, de stemmingen per fractie en de argumenten in de woorden van de fracties. Het zijn geen actuele aanbevelingen en geen selectie van wat nu het belangrijkst is.</p>
+      <div className="wdlijst">{dossiers.map(d => <a key={d.id} className="wdkaart" href={dossierHref(d.id)}><span className="soort">{d.soort}{d.jaar ? ` · ${d.jaar}` : ""}</span><b>{d.titel}</b><span>{d.stand}</span></a>)}</div>
     </section>}
     <nav aria-label="Hoofdnavigatie">{tabs.map(([id, title]) => <a key={id} href={"#" + id} aria-current={tab === id ? "page" : undefined}>{title}</a>)}</nav>
-    {achtergrond ? <div className="fp achtergrond"><Achtergrond id={focus} /></div> : tab === "home" ? <Start tabs={tabs} news={news} refreshNews={refreshNews} /> : <>
+    {achtergrond ? <div className="fp achtergrond"><Achtergrond id={focus} dossier={herkomst} /></div> : tab === "home" ? <Start tabs={tabs} news={news} refreshNews={refreshNews} /> : <>
       <div className="heading"><a href="#home" className="small">← Start</a><h1>{labels[tab]}</h1></div>
       {tab === "landschap" && <Landschap seats={seats} refreshSeats={refreshSeats} news={news} selected={selected} setSelected={S} />}
       {tab === "instituties" && <Instituties />}
@@ -77,7 +80,7 @@ export default function Explorer({ dossiers = [] }) {
       {tab === "abc" && <Abc query={query} setQuery={Q} />}
       {tab === "bronnen" && <Bronnen />}
     </>}
-    <Terugknop id={terug} onderaan />
+    <Terugknop id={terug} dossier={herkomst} onderaan />
     <footer><span>France Politique · Politiek neutraal · Geen stemadvies</span><a href="#bronnen">Bronnen en betrouwbaarheid</a></footer>
   </main></>;
 }

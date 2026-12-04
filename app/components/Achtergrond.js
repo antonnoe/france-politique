@@ -6,7 +6,7 @@ import WetTotstand from "./WetTotstand.js";
 import { Source } from "./Bron.js";
 import { date } from "./hulp.js";
 
-export default function Achtergrond({ id, bron }) {
+export default function Achtergrond({ id, dossier = null }) {
   const item = [...institutions, ...glossary].find(x => x.id === id);
   if (!item) return null;
   const inst = institutions.includes(item);
@@ -15,7 +15,7 @@ export default function Achtergrond({ id, bron }) {
       <span className="eyebrow">Achtergrond bij het nieuws</span>
       <h1>{inst ? `Wat doet ${item.title === "President" ? "de president" : item.title === "Premier en regering" ? "de premier met de regering" : "de " + item.title.toLowerCase()}?` : item.title}</h1>
       <p className="frtitel" lang="fr">{item.fr}</p>
-      <div className="geendossier"><b>Bij dit bericht hoort (nog) geen wetsdossier.</b> We koppelen een dossier alleen als het verband vaststaat in de officiële gegevens. Een vermoed of verzonnen dossier tonen we niet. Hieronder staat uitleg over {inst ? "de instelling die" : "het begrip dat"} in het bericht wordt genoemd.</div>
+      {inst && !dossier && <div className="geendossier"><b>Bij dit bericht hoort (nog) geen wetsdossier.</b> We koppelen een dossier alleen als het verband vaststaat in de officiële gegevens. Een vermoed of verzonnen dossier tonen we niet. Hieronder staat uitleg over de instelling die in het bericht wordt genoemd.</div>}
     </section>
     <section className="blok">
       <h2>{inst ? "De instelling" : "Het begrip"}</h2>
@@ -23,6 +23,6 @@ export default function Achtergrond({ id, bron }) {
         <span className="klein">Grondwet, artikel {item.article}. <Source href={item.source}>Bron</Source> · gecontroleerd {date(item.checked)}</span></div>
       <p><a className="link" href={inst ? "#instituties" : "#abc"}>{inst ? "Meer in Wie beslist?" : "Meer in het Politiek ABC"}</a></p>
     </section>
-    <WetTotstand />
+    {inst && <WetTotstand />}
   </>;
 }

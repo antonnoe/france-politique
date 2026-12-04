@@ -168,3 +168,15 @@ main.fpmain { max-width: 1180px; margin: 0 auto; padding: 8px 32px 40px; }
 .citaat.fr-uitklap > :not(summary) { margin-left: 14px; margin-right: 14px; }
 .citaat.fr-uitklap > :last-child { margin-bottom: 12px; }
 .citaat blockquote { overflow-wrap: anywhere; }
+
+/* Herstelronde 2 */
+.art493, .art493-regel { background: #fbf6ea; border-left: 3px solid #95631b; padding: 8px 12px; border-radius: 8px; font-size: 14px; line-height: 1.5; margin: 8px 0 0; }
+.art493-regel { display: block; }
+.begrippen.woorden { margin-top: 12px; }
+.sw.n { background: #fff; box-shadow: inset 0 0 0 1px #9d9391; }
+.terugbalk a.dossierterug { min-height: 40px; border-top: 1px solid #f0e9e8; font-size: 14px; }
+.citaat .geenletterlijk { background: #fff; border: 1px dashed #95631b; border-radius: 8px; padding: 6px 10px; }
+.citaat .frans { margin: 6px 0; } .citaat .frans > summary { cursor: pointer; font-weight: 700; color: #800000; min-height: 36px; display: flex; align-items: center; }
+.citaat .frans p { font-style: italic; line-height: 1.55; overflow-wrap: anywhere; }
+.terugbalk .dubbel { display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.wdkaart .soort { display: block; font: 700 12px Mulish, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: #95631b; margin-bottom: 3px; }

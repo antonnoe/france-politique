@@ -19,5 +19,7 @@ export async function GET(req, { params }) {
   else if (["candidates", "programmes", "measures"].includes(kind)) data = await getElection(kind);
   else if (kind === "knowledge") data = { status: "snapshot", checked, institutions, glossary, sources };
   else return NextResponse.json({ error: "Onbekende bron" }, { status: 404 });
-  return NextResponse.json({ version: 1, ...data }, { headers: { "Cache-Control": "no-store" } });
+  // Nieuws blijft kort vers; de overige bronnen veranderen hooguit per dag: de rand serveert direct en ververst op de achtergrond.
+  const cache = kind === "news" ? "public, s-maxage=60, stale-while-revalidate=600" : "public, s-maxage=900, stale-while-revalidate=86400";
+  return NextResponse.json({ version: 1, ...data }, { headers: { "Cache-Control": data?.status === "unavailable" ? "no-store" : cache } });
 }

@@ -4,7 +4,8 @@
 import { useMemo, useState } from "react";
 
 const STAP = 25;
-const nl = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ""); return m ? `${m[3]}-${m[2]}-${m[1]}` : ""; };
+import { datumNl } from "../../lib/dossiers/weergave.mjs";
+const nl = datumNl;
 
 export default function StemmingenLijst({ regels }) {
   const [q, setQ] = useState(""), [aantal, setAantal] = useState(STAP);
