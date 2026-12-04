@@ -9674,6 +9674,187 @@
   "titelBron": {
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2026"
+  },
+  "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
+  "stemverklaringen": {
+   "VTANR5L17V4241": {
+    "regelVersie": 1,
+    "verslag": {
+     "id": "CRSANR5L17S2026O1N066",
+     "datum": "2025-11-21",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+     "naam": "Assemblée nationale, compte rendu intégral (open data)"
+    },
+    "fracties": [
+     {
+      "afkorting": "EPR",
+      "naam": "Ensemble pour la République",
+      "richting": "onthouding",
+      "aangekondigd": [
+       "onthouding"
+      ],
+      "spreker": {
+       "naam": "M. Paul Midy",
+       "id": "795664"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Pour toutes ces raisons, nous nous abstiendrons.",
+      "kernzin": "S’il doit ne rester qu’un seul groupe pour construire le compromis, ce sera le nôtre.",
+      "tekstFr": "S’il doit ne rester qu’un seul groupe pour construire le compromis, ce sera le nôtre. Pour toutes ces raisons, nous nous abstiendrons.",
+      "paragraaf": {
+       "aankondiging": "3938197",
+       "kernzin": "3938197"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "SOC",
+      "naam": "Socialistes et apparentés",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. Boris Vallaud",
+       "id": "719930"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Mercredi, à l’issue de son examen en commission, cette seconde partie n’a pas recueilli une seule voix en sa faveur ; et puisqu’il n’est pas une voix, dans le camp du gouvernement, en faveur de la première partie du texte, les socialistes voteront contre.",
+      "kernzin": "…c’est-à-dire toutes les économies que vous comptez faire sur les politiques publiques, sur l’éducation, sur les services publics, l’écologie, l’agriculture, les collectivités locales, les territoires d’outre-mer.",
+      "tekstFr": "…c’est-à-dire toutes les économies que vous comptez faire sur les politiques publiques, sur l’éducation, sur les services publics, l’écologie, l’agriculture, les collectivités locales, les territoires d’outre-mer. Mercredi, à l’issue de son examen en commission, cette seconde partie n’a pas recueilli une seule voix en sa faveur ; et puisqu’il n’est pas une voix, dans le camp du gouvernement, en faveur de la première partie du texte, les socialistes voteront contre.",
+      "paragraaf": {
+       "aankondiging": "3938239",
+       "kernzin": "3938239"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "DR",
+      "naam": "Droite Républicaine",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. Nicolas Ray",
+       "id": "793094"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Pour toutes ces raisons, le groupe Droite républicaine votera contre la première partie de ce PLF ; pour autant, nous resterons, lors de la deuxième lecture et de la commission mixte paritaire, au rendez-vous de la responsabilité en vue de donner, d’ici à la fin de l’année, un budget juste et sérieux à la France et aux Français.",
+      "kernzin": "Enfin, ce budget est dangereux, car ces nouvelles taxes vont pénaliser nos entreprises, asphyxier notre économie.",
+      "tekstFr": "Enfin, ce budget est dangereux, car ces nouvelles taxes vont pénaliser nos entreprises, asphyxier notre économie. Pour toutes ces raisons, le groupe Droite républicaine votera contre la première partie de ce PLF ; pour autant, nous resterons, lors de la deuxième lecture et de la commission mixte paritaire, au rendez-vous de la responsabilité en vue de donner, d’ici à la fin de l’année, un budget juste et sérieux à la France et aux Français.",
+      "paragraaf": {
+       "aankondiging": "3938260",
+       "kernzin": "3938260"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "ECOS",
+      "naam": "Écologiste et Social",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. Tristan Lahais",
+       "id": "841223"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Conscients de la responsabilité qui est la nôtre, nous voterons contre ce texte, tout en appelant le gouvernement et ceux qui le soutiennent à prendre également conscience de la gravité de la situation – à se ressaisir.",
+      "kernzin": "Nous avons mis sur la table la taxe Zucman, le CIR, le pacte Dutreil : nous n’avons pas reçu, je le répète, les réponses attendues, qui nous auraient permis de discuter des politiques relatives à l’éducation, à l’action sociale, aux transitions économique et écologique.",
+      "tekstFr": "Nous avons mis sur la table la taxe Zucman, le CIR, le pacte Dutreil : nous n’avons pas reçu, je le répète, les réponses attendues, qui nous auraient permis de discuter des politiques relatives à l’éducation, à l’action sociale, aux transitions économique et écologique. Conscients de la responsabilité qui est la nôtre, nous voterons contre ce texte, tout en appelant le gouvernement et ceux qui le soutiennent à prendre également conscience de la gravité de la situation – à se ressaisir.",
+      "paragraaf": {
+       "aankondiging": "3938274",
+       "kernzin": "3938274"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "HOR",
+      "naam": "Horizons & Indépendants",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "Mme Félicie Gérard",
+       "id": "794470"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Pour toutes ces raisons, le groupe Horizons & indépendants votera contre la première partie du projet de loi de finances pour 2026 telle que notre assemblée l’a modifiée.",
+      "kernzin": "Nous ne pouvons approuver un texte devenu irresponsable et matériellement impossible à exécuter.",
+      "tekstFr": "Nous ne pouvons approuver un texte devenu irresponsable et matériellement impossible à exécuter. Pour toutes ces raisons, le groupe Horizons & indépendants votera contre la première partie du projet de loi de finances pour 2026 telle que notre assemblée l’a modifiée.",
+      "paragraaf": {
+       "aankondiging": "3937869",
+       "kernzin": "3937869"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "LIOT",
+      "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. Jean-Pierre Bataille",
+       "id": "267763"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Face à ce constat, le groupe LIOT votera très majoritairement contre la première partie du projet de loi de finances pour 2026.",
+      "kernzin": "Je pense aux collègues ultramarins qui seront privés, pour la deuxième année consécutive, du débat sur la mission Outre-mer : leur permettre de mener leur combat difficile, à la fois si lointain et si proche, était pourtant pour nous une priorité",
+      "tekstFr": "Je pense aux collègues ultramarins qui seront privés, pour la deuxième année consécutive, du débat sur la mission Outre-mer : leur permettre de mener leur combat difficile, à la fois si lointain et si proche, était pourtant pour nous une priorité Face à ce constat, le groupe LIOT votera très majoritairement contre la première partie du projet de loi de finances pour 2026.",
+      "paragraaf": {
+       "aankondiging": "3937875",
+       "kernzin": "3937875"
+      },
+      "vertalingNl": null
+     }
+    ],
+    "ontbreekt": [
+     {
+      "afkorting": "RN",
+      "naam": "Rassemblement National",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "LFI-NFP",
+      "naam": "La France insoumise - Nouveau Front Populaire",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "DEM",
+      "naam": "Les Démocrates",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "GDR",
+      "naam": "Gauche Démocrate et Républicaine",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "UDR",
+      "naam": "Union des droites pour la République",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "NI",
+      "naam": "Non inscrit",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     }
+    ],
+    "meldingen": [
+     "RN: geen stemaankondiging in de interventie",
+     "LFI-NFP: geen stemaankondiging in de interventie",
+     "DEM: geen stemaankondiging in de interventie",
+     "GDR: geen stemaankondiging in de interventie",
+     "UDR: geen stemaankondiging in de interventie"
+    ],
+    "status": "ok",
+    "sectieRef": "3938120"
+   }
   }
  }
 }

@@ -28289,6 +28289,262 @@
   "titelBron": {
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
+  },
+  "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
+  "stemverklaringen": {
+   "VTANR5L17V10102": {
+    "regelVersie": 1,
+    "verslag": {
+     "id": "CRSANR5L17S2027O1N073",
+     "datum": "2026-11-24",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073",
+     "naam": "Assemblée nationale, compte rendu intégral (open data)"
+    },
+    "fracties": [
+     {
+      "afkorting": "RN",
+      "naam": "Rassemblement National",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "M. Frédéric Falcon",
+       "id": "793246"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "En l’état, sans nouvelle délibération, le groupe Rassemblement national votera pour ce texte, mais nous mettons en garde les groupes qui seraient tentés de réintroduire les contraintes du DPE en commission mixte paritaire.",
+      "kernzin": "La France a besoin d’un choc d’offre à tous les niveaux, aussi bien sur le marché locatif que pour la construction.",
+      "tekstFr": "La France a besoin d’un choc d’offre à tous les niveaux, aussi bien sur le marché locatif que pour la construction. En l’état, sans nouvelle délibération, le groupe Rassemblement national votera pour ce texte, mais nous mettons en garde les groupes qui seraient tentés de réintroduire les contraintes du DPE en commission mixte paritaire.",
+      "paragraaf": {
+       "aankondiging": "4238373",
+       "kernzin": "4238373"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "EPR",
+      "naam": "Ensemble pour la République",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "Mme Marie Lebec",
+       "id": "721852"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "C’est dans cet esprit et avec la volonté de poursuivre ce travail, pour répondre durablement à la crise du logement, que le groupe Ensemble pour la République votera en faveur de ce texte.",
+      "kernzin": "Notre objectif reste clair : construire davantage, faciliter l’accès au logement pour tous les Français et leur permettre de devenir propriétaires s’ils le souhaitent.",
+      "tekstFr": "Notre objectif reste clair : construire davantage, faciliter l’accès au logement pour tous les Français et leur permettre de devenir propriétaires s’ils le souhaitent. C’est dans cet esprit et avec la volonté de poursuivre ce travail, pour répondre durablement à la crise du logement, que le groupe Ensemble pour la République votera en faveur de ce texte.",
+      "paragraaf": {
+       "aankondiging": "4238388",
+       "kernzin": "4238388"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "LFI-NFP",
+      "naam": "La France insoumise - Nouveau Front Populaire",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "Mme Sandrine Nosbé",
+       "id": "841191"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Nous voterons bien évidemment contre votre texte.",
+      "kernzin": "Parce que le logement est la première des sécurités, nous en ferons la première des priorités.",
+      "tekstFr": "Parce que le logement est la première des sécurités, nous en ferons la première des priorités. Nous voterons bien évidemment contre votre texte.",
+      "paragraaf": {
+       "aankondiging": "4238567",
+       "kernzin": "4238567"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "SOC",
+      "naam": "Socialistes et apparentés",
+      "richting": "onthouding",
+      "aangekondigd": [
+       "onthouding"
+      ],
+      "spreker": {
+       "naam": "M. Iñaki Echaniz",
+       "id": "794854"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade.",
+      "kernzin": null,
+      "tekstFr": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade.",
+      "paragraaf": {
+       "aankondiging": "4237961",
+       "kernzin": null
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "DR",
+      "naam": "Droite Républicaine",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "Mme Emeline Rey-Rinchet",
+       "id": "841377"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Monsieur le ministre, vous aurez compris que le groupe de la Droite républicaine votera pour votre projet de loi.",
+      "kernzin": "Touchant tout le territoire, elles asphyxient les propriétaires en leur imposant de réaliser des travaux énergétiques dans des délais irréalistes.",
+      "tekstFr": "Touchant tout le territoire, elles asphyxient les propriétaires en leur imposant de réaliser des travaux énergétiques dans des délais irréalistes. Monsieur le ministre, vous aurez compris que le groupe de la Droite républicaine votera pour votre projet de loi.",
+      "paragraaf": {
+       "aankondiging": "4237972",
+       "kernzin": "4237972"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "ECOS",
+      "naam": "Écologiste et Social",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. Boris Tavernier",
+       "id": "841713"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Ce texte ne résoudra rien et nous voterons contre.",
+      "kernzin": null,
+      "tekstFr": "Ce texte ne résoudra rien et nous voterons contre.",
+      "paragraaf": {
+       "aankondiging": "4237975",
+       "kernzin": null
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "DEM",
+      "naam": "Les Démocrates",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "M. Romain Daubié",
+       "id": "793122"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Nous voterons ce texte, parce qu’il relance la construction, fait confiance aux élus locaux et libère des projets bloqués depuis trop longtemps.",
+      "kernzin": "On ne remplace pas une obligation de reloger par un chèque, ni le juge par un barème.",
+      "tekstFr": "On ne remplace pas une obligation de reloger par un chèque, ni le juge par un barème. Nous voterons ce texte, parce qu’il relance la construction, fait confiance aux élus locaux et libère des projets bloqués depuis trop longtemps.",
+      "paragraaf": {
+       "aankondiging": "4237992",
+       "kernzin": "4237992"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "HOR",
+      "naam": "Horizons & Indépendants",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "M. François Jolivet",
+       "id": "719778"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Vous l’aurez compris : le groupe Horizons & indépendants votera pour ce projet de loi.",
+      "kernzin": "Si la loi de finances devait être adoptée grâce à un 49.3, il faudrait que les dispositions concernant le logement que nous avons discutées soient reprises dans le texte du gouvernement.",
+      "tekstFr": "Si la loi de finances devait être adoptée grâce à un 49.3, il faudrait que les dispositions concernant le logement que nous avons discutées soient reprises dans le texte du gouvernement. Vous l’aurez compris : le groupe Horizons & indépendants votera pour ce projet de loi.",
+      "paragraaf": {
+       "aankondiging": "4238211",
+       "kernzin": "4238211"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "LIOT",
+      "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor",
+       "onthouding"
+      ],
+      "spreker": {
+       "naam": "Mme Valérie Létard",
+       "id": "227089"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Notre groupe votera majoritairement pour ; certains s’abstiendront.",
+      "kernzin": null,
+      "tekstFr": "Notre groupe votera majoritairement pour ; certains s’abstiendront.",
+      "paragraaf": {
+       "aankondiging": "4238223",
+       "kernzin": null
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "GDR",
+      "naam": "Gauche Démocrate et Républicaine",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. Stéphane Peu",
+       "id": "721270"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Pour toutes ces raisons, notre groupe votera contre ce projet de loi.",
+      "kernzin": "Vous leur avez opposé, comme vous le faites depuis dix ans, une absence ou une baisse des aides au logement HLM, la dérégulation, l’affaiblissement des droits les plus élémentaires des locataires et des ménages modestes.",
+      "tekstFr": "Vous leur avez opposé, comme vous le faites depuis dix ans, une absence ou une baisse des aides au logement HLM, la dérégulation, l’affaiblissement des droits les plus élémentaires des locataires et des ménages modestes. Pour toutes ces raisons, notre groupe votera contre ce projet de loi.",
+      "paragraaf": {
+       "aankondiging": "4238236",
+       "kernzin": "4238236"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "UDR",
+      "naam": "Union des droites pour la République",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "M. Olivier Fayssat",
+       "id": "840773"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Parce que l’Assemblée a fait progresser le texte et non parce que ses insuffisances auraient disparu, le groupe UDR votera en sa faveur.",
+      "kernzin": "Ce texte ne constitue donc pas la grande réforme dont la France a besoin, mais les débats l’ont amélioré en y introduisant une liberté que le gouvernement n’avait pas osé accorder.",
+      "tekstFr": "Ce texte ne constitue donc pas la grande réforme dont la France a besoin, mais les débats l’ont amélioré en y introduisant une liberté que le gouvernement n’avait pas osé accorder. Parce que l’Assemblée a fait progresser le texte et non parce que ses insuffisances auraient disparu, le groupe UDR votera en sa faveur.",
+      "paragraaf": {
+       "aankondiging": "4238365",
+       "kernzin": "4238365"
+      },
+      "vertalingNl": null
+     }
+    ],
+    "ontbreekt": [
+     {
+      "afkorting": "NI",
+      "naam": "Non inscrit",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     }
+    ],
+    "meldingen": [],
+    "status": "ok",
+    "sectieRef": "4237892"
+   }
   }
  }
 }

@@ -1,0 +1,200 @@
+{
+ "id": "VTANR5L17V10102",
+ "kamer": "Assemblée nationale",
+ "datum": "2026-11-24",
+ "titelFr": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (première lecture).",
+ "rol": "besluit",
+ "uitkomstFr": "l'Assemblée nationale a adopté",
+ "uitkomstCode": "adopté",
+ "uitkomstNl": "aangenomen",
+ "totaal": {
+  "voor": 362,
+  "tegen": 118,
+  "onthouding": 50,
+  "nietStemmend": 1
+ },
+ "reconciliatie": {
+  "status": "ok"
+ },
+ "fractieOpStemdatum": {
+  "status": "bevestigd",
+  "bevestigd": 12,
+  "afwijkend": 0,
+  "onbekend": 0,
+  "nietGecontroleerd": 0
+ },
+ "bron": {
+  "naam": "Assemblée nationale, Scrutins",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10102"
+ },
+ "fracties": [
+  {
+   "fractie": {
+    "id": "PO845401",
+    "afkorting": "RN",
+    "naam": "Rassemblement National"
+   },
+   "voor": 116,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845407",
+    "afkorting": "EPR",
+    "naam": "Ensemble pour la République"
+   },
+   "voor": 84,
+   "tegen": 0,
+   "onthouding": 1,
+   "nietStemmend": 1,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845413",
+    "afkorting": "LFI-NFP",
+    "naam": "La France insoumise - Nouveau Front Populaire"
+   },
+   "voor": 0,
+   "tegen": 65,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845419",
+    "afkorting": "SOC",
+    "naam": "Socialistes et apparentés"
+   },
+   "voor": 11,
+   "tegen": 1,
+   "onthouding": 42,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845425",
+    "afkorting": "DR",
+    "naam": "Droite Républicaine"
+   },
+   "voor": 45,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845439",
+    "afkorting": "ECOS",
+    "naam": "Écologiste et Social"
+   },
+   "voor": 0,
+   "tegen": 37,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845454",
+    "afkorting": "DEM",
+    "naam": "Les Démocrates"
+   },
+   "voor": 35,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845470",
+    "afkorting": "HOR",
+    "naam": "Horizons & Indépendants"
+   },
+   "voor": 31,
+   "tegen": 0,
+   "onthouding": 2,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845485",
+    "afkorting": "LIOT",
+    "naam": "Libertés, Indépendants, Outre-mer et Territoires"
+   },
+   "voor": 18,
+   "tegen": 0,
+   "onthouding": 4,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845514",
+    "afkorting": "GDR",
+    "naam": "Gauche Démocrate et Républicaine"
+   },
+   "voor": 0,
+   "tegen": 15,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO872880",
+    "afkorting": "UDR",
+    "naam": "Union des droites pour la République"
+   },
+   "voor": 15,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO840056",
+    "afkorting": "NI",
+    "naam": "Non inscrit"
+   },
+   "voor": 7,
+   "tegen": 0,
+   "onthouding": 1,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  }
+ ]
+}

@@ -110,3 +110,18 @@ main.fpmain { max-width: 1180px; margin: 0 auto; padding: 8px 32px 40px; }
   .insts { grid-template-columns: 1fr; }
 }
 @media (min-width: 1000px) { .terugbalk small { max-width: 900px; } }
+
+/* Voor en tegen */
+.voortegen { margin-top: 22px; }
+.pgroep { border-top: 1px solid #f0e9e8; padding: 10px 0; }
+.pgroep > summary { font: 600 17px Poppins, sans-serif; color: #252324; list-style: none; display: flex; align-items: center; gap: 4px; min-height: 36px; cursor: pointer; }
+.pgroep > summary::-webkit-details-marker { display: none; }
+.pgroep > summary:after { content: "▾"; margin-left: auto; color: #800000; }
+.pgroep[open] > summary:after { content: "▴"; }
+.teller { font: 600 13px Mulish, sans-serif; color: #665f60; margin-left: 6px; }
+.citaat { margin: 12px 0 0; padding: 12px 14px; border-radius: 10px; background: #fbf9f7; border-left: 4px solid var(--onth); }
+.citaat.v { border-left-color: var(--voor); } .citaat.t { border-left-color: var(--tegen); }
+.citaat figcaption { font-size: 14px; } .citaat figcaption small { display: block; color: #665f60; font-size: 13px; }
+.citaat blockquote { margin: 8px 0 6px; font-size: 15.5px; line-height: 1.6; }
+.citaat .vertaling { font-size: 13px; color: #665f60; font-style: italic; margin: 2px 0 6px; }
+.citaat .klein { margin: 4px 0 0; }

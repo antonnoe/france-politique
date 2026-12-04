@@ -1,0 +1,240 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<compteRendu xmlns="http://schemas.assemblee-nationale.fr/referentiel">
+  <uid>CRSANR5L17S2025O1N164</uid>
+  <seanceRef>RUANR5L17S2025IDS29299</seanceRef>
+  <sessionRef>SCR5A2025O1</sessionRef>
+  <metadonnees>
+    <dateSeance>20250408150000000</dateSeance>
+    <dateSeanceJour>mardi 08 avril 2025</dateSeanceJour>
+    <numSeanceJour>1</numSeanceJour>
+    <numSeance>164</numSeance>
+    <typeAssemblee>AN</typeAssemblee>
+    <legislature>17</legislature>
+    <session>Session ordinaire 2024-2025</session>
+    <nomFichierJo>20250164</nomFichierJo>
+    <validite>valide</validite>
+    <etat>complet</etat>
+    <diffusion>public</diffusion>
+    <version>avant_JO</version>
+    <environnement>PROD</environnement>
+    <heureGeneration>2025-04-14T12:19:10.000+02:00</heureGeneration>
+    
+  </metadonnees>
+  <contenu>
+<point nivpoint="1" valeur_ptsodj="2" ordinal_prise="7" id_preparation="2665281" ordre_absolu_seance="381" code_grammaire="TITRE_TEXTE_DISCUSSION" code_style="Titre" code_parole="" sommaire="1" id_syceron="3702217" valeur=" (n[[o]] 1199)">
+      <orateurs/>
+      <texte>Renforcer les conditions d’accès à la nationalité française à Mayotte</texte>
+    </point>
+<point nivpoint="2" valeur_ptsodj="2" ordinal_prise="7" id_preparation="2665282" ordre_absolu_seance="382" code_grammaire="SOUS_TITRE_TEXTE_DISCUSSION" code_style="Sous-tit_info" code_parole="" sommaire="1" id_syceron="3702218" valeur="">
+      <orateurs/>
+      <texte>Commission mixte paritaire</texte>
+      
+    </point>
+<point nivpoint="2" valeur_ptsodj="2" ordinal_prise="7" id_preparation="2665284" ordre_absolu_seance="384" code_grammaire="PRESENTATION_1_0" code_style="Sous-tit_p_cap" code_parole="" sommaire="1" id_syceron="3702220" valeur="">
+      <orateurs/>
+      <texte>Présentation</texte>
+      
+      
+      
+      
+    </point>
+<point nivpoint="2" valeur_ptsodj="2" ordinal_prise="8" id_preparation="2665390" ordre_absolu_seance="425" code_grammaire="MOTION_RP_1_1" code_style="Sous-tit_p_cap" code_parole="" sommaire="1" id_syceron="3702367" valeur=" (n[[o]] 1199)">
+      <orateurs/>
+      <texte>Motion de rejet préalable</texte>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </point>
+<point nivpoint="2" valeur_ptsodj="2" ordinal_prise="9" id_preparation="2665483" ordre_absolu_seance="529" code_grammaire="DISC_GENERALE_1" code_style="Sous-tit_p_cap" code_parole="" sommaire="1" id_syceron="3703147" valeur="" bibard="">
+      <orateurs/>
+      <texte>Discussion générale</texte>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </point>
+<point nivpoint="2" valeur_ptsodj="2" ordinal_prise="13" id_preparation="2665208" ordre_absolu_seance="701" code_grammaire="VOTE_ENS_PPL_S_1_10" code_style="Sous-tit_p_cap" code_parole="" sommaire="1" id_syceron="3704122" valeur=" (n[[o]] 1199)">
+      <orateurs/>
+      <texte>Vote sur l’ensemble</texte>
+      
+      
+      
+      
+      <point nivpoint="99" valeur_ptsodj="2" ordinal_prise="14" id_preparation="2665615" ordre_absolu_seance="706" code_grammaire="SUSP_SEANCE_1_1" code_style="Suspension rappel" code_parole="" sommaire="1" id_syceron="3702325" valeur="">
+        <orateurs/>
+        <texte>
+          <italique>Suspension et reprise de la séance</italique>
+        </texte>
+        
+        
+        
+      </point>
+</contenu>
+</compteRendu>

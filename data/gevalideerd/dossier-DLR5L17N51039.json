@@ -844,6 +844,293 @@
   "titelBron": {
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
+  },
+  "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
+  "stemverklaringen": {
+   "VTANR5L17V738": {
+    "regelVersie": 1,
+    "verslag": {
+     "id": "CRSANR5L17S2025O1N094",
+     "datum": "2025-02-06",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+     "naam": "Assemblée nationale, compte rendu intégral (open data)"
+    },
+    "fracties": [
+     {
+      "afkorting": "RN",
+      "naam": "Rassemblement National",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "Mme Anchya Bamana",
+       "id": "842279"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Notre groupe votera sans hésiter pour ce texte.",
+      "kernzin": "J’ai bien compris que l’on « blablate » sur Mayotte et que l’on ne veut pas s’attaquer franchement à ses problèmes.",
+      "tekstFr": "J’ai bien compris que l’on « blablate » sur Mayotte et que l’on ne veut pas s’attaquer franchement à ses problèmes. Notre groupe votera sans hésiter pour ce texte.",
+      "paragraaf": {
+       "aankondiging": "3623978",
+       "kernzin": "3623975"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "EPR",
+      "naam": "Ensemble pour la République",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "M. Vincent Caure",
+       "id": "842311"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Nous voterons pour cette proposition, puisque le ministre s’est engagé à faire en sorte que le texte retourne pour une deuxième lecture à l’Assemblée.",
+      "kernzin": "…vous avez été responsables tout au long de la journée d’une obstruction délibérée.",
+      "tekstFr": "…vous avez été responsables tout au long de la journée d’une obstruction délibérée. Nous voterons pour cette proposition, puisque le ministre s’est engagé à faire en sorte que le texte retourne pour une deuxième lecture à l’Assemblée.",
+      "paragraaf": {
+       "aankondiging": "3623989",
+       "kernzin": "3623987"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "SOC",
+      "naam": "Socialistes et apparentés",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "Mme Colette Capdevielle",
+       "id": "608264"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Notre groupe votera contre ce texte et le combattra jusqu’au bout de la procédure législative, soyez-en assurés.",
+      "kernzin": null,
+      "tekstFr": "Notre groupe votera contre ce texte et le combattra jusqu’au bout de la procédure législative, soyez-en assurés.",
+      "paragraaf": {
+       "aankondiging": "3624021",
+       "kernzin": null
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "DEM",
+      "naam": "Les Démocrates",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "Mme Marina Ferrari",
+       "id": "795120"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "En cela la proposition de loi va dans le bon sens et c’est pourquoi nous la voterons, en attendant la seconde lecture à l’occasion de laquelle, j’y insiste, nous serons très vigilants.",
+      "kernzin": "En ce qui concerne la question migratoire, nous ne céderons ni au diktat ou aux solutions des extrêmes, ni à l’aveuglement face à la réalité.",
+      "tekstFr": "En ce qui concerne la question migratoire, nous ne céderons ni au diktat ou aux solutions des extrêmes, ni à l’aveuglement face à la réalité. En cela la proposition de loi va dans le bon sens et c’est pourquoi nous la voterons, en attendant la seconde lecture à l’occasion de laquelle, j’y insiste, nous serons très vigilants.",
+      "paragraaf": {
+       "aankondiging": "3623905",
+       "kernzin": "3623905"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "HOR",
+      "naam": "Horizons & Indépendants",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "Mme Naïma Moutchou",
+       "id": "720908"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Le groupe Horizons & indépendants votera le texte.",
+      "kernzin": null,
+      "tekstFr": "Le groupe Horizons & indépendants votera le texte.",
+      "paragraaf": {
+       "aankondiging": "3623909",
+       "kernzin": null
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "LIOT",
+      "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "Mme Estelle Youssouffa",
+       "id": "796078"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Le groupe LIOT votera pour la limitation du droit du sol à Mayotte.",
+      "kernzin": null,
+      "tekstFr": "Le groupe LIOT votera pour la limitation du droit du sol à Mayotte.",
+      "paragraaf": {
+       "aankondiging": "3623923",
+       "kernzin": null
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "GDR",
+      "naam": "Gauche Démocrate et Républicaine",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "Mme Émeline K/Bidi",
+       "id": "795998"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Nous voterons bien évidemment contre cette proposition de loi mais sachez que nous ne le faisons pas pour des raisons purement idéologiques,…",
+      "kernzin": "C’est ce qui pose problème à Mayotte : les Français ne peuvent plus y vivre correctement parce que vous considérez que le vrai problème, ce sont les étrangers, ce qui est complètement faux.",
+      "tekstFr": "C’est ce qui pose problème à Mayotte : les Français ne peuvent plus y vivre correctement parce que vous considérez que le vrai problème, ce sont les étrangers, ce qui est complètement faux. Nous voterons bien évidemment contre cette proposition de loi mais sachez que nous ne le faisons pas pour des raisons purement idéologiques,…",
+      "paragraaf": {
+       "aankondiging": "3623946",
+       "kernzin": "3623946"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "UDR",
+      "naam": "UDR",
+      "richting": "voor",
+      "aangekondigd": [
+       "voor"
+      ],
+      "spreker": {
+       "naam": "M. Éric Michoux",
+       "id": "841769"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Nous voterons cette proposition de loi, malgré son manque d’ambition.",
+      "kernzin": "Une petite action valant mieux que le statu quo, tout ce qui est à même de soulager le fardeau de nos compatriotes mahorais est bon à prendre.",
+      "tekstFr": "Une petite action valant mieux que le statu quo, tout ce qui est à même de soulager le fardeau de nos compatriotes mahorais est bon à prendre. Nous voterons cette proposition de loi, malgré son manque d’ambition.",
+      "paragraaf": {
+       "aankondiging": "3623961",
+       "kernzin": "3623961"
+      },
+      "vertalingNl": null
+     }
+    ],
+    "ontbreekt": [
+     {
+      "afkorting": "LFI-NFP",
+      "naam": "La France insoumise - Nouveau Front Populaire",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "DR",
+      "naam": "Droite Républicaine",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "ECOS",
+      "naam": "Écologiste et Social",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "NI",
+      "naam": "Non inscrit",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     }
+    ],
+    "meldingen": [
+     "LFI-NFP: geen stemaankondiging in de interventie",
+     "DR: geen stemaankondiging in de interventie",
+     "ECOS: geen stemaankondiging in de interventie"
+    ],
+    "status": "ok",
+    "sectieRef": "3623867"
+   },
+   "VTANR5L17V1308": {
+    "regelVersie": 1,
+    "verslag": {
+     "id": "CRSANR5L17S2025O1N164",
+     "datum": "2025-04-08",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N164",
+     "naam": "Assemblée nationale, compte rendu intégral (open data)"
+    },
+    "fracties": [],
+    "ontbreekt": [
+     {
+      "afkorting": "RN",
+      "naam": "Rassemblement National",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "EPR",
+      "naam": "Ensemble pour la République",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "LFI-NFP",
+      "naam": "La France insoumise - Nouveau Front Populaire",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "SOC",
+      "naam": "Socialistes et apparentés",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "DR",
+      "naam": "Droite Républicaine",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "ECOS",
+      "naam": "Écologiste et Social",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "DEM",
+      "naam": "Les Démocrates",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "HOR",
+      "naam": "Horizons & Indépendants",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "LIOT",
+      "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "GDR",
+      "naam": "Gauche Démocrate et Républicaine",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "UDR",
+      "naam": "UDR",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "NI",
+      "naam": "Non inscrit",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     }
+    ],
+    "meldingen": [
+     "Het verslag bevat geen sectie 'Explications de vote' voor deze stemming."
+    ],
+    "status": "geen-sectie"
+   }
   }
  }
 }

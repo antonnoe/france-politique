@@ -55,7 +55,9 @@ test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; al
   for (const id of DOSSIER_IDS) {
     const l = onbekendLijst(laad(id)).join("\n");
     assert.match(l, /inwerkingtreding/);
-    assert.match(l, /stemverklaringen/);
+    // De regel over ontbrekende stemverklaringen staat er alleen als het blok "Voor en tegen" voor de hoofdstemming niet gevuld is.
+    const d = laad(id), hoofd = hoofdStemmingen(d), gevuld = hoofd.some((s) => d.stemverklaringen?.[s.id]?.status === "ok");
+    assert.equal(/stemverklaringen/.test(l), hoofd.length > 0 && !gevuld, id);
   }
   const lopend = laad("DLR5L17N54608");
   assert.equal(lopend.procedureStand.mogelijkVerouderd, true);

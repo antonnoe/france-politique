@@ -371,6 +371,164 @@
   "titelBron": {
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/restaurer_systeme_retraite_juste_annulation_dernieres_reformes"
+  },
+  "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
+  "stemverklaringen": {
+   "VTANR5L17V217": {
+    "regelVersie": 1,
+    "verslag": {
+     "id": "CRSANR5L17S2025O1N030",
+     "datum": "2024-10-31",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030",
+     "naam": "Assemblée nationale, compte rendu intégral (open data)"
+    },
+    "fracties": [
+     {
+      "afkorting": "EPR",
+      "naam": "Ensemble pour la République",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. Charles Sitzenstuhl",
+       "id": "794802"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Le groupe Ensemble pour la République présidé par Gabriel Attal votera contre le texte.",
+      "kernzin": null,
+      "tekstFr": "Le groupe Ensemble pour la République présidé par Gabriel Attal votera contre le texte.",
+      "paragraaf": {
+       "aankondiging": "3548166",
+       "kernzin": null
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "SOC",
+      "naam": "Socialistes et apparentés",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. Boris Vallaud",
+       "id": "719930"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Les socialistes voteront donc contre cette réforme – et vous pouvez ajouter mon nom et le nom de beaucoup d’autres ici sur la longue liste des ennemis de l’extrême droite , ceux qui ne céderont jamais rien et qui ne mentiront jamais au peuple.",
+      "kernzin": "Au contraire, vous êtes les ennemis de la République sociale, comme vous êtes les ennemis de la République !",
+      "tekstFr": "Au contraire, vous êtes les ennemis de la République sociale, comme vous êtes les ennemis de la République ! Les socialistes voteront donc contre cette réforme – et vous pouvez ajouter mon nom et le nom de beaucoup d’autres ici sur la longue liste des ennemis de l’extrême droite , ceux qui ne céderont jamais rien et qui ne mentiront jamais au peuple.",
+      "paragraaf": {
+       "aankondiging": "3547058",
+       "kernzin": "3547058"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "ECOS",
+      "naam": "Écologiste et Social",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. Benjamin Lucas-Lundy",
+       "id": "795636"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Nous ne voterons donc pas ce non-texte, parce qu’il ment aux Français sur ses intentions,…",
+      "kernzin": "Il restera tout de même, dans nos archives – si quelqu’un vient à les consulter un jour –, l’aveu de Mme Le Pen sur la retraite à 66 ans, comme l’a rappelé Hadrien Clouet, la baisse des pensions, votre volonté de recourir à la capitalisation et l’absence totale de solutions de financement faisant reposer l’effort sur les plus privilégiés : c’est une farce aussi grossière que grotesque !",
+      "tekstFr": "Il restera tout de même, dans nos archives – si quelqu’un vient à les consulter un jour –, l’aveu de Mme Le Pen sur la retraite à 66 ans, comme l’a rappelé Hadrien Clouet, la baisse des pensions, votre volonté de recourir à la capitalisation et l’absence totale de solutions de financement faisant reposer l’effort sur les plus privilégiés : c’est une farce aussi grossière que grotesque ! Nous ne voterons donc pas ce non-texte, parce qu’il ment aux Français sur ses intentions,…",
+      "paragraaf": {
+       "aankondiging": "3547094",
+       "kernzin": "3547089"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "DEM",
+      "naam": "Les Démocrates",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. Philippe Vigier",
+       "id": "331582"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Le groupe Les Démocrates ne votera pas votre réforme et je vais vous expliquer pourquoi.",
+      "kernzin": "Nous avons donc assisté à ces feux d’artifice qui se transforment en feux de Bengale, avec Thomas Ménagé en artificier d’un jour.",
+      "tekstFr": "Nous avons donc assisté à ces feux d’artifice qui se transforment en feux de Bengale, avec Thomas Ménagé en artificier d’un jour. Le groupe Les Démocrates ne votera pas votre réforme et je vais vous expliquer pourquoi.",
+      "paragraaf": {
+       "aankondiging": "3547112",
+       "kernzin": "3547112"
+      },
+      "vertalingNl": null
+     },
+     {
+      "afkorting": "HOR",
+      "naam": "Horizons & Indépendants",
+      "richting": "tegen",
+      "aangekondigd": [
+       "tegen"
+      ],
+      "spreker": {
+       "naam": "M. François Gernigon",
+       "id": "794234"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": "Comme de nombreux autres groupes, nous voterons contre ce texte, pour des raisons de fond et par responsabilité, contrairement aux collègues du NFP qui voteront contre pour des raisons politiques – afin de se réserver la primeur d’une abrogation irresponsable et délétère.",
+      "kernzin": "Grâce aux travaux de la commission, ce texte n’est plus – c’est heureux.",
+      "tekstFr": "Grâce aux travaux de la commission, ce texte n’est plus – c’est heureux. Comme de nombreux autres groupes, nous voterons contre ce texte, pour des raisons de fond et par responsabilité, contrairement aux collègues du NFP qui voteront contre pour des raisons politiques – afin de se réserver la primeur d’une abrogation irresponsable et délétère.",
+      "paragraaf": {
+       "aankondiging": "3548160",
+       "kernzin": "3548158"
+      },
+      "vertalingNl": null
+     }
+    ],
+    "ontbreekt": [
+     {
+      "afkorting": "RN",
+      "naam": "Rassemblement National",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "DR",
+      "naam": "Droite Républicaine",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "LIOT",
+      "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "GDR",
+      "naam": "Gauche Démocrate et Républicaine",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "UDR",
+      "naam": "UDR",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     },
+     {
+      "afkorting": "NI",
+      "naam": "Non inscrit",
+      "reden": "geen stemverklaring gevonden in het verslag"
+     }
+    ],
+    "meldingen": [
+     "RN: geen stemaankondiging in de interventie",
+     "DR: geen stemaankondiging in de interventie",
+     "LIOT: geen stemaankondiging in de interventie"
+    ],
+    "status": "ok",
+    "sectieRef": "3546942"
+   }
   }
  }
 }

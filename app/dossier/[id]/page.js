@@ -3,10 +3,11 @@
 import { notFound } from "next/navigation";
 import { leesDossier } from "../../../lib/dossiers/lezen.mjs";
 import { DOSSIER_CATALOGUS } from "../../../lib/dossiers/catalogus.mjs";
-import { hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheid, stappenlijn, drieRegels, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
+import { hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheid, stappenlijn, drieRegels, voorTegen, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
 import { valideerTerugknop, leesTerugId } from "../../../lib/context/terugknop.mjs";
 import { TerugBalk, GrootTerug } from "../../components/TerugBalk.js";
 import StemmingenLijst from "../../components/StemmingenLijst.js";
+import VoorTegen from "../../components/VoorTegen.js";
 import { metBasis } from "../../../lib/pad.mjs";
 
 export async function generateMetadata({ params }) {
@@ -30,7 +31,7 @@ function Baan({ v = 0, o = 0, t = 0, n = 0, breedte = 100 }) {
   </span>;
 }
 
-function Stemming({ s }) {
+function Stemming({ s, dossier, anker = false }) {
   const t = s.totaal, m = meerderheid(t), rijen = fractieRijen(s);
   const uitslag = s.uitkomstNl ? s.uitkomstNl[0].toUpperCase() + s.uitkomstNl.slice(1) : null;
   const goed = s.uitkomstCode === "adopté";
@@ -52,6 +53,7 @@ function Stemming({ s }) {
           <tbody>{rijen.map(r => <tr key={r.afkorting + r.naam}><td>{r.afkorting}</td><td>{r.voor}</td><td>{r.tegen}</td><td>{r.onthouding}</td><td>{r.nietStemmend}</td></tr>)}</tbody></table></details>
     </> : <p className="senaat">{s.kamer === "Sénat" ? "Hoe de senatoren per fractie stemden, staat niet in de open gegevens van de Senaat. Dat tonen we dus niet." : "De verdeling per fractie is voor deze stemming niet beschikbaar of niet gecontroleerd. Dat tonen we dus niet."}</p>}
     <p className="bronregel">Bron: {s.bron?.naam ?? "Assemblée nationale"}{s.bron?.url ? <>, <a href={s.bron.url}>stemming {s.id}</a></> : null}.{s.fractieOpStemdatum?.status === "bevestigd" ? " Fractie op de stemdatum gecontroleerd: telling klopt per fractie." : ""}</p>
+    <VoorTegen dossier={dossier} stemming={s} anker={anker} />
   </div>;
 }
 
@@ -87,7 +89,7 @@ export default async function DossierPagina({ params, searchParams }) {
           <div><dt>Stand</dt><dd>{kort.stand}</dd></div>
         </dl>
         <div className="sprong" role="navigation" aria-label="Op deze pagina">
-          <a href="#procedure">Procedure</a><a href="#stemming">Stemming</a><a href="#wie">Wie beslist</a><a href="#onbekend">Onbekend</a><a href="#bronnen">Bronnen</a>
+          <a href="#procedure">Procedure</a><a href="#stemming">Stemming</a>{voorTegen(d, hoofd[0]) && <a href="#voor-tegen">Voor en tegen</a>}<a href="#wie">Wie beslist</a><a href="#onbekend">Onbekend</a><a href="#bronnen">Bronnen</a>
         </div>
       </section>
 
@@ -106,8 +108,8 @@ export default async function DossierPagina({ params, searchParams }) {
       <section className="blok" id="stemming">
         {hoofd.length ? <>
           <h2>{hoofd.length === 1 ? `Hoe stemde de ${hoofd[0].kamer === "Sénat" ? "Senaat" : "Assemblée nationale"}?` : "Hoe is er gestemd?"}</h2>
-          <Stemming s={hoofd[0]} />
-          {hoofd.slice(1).map(s => <details className="meer stemextra" key={s.id}><summary>{s.kamer}, {datumNl(s.datum)}: {s.uitkomstNl ?? "uitkomst niet vermeld"}</summary><Stemming s={s} /></details>)}
+          <Stemming s={hoofd[0]} dossier={d} anker />
+          {hoofd.slice(1).map(s => <details className="meer stemextra" key={s.id}><summary>{s.kamer}, {datumNl(s.datum)}: {s.uitkomstNl ?? "uitkomst niet vermeld"}</summary><Stemming s={s} dossier={d} /></details>)}
           {d.stemmingen.aantal > hoofd.length && <details className="meer"><summary>Alle {d.stemmingen.aantal} stemmingen over dit dossier (ook amendementen en moties)</summary>
             <p className="klein">Doorzoekbaar. Dit zijn de stemmingen in de officiële bronnen, met de Franse titel.</p><StemmingenLijst regels={regels} /></details>}
         </> : <>

@@ -1,0 +1,487 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<compteRendu xmlns="http://schemas.assemblee-nationale.fr/referentiel">
+  <uid>CRSANR5L17S2027O1N073</uid>
+  <seanceRef>RUANR5L17S2027IDS31064</seanceRef>
+  <sessionRef>SCR5A2027O1</sessionRef>
+  <metadonnees>
+    <dateSeance>20261124150000000</dateSeance>
+    <dateSeanceJour>mardi 24 novembre 2026</dateSeanceJour>
+    <numSeanceJour>2</numSeanceJour>
+    <numSeance>73</numSeance>
+    <typeAssemblee>AN</typeAssemblee>
+    <legislature>17</legislature>
+    <session>Session ordinaire 2026-2027</session>
+    <nomFichierJo>20260073</nomFichierJo>
+    <validite>valide</validite>
+    <etat>complet</etat>
+    <diffusion>public</diffusion>
+    <version>avant_JO</version>
+    <environnement>PROD</environnement>
+    <heureGeneration>2026-12-01T15:35:10.000+01:00</heureGeneration>
+    
+  </metadonnees>
+  <contenu>
+    <point nivpoint="1" valeur_ptsodj="3" ordinal_prise="7" id_preparation="3076949" ordre_absolu_seance="320" code_grammaire="TITRE_TEXTE_DISCUSSION" code_style="Titre" code_parole="" sommaire="1" id_syceron="4237889" valeur=" (n[[o]] 3188)">
+      <orateurs/>
+      <texte>Relance et décentralisation du logement</texte>
+    </point>
+    <point nivpoint="2" valeur_ptsodj="3" ordinal_prise="7" id_preparation="3076950" ordre_absolu_seance="321" code_grammaire="SOUS_TITRE_TEXTE_DISCUSSION" code_style="Sous-tit_info" code_parole="" sommaire="1" id_syceron="4237890" valeur=" ">
+      <orateurs/>
+      <texte>Vote solennel</texte>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="7" id_preparation="3076951" ordre_absolu_seance="322" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="ODJ_APPEL_DISCUSSION" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4237891" valeur=" (n[[os]] 3058, 3188)" roledebat="president">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="6949.20">L’ordre du jour appelle les explications de vote et le vote par scrutin public sur l’ensemble du projet de loi visant la relance et la décentralisation du logement (n<exposant>os</exposant> 3058, 3188).</texte>
+      </paragraphe>
+    </point>
+    <point nivpoint="2" valeur_ptsodj="3" ordinal_prise="7" id_preparation="3076952" ordre_absolu_seance="323" code_grammaire="DISC_ARTICLES_1_2" code_style="Sous-tit_p_cap" code_parole="" sommaire="1" id_syceron="4237892" valeur="">
+      <orateurs/>
+      <texte>Explications de vote</texte>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="7" id_preparation="3076953" ordre_absolu_seance="324" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4237893" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="6959.56">La parole est à M. Iñaki Echaniz.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="7" id_preparation="3076954" ordre_absolu_seance="325" id_acteur="PA794854" id_mandat="PM843263" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4237894" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Iñaki Echaniz (SOC)</nom>
+            <id>794854</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="6987.03">Ce texte était nécessaire et attendu, après des années durant lesquelles a fait défaut une véritable volonté politique de répondre à la crise du logement. Malgré cette urgence, force est de constater qu’il n’est pas à la hauteur des enjeux.<br/>Certes, des mesures recueillent notre soutien, à commencer par le lancement d’un nouveau programme de rénovation urbaine, qui est une bonne nouvelle à condition de donner aux collectivités et aux bailleurs sociaux les moyens d’agir dans la durée. Les acteurs du logement social et de la politique de la ville appellent de leurs vœux ce nouveau programme depuis plusieurs années, pour garantir à chacun un cadre de vie digne et durable.<br/>Ce texte doit aussi permettre d’accélérer les opérations de reconstruction, notamment en Gironde et dans les Landes, à la suite des tragiques incendies de l’été dernier. Lors de sa venue, le premier ministre avait promis aux sinistrés un traitement rapide des dossiers d’assurance, des relogements, des permis de construire et des indemnisations. Quatre mois après, la situation demeure extrêmement tendue et les sinistrés attendent toujours.<br/>Nous regrettons l’absence de moyens supplémentaires pour les bailleurs sociaux, mais aussi l’absence de réponses concrètes à la hausse des prix de l’immobilier et du foncier. Nous aurions également souhaité que ce texte s’attaque davantage aux déséquilibres entre les différents usages des logements, en redonnant la priorité à l’habitat permanent face à l’augmentation du nombre de logements vacants et de résidences secondaires.<br/>Les besoins spécifiques des jeunes et des étudiants auraient également mérité des réponses beaucoup plus ambitieuses. Cette absence est d’autant plus regrettable que le projet de loi de finances (PLF) pour 2027 prévoit le gel de l’aide personnalisée au logement (APL). Il est encore temps, monsieur le ministre de la ville et du logement, de revenir sur cette décision qui, une nouvelle fois, fait peser l’effort budgétaire sur les plus modestes.<br/>Nous attendions de ce texte une véritable programmation de la politique du logement, avec des moyens financiers suffisants. Ce n’est pas le cas.<br/>Nous ne pouvons que dénoncer la suppression de toutes les exigences en matière de performance énergétique des logements. Alors que ce texte proposait des ajustements acceptés et acceptables, le Rassemblement national a choisi la politique de la terre brûlée.<br/>Marronnier du Rassemblement national, la suppression de l’interdiction de louer liée au diagnostic de performance énergétique (DPE) marque un recul préoccupant, alors que la rénovation énergétique constitue un levier essentiel pour lutter contre la précarité énergétique, réduire les factures des ménages et améliorer durablement la qualité du parc de logements. Que nos concitoyens ne s’y trompent pas : avec l’extrême droite, ils paieront des loyers plus chers et des factures d’électricité plus élevées !<br/>Nous sommes aussi en désaccord avec la réintroduction au profit des maires d’un droit de veto les autorisant à s’opposer à l’attribution d’un logement à un candidat. La création d’un tel droit soulève des difficultés : outre un risque d’arbitraire, elle fait naître la possibilité que des décisions soient influencées par des considérations étrangères aux critères objectifs qui doivent présider à l’examen des demandes. Le maire n’a pas vocation à devenir un prolongement de l’autorité judiciaire, ni à se substituer aux autorités compétentes en matière de prévention et de répression des troubles à l’ordre public.<br/>Enfin, ce dispositif, qui n’est pas soutenu par les représentants institutionnels de nos maires, expose ces derniers à des pressions et à des risques. Il n’est pas souhaitable de les placer dans une telle situation, alors que nombre d’entre eux sont déjà à portée de baffe.<br/>Pour répondre aux attentes des habitants des communes concernées par les incendies, mes collègues girondins, mobilisés à leurs côtés depuis des semaines, voteront en faveur du projet de loi.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="8" id_preparation="3077426" ordre_absolu_seance="336" id_acteur="PA842117" id_mandat="-1" id_nomination_oe="PM873688" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4237960" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Vincent Jeanbrun</nom>
+            <id>842117</id>
+            <qualite>ministre de la ville et du logement</qualite>
+          </orateur>
+        </orateurs>
+        <texte stime="7093.63">Bravo !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="8" id_preparation="3077427" ordre_absolu_seance="337" id_acteur="PA794854" id_mandat="PM843263" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4237961" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Iñaki Echaniz</nom>
+            <id>794854</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="7206.38">Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade.<br/>En tout état de cause, nous continuerons de lutter pour une politique du logement digne, durable et accessible.<italique> (Applaudissements sur les bancs du groupe SOC. – Mme Christine Arrighi applaudit également.)</italique></texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="8" id_preparation="3077429" ordre_absolu_seance="339" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4237963" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="7228.63">La parole est à Mme Emeline Rey-Rinchet.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="8" id_preparation="3077430" ordre_absolu_seance="340" id_acteur="PA841377" id_mandat="PM881121" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4237964" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Emeline Rey-Rinchet (DR)</nom>
+            <id>841377</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="7250.89">Relancer le marché du logement pour améliorer le pouvoir d’achat des Français : telle a été la ligne de conduite du groupe de la Droite républicaine lors de l’examen de votre projet de loi. Avec ce texte, nous devons gérer l’urgence née de l’abandon du marché immobilier pendant près de dix ans et ses conséquences sur le pouvoir d’achat des Français.<br/>Exception faite de la loi Kasbarian, il s’agit du premier texte qui n’ajoutera pas de contrainte pour les propriétaires. Il doit au contraire permettre de créer un choc d’offre, avec la production de 2 millions de logements d’ici à 2030. Pour ce faire, il faut agir sur la construction comme sur l’habitat existant.<br/>La relance de la construction passera d’abord par la création d’un troisième programme national de renouvellement urbain (PNRU). Cet Anru 3 bénéficiera pour la première fois aux villes moyennes et aux sous-préfectures, ce qui est une bonne nouvelle pour nos territoires ruraux.<br/>Je me réjouis que notre groupe ait fait adopter la systématisation des poursuites à l’encontre des casseurs ayant dégradé des équipements financés par l’Agence nationale pour la rénovation urbaine (Anru). L’impunité financière des casseurs est terminée !<br/>Doté de 5 milliards d’euros, le programme Anru 3, constitue un investissement majeur pour nos territoires. Il est essentiel que les Français puissent suivre précisément l’utilisation de ces fonds. C’est le sens de l’amendement que nous avons fait adopter pour renforcer la transparence pour les contrats, les financements accordés et l’avancement des projets. Il matérialise une exigence de transparence et de responsabilité dans l’utilisation de l’argent des Français.<br/>Enfin, j’avais défendu en commission la nécessité d’accorder une priorité aux entreprises locales du BTP pour la réalisation de ces chantiers. Je veux remercier les groupes de gauche et de droite ayant soutenu cet acquis, qui permet le ruissellement de cet investissement massif de la nation sur nos territoires et sur l’emploi.<br/>La relance de la construction passera ensuite par les opérations d’intérêt local (OIL). Il s’agit de faire confiance aux territoires, particulièrement, au couple élus locaux-préfet. Cet outil est indispensable pour déroger au plan local d’urbanisme (PLU) : il permettra aux territoires d’éviter des délais administratifs incompatibles avec l’objectif de disposer de 2 millions de logements construits ou rénovés d’ici 2030.<br/>Au titre de la relance de la construction, notre débat a aussi introduit des dispositions destinées à accélérer la reconstruction des zones sinistrées par les incendies en Gironde et dans les Landes.<br/>Ce texte permet aussi d’agir sur l’habitat existant. Grâce à l’assouplissement de l’accès au statut de bailleur privé, les maisons individuelles bénéficieront du dispositif Jeanbrun. La réécriture de l’article 6 sur le diagnostic de performance énergétique révèle les limites d’un dispositif déconnecté de la réalité. D’une part, la fiabilité du diagnostic est contestable : les travaux de GénérationLibre décrivent parfaitement son caractère théorique, éloigné des économies d’énergie concrètement réalisables. D’autre part, les interdictions de louer sur le fondement de la classe énergétique sont les premières responsables de la rareté locative.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="8" id_preparation="3077437" ordre_absolu_seance="349" id_acteur="PA794854" id_mandat="PM843263" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4237971" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Iñaki Echaniz</nom>
+            <id>794854</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="7435.04">Mais non !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="8" id_preparation="3077438" ordre_absolu_seance="350" id_acteur="PA841377" id_mandat="PM881121" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4237972" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Emeline Rey-Rinchet</nom>
+            <id>841377</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="7449.29">Touchant tout le territoire, elles asphyxient les propriétaires en leur imposant de réaliser des travaux énergétiques dans des délais irréalistes.<br/>Monsieur le ministre, vous aurez compris que le groupe de la Droite républicaine votera pour votre projet de loi. (<italique> Applaudissements sur les bancs du groupe DR.)</italique></texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="8" id_preparation="3077440" ordre_absolu_seance="352" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4237974" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="7473.33">La parole est à M. Boris Tavernier.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="8" id_preparation="3077441" ordre_absolu_seance="353" id_acteur="PA841713" id_mandat="PM843275" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4237975" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Boris Tavernier (EcoS)</nom>
+            <id>841713</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="7494.11">« Nous vivons la pire crise du logement depuis l’après-guerre. » Ce n’est pas moi qui le dis mais M. le ministre du logement ! Voilà donc, de l’aveu même du ministre, le bilan de dix ans de macronisme. Nulle guerre, nul bombardement, nulle invasion militaire n’ont pourtant conduit à ce désastre. Non ! L’accès au logement a été dévasté par la mise en place de politiques du logement inefficaces dont nous pouvons maintenant dresser le bilan.<br/>Ces dix dernières années, le logement a été un bon sismographe du macronisme et de son crash. Pour être plus poétiques, nous dirons que ce fut une valse à trois temps.<br/>Premier temps, celui du « en même temps ». Durant l’été 2017, Emmanuel Macron réussit l’exploit de promettre qu’il n’y aurait plus personne à la rue avant la fin de l’année et, en même temps, de s’attaquer aux APL.<br/>Vint ensuite le deuxième temps. La danse laissa place à l’absence, à l’ignorance et au mépris. Oublié des remaniements, que ce soit sous Édouard Philippe, Élizabeth Borne ou Gabriel Attal, le logement n’aura pas continuellement bénéficié d’un ministère de plein exercice. Après tout, à quoi bon s’intéresser à ce qui est le premier poste de dépense des Français ? Résultat : aucune réforme d’ampleur, un sujet délaissé et une crise du logement qui s’installe.<br/>Troisième temps : le macronisme ayant fait son temps, voici la fin du bal. C’est le pire moment, celui des gages donnés à l’extrême droite. D’abord, Guillaume Kasbarian est nommé au ministère du logement et on lui donne le temps législatif nécessaire pour faire passer son indigne loi, qui met des gens à la rue. Ensuite, vint la suppression des APL pour les étudiants étrangers. Désormais, nous voilà avec ce projet de loi, qui s’est lamentablement conclu par le vote d’un amendement du gouvernement, soutenu par le seul RN, dont l’objectif était, évidemment, de tuer le droit au logement.<br/>Monsieur le ministre, pourquoi vous étonner, qu’à force de donner des gages, votre projet de loi vous échappe et que nous votions résolument contre ? Pourtant, rappelez-vous, en commission, nous nous étions abstenus et, de la même manière, ouverts aux débats et aux compromis, nous n’avions pas soutenu la motion de rejet préalable. Mais le passage chaotique de ce texte en hémicycle est venu le déséquilibrer totalement.<br/>Si, à la sortie de son examen en commission, nous avions salué la suppression des éléments les plus dangereux concernant l’attribution des logements sociaux par les maires, le texte actuel réintroduit leur droit de veto sur certaines attributions.<br/>Alors que nous avions salué le lancement d’un nouveau programme Anru, nos critiques quant à son sous-financement et à son extension à d’autres territoires, susceptibles de le détourner de sa raison d’être, n’ont pas été entendues.<br/>Sans que le moindre compromis ait été recherché, les dangers que nous avons dénoncés se sont vu confirmés. Ainsi, avec l’article 4, une niche fiscale toute neuve s’agrandit déjà, alors que son efficacité n’a pas été démontrée. Ce n’est pas grave : les autres paieront, puisque, à défaut d’être utile, elle s’annonce déjà ruineuse !<br/>Pour le reste, ce texte ne résoudra rien.<br/>Les loyers écrasent les locataires. Ce texte desserrera-t-il cet étau ? Non ! Au contraire. Avec son article 7, il ouvre la porte à de nouvelles hausses de loyers, en faisant payer la rénovation énergétique aux locataires du parc social.<br/>Nous sortons à peine d’un été meurtrier. Ce texte en tire-t-il les conséquences ? Non, ou si peu. Les micromesures intégrées à la hâte sont loin d’être suffisantes pour préparer le chaos climatique qui arrive et rafraîchir les bouilloires thermiques.<br/>Le droit au logement opposable (Dalo) est en difficulté. Ce texte vient-il le soutenir ? Non. Son article 9 propose d’expérimenter un désengagement de l’État en la matière.<br/>Continuons la critique. Votre texte permettra-t-il le développement d’une offre de logements accessibles ? Non ! Tordant le cou aux documents d’urbanisme, les articles 2 et 5 n’intègrent pas d’objectifs de mixité sociale, s’affranchissent d’un minimum de concertation locale et contournent les protections environnementales.<br/>Enfin, alors que nous entrons dans l’hiver, votre texte réduira-t-il la facture de chauffage ? Non. Il fait même tout l’inverse.<br/>À trop draguer l’extrême droite climatosceptique, vous vous êtes fiancés avec elle. Résultat : un amendement d’un député du Rassemblement national pour qui « les passoires thermiques sont une invention lexicale de la gauche » a été adopté, autorisant les multipropriétaires à louer les pires d’entre elles !<br/>Ne nous trompons pas : si cet amendement vient du RN, il a été adopté grâce à vous ! C’est vous qui avez ouvert la brèche en proposant des assouplissements à l’article 6 ; c’est vous qui avez choisi de faire examiner cet article en priorité en pleine mobilisation sociale ; c’est vous qui avez refusé une seconde délibération et, enfin, c’est vous, chers collègues de droite et macronistes qui, en grande majorité, avez soit déserté, soit voté en faveur de cet amendement.<br/>Monsieur le ministre, chers collègues du socle commun, à vouloir jouer avec le feu, vous vous êtes brûlés et les Français, eux, auront froid. Nous ne l’acceptons pas ! Ce texte ne résoudra rien et nous voterons contre.<br/>Mais, au fond, ce n’est pas une surprise. Qu’attendre d’un ministre du logement qui préfère se rendre sur le plateau de CNews plutôt qu’à la présentation du rapport annuel sur le mal-logement ? En trente ans, aucun ministre du logement n’avait séché la présentation de ce rapport essentiel. Vincent Jeanbrun, lui, l’a fait ! En la matière, il aura ainsi innové. Finalement, tel sera sans doute son bilan : conclure laborieusement et sans boussole dix ans de macronisme...<italique> (Applaudissements sur les bancs des groupes EcoS et SOC. –</italique> <italique> Mme</italique> <italique> Shéhérazade Bentorki et M. Arnaud Saint-Martin applaudissent également.)</italique></texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="8" id_preparation="3077457" ordre_absolu_seance="372" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4237991" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="7773.70">La parole est à M. Romain Daubié.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="8" id_preparation="3077458" ordre_absolu_seance="373" id_acteur="PA793122" id_mandat="PM842369" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4237992" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Romain Daubié (Dem)</nom>
+            <id>793122</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="7792.32">« La maison abrite la rêverie, la maison protège le rêveur, la maison nous permet de rêver en paix. » Ces mots de Gaston Bachelard disent mieux que tous les rapports ce qui se joue dans ce texte. Un logement n’est pas un simple actif ni une simple ligne budgétaire. C’est l’endroit où l’on élève ses enfants, où l’on se relève d’un échec ou d’une séparation, où l’on prépare l’avenir. Quand des millions de Français ne trouvent plus ce lieu, la promesse républicaine elle-même se fissure.<br/>Je veux d’abord saluer la manière dont nous avons travaillé. Après un travail exigeant en commission, celui de l’hémicycle a pris le relais, et pendant cinq jours, de 9 heures à minuit, chaque groupe a apporté sa pierre, avec ses différences et ses exigences. Je pense aux amendements de Valérie Létard sur l’Anru, adoptés à la quasi-unanimité ; au travail de notre collègue Vincent Rolland sur le logement des saisonniers, à celui du groupe Horizons sur les résidences secondaires, à celui d’Ensemble pour la République sur la location aux proches...<br/>Si nous ne sommes pas d’accord sur tout – c’est heureux –, nous avons débattu avec sérieux et respect, ce qui – reconnaissons-le – n’est pas toujours le cas dans cette enceinte. Ce texte en sort meilleur !<br/>Le groupe Démocrates a pris sa part dans ce travail. Nous avons rendu automatique le bonus de constructibilité pour transformer des bureaux vides en logements, sauf opposition motivée de la collectivité. Nous avons élargi le régime de l’établissement public Paris La Défense, ce qui permettra de loger des milliers de Franciliens et de sécuriser les opérateurs. Nous avons supprimé des contraintes pesantes qui n’apportaient rien et enrichi le régime juridique des opérations d’intérêt local, tout en précisant la notion de confort d’été.<br/>Je veux aussi redire, monsieur le ministre, pourquoi nous avons été si nombreux à refuser l’amendement du gouvernement sur le droit opposable au logement. Un droit opposable ne se transforme pas en indemnité forfaitaire fixée par arrêté. On ne remplace pas une obligation de reloger par un chèque, ni le juge par un barème.<br/>Nous voterons ce texte, parce qu’il relance la construction, fait confiance aux élus locaux et libère des projets bloqués depuis trop longtemps.<br/>Toutefois, je veux être parfaitement clair : au sein du groupe Démocrates, nous croyons tous au progrès environnemental. Tel qu’il est issu de nos débats, l’article 6 supprime purement et simplement le calendrier de sortie des passoires thermiques. Il n’est acceptable ni par les locataires, ni par les propriétaires qui ont fait l’effort de réaliser des travaux, ni par les artisans qui ont obtenu des qualifications RGE – reconnu garant de l’environnement – et adapté leur modèle économique à cette nouvelle règle.<br/>Si certains groupes ne veulent rien changer, d’autres étaient prêts à une évolution. C’est le cas du groupe Démocrates. Parmi ses trente-sept membres, les visions différaient légèrement, des plus libérales, calées sur le modèle allemand – obligation d’information donnant une base de négociation – à d’autres, distinguant l’origine de l’énergie ou préférant jouer sur les loyers et leur calcul. La ligne favorable à un assouplissement était ouverte. Donner du temps aux propriétaires, les accompagner, financer leurs travaux : oui ! Renoncer, non ! Les locataires, grelottant l’hiver car ils n’osent pas se chauffer en raison des factures et suffoquant l’été, ne peuvent pas être la variable d’ajustement de la relance. L’article 6 ne peut pas demeurer en l’état ; je compte sur la commission mixte paritaire pour retrouver le chemin de l’équilibre.<br/>Relancer le logement et protéger la planète ne relèvent pas deux causes concurrentes mais d’un même combat, visant à offrir à chacun une maison où il puisse, selon les mots de Gaston Bachelard, « rêver en paix ».<italique> (Applaudissements sur les bancs des groupes Dem et EPR. –</italique> <italique> Mme</italique> <italique> Valérie</italique> <italique> Létard applaudit également.)</italique></texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="9" id_preparation="3077294" ordre_absolu_seance="382" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238210" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="8021.35">La parole est à M. François Jolivet.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="9" id_preparation="3077295" ordre_absolu_seance="383" id_acteur="PA719778" id_mandat="PM842744" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4238211" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. François Jolivet (HOR)</nom>
+            <id>719778</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="8040.71">Le logement est la première sécurité des Français. C’est aussi le premier poste touché par la baisse du pouvoir d’achat, d’autant plus quand il n’y a qu’un salaire pour payer les charges de fonctionnement du logement, ce qui arrive souvent – ne l’oublions pas. Sans logement, il est difficile de trouver un travail, d’étudier, de fonder une famille ou même de dormir car c’est le seul endroit où l’on est en sécurité derrière une porte fermée. Les Français ne s’y trompent pas : selon une enquête de l’Ifop publiée la semaine dernière, quelque 60 % d’entre eux pensent que la situation va encore se dégrader. Ils tirent les conclusions de leur vécu car chaque famille est touchée.<br/>Derrière les chiffres, il y a des vies empêchées. Je pense à cette jeune fille, admise dans une célèbre université parisienne, qui avait obtenu 22 sur 20 à son examen. Comme elle n’était pas en classe préparatoire, elle n’a pas pu trouver de logement et a dû renoncer à son rêve. Vous imaginez sa déception et la tentation, dans une telle situation, de se tourner vers des mouvements que l’on peut qualifier d’extrêmes. Je pense aussi à cette grand-mère qui souhaitait s’installer dans un appartement plus petit au sein de son quartier, où elle peut compter sur des liens de solidarité, mais qui ne trouve rien. Veuve, elle doit assumer seule les frais de fonctionnement de son logement.<br/>Par votre intermédiaire, monsieur le ministre, permettez-moi de féliciter le premier ministre pour avoir inscrit ce texte à l’ordre du jour. Au début de nos débats, j’avais dit que ce projet de loi avançait à petits pas. Il avait cependant le mérite d’exister – il n’y en avait pas eu auparavant. Certains le jugeaient tout à fait malvenu mais il a évolué au fil de nos débats. Si certains votes négatifs ont pu survenir au fil de son examen, nous disposons désormais d’un texte. Il simplifie des procédures et érige en règle la transformation des bureaux en logements, qui était jusqu’ici une exception. Il a produit des effets : le secteur se dit que c’est déjà un bon début, même s’il serait possible d’aller plus loin. Voyons l’aspect positif des choses !<br/>J’ai une première conviction : il faut construire plus, plus vite et partout. Ce texte tend à créer les opérations d’intérêt local dont les collectivités territoriales, notamment les intercommunalités, pourront se saisir. Elles pourront aussi assumer de nouvelles responsabilités dans le domaine du logement.<br/>D’autre part, et c’est important, ce texte renforce l’Anru dans la durée. Les débats sur ce sujet ont été assez vifs, mais je salue le fait qu’il n’y ait pas eu de renoncement. Pour que la vie dans nos villes s’améliore, la transformation urbaine doit s’accompagner d’une transformation sociale – c’est ma deuxième conviction.<br/>Troisième conviction : il faut faire confiance aux maires. Ma famille politique est une famille d’élus locaux – je l’ai moi-même été. Ce texte est un véritable acte de décentralisation, qui s’accompagne de contreparties. Le centre de gravité de l’action publique est abaissé, au plus près du terrain. Les élus locaux pourront exercer de nouvelles responsabilités mais ils devront en rendre compte aux habitants.<br/>Enfin, nous avons ouvert un débat sur le diagnostic de performance énergétique. L’Assemblée est allée plus loin que votre texte, monsieur le ministre. Il faut sans doute inciter à rénover plutôt qu’interdire de louer. Pourquoi ne pas louer les logements concernés en baissant les loyers ou en supprimant les aides au logement ? C’est en effet le réseau des caisses d’allocations familiales (CAF) qui est responsable de la lutte contre l’indécence énergétique.<br/>Le logement doit redevenir ce qu’il n’aurait jamais dû cesser d’être : une infrastructure essentielle à notre pays, au même titre que l’énergie, l’eau ou les transports. D’autre part, nous sommes persuadés que l’accession à la propriété est la meilleure des retraites par capitalisation. Quand on est retraité, on subit une baisse de ses revenus : être propriétaire est alors bénéfique. Nous croyons à une France de propriétaires. Si la loi de finances devait être adoptée grâce à un 49.3, il faudrait que les dispositions concernant le logement que nous avons discutées soient reprises dans le texte du gouvernement.<br/>Vous l’aurez compris : le groupe Horizons &amp; indépendants votera pour ce projet de loi.<italique> (Applaudissements sur les bancs du groupe HOR. – Mme Annaïg Le Meur, rapporteure de la commission des affaires économiques, et M. Stéphane Travert, président de la commission des affaires économiques, applaudissent également, ainsi que M. Joël Bruneau.)</italique></texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="9" id_preparation="3077304" ordre_absolu_seance="392" id_acteur="PA332228" id_mandat="PM842816" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238220" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Thierry Benoit</nom>
+            <id>332228</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="8300.62">Excellent !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="9" id_preparation="3077305" ordre_absolu_seance="393" id_acteur="PA842117" id_mandat="-1" id_nomination_oe="PM873688" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238221" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Vincent Jeanbrun</nom>
+            <id>842117</id>
+            <qualite>ministre</qualite>
+          </orateur>
+        </orateurs>
+        <texte stime="8333.66">Merci !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="9" id_preparation="3077306" ordre_absolu_seance="394" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238222" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="8339.54">La parole est à Mme Valérie Létard.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="9" id_preparation="3077307" ordre_absolu_seance="395" id_acteur="PA227089" id_mandat="PM874597" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4238223" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Valérie Létard (LIOT)</nom>
+            <id>227089</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="8362.52">Au cours de cette heure d’explications de vote, onze ménages supplémentaires se sont inscrits sur une liste d’attente pour obtenir un logement social ; trois autres ont été expulsés de leur logement ; une personne s’est retrouvée sans domicile, et la France a mis en chantier dix-sept logements de moins que pendant la même période en 2021. Ce sont des moyennes, mais elles sont éclairantes. Ce texte n’annonce pas le Grand Soir mais il apporte des réponses attendues. Nous avons tous contribué à l’améliorer. Notre groupe votera majoritairement pour ; certains s’abstiendront.<br/>Grâce à ce texte, nous abordons des facteurs de cohésion essentiels : la confiance dans les territoires et l’exigence de politiques justes, qui prennent en compte les besoins de chacun.<br/>La confiance dans les territoires est essentielle. Élue locale, puis ministre, je ne sais que trop bien que la crise n’a pas le même visage partout. Dans les zones les plus tendues, à peine un demandeur sur vingt obtient un logement social dans l’année. Ailleurs, c’est la vacance, le bâti qui vieillit, les maisons qui se fissurent. Une règle unique ne peut pas s’appliquer à des situations aussi différentes. Ce texte fait un premier pas vers plus d’adaptation locale. Les métropoles géreront de plein droit les aides à la pierre. Les autorités organisatrices de l’habitat verront leurs compétences renforcées. Les collectivités pourront demander le lancement d’une OIL pour construire plus vite. Grâce à notre groupe, le maire retrouve sa place dans les attributions de logements sociaux, notamment par l’intermédiaire du droit de proposition, mais aussi grâce aux ajustements proposés par notre collègue Joël Bruneau.<br/>Les politiques justes constituent une exigence. Notre pays connaît un paradoxe : le taux de pauvreté, qui est globalement sous la moyenne européenne, est extrêmement élevé dans certains territoires. Dans les quartiers prioritaires, 44 % des habitants vivent sous le seuil de pauvreté, trois fois plus qu’ailleurs. Pour résorber ces disparités, le renouvellement urbain a fait ses preuves. Je l’ai constaté dans les quelque 450 quartiers du PNRU. Le PNRU 3 est indispensable et son enveloppe de 5 milliards d’euros devra être réajustée en fonction des besoins. Nous avons fait en sorte qu’elle puisse être complétée par des fonds européens. Je me réjouis d’avoir enfin obtenu grâce à votre soutien l’intégration au programme des quartiers d’habitat minier, trop longtemps oubliés.<br/>L’article 8 permet aux autorités organisatrices de l’habitat de majorer les loyers des logements sociaux au-delà des plafonds nationaux. Nous avons obtenu un garde-fou d’autant plus essentiel que le gouvernement prévoit de geler les APL : les logements du dispositif PLUS – prêt locatif à usage social – seront exclus de cette majoration, comme ceux du dispositif PLAI – prêt locatif aidé d’intégration. D’autre part, la majoration ne sera autorisée que là où la demande est satisfaite.<br/>Enfin, en ce qui concerne le statut du bailleur privé, que j’ai défendu avec mon groupe, nous avons fait supprimer le seuil de 20 % de travaux pour bénéficier du dispositif Jeanbrun. Ce seuil pénalisait les territoires où les biens sont très chers. Nous avons rendu éligible la prévention du retrait-gonflement des argiles, un risque auquel plus d’une maison sur deux est exposée. Le texte s’adapte aussi aux outre-mer.<br/>Il reste un point noir majeur, la décence énergétique. Les prix de l’énergie ont fortement augmenté cette année. Se chauffer devient difficile : 35 % des ménages ont souffert du froid l’hiver dernier. C’est dans ce contexte que l’adoption d’un amendement du Rassemblement national a supprimé l’interdiction progressive de la mise en location des passoires thermiques. Nous regrettons l’absence de seconde délibération sur ce point. Cette suppression est en effet un problème pour les locataires, qui resteront dans des logements inadaptés, hiver comme été. Elle institue une inégalité entre propriétaires : ceux qui ont fait les travaux sont pénalisés, ceux qui n’ont rien fait, récompensés. Cela pose enfin un risque pour tout un secteur qui a besoin de stabilité. Je citerai un seul chiffre, qui permet de mesurer l’ampleur des dégâts que causerait cette disposition : la rénovation représente 60 % de l’activité du secteur du bâtiment.<br/>Ministre, j’avais tenu une ligne : garder la trajectoire, mais l’adapter là où elle crée des blocages, notamment dans les copropriétés. Notre commission avait trouvé un équilibre en maintenant le calendrier tout en instaurant des dérogations limitées dans le temps. C’est désormais à la CMP qu’incombe la responsabilité de revenir sur cette disposition, qui abîmerait la politique du logement en s’attaquant à un élément clé pour le quotidien de centaines de milliers de nos concitoyens, qui verraient leur pouvoir d’achat réduit.<br/>Notre vote n’est donc pas définitivement acquis. Ce texte ne suffira pas à nous sortir de la crise du logement, mais il évitera qu’elle s’aggrave. Se loger ne doit pas être un facteur de précarité supplémentaire. Entre le poids des loyers, des charges, du chauffage, la question du logement est aussi directement celle du pouvoir d’achat.<italique> (Applaudissements sur les bancs du groupe LIOT.)</italique></texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="9" id_preparation="3077314" ordre_absolu_seance="404" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238230" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="8663.66">La parole est à M. Stéphane Peu.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="9" id_preparation="3077315" ordre_absolu_seance="405" id_acteur="PA721270" id_mandat="PM840438" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4238231" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Stéphane Peu (GDR)</nom>
+            <id>721270</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="8682.09">Pour des millions de nos concitoyens, se loger est devenu une épreuve insurmontable. C’est le cas des familles modestes, qui consacrent près d’un tiers de leurs revenus aux dépenses de logement, des étudiants et des jeunes salariés, qui cherchent vainement un logement à un prix abordable, et de celles et ceux qui vivent dans un logement mal isolé et qui redoutent chaque mois le montant de leur nouvelle facture d’énergie.<br/>En matière de logement, le bilan de dix ans de macronisme est calamiteux. Vous avez affaibli les organismes HLM, renoncé à maîtriser les prix et laissé s’effondrer la construction. L’histoire se souviendra que vous avez plongé le pays dans la plus grave crise du logement depuis la seconde guerre mondiale.<br/>Vous avez commencé par baisser les aides personnelles au logement. Chaque année, vous avez ponctionné de plus de 1 milliard d’euros les organismes de logement social. Au moment même où il fallait construire davantage de logements à loyer modéré, l’État a fragilisé ceux qui avaient pour mission de les produire. Nous avons le résultat sous les yeux : près de 3 millions de ménages attendent un logement HLM, soit 40 % de plus qu’en 2017.<br/>Pour gérer la pénurie, votre majorité a réduit les droits des locataires. Le résultat est sans surprise : en dix ans, vous avez multiplié par deux les expulsions locatives. Aujourd’hui, 350 000 de nos concitoyens sont sans domicile, soit plus du double qu’en 2012. L’an dernier, 929 personnes sont mortes dans la rue, parmi lesquelles au moins 20 enfants.<br/>Monsieur le ministre, votre projet de loi confirme ces orientations délétères.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="9" id_preparation="3077319" ordre_absolu_seance="410" id_acteur="PA842117" id_mandat="-1" id_nomination_oe="PM873688" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238235" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Vincent Jeanbrun</nom>
+            <id>842117</id>
+            <qualite>ministre</qualite>
+          </orateur>
+        </orateurs>
+        <texte stime="8728.83">Mais non !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="9" id_preparation="3077320" ordre_absolu_seance="411" id_acteur="PA721270" id_mandat="PM840438" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238236" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Stéphane Peu</nom>
+            <id>721270</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="8783.00">Vous préférez consacrer des milliards d’euros à la mise en place de nouveaux avantages fiscaux pour les investisseurs privés, plutôt que d’orienter les moyens vers la construction et la rénovation de logements à prix abordable ou l’aide à l’accession à la propriété. Vous allez jusqu’à faire supporter aux locataires du parc social une part du coût de la rénovation énergétique de leur logement. Vous annoncez certes un troisième programme de renouvellement urbain, ce que nous saluons, mais en le dotant de 5 milliards d’euros seulement, contre 12 milliards pour le programme précédent. Les moyens ne sont pas à la hauteur des besoins.<br/>Lors de l’examen du texte, nos débats n’ont permis aucun progrès. Ils ont même illustré jusqu’où pouvait aller votre stratégie de fuite en avant. L’adoption de l’amendement du Rassemblement national supprimant l’interdiction progressive de la mise en location des passoires thermiques le montre bien. Le RN propose de condamner les locataires à demeurer dans des logements indécents, loués au prix fort, au détriment de leur santé et de celle de leurs enfants, et une partie de votre majorité lui apporte son soutien ! Nous avons aussi eu droit au dépôt par le gouvernement d’un amendement qui revenait purement et simplement à supprimer le droit au logement opposable. Cet amendement a heureusement été rejeté, mais le Rassemblement national a voté pour.<br/>Monsieur le ministre, nous ne résoudrons pas la crise du logement en affaiblissant les droits de ceux qui en subissent les conséquences. Vous devriez vous souvenir des propos de Jacques Chirac : « Le droit au logement opposable, c’est un progrès social tout à fait considérable. C’est aussi un formidable levier pour l’action. » Il parlait d’or.<br/>Nous ne résoudrons pas non plus la crise du logement en repoussant indéfiniment les exigences de rénovation et de relance de la construction. Construire massivement des logements HLM accessibles aux plus modestes, maîtriser les loyers, aider les primo-accédants, soutenir la rénovation et garantir effectivement le droit de chacun à un logement digne : voilà les exigences que nous avons défendues au cours des débats. Vous leur avez opposé, comme vous le faites depuis dix ans, une absence ou une baisse des aides au logement HLM, la dérégulation, l’affaiblissement des droits les plus élémentaires des locataires et des ménages modestes. Pour toutes ces raisons, notre groupe votera contre ce projet de loi.<italique> (Applaudissements sur les bancs du groupe GDR. – Mme Shéhérazade Bentorki et M. Iñaki Echaniz applaudissent également.)</italique></texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077010" ordre_absolu_seance="415" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238364" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="8945.97">La parole est à M. Olivier Fayssat.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077011" ordre_absolu_seance="416" id_acteur="PA840773" id_mandat="PM842456" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4238365" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Olivier Fayssat (UDR)</nom>
+            <id>840773</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="8968.34">Nous retiendrons de ce gouvernement qu’il a le curieux talent de construire les obstacles plus rapidement que les logements. Lorsque les logements manquent, vous annoncez un nouveau plan pour le logement. À force de traiter la pénurie par des circulaires, vous finissez par oublier qu’un appartement ne sort jamais d’un décret.<br/>La crise du logement est d’abord une crise de la liberté d’agir, car aucun logement ne se construit si personne n’accepte de prendre le risque d’investir. Mais avant même de poser la première pierre, l’investisseur doit parfois patienter des années pour obtenir les autorisations nécessaires. Pendant ce temps, les intérêts continuent de courir, le prix du logement augmente avant même qu’il existe. Lorsque le projet est abandonné, une famille se retrouve sans logement.<br/>Le projet de loi du gouvernement apporte quelques réponses. Les opérations d’intérêt local permettront de déroger à certaines règles d’urbanisme, mais ce mécanisme reste un aveu. Si l’on doit demander une exception pour construire, c’est que la règle est devenue l’obstacle. Montesquieu l’écrivait, « les lois inutiles affaiblissent les lois nécessaires ». Le gouvernement semble en avoir tiré une autre leçon : plutôt que de lever les obstacles, il délivre des autorisations pour les contourner.<br/>La même logique prévaut pour l’investissement locatif. L’élargissement du dispositif d’amortissement constitue une avancée, mais aucun avantage fiscal ne compensera durablement l’instabilité des règles. Un investissement locatif se préparant sur vingt ans, on ne peut en modifier le régime à chaque budget.<br/>La France a besoin de propriétaires qui louent, car derrière chaque bailleur découragé, il y a un étudiant qui cherche un studio ou une famille qui attend plus grand. C’est pourquoi le vote sur le DPE change profondément notre appréciation de ce texte. Grâce à un amendement de nos alliés du Rassemblement national, l’Assemblée a supprimé les interdictions de mise en location fondées sur les classes énergétiques. C’est une avancée considérable pour tous les Français qui cherchent désespérément à se loger.<br/>Une étiquette ne rénove pas un immeuble et lorsqu’une copropriété ne peut financer les travaux, l’interdiction de louer ne rend aucun logement plus confortable : elle prive simplement un ménage d’un toit. Nous voulons des rénovations réelles adaptées aux possibilités des propriétaires et nous refusons que la politique énergétique se transforme en machine à retirer des logements du marché. J’invite donc le gouvernement à respecter jusqu’au terme de la navette cette décision de l’Assemblée.<br/>Au-delà de cette avancée, l’UDR défend une ambition différente : nous voulons une France de propriétaires. La propriété n’est pas un privilège à soupçonner, c’est la liberté de transmettre le fruit de son travail et une sécurité pour la retraite. C’est pourquoi nous défendons une fiscalité plus stable et une meilleure mobilité du patrimoine. Voilà pourquoi nous voulons faciliter l’accession des familles qui s’agrandissent, notamment par le prêt à taux zéro.<br/>Cette liberté doit également prévaloir au niveau local. Les dispositions adoptées sur l’attribution des logements sociaux renforcent utilement le rôle du maire. C’est important, car la solidarité doit permettre à ceux qui travaillent de se loger près de leur emploi. Le maire, parce qu’il connaît sa commune, doit peser réellement sur les décisions.<br/>Enfin, le nouveau programme de renouvellement urbain mobilisera 5 milliards d’euros. Dépenser davantage ne suffit pas à réparer les conséquences d’une politique qui ne change pas. Il ne suffit plus de financer la réparation de quartiers que l’insécurité continue d’abîmer. L’argent public doit produire des résultats vérifiables. Notre État endetté n’a plus les moyens de remplacer les investisseurs qu’il a lui-même découragés.<br/>Ce texte ne constitue donc pas la grande réforme dont la France a besoin, mais les débats l’ont amélioré en y introduisant une liberté que le gouvernement n’avait pas osé accorder. Parce que l’Assemblée a fait progresser le texte et non parce que ses insuffisances auraient disparu, le groupe UDR votera en sa faveur.<italique> (Applaudissements sur les bancs des groupes UDR et RN.)</italique></texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077018" ordre_absolu_seance="426" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238372" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9226.18">La parole est à M. Frédéric Falcon.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077019" ordre_absolu_seance="427" id_acteur="PA793246" id_mandat="PM842429" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4238373" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Frédéric Falcon (RN)</nom>
+            <id>793246</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9240.87">Je ne referai pas, une énième fois, le diagnostic de la crise du logement, que chacun partage ici. Après une décennie de désintérêt, la prise de conscience des gouvernements successifs aura décidément été longue. Face à cette situation, ce projet de loi comporte des avancées. Nous les reconnaissons et nous nous en satisfaisons, même si elles restent timides. Toutefois, soyons lucides, ce texte ne lève pas les blocages fondamentaux qui empêchent une construction massive de logements. En l’état, nous n’atteindrons pas l’objectif de 400 000 logements par an.<br/>Le logement doit s’inscrire dans une vision globale qui intègre l’aménagement du territoire, la ruralité, les villes moyennes et pas seulement les métropoles.<br/>Cette vision suppose d’abord la suppression de la loi relative à la solidarité et au renouvellement urbains (SRU). Les amendements que nous avions déposés en ce sens ont été considérés comme des cavaliers législatifs, nous le regrettons. Cependant, nous n’avons pas attendu la loi SRU pour construire du logement social en France, d’autant qu’elle a surtout servi à sanctionner des communes et à opposer l’État aux maires.<br/>Ce qu’il faudra construire avec les maires, ce n’est pas l’amende, mais la confiance. C’est la priorité nationale, qui garantira que les logements sociaux bénéficient d’abord aux Français. C’est le retour de l’ordre, qui rassurera les habitants et les élus. C’est la vente d’une partie du parc HLM aux locataires et un plan massif d’accession sociale à la propriété. Tout cela incitera les maires à construire davantage de logements sociaux.<br/>La suppression des contraintes liées au DPE, qui ont contribué à réduire de moitié les annonces locatives en cinq ans, remettra des centaines de milliers de logements sur le marché, en nous libérant de décrets qui, du jour au lendemain, imposent de nouvelles méthodes de calcul et rendent les logements louables ou inlouables. Cela mettra fin aux congés massifs pour vente de propriétaires qui, en période de quasi-récession, se retrouvent dans l’incapacité financière ou technique de réaliser des travaux. Tout a été dit sur ces dérives, jusqu’aux logements qui, dans 60 % des cas, demeurent classés E, F ou G après travaux, restant ainsi inlouables d’ici à 2034. Sortons de cette folie qui a conduit à retirer des centaines de milliers de logements du marché au moment où les Français en manquent et revenons à la situation de 2021. Laissons le marché tirer vers le haut le parc immobilier.<br/>Nous n’avons pas attendu la loi « climat et résilience » pour vouloir améliorer l’isolation et la rénovation du parc locatif. À ce titre, le Rassemblement national veut atteindre les objectifs fixés par le rapport de Jean Pisani-Ferry et de Selma Mahfouz avec le dispositif 100 % Rénov’ : 21 milliards d’euros injectés chaque année, soit 147 milliards sur sept ans, grâce à un prêt à taux zéro garanti par l’État, mis à la disposition des propriétaires bailleurs, des propriétaires occupants et des collectivités, pour isoler, électrifier et rafraîchir les logements.<br/>Ce dispositif est bien plus puissant que MaPrimeRénov’ qui coûte 4 milliards d’euros par an, mais il coûtera aux finances publiques moins de 700 millions d’euros au terme du quinquennat, car il s’agit de prêts remboursés et non de subventions. C’est un véritable plan de relance anti-récession qui s’appuie sur nos filières industrielles et sur l’artisanat français.<br/>Ce dispositif sera ouvert à tous les propriétaires, sans condition de revenus, contrairement à MaPrimeRénov’, et sans condition d’âge. Il financera les travaux jusqu’à 50 % de la valeur du bien, quand l’éco-PTZ est plafonné à 50 000 euros, avec de petites mensualités correspondant à 50 % du gain de pouvoir d’achat théorique, le capital restant étant remboursé au moment de la vente ou de la succession. Enfin, il permet de climatiser, contrairement à l’éco-prêt à taux zéro. Nous privilégions ainsi l’incitation plutôt que l’interdiction, l’accompagnement plutôt que la sanction, tout en améliorant massivement la valeur des logements des Français.<br/>Mais comment mettre fin à la précarité énergétique des Français sans parler de leurs factures qui explosent ? Depuis 2017, le tarif réglementé de l’électricité a augmenté de plus de 40 %. C’est la responsabilité directe des gouvernements successifs qui ont refusé, budget après budget, d’amener la TVA sur l’énergie de 20 à 5,5 %. Nous voulons que les Français retrouvent un prix de l’électricité fondé sur son coût de production réel, sur la puissance de notre parc nucléaire, loin des règles absurdes du marché européen de l’énergie. La France a besoin d’un choc d’offre à tous les niveaux, aussi bien sur le marché locatif que pour la construction.<br/>En l’état, sans nouvelle délibération, le groupe Rassemblement national votera pour ce texte, mais nous mettons en garde les groupes qui seraient tentés de réintroduire les contraintes du DPE en commission mixte paritaire. On ne peut pas promettre une chose dans les meetings ou sur les plateaux télé et voter l’inverse en catimini, en commission, pour plaire à tout prix à la gauche.<br/>Marine Le Pen a dessiné, à Hénin-Beaumont, son projet logement en rupture avec la décroissance : un toit pour chaque Français, du confort, une construction massive, des loyers et des charges qui redeviennent accessibles, la priorité nationale dans le logement social, la confiance rendue aux maires et aux propriétaires et enfin – sujet souvent absent des réflexions depuis quarante ans – le retour du beau, ce bien collectif qui doit devenir accessible à tous.<italique> (Applaudissements sur les bancs des groupes RN et UDR.)</italique></texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077025" ordre_absolu_seance="438" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238379" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9525.49">La parole est à Mme Marie Lebec.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077026" ordre_absolu_seance="439" id_acteur="PA721852" id_mandat="PM843464" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4238380" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Marie Lebec (EPR)</nom>
+            <id>721852</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9550.82">Après une semaine de débats, nous allons nous prononcer sur un texte sur le logement, attendu par les professionnels du secteur, alors que le logement se trouve au cœur des préoccupations des Français. Nos échanges de la semaine dernière l’ont rappelé : la crise du logement est profonde, elle a plusieurs visages et touche nombre de nos concitoyens, partout dans le pays. Cette crise appelle des réponses pragmatiques, adaptées aux réalités locales, pour construire plus de logements, faciliter l’accès au logement social, rénover le parc immobilier, mais aussi permettre aux Français de devenir propriétaires.<br/>Au nom du groupe Ensemble pour la République, je veux d’abord saluer le travail du gouvernement et de notre collègue rapporteure, Annaïg Le Meur. L’examen de ce texte a donné lieu à des débats constructifs et à des échanges qui ont permis de faire avancer plusieurs dispositions et d’adopter des mesures de bon sens, ce dont nous nous félicitons.<br/>Elles permettent de relancer la construction, notamment grâce au rétablissement de la version initiale des opérations d’intérêt local. Ce dispositif donnera un nouvel élan à la construction dans les territoires où les besoins en logements sont critiques, en apportant davantage de souplesse au bénéfice des élus locaux sous le contrôle du préfet. C’est concret et pragmatique.<br/>Nous avons soutenu l’extension de votre dispositif fiscal, monsieur le ministre, pour relancer l’investissement locatif privé. Contrairement à ce que voudrait nous faire croire La France insoumise, il ne s’agit pas simplement de soutenir les propriétaires, mais de rendre davantage de logements disponibles à la location. Aujourd’hui, plus que jamais, nous en avons besoin.<br/>Notre ambition doit aussi se porter sur les quartiers existants. À ce titre, le troisième programme national de renouvellement urbain permettra d’accompagner la transformation des quartiers qui en ont particulièrement besoin, d’augmenter le nombre de logements et de redonner de l’attractivité à certains territoires. Pour répondre aux besoins de ces territoires, nous devons aussi donner davantage de moyens aux élus locaux. Nous soutenons le compromis trouvé, en séance publique, sur les pouvoirs accordés aux maires dans l’attribution des logements sociaux. Il leur permet d’exercer un droit de veto dans des situations précisément encadrées, notamment en cas de troubles graves ou répétés à l’ordre public, tout en prévoyant les garanties nécessaires pour éviter toute décision arbitraire ou discriminatoire.<br/>Je souhaite également revenir sur les amendements soutenus par notre groupe Ensemble pour la République qui ont permis d’enrichir ce texte. Je pense au nouvel article 2<italique> ter</italique>, qui permettra aux collectivités d’avoir le temps de corriger les irrégularités de leur PLU ou schéma de cohérence territoriale (Scot), en suspendant la décision du juge, plutôt que d’acter directement leur annulation. Cela simplifie, évite les blocages et facilite la construction de nouveaux logements.<br/>Reste un point noir dans ce texte : l’article 6, qui révèle une fois encore les contradictions du Rassemblement national.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077029" ordre_absolu_seance="446" id_acteur="PA841645" id_mandat="PM843200" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238383" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Théo Bernhardt</nom>
+            <id>841645</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9612.01">Oh ! Arrêtez !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077030" ordre_absolu_seance="447" id_acteur="PA721852" id_mandat="PM843464" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238384" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Marie Lebec</nom>
+            <id>721852</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9707.47">Ce sont les mêmes qui veulent la suppression pure et simple de l’article sur les diagnostics de performance énergétique et qui s’opposent ensuite à ce que des familles vivent dans des passoires thermiques. Contrairement à ce que vous affirmez, nous connaissons les difficultés rencontrées par les propriétaires pour respecter les obligations liées au DPE. Certaines de ces obligations peuvent être adaptées, mais nous ne pouvons pas opposer la nécessité de remettre les logements sur le marché à celle d’améliorer leurs performances énergétiques.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077031" ordre_absolu_seance="448" id_acteur="PA841645" id_mandat="PM843200" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238385" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Théo Bernhardt</nom>
+            <id>841645</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9732.56">Vous avez tout raté et votre temps est passé !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077032" ordre_absolu_seance="449" id_acteur="PA721852" id_mandat="PM843464" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238386" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Marie Lebec</nom>
+            <id>721852</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9733.96">C’est un enjeu de qualité de vie, mais aussi de pouvoir d’achat pour les Français qui vivent dans ces logements et doivent faire face à des factures énergétiques toujours plus élevées. C’est pourquoi nous serons particulièrement vigilants à l’égard des travaux de la commission mixte paritaire, pour que cette disposition soit corrigée et que nous aboutissions à un texte équilibré, qui préserve les avancées obtenues au cours de nos débats.<br/>Ce texte n’est pas parfait et ne prétend pas, à lui seul, résoudre une crise du logement dont les causes sont multiples : les maires peinent à construire, le coût de crédit a augmenté, les familles se recomposent, des personnes âgées restent plus longtemps chez elles.<br/>Face à ces évolutions, nous ne pouvons nous contenter de réponses ponctuelles. Ce projet de loi doit être la première étape d’une politique du logement plus ambitieuse et de long terme.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077033" ordre_absolu_seance="452" id_acteur="PA717379" id_mandat="PM843374" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238387" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Sylvain Maillard</nom>
+            <id>717379</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9762.15">Elle a raison !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="10" id_preparation="3077034" ordre_absolu_seance="453" id_acteur="PA721852" id_mandat="PM843464" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238388" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Marie Lebec</nom>
+            <id>721852</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9776.04">Notre objectif reste clair : construire davantage, faciliter l’accès au logement pour tous les Français et leur permettre de devenir propriétaires s’ils le souhaitent. C’est dans cet esprit et avec la volonté de poursuivre ce travail, pour répondre durablement à la crise du logement, que le groupe Ensemble pour la République votera en faveur de ce texte.<italique> (Applaudissements sur les bancs du groupe EPR. – Mme la rapporteure applaudit également.)</italique></texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="11" id_preparation="3077323" ordre_absolu_seance="454" id_acteur="PA794354" id_mandat="PM842960" id_nomination_oe="0" id_nomination_op="PM873247" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238556" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>794354</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9797.44">La parole est à Mme Sandrine Nosbé.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="11" id_preparation="3077324" ordre_absolu_seance="455" id_acteur="PA841191" id_mandat="PM842789" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="1" id_syceron="4238557" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Sandrine Nosbé (LFI-NFP)</nom>
+            <id>841191</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9825.91">Se loger ne se résume pas à avoir un bail ; se loger signifie vivre dignement, dans des conditions décentes.<br/>Votre projet de loi, monsieur le ministre, arrive dans un climat d’inégalités sociales sans précédent : un contexte où, entre 2010 et 2023, les prix de l’immobilier ont progressé deux fois plus vite que les salaires, où 4,2 millions de personnes sont mal logées, 350 000 personnes sont sans domicile, 929 personnes sont mortes dans la rue en 2025, dont 26 enfants, et 8 000 personnes sont mortes du fait des canicules l’été dernier.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="11" id_preparation="0" ordre_absolu_seance="457" id_acteur="PA721960" id_mandat="PM840378" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238663" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Danièle Obono</nom>
+            <id>721960</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9841.52">Quelle honte !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="11" id_preparation="0" ordre_absolu_seance="458" id_acteur="PA841191" id_mandat="PM842789" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238658" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Sandrine Nosbé</nom>
+            <id>841191</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9863.03">Vous l’avez dit vous-même : nous traversons la pire crise du logement depuis la seconde guerre mondiale. Et que proposez-vous ? De relancer le marché de l’immobilier uniquement par de la construction neuve, au profit des investisseurs privés et au détriment des habitants et des habitantes. Vous proposez de produire sans jamais demander pour qui, à quel prix, ni à quel coût environnemental.<br/>Votre texte sacrifie la rénovation, avec un report de trois à cinq ans de l’obligation de rénover les passoires thermiques, alors que 12 millions de personnes subissent la précarité énergétique. Pour elles, aucun sursis – ni sur le froid, ni sur les factures, ni sur le loyer. Pire, un amendement du Rassemblement national, voté avec ses alliés de la droite, supprime les interdictions de louer liées au diagnostic de performance énergétique, avec la complicité de votre gouvernement. Une honte !<br/>Votre texte sacrifie les personnes en situation de handicap : aux oubliettes, l’ambition d’une société inclusive ! Vous offrez des avantages fiscaux sans exiger la moindre accessibilité alors que seuls 7 % des logements sociaux sont totalement accessibles à ces personnes.<br/>Votre texte sacrifie le logement social et préserve la spéculation. Vous dites qu’il faut construire, toujours construire, mais vous continuez de démolir les logements sociaux en parallèle. Bilan : près de 36 000 logements sociaux ont disparu depuis l’Anru, alors que près de 3 millions de dossiers de demande sont en attente.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="11" id_preparation="3077328" ordre_absolu_seance="462" id_acteur="PA721960" id_mandat="PM840378" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238561" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Danièle Obono</nom>
+            <id>721960</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9937.35">Mais oui !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="11" id_preparation="3077329" ordre_absolu_seance="463" id_acteur="PA841191" id_mandat="PM842789" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238562" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Sandrine Nosbé</nom>
+            <id>841191</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9948.80">Vous ne prévoyez rien contre les logements vacants, rien contre la rente foncière, rien contre la multipropriété. Pire encore, le droit de veto donné aux maires sur l’attribution des logements sociaux ouvre la porte au clientélisme et au tri social et racial.<italique> (Applaudissements sur les bancs du groupe LFI-NFP.)</italique> La droite extrême et l’extrême droite en rêvaient, votre texte le réalise.<br/>Appelons donc les choses par leur nom : ce texte est une loi pour les bailleurs privés. Voilà donc votre solution, après dix ans de casse sociale : faire des cadeaux aux multipropriétaires, aux marchands de sommeil,…</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="11" id_preparation="3077331" ordre_absolu_seance="465" id_acteur="PA841645" id_mandat="PM843200" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238564" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Théo Bernhardt</nom>
+            <id>841645</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9981.04">Les marchands de sommeil sont au PS !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="11" id_preparation="3077332" ordre_absolu_seance="466" id_acteur="PA841191" id_mandat="PM842789" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238565" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Sandrine Nosbé</nom>
+            <id>841191</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9984.38">…stigmatiser les quartiers populaires et condamner les locataires à vivre dans des passoires thermiques.<br/>Monsieur le ministre, ce n’est pas nous qui divisons le pays,…</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="11" id_preparation="3077333" ordre_absolu_seance="468" id_acteur="PA841645" id_mandat="PM843200" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="INTERRUPTION_1_10" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238566" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>M. Théo Bernhardt</nom>
+            <id>841645</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9992.29">Ah si !</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="11" id_preparation="3077334" ordre_absolu_seance="469" id_acteur="PA841191" id_mandat="PM842789" id_nomination_oe="-1" id_nomination_op="-1" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4238567" valeur="">
+        <orateurs>
+          <orateur>
+            <nom>Mme Sandrine Nosbé</nom>
+            <id>841191</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="9993.68">…c’est vous !<italique> (Applaudissements sur plusieurs bancs du groupe LFI-NFP.)</italique> Vous le divisez en laissant les uns accumuler des logements et s’enrichir à coup de niches fiscales, pendant que les autres renoncent à se chauffer. Vous appelez cela un choc de l’offre, nous appelons cela de l’indignité pure. Indigne, comme le projet de Marine Le Pen, dont le vôtre s’inspire grandement<italique> (Mêmes mouvements)</italique> : mêmes cadeaux aux multipropriétaires, même décision de sacrifier le logement social et de laisser les locataires vivre dans des bouilloires et passoires thermiques.<br/>Hier, monsieur le ministre, vous disiez qu’il ne s’agissait pas d’une crise de l’économie du logement, mais d’une demande qui ne trouvait pas assez d’offre. Vous réduisez le logement à une question de marché. Nous, La France insoumise, nous disons que c’est une question de droit, car se loger est un droit fondamental<italique> (Applaudissements sur plusieurs bancs du groupe LFI-NFP. – Mme Marie Récalde applaudit également)</italique> et le logement est un bien commun qu’on doit sortir des griffes du marché.<br/>Vous avez constaté la crise du logement, vous l’avez même amplifiée ; nous y mettrons fin en 2027 avec Jean-Luc Mélenchon. Nous encadrerons les prix du foncier ; nous rénoverons 700 000 logements par an ; nous construirons, chaque année, 200 000 logements sociaux écologiques et accessibles à toutes et à tous ; nous renforcerons l’accession à la propriété non spéculative ; nous limiterons la concentration immobilière en instaurant un plafond de cinq logements transmissibles par héritage. Parce que le logement est la première des sécurités, nous en ferons la première des priorités.<br/>Nous voterons bien évidemment contre votre texte.<italique> (Les députés du groupe LFI-NFP se lèvent et applaudissent.)</italique></texte>
+      </paragraphe>
+    </point>
+</contenu>
+</compteRendu>

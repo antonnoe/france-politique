@@ -1,0 +1,200 @@
+{
+ "id": "VTANR5L17V1308",
+ "kamer": "Assemblée nationale",
+ "datum": "2025-04-08",
+ "titelFr": "l'ensemble de la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte (texte de la commission mixte paritaire).",
+ "rol": "besluit",
+ "uitkomstFr": "l'Assemblée nationale a adopté",
+ "uitkomstCode": "adopté",
+ "uitkomstNl": "aangenomen",
+ "totaal": {
+  "voor": 339,
+  "tegen": 174,
+  "onthouding": 11,
+  "nietStemmend": 2
+ },
+ "reconciliatie": {
+  "status": "ok"
+ },
+ "fractieOpStemdatum": {
+  "status": "bevestigd",
+  "bevestigd": 12,
+  "afwijkend": 0,
+  "onbekend": 0,
+  "nietGecontroleerd": 0
+ },
+ "bron": {
+  "naam": "Assemblée nationale, Scrutins",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1308"
+ },
+ "fracties": [
+  {
+   "fractie": {
+    "id": "PO845401",
+    "afkorting": "RN",
+    "naam": "Rassemblement National"
+   },
+   "voor": 122,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845407",
+    "afkorting": "EPR",
+    "naam": "Ensemble pour la République"
+   },
+   "voor": 73,
+   "tegen": 0,
+   "onthouding": 4,
+   "nietStemmend": 2,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845413",
+    "afkorting": "LFI-NFP",
+    "naam": "La France insoumise - Nouveau Front Populaire"
+   },
+   "voor": 0,
+   "tegen": 65,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845419",
+    "afkorting": "SOC",
+    "naam": "Socialistes et apparentés"
+   },
+   "voor": 0,
+   "tegen": 61,
+   "onthouding": 3,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845425",
+    "afkorting": "DR",
+    "naam": "Droite Républicaine"
+   },
+   "voor": 47,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845439",
+    "afkorting": "ECOS",
+    "naam": "Écologiste et Social"
+   },
+   "voor": 0,
+   "tegen": 32,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845454",
+    "afkorting": "DEM",
+    "naam": "Les Démocrates"
+   },
+   "voor": 30,
+   "tegen": 1,
+   "onthouding": 3,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845470",
+    "afkorting": "HOR",
+    "naam": "Horizons & Indépendants"
+   },
+   "voor": 32,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845485",
+    "afkorting": "LIOT",
+    "naam": "Libertés, Indépendants, Outre-mer et Territoires"
+   },
+   "voor": 13,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845514",
+    "afkorting": "GDR",
+    "naam": "Gauche Démocrate et Républicaine"
+   },
+   "voor": 0,
+   "tegen": 13,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO847173",
+    "afkorting": "UDR",
+    "naam": "UDR"
+   },
+   "voor": 15,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO840056",
+    "afkorting": "NI",
+    "naam": "Non inscrit"
+   },
+   "voor": 7,
+   "tegen": 2,
+   "onthouding": 1,
+   "nietStemmend": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  }
+ ]
+}
