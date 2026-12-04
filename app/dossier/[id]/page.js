@@ -3,7 +3,7 @@
 import { notFound } from "next/navigation";
 import { leesDossier } from "../../../lib/dossiers/lezen.mjs";
 import { DOSSIER_CATALOGUS } from "../../../lib/dossiers/catalogus.mjs";
-import { kamerNl, kamerFr, ledenWoord, stemOpschrift, senaatNoot, hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheidTekst, nietGestemd, via493, art493Tekst, senaatHoofd, stappenlijn, drieRegels, voorTegen, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
+import { kamerNl, kamerFr, ledenWoord, stemOpschrift, senaatNoot, hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheidTekst, nietGestemd, via493, art493Tekst, art493Deel, senaatHoofd, stappenlijn, drieRegels, voorTegen, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
 import { valideerTerugknop, leesTerugId } from "../../../lib/context/terugknop.mjs";
 import { TerugBalk, GrootTerug } from "../../components/TerugBalk.js";
 import StemmingenLijst from "../../components/StemmingenLijst.js";
@@ -34,7 +34,7 @@ function Baan({ v = 0, o = 0, t = 0, n = 0, breedte = 100 }) {
 
 function Stemming({ s, dossier, anker = false, noot = null, abc493 = "" }) {
   const t = s.totaal, rijen = fractieRijen(s), ng = nietGestemd(s);
-  const tegen493 = abc493 && via493(dossier) ? art493Tekst(dossier) : "";
+  const tegen493 = abc493 ? art493Deel(dossier) : "";
   const uitslag = s.uitkomstNl ? s.uitkomstNl[0].toUpperCase() + s.uitkomstNl.slice(1) : null;
   const goed = s.uitkomstCode === "adopté";
   return <div className="totaal">
@@ -149,7 +149,7 @@ export default async function DossierPagina({ params, searchParams }) {
 
       <section className="blok onbekend" id="onbekend">
         <h2>Wat we (nog) niet weten</h2>
-        <ul>{onbekend.map((t, i) => <li key={i}>{t}</li>)}</ul>
+        {onbekend.length ? <ul>{onbekend.map((t, i) => <li key={i}>{t}</li>)}</ul> : <p>Over dit dossier ontbreekt in de bronnen geen gegeven dat we hier moeten melden.</p>}
         <p className="klein">We vatten de wettekst zelf niet samen. De officiële tekst staat bij de bronnen.</p>
       </section>
 

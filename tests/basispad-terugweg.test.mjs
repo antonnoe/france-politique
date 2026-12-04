@@ -130,7 +130,8 @@ test("herstelronde 2: 49.3-markering, meerderheidstekst, grammatica Senaatsnoot,
   assert.equal(w.via493(laad("DLR5L17N50453")), false);
   const begr = hoofdStemmingen(laad("DLR5L17N52428"))[0];
   assert.match(w.meerderheidTekst(begr), /1 van 405 uitgebrachte stemmen.*203 stemmen voor nodig.*Onthoudingen \(84\) tellen niet mee.*489 afgevaardigden/);
-  assert.match(w.art493Tekst(laad("DLR5L17N52428")), /artikel 49.*6 moties van wantrouwen; geen enkele werd aangenomen.*eerste deel/);
+  assert.match(w.art493Tekst(laad("DLR5L17N52428")), /artikel 49.*6 moties van wantrouwen; geen enkele werd aangenomen/);
+  assert.match(w.art493Deel(laad("DLR5L17N52428")), /eerste deel \(21 november 2025\) werd verworpen.*niet het eindresultaat/);
   assert.equal(w.art493Tekst(laad("DLR5L17N50453")), "");
   const pens = laad("DLR5L17N50453"), ps = hoofdStemmingen(pens)[0];
   const ng = w.nietGestemd(ps);

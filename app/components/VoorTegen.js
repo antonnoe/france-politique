@@ -13,12 +13,12 @@ export default function VoorTegen({ dossier, stemming, anker = false }) {
       <summary><i className={"sw " + g.kleur} />{g.titel} <span className="teller">{g.fracties.length} {g.fracties.length === 1 ? "fractie" : "fracties"}</span></summary>
       {g.fracties.map((f) => <details className={"citaat fr-uitklap " + g.kleur} key={f.afkorting}>
         <summary><b>{f.afkorting}</b> <span className="fnaam">{f.naam}</span><small>{f.spreker?.naam ? `${f.spreker.naam}, namens de fractie` : "namens de fractie"}</small></summary>
-        {f.geenLetterlijk && <p className="klein geenletterlijk"><b>Geen letterlijke stemaankondiging.</b> {f.opmerkingNl || "De fractie kondigde haar stem niet in zo veel woorden aan."} Dit is de eerste volledige zin van de spreker, geen samenvatting van haar standpunt.</p>}
+        {f.geenLetterlijk && <p className="klein geenletterlijk"><b>Geen letterlijke stemaankondiging.</b> {f.opmerkingNl ? f.opmerkingNl.replace(/^Geen letterlijke stemaankondiging in het verslag;?\s*/i, "").replace(/^./, (c) => c.toUpperCase()) : "De fractie kondigde haar stem niet in zo veel woorden aan. Dit is een zin uit haar betoog, geen samenvatting."}</p>}
         {f.tegenspraak && <p className="klein geenletterlijk"><b>Let op:</b> {f.opmerkingNl || "wat de fractie aankondigde, komt niet overeen met hoe zij stemde."}</p>}
         {g.richting === "geen" && <p className="klein geenletterlijk">Deze fractie bracht bij deze stemming geen enkele stem uit.</p>}
         {f.geenCitaat ? <p className="vertaling">Geen citaat beschikbaar. {f.opmerkingNl ?? ""}</p> : f.vertalingNl ? <>
           <blockquote>“{f.vertalingNl}”</blockquote>
-          <p className="vertaling">Vertaling: {f.vertalingBron || "Claude"}. De Franse tekst is leidend.</p>
+          <p className="vertaling">Vertaling: {f.vertalingBron || "Claude, Franse tekst is leidend"}.</p>
           <details className="frans"><summary>Franse tekst</summary>
             <p lang="fr">« {f.tekstFr} »</p>
             {(f.verslagUrl ?? verslag?.url) && <p className="klein"><a href={f.verslagUrl ?? verslag.url}>Verslag van de zitting van {datumNl(verslag?.datum)}</a> (compte rendu {verslag?.id})</p>}
