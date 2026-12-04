@@ -38,3 +38,7 @@ Aanname regisseur (gemeld): verbreden = lopende dossiers erbij (begroting 2027, 
 
 ## Herstelronde 1 van ronde 2 (04-12-2026)
 Z1 (aankondigingen verbreed, Sansu en Feld), M1 (regelversie 4: kernzin uit een venster, verwijten uitgesloten, `geenArgument`), controletabel in docs/voortegen-controle.md, alle 52 vertalingen opnieuw (tweede lezing tegen het Frans), alle stemgroepen open, K1-K3, standMelding "website", terugbalk 49.3 met dossier, register 1.5.0 met `laatsteStapDatum`. `VOOR_TEGEN_AAN` blijft `false` tot de volgende keuring. noindex blijft aan.
+
+## Besluit 04-12-2026, 22:42 (letterlijk)
+"we gaan voor B, anders is er toch altijd een risico dat onze onafhankelijke neutraliteit wordt betwijfeld. De noindex mag er dan ook meteen af."
+B = per fractie alleen de letterlijke stemaankondiging (met spreker, verslaglink en vertaling), geen kernzin.
