@@ -126,6 +126,6 @@ test("Herstelronde 2: begroting 2027: stemming nieuwer dan de laatste stap geeft
 test("Herstelronde 2: toelichtingen staan niet in het citaat maar apart (toelichtingNl)", () => {
   const v = JSON.parse(fs.readFileSync(new URL("../data/vertalingen/citaten.json", import.meta.url), "utf8")).vertalingen;
   const met = Object.values(v).filter((x) => x.toelichtingNl);
-  assert.equal(met.length, 6);
+  assert.equal(met.length, 4); // PLF en CMP, droit du sol, DPE en CMP, CMP
   for (const x of Object.values(v)) assert.doesNotMatch(x.vertalingNl, /\(/, x.vertalingNl.slice(0, 60));
 });

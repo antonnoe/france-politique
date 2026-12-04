@@ -3,7 +3,12 @@
  "vertalingen": {
   "f31a0dbf0dfc59cd2471bad67c559bdb": {
    "tekstFr": "Ce budget ne sera pas voté.",
-   "vertalingNl": "Deze begroting zal niet worden gestemd.",
+   "vertalingNl": "Deze begroting wordt niet aangenomen.",
+   "vertalingBron": "Claude, Franse tekst is leidend"
+  },
+  "ca564d1257c8885fcc8cdd134bc1ff99": {
+   "tekstFr": "Pour toutes ces raisons, nous nous abstiendrons.",
+   "vertalingNl": "Om al deze redenen zullen wij ons onthouden.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "39b73d3935c82c4dc54440456692d8c4": {
@@ -13,48 +18,33 @@
   },
   "3d1caf949ea402931c15850b79b46970": {
    "tekstFr": "Mercredi, à l’issue de son examen en commission, cette seconde partie n’a pas recueilli une seule voix en sa faveur ; et puisqu’il n’est pas une voix, dans le camp du gouvernement, en faveur de la première partie du texte, les socialistes voteront contre.",
-   "vertalingNl": "Woensdag, na de behandeling in de commissie, heeft dit tweede deel niet één stem vóór gekregen; en aangezien er in het kamp van de regering geen enkele stem is voor het eerste deel van de tekst, zullen de socialisten tegen stemmen.",
+   "vertalingNl": "Woensdag, na afloop van de behandeling in de commissie, heeft dit tweede deel niet één stem vóór gekregen; en aangezien er in het kamp van de regering geen enkele stem is voor het eerste deel van de tekst, zullen de socialisten tegen stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "6290d2d4ed502d4ef1251ea92d45e6be": {
-   "tekstFr": "Enfin, ce budget est dangereux, car ces nouvelles taxes vont pénaliser nos entreprises, asphyxier notre économie. Pour toutes ces raisons, le groupe Droite républicaine votera contre la première partie de ce PLF ; pour autant, nous resterons, lors de la deuxième lecture et de la commission mixte paritaire, au rendez-vous de la responsabilité en vue de donner, d’ici à la fin de l’année, un budget juste et sérieux à la France et aux Français.",
-   "vertalingNl": "Ten slotte is deze begroting gevaarlijk, want deze nieuwe belastingen zullen onze bedrijven benadelen en onze economie verstikken. Om al die redenen zal de fractie Droite républicaine tegen het eerste deel van deze begrotingswet stemmen; toch zullen wij bij de tweede lezing en in de gezamenlijke commissie van beide kamers onze verantwoordelijkheid blijven nemen, om Frankrijk en de Fransen uiterlijk aan het einde van het jaar een rechtvaardige en serieuze begroting te geven.",
-   "vertalingBron": "Claude, Franse tekst is leidend",
-   "toelichtingNl": "PLF (projet de loi de finances) is het wetsontwerp op de begroting; de gezamenlijke commissie (commission mixte paritaire) is een commissie van beide kamers die een tekst probeert te verzoenen."
-  },
-  "cbcb0cee83edfd35dcc09a6cbe00497b": {
-   "tekstFr": "Nous n’avons en effet pas les moyens d’accompagner la croissance naturelle de la dépense publique, croissance qui, sans modification du périmètre de la protection sociale ou des services publics, représente à elle seule 35 milliards d’euros supplémentaires ! […] Conscients de la responsabilité qui est la nôtre, nous voterons contre ce texte, tout en appelant le gouvernement et ceux qui le soutiennent à prendre également conscience de la gravité de la situation – à se ressaisir.",
-   "vertalingNl": "Wij hebben in feite niet de middelen om de natuurlijke groei van de overheidsuitgaven te volgen, een groei die, zonder wijziging van de reikwijdte van de sociale bescherming of van de openbare diensten, alleen al 35 miljard euro extra bedraagt! […] Bewust van onze verantwoordelijkheid zullen wij tegen deze tekst stemmen, terwijl wij de regering en degenen die haar steunen oproepen zich ook bewust te worden van de ernst van de situatie en zich te herpakken.",
+  "8096456703f1d30e0948959cccf0561f": {
+   "tekstFr": "Pour toutes ces raisons, le groupe Droite républicaine votera contre la première partie de ce PLF ; pour autant, nous resterons, lors de la deuxième lecture et de la commission mixte paritaire, au rendez-vous de la responsabilité en vue de donner, d’ici à la fin de l’année, un budget juste et sérieux à la France et aux Français.",
+   "vertalingNl": "Om al deze redenen zal de fractie Droite républicaine tegen het eerste deel van dit PLF stemmen; toch zullen wij bij de tweede lezing en in de paritaire commissie onze verantwoordelijkheid blijven nemen, om Frankrijk en de Fransen uiterlijk aan het einde van het jaar een rechtvaardige en serieuze begroting te geven.",
+   "toelichtingNl": "PLF (projet de loi de finances) is het wetsontwerp op de begroting. De paritaire commissie (commission mixte paritaire, CMP) is een commissie met evenveel afgevaardigden en senatoren die een gezamenlijke tekst probeert op te stellen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "09951f649806c2c77e6947ef55e7063c": {
-   "tekstFr": "Un budget doit dire où va la France ; celui-ci ne dit rien. […] Pour toutes ces raisons, le groupe Horizons & indépendants votera contre la première partie du projet de loi de finances pour 2026 telle que notre assemblée l’a modifiée.",
-   "vertalingNl": "Een begroting moet zeggen waar Frankrijk naartoe gaat; deze zegt niets. […] Om al die redenen zal de fractie Horizons & indépendants tegen het eerste deel van het wetsontwerp op de begroting voor 2026 stemmen, zoals onze Assemblée het heeft gewijzigd.",
-   "vertalingBron": "Claude, Franse tekst is leidend"
-  },
-  "75edaf8edba95b36bebb3b419417f4db": {
-   "tekstFr": "En rejetant la première partie, nous ne pourrons examiner la partie consacrée aux dépenses, alors qu’elle devait être l’occasion d’un débat au moins aussi important que celui sur les recettes. […] Face à ce constat, le groupe LIOT votera très majoritairement contre la première partie du projet de loi de finances pour 2026.",
-   "vertalingNl": "Door het eerste deel te verwerpen kunnen wij het deel over de uitgaven niet behandelen, terwijl dat de gelegenheid had moeten zijn voor een debat dat minstens zo belangrijk is als dat over de ontvangsten. […] Gezien deze vaststelling zal de fractie LIOT voor het overgrote deel tegen het eerste deel van het wetsontwerp op de begroting voor 2026 stemmen.",
-   "vertalingBron": "Claude, Franse tekst is leidend"
-  },
-  "85aa1c1326ef2200ed0df21c0f4b0093": {
-   "tekstFr": "D’abord, nous nous sommes efforcés de remettre un peu de justice fiscale après sept ans d’une politique telle que ceux qui ont peu ont payé beaucoup et ceux qui ont beaucoup ont peu payé.",
-   "vertalingNl": "Allereerst hebben wij ons ingespannen om weer wat fiscale rechtvaardigheid terug te brengen na zeven jaar beleid waarin wie weinig heeft veel betaalde en wie veel heeft weinig betaalde.",
-   "vertalingBron": "Claude, Franse tekst is leidend"
-  },
-  "2c1c1afc5c2f6fe472123c1c73e23ab9": {
-   "tekstFr": "Or la première partie du projet de loi de finances verrouille ce modèle et consolide un niveau de prélèvements qui est déjà le plus élevé du monde développé.",
-   "vertalingNl": "Het eerste deel van het wetsontwerp op de begroting zet dit model echter vast en bevestigt een niveau van verplichte heffingen dat nu al het hoogste van de ontwikkelde wereld is.",
-   "vertalingBron": "Claude, Franse tekst is leidend"
-  },
-  "ca564d1257c8885fcc8cdd134bc1ff99": {
-   "tekstFr": "Pour toutes ces raisons, nous nous abstiendrons.",
-   "vertalingNl": "Om al deze redenen zullen wij ons onthouden.",
+  "2d999ff55f2f6e84f70897a4702b0723": {
+   "tekstFr": "Conscients de la responsabilité qui est la nôtre, nous voterons contre ce texte, tout en appelant le gouvernement et ceux qui le soutiennent à prendre également conscience de la gravité de la situation – à se ressaisir.",
+   "vertalingNl": "Bewust van onze verantwoordelijkheid zullen wij tegen deze tekst stemmen, terwijl wij de regering en degenen die haar steunen oproepen zich ook bewust te worden van de ernst van de situatie en zich te herpakken.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "9e61b185dbac3d377e8067d8cd59d943": {
    "tekstFr": "Aussi, parce que nous avons de la considération pour le travail parlementaire – celui de tous – et que nous ne pensons pas qu’il s’agisse d’un jeu de postures ni d’un jeu tout court, par cohérence et par responsabilité, nous nous abstiendrons.",
-   "vertalingNl": "Daarom, omdat wij respect hebben voor het parlementaire werk, dat van iedereen, en niet denken dat het een spel van poses is, of überhaupt een spel, zullen wij ons uit consequentie en uit verantwoordelijkheid onthouden.",
+   "vertalingNl": "Daarom, omdat wij respect hebben voor het parlementaire werk, dat van iedereen, en omdat wij niet denken dat het een spel van poses is, noch een spel in het algemeen, zullen wij ons uit consequentie en uit verantwoordelijkheid onthouden.",
+   "vertalingBron": "Claude, Franse tekst is leidend"
+  },
+  "3e9881dca7575ab512b5422367cb233d": {
+   "tekstFr": "Pour toutes ces raisons, le groupe Horizons & indépendants votera contre la première partie du projet de loi de finances pour 2026 telle que notre assemblée l’a modifiée.",
+   "vertalingNl": "Om al deze redenen zal de fractie Horizons & indépendants tegen het eerste deel van het wetsontwerp op de begroting voor 2026 stemmen, zoals onze Nationale Assemblee het heeft gewijzigd.",
+   "vertalingBron": "Claude, Franse tekst is leidend"
+  },
+  "f65e54e919132c036af2e81972458019": {
+   "tekstFr": "Face à ce constat, le groupe LIOT votera très majoritairement contre la première partie du projet de loi de finances pour 2026.",
+   "vertalingNl": "Gezien deze vaststelling zal de fractie LIOT in overgrote meerderheid tegen het eerste deel van het wetsontwerp op de begroting voor 2026 stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "a573b5c63e6b7e1bc5d155dc2a9567ca": {
@@ -69,17 +59,17 @@
   },
   "c5b4d7e09015b4c32b5fb4f661be5f65": {
    "tekstFr": "C’est pourquoi le groupe Droite républicaine s’opposera à la présente proposition de loi, qui menacerait le pouvoir d’achat des retraités, comme des actifs.",
-   "vertalingNl": "Daarom zal de fractie Droite républicaine zich verzetten tegen dit wetsvoorstel, dat de koopkracht van gepensioneerden zou bedreigen, en die van werkenden evengoed.",
+   "vertalingNl": "Daarom zal de fractie Droite républicaine zich verzetten tegen dit wetsvoorstel, dat de koopkracht van gepensioneerden zou bedreigen, evenals die van werkenden.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "f30b6aa3c24192de9092d5c8a0fe5689": {
    "tekstFr": "Nous ne voterons donc pas ce non-texte […]",
-   "vertalingNl": "Wij zullen dus niet voor deze tekst stemmen, die geen echte tekst is […]",
+   "vertalingNl": "Wij zullen dus niet voor deze niet-tekst stemmen […]",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "3aeafb2f4e924f3453c92d5f12828835": {
-   "tekstFr": "Le groupe Les Démocrates ne votera pas votre réforme et je vais vous expliquer pourquoi. Son adoption fragiliserait le pacte républicain de 1945, auquel tout le monde se réfère encore et qui veut que les retraites soient financées par les actifs.",
-   "vertalingNl": "De fractie Les Démocrates zal uw hervorming niet steunen en ik ga u uitleggen waarom. De aanname ervan zou het republikeinse pact van 1945 verzwakken, waarnaar iedereen nog altijd verwijst en dat wil dat de pensioenen door de werkenden worden gefinancierd.",
+  "04f08eac0e5d6aa44d2d2e6f958911a1": {
+   "tekstFr": "Le groupe Les Démocrates ne votera pas votre réforme et je vais vous expliquer pourquoi.",
+   "vertalingNl": "De fractie Les Démocrates zal niet voor uw hervorming stemmen en ik ga u uitleggen waarom.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "86593e94031180222cbd15392fe27f93": {
@@ -87,14 +77,9 @@
    "vertalingNl": "Net als veel andere fracties zullen wij tegen deze tekst stemmen […]",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "780479e021b7cbd422de4b705d67dea7": {
-   "tekstFr": "Au cours des cinq heures de discussion – cinq heures pour cela –, il a été très peu question du système de retraite et absolument pas des retraités, de leur situation, de leur vie, de leurs droits et de ce que nous pouvions construire collectivement pour eux aujourd’hui.",
-   "vertalingNl": "In de vijf uur debat, vijf uur hiervoor, is er zeer weinig gesproken over het pensioenstelsel en helemaal niet over de gepensioneerden, hun situatie, hun leven, hun rechten en wat wij vandaag gezamenlijk voor hen zouden kunnen opbouwen.",
-   "vertalingBron": "Claude, Franse tekst is leidend"
-  },
-  "366aa72d569aa4789167056dd92d9fde": {
-   "tekstFr": "Heureusement, le bout du tunnel se rapproche : le 28 novembre, cette assemblée se prononcera sur le rétablissement d’un départ à 62 ans et l’abrogation de cette réforme illégitime, refusée par les Français.",
-   "vertalingNl": "Gelukkig komt het einde van de tunnel in zicht: op 28 november zal deze Assemblée zich uitspreken over het herstel van pensionering op 62 jaar en over de intrekking van deze niet-legitieme hervorming, die de Fransen hebben afgewezen.",
+  "61b8222bf7c9eff41be6a6b54525009f": {
+   "tekstFr": "Aujourd’hui, pour nous, c’est non !",
+   "vertalingNl": "Vandaag is het voor ons nee!",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "e0ec4b1dabd49ff03d3c3b645662fa1e": {
@@ -102,98 +87,67 @@
    "vertalingNl": "Onze fractie zal zonder aarzelen voor deze tekst stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "9780cc8173017df8702fbd4ebeea3d28": {
-   "tekstFr": "Nous partageons tous le constat d’une situation hors-norme à Mayotte, en termes migratoires et d’évolution démographique. […] Nous voterons pour cette proposition, puisque le ministre s’est engagé à faire en sorte que le texte retourne pour une deuxième lecture à l’Assemblée.",
-   "vertalingNl": "Wij delen allemaal de vaststelling dat de situatie op Mayotte buitengewoon is, wat migratie en demografische ontwikkeling betreft. […] Wij zullen voor dit voorstel stemmen, omdat de minister zich ertoe heeft verbonden ervoor te zorgen dat de tekst voor een tweede lezing naar de Assemblée terugkeert.",
-   "vertalingBron": "Claude, Franse tekst is leidend"
-  },
-  "00e37bae1dafc986b2ac2f7fee1bb9f5": {
-   "tekstFr": "Notre groupe a tenu à inscrire ce texte à l’ordre du jour dans l’intérêt des Mahorais et des Français.",
-   "vertalingNl": "Onze fractie heeft er waarde aan gehecht deze tekst op de agenda te laten zetten, in het belang van de inwoners van Mayotte en van de Fransen.",
-   "vertalingBron": "Claude, Franse tekst is leidend"
-  },
-  "9accf79ae9333896bf44d7518952c6b9": {
-   "tekstFr": "En cela la proposition de loi va dans le bon sens et c’est pourquoi nous la voterons, en attendant la seconde lecture à l’occasion de laquelle, j’y insiste, nous serons très vigilants.",
-   "vertalingNl": "Zo gaat het wetsvoorstel in de goede richting en daarom zullen wij ervoor stemmen, in afwachting van de tweede lezing, waarbij wij, ik benadruk het, zeer waakzaam zullen zijn.",
-   "vertalingBron": "Claude, Franse tekst is leidend"
-  },
-  "0479d2a3893799353be854abe39fa0fb": {
-   "tekstFr": "Le groupe Horizons & indépendants votera le texte. […] Et ce que nous voyons concernant Mayotte, c’est un territoire qui suffoque, qui subit une pression migratoire terrible.",
-   "vertalingNl": "De fractie Horizons & indépendants zal voor de tekst stemmen. […] En wat wij op Mayotte zien, is een gebied dat naar adem snakt en onder verschrikkelijke migratiedruk staat.",
-   "vertalingBron": "Claude, Franse tekst is leidend"
-  },
-  "02abb7ac3d0c45e7ac563b657d867cc8": {
-   "tekstFr": "Le groupe LIOT votera pour la limitation du droit du sol à Mayotte.",
-   "vertalingNl": "De fractie LIOT zal stemmen voor de beperking van het droit du sol op Mayotte.",
-   "vertalingBron": "Claude, Franse tekst is leidend",
-   "toelichtingNl": "Droit du sol: het recht op de Franse nationaliteit voor wie op Frans grondgebied is geboren, onder voorwaarden."
-  },
-  "40c6764197889331f0c4339a120423df": {
-   "tekstFr": "Ce n’est pas l’objet de notre débat, mais le droit du sol devra être rapidement remis en cause dans l’Hexagone, […] faute de quoi, nous subirons le même chaos que nos compatriotes mahorais. […] Nous voterons cette proposition de loi, malgré son manque d’ambition.",
-   "vertalingNl": "Dat is niet het onderwerp van ons debat, maar het droit du sol moet snel opnieuw ter discussie worden gesteld op het Franse vasteland, […] zo niet, dan zullen wij dezelfde chaos ondergaan als onze landgenoten op Mayotte. […] Wij zullen voor dit wetsvoorstel stemmen, ondanks het gebrek aan ambitie.",
-   "vertalingBron": "Claude, Franse tekst is leidend",
-   "toelichtingNl": "Hexagone is de Franse naam voor Frankrijk zonder de overzeese gebieden (het Europese vasteland). Droit du sol: het recht op de Franse nationaliteit voor wie op Frans grondgebied is geboren, onder voorwaarden."
-  },
-  "6c27b76a1d0d3382c15b7ad089c13a7b": {
-   "tekstFr": "D’une part, il y a ceux pour qui le fait que Mayotte […] présente déjà des exceptions dans de nombreux domaines, justifierait d’y inclure le droit du sol.",
-   "vertalingNl": "Enerzijds zijn er mensen voor wie het feit dat Mayotte […] op veel terreinen al uitzonderingen kent, zou rechtvaardigen dat ook het droit du sol bij die uitzonderingen wordt gevoegd.",
+  "75d60b5451aaaa911fcf83b2707e7807": {
+   "tekstFr": "Nous voterons pour cette proposition, puisque le ministre s’est engagé à faire en sorte que le texte retourne pour une deuxième lecture à l’Assemblée.",
+   "vertalingNl": "Wij zullen voor dit voorstel stemmen, omdat de minister zich ertoe heeft verbonden ervoor te zorgen dat de tekst voor een tweede lezing naar de Nationale Assemblee terugkeert.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "fa769421d15df5df89cf4897bef1b980": {
    "tekstFr": "Notre groupe votera contre ce texte et le combattra jusqu’au bout de la procédure législative, soyez-en assurés.",
-   "vertalingNl": "Onze fractie zal tegen deze tekst stemmen en zal haar tot het einde van de wetgevingsprocedure bestrijden, wees daar zeker van.",
+   "vertalingNl": "Onze fractie zal tegen deze tekst stemmen en zal die tot het einde van de wetgevingsprocedure bestrijden, wees daar zeker van.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "399fd4c9a8c5b2bb63c080a98c97ef0d": {
-   "tekstFr": "Pendant ces périodes de fermeture, de nombreux usagers n’ont pas pu déposer leur demande de renouvellement de titre de séjour, ce qui fait mécaniquement baisser le nombre de titres délivrés.",
-   "vertalingNl": "Tijdens deze sluitingsperiodes konden veel gebruikers hun aanvraag om verlenging van een verblijfstitel niet indienen, wat er vanzelf toe leidt dat er minder titels worden afgegeven.",
+  "9accf79ae9333896bf44d7518952c6b9": {
+   "tekstFr": "En cela la proposition de loi va dans le bon sens et c’est pourquoi nous la voterons, en attendant la seconde lecture à l’occasion de laquelle, j’y insiste, nous serons très vigilants.",
+   "vertalingNl": "Hierin gaat het wetsvoorstel in de goede richting en daarom zullen wij ervoor stemmen, in afwachting van de tweede lezing, waarbij wij, ik benadruk het, zeer waakzaam zullen zijn.",
+   "vertalingBron": "Claude, Franse tekst is leidend"
+  },
+  "90692286e49316516489b4c2b4df85ce": {
+   "tekstFr": "Le groupe Horizons & indépendants votera le texte.",
+   "vertalingNl": "De fractie Horizons & indépendants zal voor de tekst stemmen.",
+   "vertalingBron": "Claude, Franse tekst is leidend"
+  },
+  "02abb7ac3d0c45e7ac563b657d867cc8": {
+   "tekstFr": "Le groupe LIOT votera pour la limitation du droit du sol à Mayotte.",
+   "vertalingNl": "De fractie LIOT zal voor de beperking van het droit du sol op Mayotte stemmen.",
+   "toelichtingNl": "Droit du sol: het recht op de Franse nationaliteit voor wie op Frans grondgebied is geboren, onder voorwaarden.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "7169053bbe6b248219e7c01ae8867bfa": {
    "tekstFr": "Nous voterons bien évidemment contre cette proposition de loi mais sachez que nous ne le faisons pas pour des raisons purement idéologiques, […] mais parce que nous sommes convaincus, au plus profond de nous-mêmes, chiffres à l’appui, que ce texte est inutile et qu’il ne résoudra, je le répète, aucun problème à Mayotte.",
-   "vertalingNl": "Wij zullen vanzelfsprekend tegen dit wetsvoorstel stemmen, maar weet dat wij dat niet doen om louter ideologische redenen, […] maar omdat wij diep van binnen overtuigd zijn, cijfers in de hand, dat deze tekst nutteloos is en, ik herhaal het, geen enkel probleem op Mayotte zal oplossen.",
+   "vertalingNl": "Wij zullen uiteraard tegen dit wetsvoorstel stemmen, maar weet dat wij dat niet doen om louter ideologische redenen, […] maar omdat wij diep van binnen overtuigd zijn, cijfers in de hand, dat deze tekst nutteloos is en, ik herhaal het, geen enkel probleem op Mayotte zal oplossen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "f3f938c5c3c1354cbf902e3abc9a117c": {
-   "tekstFr": "La France a besoin d’un choc d’offre à tous les niveaux, aussi bien sur le marché locatif que pour la construction. En l’état, sans nouvelle délibération, le groupe Rassemblement national votera pour ce texte, mais nous mettons en garde les groupes qui seraient tentés de réintroduire les contraintes du DPE en commission mixte paritaire.",
-   "vertalingNl": "Frankrijk heeft op alle niveaus een aanbodschok nodig, zowel op de huurmarkt als voor de bouw. In de huidige stand, zonder nieuwe beraadslaging, zal de fractie Rassemblement national voor deze tekst stemmen, maar wij waarschuwen de fracties die in de verleiding zouden komen de verplichtingen rond het DPE opnieuw in te voeren in de gezamenlijke commissie van beide kamers.",
-   "vertalingBron": "Claude, Franse tekst is leidend",
-   "toelichtingNl": "DPE (diagnostic de performance énergétique) is het energielabel van een woning; de gezamenlijke commissie (commission mixte paritaire) is een commissie van beide kamers die een tekst probeert te verzoenen."
-  },
-  "6624cb063bb51ffb9da453e0cc1e47e2": {
-   "tekstFr": "Notre objectif reste clair : construire davantage, faciliter l’accès au logement pour tous les Français et leur permettre de devenir propriétaires s’ils le souhaitent. C’est dans cet esprit et avec la volonté de poursuivre ce travail, pour répondre durablement à la crise du logement, que le groupe Ensemble pour la République votera en faveur de ce texte.",
-   "vertalingNl": "Ons doel blijft duidelijk: meer bouwen, de toegang tot wonen voor alle Fransen gemakkelijker maken en hen in staat stellen eigenaar te worden als zij dat willen. In die geest, en met de wil om dit werk voort te zetten om duurzaam een antwoord te geven op de woningcrisis, zal de fractie Ensemble pour la République vóór deze tekst stemmen.",
+  "9a669179022bd7e5c558aeff2f0e67dc": {
+   "tekstFr": "Nous voterons cette proposition de loi, malgré son manque d’ambition.",
+   "vertalingNl": "Wij zullen voor dit wetsvoorstel stemmen, ondanks het gebrek aan ambitie.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "e7df9c01ccc5dd2527808650d2f7ea32": {
-   "tekstFr": "D’autre part, les interdictions de louer sur le fondement de la classe énergétique sont les premières responsables de la rareté locative. […] Monsieur le ministre, vous aurez compris que le groupe de la Droite républicaine votera pour votre projet de loi.",
-   "vertalingNl": "Anderzijds zijn de verhuurverboden op grond van de energieklasse de voornaamste oorzaak van de schaarste aan huurwoningen. […] Mijnheer de minister, u zult hebben begrepen dat de fractie Droite républicaine voor uw wetsontwerp zal stemmen.",
+  "6bed3e7c72b69a8b2230e615d16a1063": {
+   "tekstFr": "En l’état, sans nouvelle délibération, le groupe Rassemblement national votera pour ce texte, mais nous mettons en garde les groupes qui seraient tentés de réintroduire les contraintes du DPE en commission mixte paritaire.",
+   "vertalingNl": "In de huidige stand, zonder nieuwe beraadslaging, zal de fractie Rassemblement national voor deze tekst stemmen, maar wij waarschuwen de fracties die in de verleiding zouden komen de beperkingen rond het DPE opnieuw in te voeren in de paritaire commissie.",
+   "toelichtingNl": "DPE (diagnostic de performance énergétique) is het energielabel van een woning. De paritaire commissie (commission mixte paritaire, CMP) is een commissie met evenveel afgevaardigden en senatoren die een gezamenlijke tekst probeert op te stellen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "4df15a2dfde36e2693b3af2fd271d718": {
-   "tekstFr": "Nous voterons ce texte, parce qu’il relance la construction, fait confiance aux élus locaux et libère des projets bloqués depuis trop longtemps.",
-   "vertalingNl": "Wij zullen voor deze tekst stemmen, omdat hij de bouw nieuw leven inblaast, vertrouwen geeft aan de lokale gekozen bestuurders en projecten vrijmaakt die al veel te lang geblokkeerd zijn.",
+  "8237cad881d20bb95e3243e16421a27c": {
+   "tekstFr": "C’est dans cet esprit et avec la volonté de poursuivre ce travail, pour répondre durablement à la crise du logement, que le groupe Ensemble pour la République votera en faveur de ce texte.",
+   "vertalingNl": "In die geest en met de wil om dit werk voort te zetten, om duurzaam een antwoord te geven op de woningcrisis, zal de fractie Ensemble pour la République vóór deze tekst stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "feb5a4a0151be060dbd84c58e243199a": {
-   "tekstFr": "Si la loi de finances devait être adoptée grâce à un 49.3, il faudrait que les dispositions concernant le logement que nous avons discutées soient reprises dans le texte du gouvernement. Vous l’aurez compris : le groupe Horizons & indépendants votera pour ce projet de loi.",
-   "vertalingNl": "Als de begrotingswet zou worden aangenomen via een 49.3, dan zouden de bepalingen over wonen die wij hebben besproken moeten worden overgenomen in de tekst van de regering. U zult het begrepen hebben: de fractie Horizons & indépendants zal voor dit wetsontwerp stemmen.",
-   "vertalingBron": "Claude, Franse tekst is leidend",
-   "toelichtingNl": "49.3 is artikel 49, lid 3 van de Grondwet: de regering laat een tekst zonder stemming aannemen, tenzij een motie van wantrouwen slaagt."
-  },
-  "670cf79d1c42feba93066cbbc22e7374": {
-   "tekstFr": "Notre groupe votera majoritairement pour ; certains s’abstiendront.",
-   "vertalingNl": "Onze fractie zal in meerderheid voor stemmen; sommigen zullen zich onthouden.",
+  "c6a50526f3e77683474b4165a8c5eb71": {
+   "tekstFr": "Nous voterons bien évidemment contre votre texte.",
+   "vertalingNl": "Wij zullen uiteraard tegen uw tekst stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "71e35ac590cc14bb169a1a723859ecb4": {
-   "tekstFr": "Parce que l’Assemblée a fait progresser le texte et non parce que ses insuffisances auraient disparu, le groupe UDR votera en sa faveur.",
-   "vertalingNl": "Omdat de Assemblée de tekst vooruit heeft geholpen, en niet omdat de tekortkomingen ervan zouden zijn verdwenen, zal de fractie UDR ervoor stemmen.",
+  "0a170b77b0507722c53f479433bb85c3": {
+   "tekstFr": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade.",
+   "vertalingNl": "De rest van onze fractie zal de paritaire commissie de kans geven om de tekst te verbeteren en de meest problematische bepalingen te schrappen, en zal zich dus in dit stadium onthouden.",
+   "toelichtingNl": "De paritaire commissie (commission mixte paritaire, CMP) is een commissie met evenveel afgevaardigden en senatoren die een gezamenlijke tekst probeert op te stellen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "34e34e54b622c8fb7f5de506377ba397": {
-   "tekstFr": "Parce que le logement est la première des sécurités, nous en ferons la première des priorités. Nous voterons bien évidemment contre votre texte.",
-   "vertalingNl": "Omdat wonen de eerste van alle zekerheden is, maken wij er de eerste van alle prioriteiten van. Wij zullen vanzelfsprekend tegen uw tekst stemmen.",
+  "c0782a0bbf239774cd7512ce9fbd7254": {
+   "tekstFr": "Monsieur le ministre, vous aurez compris que le groupe de la Droite républicaine votera pour votre projet de loi.",
+   "vertalingNl": "Mijnheer de minister, u zult hebben begrepen dat de fractie Droite républicaine voor uw wetsontwerp zal stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "6106d6783482b83cf237955d416b97c0": {
@@ -201,25 +155,34 @@
    "vertalingNl": "Deze tekst zal niets oplossen en wij zullen tegen stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
+  "4df15a2dfde36e2693b3af2fd271d718": {
+   "tekstFr": "Nous voterons ce texte, parce qu’il relance la construction, fait confiance aux élus locaux et libère des projets bloqués depuis trop longtemps.",
+   "vertalingNl": "Wij zullen voor deze tekst stemmen, omdat die de bouw weer op gang brengt, de lokale bestuurders vertrouwen schenkt en projecten bevrijdt die al veel te lang geblokkeerd zijn.",
+   "vertalingBron": "Claude, Franse tekst is leidend"
+  },
+  "bcc5cd0253195e79be95353c30ac9465": {
+   "tekstFr": "Vous l’aurez compris : le groupe Horizons & indépendants votera pour ce projet de loi.",
+   "vertalingNl": "U hebt het begrepen: de fractie Horizons & indépendants zal voor dit wetsontwerp stemmen.",
+   "vertalingBron": "Claude, Franse tekst is leidend"
+  },
+  "670cf79d1c42feba93066cbbc22e7374": {
+   "tekstFr": "Notre groupe votera majoritairement pour ; certains s’abstiendront.",
+   "vertalingNl": "Onze fractie zal in meerderheid voor stemmen; sommigen zullen zich onthouden.",
+   "vertalingBron": "Claude, Franse tekst is leidend"
+  },
   "4d58d63064d7b93be7bf4f81040ec8bb": {
    "tekstFr": "Pour toutes ces raisons, notre groupe votera contre ce projet de loi.",
    "vertalingNl": "Om al deze redenen zal onze fractie tegen dit wetsontwerp stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "482e0ed1ff32d0bed83032a4e58958cf": {
-   "tekstFr": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade. En tout état de cause, nous continuerons de lutter pour une politique du logement digne, durable et accessible.",
-   "vertalingNl": "De rest van onze fractie zal de gezamenlijke commissie van beide kamers de kans geven de tekst te verbeteren en de meest problematische bepalingen te schrappen, en zal zich daarom in dit stadium onthouden. In elk geval zullen wij blijven strijden voor een waardig, duurzaam en toegankelijk woonbeleid.",
-   "vertalingBron": "Claude, Franse tekst is leidend",
-   "toelichtingNl": "CMP is de commission mixte paritaire: een commissie van beide kamers die een tekst probeert te verzoenen."
-  },
-  "cbcc2555ab4214b6abbb41d1a9e4681f": {
-   "tekstFr": "Nous ne tenons pas la plume, c’est le gouvernement qui tient la plume de ce budget.",
-   "vertalingNl": "Wij houden de pen niet vast, het is de regering die de pen van deze begroting vasthoudt.",
+  "71e35ac590cc14bb169a1a723859ecb4": {
+   "tekstFr": "Parce que l’Assemblée a fait progresser le texte et non parce que ses insuffisances auraient disparu, le groupe UDR votera en sa faveur.",
+   "vertalingNl": "Omdat de Nationale Assemblee de tekst heeft laten vorderen, en niet omdat de tekortkomingen ervan zouden zijn verdwenen, zal de fractie UDR ervoor stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "93483558ced4bf2c29e8dbef78632de6": {
-   "tekstFr": "Il convient de doter le plus rapidement possible notre pays d’un budget, de manière à donner de la visibilité aux Françaises et aux Français et à arrêter de stresser les entrepreneurs. […] Nous rejetons donc le texte dans sa rédaction actuelle mais nous appelons à poursuivre le processus budgétaire.",
-   "vertalingNl": "Het is nodig ons land zo snel mogelijk van een begroting te voorzien, om de Fransen zicht op de toekomst te geven en om te stoppen met het onder stress zetten van ondernemers. […] Wij verwerpen dus de tekst in zijn huidige vorm, maar wij roepen op het begrotingsproces voort te zetten.",
+  "de0d8a04999eec505b01987c0227dd5e": {
+   "tekstFr": "Nous rejetons donc le texte dans sa rédaction actuelle mais nous appelons à poursuivre le processus budgétaire.",
+   "vertalingNl": "Wij verwerpen dus de tekst in zijn huidige vorm, maar wij roepen op het begrotingsproces voort te zetten.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "566e10cf727a6e9daecf55fb989ee23a": {
@@ -229,42 +192,42 @@
   },
   "19ca08a53c9ef928f04c20efce924f52": {
    "tekstFr": "C’est pourquoi notre groupe votera contre la première partie de ce projet de loi de finances, non par posture, mais par fidélité à nos valeurs, par fidélité à celles et ceux qui travaillent, qui cotisent, qui paient et qu’on oublie toujours au moment du partage.",
-   "vertalingNl": "Daarom zal onze fractie tegen het eerste deel van dit wetsontwerp op de begroting stemmen, niet uit pose, maar uit trouw aan onze waarden, uit trouw aan degenen die werken, premies betalen en belasting betalen, en die men bij het verdelen altijd vergeet.",
+   "vertalingNl": "Daarom zal onze fractie tegen het eerste deel van dit wetsontwerp op de begroting stemmen, niet uit pose, maar uit trouw aan onze waarden, uit trouw aan degenen die werken, die bijdragen, die betalen en die men altijd vergeet bij de verdeling.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "02d754ebe3842310cf2e55200f4073d5": {
-   "tekstFr": "Au terme de l’examen du texte en première lecture et compte tenu de l’adoption de nombreuses augmentations de taxes, notre groupe votera contre la copie issue des travaux de l’Assemblée nationale. Heureusement, le débat budgétaire ne s’arrête pas ce soir.",
-   "vertalingNl": "Na afloop van de behandeling van de tekst in eerste lezing, en gelet op de aanname van talrijke belastingverhogingen, zal onze fractie stemmen tegen de versie die uit de werkzaamheden van de Assemblée nationale is voortgekomen. Gelukkig houdt het begrotingsdebat vanavond niet op.",
+  "358a723a148c6ada001116db4be0b5ea": {
+   "tekstFr": "Au terme de l’examen du texte en première lecture et compte tenu de l’adoption de nombreuses augmentations de taxes, notre groupe votera contre la copie issue des travaux de l’Assemblée nationale.",
+   "vertalingNl": "Na afloop van de behandeling van de tekst in eerste lezing, en gezien de aanname van talrijke belastingverhogingen, zal onze fractie tegen de tekst stemmen zoals die uit de werkzaamheden van de Nationale Assemblee is voortgekomen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "e2f790f64f4701ff5fcf33a72a6664f1": {
-   "tekstFr": "Ne nous y trompons pas : cela ne suffit pas à rééquilibrer ce budget. […] Le groupe Écologiste et social votera donc résolument contre la première partie du projet de loi de finances pour 2027.",
-   "vertalingNl": "Laten wij ons niet vergissen: dat is niet genoeg om deze begroting weer in evenwicht te brengen. […] De fractie Écologiste et social zal daarom vastberaden tegen het eerste deel van het wetsontwerp op de begroting voor 2027 stemmen.",
+  "ff593fbca421ae2f43fc0ddc5f2a00fa": {
+   "tekstFr": "Le groupe Écologiste et social votera donc résolument contre la première partie du projet de loi de finances pour 2027.",
+   "vertalingNl": "De fractie Écologiste et social zal dus vastberaden tegen het eerste deel van het wetsontwerp op de begroting voor 2027 stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "f4d66204a56a5fd118df60f08bbb0860": {
-   "tekstFr": "Ce n’est pas un budget de redressement, c’est la somme de nos renoncements. […] Le groupe Les Démocrates votera contre la première partie du projet de loi de finances.",
-   "vertalingNl": "Dit is geen begroting van herstel, het is de som van alles waarvan wij afstand hebben gedaan. […] De fractie Les Démocrates zal tegen het eerste deel van het wetsontwerp op de begroting stemmen.",
+  "c4f2c662f54f2cac6f6302d35c1baa0f": {
+   "tekstFr": "Le groupe Les Démocrates votera contre la première partie du projet de loi de finances.",
+   "vertalingNl": "De fractie Les Démocrates zal tegen het eerste deel van het wetsontwerp op de begroting stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
-  "dbbb0d309a68d6d35fe9e35f609e7d4c": {
-   "tekstFr": "Le groupe Horizons & indépendants votera donc contre la première partie du projet de loi. Ce vote ne signifie pas que nous renonçons à donner un budget au pays – les collectivités, les entreprises et tous les Français ont besoin d’un budget cohérent et voté dans les temps – mais le texte issu de nos débats est inacceptable en l’état.",
-   "vertalingNl": "De fractie Horizons & indépendants zal dus tegen het eerste deel van het wetsontwerp stemmen. Deze stem betekent niet dat wij ervan afzien het land een begroting te geven, want de lokale overheden, de bedrijven en alle Fransen hebben een samenhangende en tijdig aangenomen begroting nodig, maar de tekst die uit onze debatten is voortgekomen is in de huidige vorm onaanvaardbaar.",
+  "43d372cebb60dbb103f47d7305ca9355": {
+   "tekstFr": "Le groupe Horizons & indépendants votera donc contre la première partie du projet de loi.",
+   "vertalingNl": "De fractie Horizons & indépendants zal dus tegen het eerste deel van het wetsontwerp stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "d056e4c39569ff974afd3f2e67b690ce": {
    "tekstFr": "Par voie de conséquence, nous voterons contre la première partie du projet de loi de finances.",
-   "vertalingNl": "Bijgevolg zullen wij tegen het eerste deel van het wetsontwerp op de begroting stemmen.",
-   "vertalingBron": "Claude, Franse tekst is leidend"
-  },
-  "38c954a3940b7a733165e82744dce62c": {
-   "tekstFr": "Il existe pourtant une alternative aux politiques d’austérité : sortir la dette des griffes des marchés financiers par la création d’un circuit du Trésor européen, par le fléchage de l’épargne privée, qui atteint 6 600 milliards d’euros, par la création d’un fonds souverain qui pourrait s’asseoir sur la grande transmission des patrimoines, estimée à 9 000 milliards dans les quinze ans à venir. Aujourd’hui, votre budget sera largement rejeté, et notre groupe participera à ce rejet.",
-   "vertalingNl": "Er bestaat nochtans een alternatief voor het bezuinigingsbeleid: de schuld uit de klauwen van de financiële markten halen door een Europees schatkistcircuit op te zetten, door het particuliere spaargeld gericht in te zetten, dat 6.600 miljard euro bedraagt, en door een staatsfonds op te richten dat zou kunnen steunen op de grote overdracht van vermogens, die in de komende vijftien jaar op 9.000 miljard wordt geschat. Vandaag zal uw begroting grotendeels worden verworpen, en onze fractie zal aan die verwerping deelnemen.",
+   "vertalingNl": "Als gevolg daarvan zullen wij tegen het eerste deel van het wetsontwerp op de begroting stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "fd1c00787229598b341cd39888b785d2": {
    "tekstFr": "Le groupe UDR votera contre ce mauvais budget, insincère dans ses chiffres, inacceptable pour nos entreprises, honteux pour les Français, en attendant enfin la renaissance, cette nouvelle aurore, pour que revive la France.",
-   "vertalingNl": "De fractie UDR zal tegen deze slechte begroting stemmen, die onoprecht is in haar cijfers, onaanvaardbaar voor onze bedrijven en beschamend voor de Fransen, in afwachting van eindelijk de wedergeboorte, die nieuwe dageraad, opdat Frankrijk weer tot leven komt.",
+   "vertalingNl": "De fractie UDR zal tegen deze slechte begroting stemmen, onoprecht in haar cijfers, onaanvaardbaar voor onze bedrijven, beschamend voor de Fransen, in afwachting van de wedergeboorte, eindelijk, die nieuwe dageraad, opdat Frankrijk herleeft.",
+   "vertalingBron": "Claude, Franse tekst is leidend"
+  },
+  "1ce8a11ea0652e3ce582560d202e0a64": {
+   "tekstFr": "Aujourd’hui, votre budget sera largement rejeté, et notre groupe participera à ce rejet.",
+   "vertalingNl": "Vandaag zal uw begroting in ruime mate worden verworpen, en onze fractie zal aan die verwerping deelnemen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   }
  }

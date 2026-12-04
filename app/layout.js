@@ -4,8 +4,9 @@ import "./dossier.css";
 import Netwerkbalk from "./components/Netwerkbalk.js";
 
 export const metadata = {
-  // Tot publicatie niet laten indexeren (zie ook next.config.mjs).
-  robots: { index: false, follow: false },
+  // Indexeerbaar (besluit opdrachtgever 04-12-2026); de canonical staat per pagina op nieuws.infofrankrijk.com/politiek (zie lib/pad.mjs, publiekeUrl).
+  robots: { index: true, follow: true },
+  metadataBase: new URL("https://nieuws.infofrankrijk.com"),
   title: "France Politique | De Franse politiek begrijpen",
   description:
     "Verken Franse politieke partijen, instituties, actualiteit en de Europese Unie.",

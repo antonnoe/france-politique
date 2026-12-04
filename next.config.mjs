@@ -17,13 +17,16 @@ const config = {
     return [{ source: "/", destination: BASIS, permanent: false, basePath: false }];
   },
   async headers() {
-    return [{ source: "/:path*", headers: [
+    // Publieke pagina's mogen geïndexeerd worden (besluit opdrachtgever 04-12-2026, 22:42); alleen de API houdt noindex.
+    const basis = [
       { key: "Content-Security-Policy", value: "frame-ancestors 'self' https://infofrankrijk.com https://www.infofrankrijk.com https://infopoche.fr https://www.infopoche.fr" },
-      // Tot de keuring en de toegankelijkheidstest klaar zijn: niet laten indexeren. Verwijder deze regel bij publicatie.
-      { key: "X-Robots-Tag", value: "noindex, nofollow" },
       { key: "X-Content-Type-Options", value: "nosniff" },
       { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" }
-    ] }];
+    ];
+    return [
+      { source: "/:path*", headers: basis },
+      { source: "/api/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }
+    ];
   }
 };
 export default config;

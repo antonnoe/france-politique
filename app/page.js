@@ -3,6 +3,9 @@ import Explorer from "./explorer.js";
 import { leesDossier } from "../lib/dossiers/lezen.mjs";
 import { DOSSIER_CATALOGUS } from "../lib/dossiers/catalogus.mjs";
 import { dossierKaart, sorteerKaarten } from "../lib/dossiers/weergave.mjs";
+import { publiekeUrl } from "../lib/pad.mjs";
+
+export const metadata = { alternates: { canonical: publiekeUrl("/") } };
 
 export default function Page() {
   const dossiers = sorteerKaarten(DOSSIER_CATALOGUS.map((c) => {

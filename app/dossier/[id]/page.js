@@ -8,13 +8,13 @@ import { valideerTerugknop, leesTerugId } from "../../../lib/context/terugknop.m
 import { TerugBalk, GrootTerug } from "../../components/TerugBalk.js";
 import StemmingenLijst from "../../components/StemmingenLijst.js";
 import VoorTegen from "../../components/VoorTegen.js";
-import { metBasis } from "../../../lib/pad.mjs";
+import { metBasis, publiekeUrl } from "../../../lib/pad.mjs";
 import { isNieuwsId } from "../../../lib/validatie/nieuws.mjs";
 
 export async function generateMetadata({ params }) {
   const { id } = await params;
   const cat = DOSSIER_CATALOGUS.find(d => d.id === id);
-  return { title: cat ? `${cat.titelNl} | France Politique` : "Dossier | France Politique" };
+  return { title: cat ? `${cat.titelNl} | France Politique` : "Dossier | France Politique", alternates: { canonical: publiekeUrl(`/dossier/${id}`) } };
 }
 
 const STIP = { klaar: "✓", mis: "×", nu: "●", onzeker: "?", later: "" };

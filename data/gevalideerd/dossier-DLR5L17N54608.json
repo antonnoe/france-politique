@@ -43347,7 +43347,7 @@
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
   "stemverklaringen": {
    "VTANR5L17V10102": {
-    "regelVersie": 4,
+    "regelVersie": 5,
     "verslag": {
      "id": "CRSANR5L17S2027O1N073",
      "datum": "2026-11-24",
@@ -43373,20 +43373,16 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "En l’état, sans nouvelle délibération, le groupe Rassemblement national votera pour ce texte, mais nous mettons en garde les groupes qui seraient tentés de réintroduire les contraintes du DPE en commission mixte paritaire.",
-      "kernzin": "La France a besoin d’un choc d’offre à tous les niveaux, aussi bien sur le marché locatif que pour la construction.",
-      "kernzinPositie": "voor",
-      "geenArgument": false,
-      "tekstFr": "La France a besoin d’un choc d’offre à tous les niveaux, aussi bien sur le marché locatif que pour la construction. En l’état, sans nouvelle délibération, le groupe Rassemblement national votera pour ce texte, mais nous mettons en garde les groupes qui seraient tentés de réintroduire les contraintes du DPE en commission mixte paritaire.",
+      "tekstFr": "En l’état, sans nouvelle délibération, le groupe Rassemblement national votera pour ce texte, mais nous mettons en garde les groupes qui seraient tentés de réintroduire les contraintes du DPE en commission mixte paritaire.",
       "paragraaf": {
        "aankondiging": "4238373",
-       "kernzin": "4238373",
        "citaat": "4238373"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4238373",
-      "vertalingNl": "Frankrijk heeft op alle niveaus een aanbodschok nodig, zowel op de huurmarkt als voor de bouw. In de huidige stand, zonder nieuwe beraadslaging, zal de fractie Rassemblement national voor deze tekst stemmen, maar wij waarschuwen de fracties die in de verleiding zouden komen de verplichtingen rond het DPE opnieuw in te voeren in de gezamenlijke commissie van beide kamers.",
+      "vertalingNl": "In de huidige stand, zonder nieuwe beraadslaging, zal de fractie Rassemblement national voor deze tekst stemmen, maar wij waarschuwen de fracties die in de verleiding zouden komen de beperkingen rond het DPE opnieuw in te voeren in de paritaire commissie.",
+      "toelichtingNl": "DPE (diagnostic de performance énergétique) is het energielabel van een woning. De paritaire commissie (commission mixte paritaire, CMP) is een commissie met evenveel afgevaardigden en senatoren die een gezamenlijke tekst probeert op te stellen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "f3f938c5c3c1354cbf902e3abc9a117c",
-      "toelichtingNl": "DPE (diagnostic de performance énergétique) is het energielabel van een woning; de gezamenlijke commissie (commission mixte paritaire) is een commissie van beide kamers die een tekst probeert te verzoenen."
+      "vertalingHash": "6bed3e7c72b69a8b2230e615d16a1063"
      },
      {
       "afkorting": "EPR",
@@ -43406,19 +43402,16 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "C’est dans cet esprit et avec la volonté de poursuivre ce travail, pour répondre durablement à la crise du logement, que le groupe Ensemble pour la République votera en faveur de ce texte.",
-      "kernzin": "Notre objectif reste clair : construire davantage, faciliter l’accès au logement pour tous les Français et leur permettre de devenir propriétaires s’ils le souhaitent.",
-      "kernzinPositie": "voor",
-      "geenArgument": false,
-      "tekstFr": "Notre objectif reste clair : construire davantage, faciliter l’accès au logement pour tous les Français et leur permettre de devenir propriétaires s’ils le souhaitent. C’est dans cet esprit et avec la volonté de poursuivre ce travail, pour répondre durablement à la crise du logement, que le groupe Ensemble pour la République votera en faveur de ce texte.",
+      "tekstFr": "C’est dans cet esprit et avec la volonté de poursuivre ce travail, pour répondre durablement à la crise du logement, que le groupe Ensemble pour la République votera en faveur de ce texte.",
       "paragraaf": {
        "aankondiging": "4238388",
-       "kernzin": "4238388",
        "citaat": "4238388"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4238388",
-      "vertalingNl": "Ons doel blijft duidelijk: meer bouwen, de toegang tot wonen voor alle Fransen gemakkelijker maken en hen in staat stellen eigenaar te worden als zij dat willen. In die geest, en met de wil om dit werk voort te zetten om duurzaam een antwoord te geven op de woningcrisis, zal de fractie Ensemble pour la République vóór deze tekst stemmen.",
+      "vertalingNl": "In die geest en met de wil om dit werk voort te zetten, om duurzaam een antwoord te geven op de woningcrisis, zal de fractie Ensemble pour la République vóór deze tekst stemmen.",
+      "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "6624cb063bb51ffb9da453e0cc1e47e2"
+      "vertalingHash": "8237cad881d20bb95e3243e16421a27c"
      },
      {
       "afkorting": "LFI-NFP",
@@ -43438,19 +43431,16 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Nous voterons bien évidemment contre votre texte.",
-      "kernzin": "Parce que le logement est la première des sécurités, nous en ferons la première des priorités.",
-      "kernzinPositie": "voor",
-      "geenArgument": false,
-      "tekstFr": "Parce que le logement est la première des sécurités, nous en ferons la première des priorités. Nous voterons bien évidemment contre votre texte.",
+      "tekstFr": "Nous voterons bien évidemment contre votre texte.",
       "paragraaf": {
        "aankondiging": "4238567",
-       "kernzin": "4238567",
        "citaat": "4238567"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4238567",
-      "vertalingNl": "Omdat wonen de eerste van alle zekerheden is, maken wij er de eerste van alle prioriteiten van. Wij zullen vanzelfsprekend tegen uw tekst stemmen.",
+      "vertalingNl": "Wij zullen uiteraard tegen uw tekst stemmen.",
+      "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "34e34e54b622c8fb7f5de506377ba397"
+      "vertalingHash": "c6a50526f3e77683474b4165a8c5eb71"
      },
      {
       "afkorting": "SOC",
@@ -43470,20 +43460,16 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade.",
-      "kernzin": "En tout état de cause, nous continuerons de lutter pour une politique du logement digne, durable et accessible.",
-      "kernzinPositie": "na",
-      "geenArgument": false,
-      "tekstFr": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade. En tout état de cause, nous continuerons de lutter pour une politique du logement digne, durable et accessible.",
+      "tekstFr": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade.",
       "paragraaf": {
        "aankondiging": "4237961",
-       "kernzin": "4237961",
        "citaat": "4237961"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4237961",
-      "vertalingNl": "De rest van onze fractie zal de gezamenlijke commissie van beide kamers de kans geven de tekst te verbeteren en de meest problematische bepalingen te schrappen, en zal zich daarom in dit stadium onthouden. In elk geval zullen wij blijven strijden voor een waardig, duurzaam en toegankelijk woonbeleid.",
+      "vertalingNl": "De rest van onze fractie zal de paritaire commissie de kans geven om de tekst te verbeteren en de meest problematische bepalingen te schrappen, en zal zich dus in dit stadium onthouden.",
+      "toelichtingNl": "De paritaire commissie (commission mixte paritaire, CMP) is een commissie met evenveel afgevaardigden en senatoren die een gezamenlijke tekst probeert op te stellen.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "482e0ed1ff32d0bed83032a4e58958cf",
-      "toelichtingNl": "CMP is de commission mixte paritaire: een commissie van beide kamers die een tekst probeert te verzoenen."
+      "vertalingHash": "0a170b77b0507722c53f479433bb85c3"
      },
      {
       "afkorting": "DR",
@@ -43503,19 +43489,16 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Monsieur le ministre, vous aurez compris que le groupe de la Droite républicaine votera pour votre projet de loi.",
-      "kernzin": "D’autre part, les interdictions de louer sur le fondement de la classe énergétique sont les premières responsables de la rareté locative.",
-      "kernzinPositie": "voor",
-      "geenArgument": false,
-      "tekstFr": "D’autre part, les interdictions de louer sur le fondement de la classe énergétique sont les premières responsables de la rareté locative. […] Monsieur le ministre, vous aurez compris que le groupe de la Droite républicaine votera pour votre projet de loi.",
+      "tekstFr": "Monsieur le ministre, vous aurez compris que le groupe de la Droite républicaine votera pour votre projet de loi.",
       "paragraaf": {
        "aankondiging": "4237972",
-       "kernzin": "4237964",
        "citaat": "4237972"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4237972",
-      "vertalingNl": "Anderzijds zijn de verhuurverboden op grond van de energieklasse de voornaamste oorzaak van de schaarste aan huurwoningen. […] Mijnheer de minister, u zult hebben begrepen dat de fractie Droite républicaine voor uw wetsontwerp zal stemmen.",
+      "vertalingNl": "Mijnheer de minister, u zult hebben begrepen dat de fractie Droite républicaine voor uw wetsontwerp zal stemmen.",
+      "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "e7df9c01ccc5dd2527808650d2f7ea32"
+      "vertalingHash": "c0782a0bbf239774cd7512ce9fbd7254"
      },
      {
       "afkorting": "ECOS",
@@ -43535,17 +43518,14 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Ce texte ne résoudra rien et nous voterons contre.",
-      "kernzin": null,
-      "kernzinPositie": null,
-      "geenArgument": true,
       "tekstFr": "Ce texte ne résoudra rien et nous voterons contre.",
       "paragraaf": {
        "aankondiging": "4237975",
-       "kernzin": null,
        "citaat": "4237975"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4237975",
       "vertalingNl": "Deze tekst zal niets oplossen en wij zullen tegen stemmen.",
+      "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "6106d6783482b83cf237955d416b97c0"
      },
@@ -43567,17 +43547,14 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Nous voterons ce texte, parce qu’il relance la construction, fait confiance aux élus locaux et libère des projets bloqués depuis trop longtemps.",
-      "kernzin": null,
-      "kernzinPositie": null,
-      "geenArgument": true,
       "tekstFr": "Nous voterons ce texte, parce qu’il relance la construction, fait confiance aux élus locaux et libère des projets bloqués depuis trop longtemps.",
       "paragraaf": {
        "aankondiging": "4237992",
-       "kernzin": null,
        "citaat": "4237992"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4237992",
-      "vertalingNl": "Wij zullen voor deze tekst stemmen, omdat hij de bouw nieuw leven inblaast, vertrouwen geeft aan de lokale gekozen bestuurders en projecten vrijmaakt die al veel te lang geblokkeerd zijn.",
+      "vertalingNl": "Wij zullen voor deze tekst stemmen, omdat die de bouw weer op gang brengt, de lokale bestuurders vertrouwen schenkt en projecten bevrijdt die al veel te lang geblokkeerd zijn.",
+      "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "4df15a2dfde36e2693b3af2fd271d718"
      },
@@ -43599,20 +43576,16 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Vous l’aurez compris : le groupe Horizons & indépendants votera pour ce projet de loi.",
-      "kernzin": "Si la loi de finances devait être adoptée grâce à un 49.3, il faudrait que les dispositions concernant le logement que nous avons discutées soient reprises dans le texte du gouvernement.",
-      "kernzinPositie": "voor",
-      "geenArgument": false,
-      "tekstFr": "Si la loi de finances devait être adoptée grâce à un 49.3, il faudrait que les dispositions concernant le logement que nous avons discutées soient reprises dans le texte du gouvernement. Vous l’aurez compris : le groupe Horizons & indépendants votera pour ce projet de loi.",
+      "tekstFr": "Vous l’aurez compris : le groupe Horizons & indépendants votera pour ce projet de loi.",
       "paragraaf": {
        "aankondiging": "4238211",
-       "kernzin": "4238211",
        "citaat": "4238211"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4238211",
-      "vertalingNl": "Als de begrotingswet zou worden aangenomen via een 49.3, dan zouden de bepalingen over wonen die wij hebben besproken moeten worden overgenomen in de tekst van de regering. U zult het begrepen hebben: de fractie Horizons & indépendants zal voor dit wetsontwerp stemmen.",
+      "vertalingNl": "U hebt het begrepen: de fractie Horizons & indépendants zal voor dit wetsontwerp stemmen.",
+      "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "feb5a4a0151be060dbd84c58e243199a",
-      "toelichtingNl": "49.3 is artikel 49, lid 3 van de Grondwet: de regering laat een tekst zonder stemming aannemen, tenzij een motie van wantrouwen slaagt."
+      "vertalingHash": "bcc5cd0253195e79be95353c30ac9465"
      },
      {
       "afkorting": "LIOT",
@@ -43633,17 +43606,14 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Notre groupe votera majoritairement pour ; certains s’abstiendront.",
-      "kernzin": null,
-      "kernzinPositie": null,
-      "geenArgument": true,
       "tekstFr": "Notre groupe votera majoritairement pour ; certains s’abstiendront.",
       "paragraaf": {
        "aankondiging": "4238223",
-       "kernzin": null,
        "citaat": "4238223"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4238223",
       "vertalingNl": "Onze fractie zal in meerderheid voor stemmen; sommigen zullen zich onthouden.",
+      "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "670cf79d1c42feba93066cbbc22e7374"
      },
@@ -43665,17 +43635,14 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Pour toutes ces raisons, notre groupe votera contre ce projet de loi.",
-      "kernzin": null,
-      "kernzinPositie": null,
-      "geenArgument": true,
       "tekstFr": "Pour toutes ces raisons, notre groupe votera contre ce projet de loi.",
       "paragraaf": {
        "aankondiging": "4238236",
-       "kernzin": null,
        "citaat": "4238236"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4238236",
       "vertalingNl": "Om al deze redenen zal onze fractie tegen dit wetsontwerp stemmen.",
+      "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "4d58d63064d7b93be7bf4f81040ec8bb"
      },
@@ -43697,17 +43664,14 @@
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Parce que l’Assemblée a fait progresser le texte et non parce que ses insuffisances auraient disparu, le groupe UDR votera en sa faveur.",
-      "kernzin": null,
-      "kernzinPositie": null,
-      "geenArgument": true,
       "tekstFr": "Parce que l’Assemblée a fait progresser le texte et non parce que ses insuffisances auraient disparu, le groupe UDR votera en sa faveur.",
       "paragraaf": {
        "aankondiging": "4238365",
-       "kernzin": null,
        "citaat": "4238365"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4238365",
-      "vertalingNl": "Omdat de Assemblée de tekst vooruit heeft geholpen, en niet omdat de tekortkomingen ervan zouden zijn verdwenen, zal de fractie UDR ervoor stemmen.",
+      "vertalingNl": "Omdat de Nationale Assemblee de tekst heeft laten vorderen, en niet omdat de tekortkomingen ervan zouden zijn verdwenen, zal de fractie UDR ervoor stemmen.",
+      "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "71e35ac590cc14bb169a1a723859ecb4"
      }
@@ -43716,7 +43680,7 @@
      {
       "afkorting": "NI",
       "naam": "Non inscrit",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "sprak niet in de stemverklaringen"
      }
     ],
     "meldingen": [],

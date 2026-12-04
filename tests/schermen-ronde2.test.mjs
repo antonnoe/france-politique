@@ -70,12 +70,12 @@ test("voor en tegen: voorTegenKeuze bepaalt de stemming; Mayotte kiest de eerste
   assert.ok(onbekendLijst(plfss).some((t) => /Daarom staat er bij dit dossier geen blok met voor en tegen/.test(t)));
 });
 
-test("citaatSoort: onderwerp-zin telt als geen letterlijke aankondiging, stemaankondiging niet; geen-citaat zonder tekst", () => {
+test("citaatSoort (regelversie 5): geen-aankondiging telt als geen letterlijke aankondiging, stemaankondiging niet", () => {
   const may = echt("DLR5L17N51039"), vt = voorTegen(may, keuzeVoorTegen(may).stemming);
   const alle = vt.groepen.flatMap((g) => g.fracties);
-  assert.ok(alle.some((f) => f.citaatSoort === "onderwerp-zin" && f.geenLetterlijk));
+  assert.ok(alle.some((f) => f.citaatSoort === "geen-aankondiging" && f.geenLetterlijk && f.geenCitaat));
   assert.ok(alle.filter((f) => f.citaatSoort === "stemaankondiging").every((f) => !f.geenLetterlijk));
-  assert.ok(vt.soorten.onderwerpZin > 0);
+  assert.ok(vt.soorten.geenCitaat > 0); assert.equal(vt.soorten.onderwerpZin, undefined);
 });
 
 test("stappenlijn toont CMP en CMPTEKST als aparte stappen; geen dubbele vervolgstap na een akkoord", () => {

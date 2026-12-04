@@ -42,3 +42,6 @@ Z1 (aankondigingen verbreed, Sansu en Feld), M1 (regelversie 4: kernzin uit een 
 ## Besluit 04-12-2026, 22:42 (letterlijk)
 "we gaan voor B, anders is er toch altijd een risico dat onze onafhankelijke neutraliteit wordt betwijfeld. De noindex mag er dan ook meteen af."
 B = per fractie alleen de letterlijke stemaankondiging (met spreker, verslaglink en vertaling), geen kernzin.
+
+## Uitvoering besluit B (04-12-2026, avond)
+Regelversie 5: per fractie alleen de letterlijke stemaankondiging (spreker, verslaglink met anker, vertaling); geen kernzin, onderwerpzin of terugvalzin. "pour nous, c'est non/oui" telt, een vraag niet. Alle 45 aankondigingen vertaald. noindex eraf (alleen /api houdt noindex), canonical per pagina naar nieuws.infofrankrijk.com/politiek, sitemap op /politiek/sitemap.xml. `VOOR_TEGEN_AAN` blijft `false` tot de keuring door de regisseur.
