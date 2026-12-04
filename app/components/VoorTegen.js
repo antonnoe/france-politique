@@ -12,19 +12,21 @@ export default function VoorTegen({ dossier, stemming, anker = false }) {
     <div className="pgroepen">{vt.groepen.map((g) => <details className="pgroep" key={g.richting} open={g.richting !== "onthouding" ? true : undefined}>
       <summary><i className={"sw " + g.kleur} />{g.titel} <span className="teller">{g.fracties.length} {g.fracties.length === 1 ? "fractie" : "fracties"}</span></summary>
       {g.fracties.map((f) => <details className={"citaat fr-uitklap " + g.kleur} key={f.afkorting}>
-        <summary><b>{f.afkorting}</b> <span className="fnaam">{f.naam}</span><small>{f.spreker?.naam}, namens de fractie</small></summary>
-        {f.geenLetterlijk && <p className="klein geenletterlijk"><b>Geen letterlijke stemaankondiging.</b> De fractie kondigde haar stem niet in zo veel woorden aan. Dit is de passage uit haar betoog waaruit haar standpunt blijkt.</p>}
-        {f.vertalingNl ? <>
+        <summary><b>{f.afkorting}</b> <span className="fnaam">{f.naam}</span><small>{f.spreker?.naam ? `${f.spreker.naam}, namens de fractie` : "namens de fractie"}</small></summary>
+        {f.geenLetterlijk && <p className="klein geenletterlijk"><b>Geen letterlijke stemaankondiging.</b> {f.opmerkingNl || "De fractie kondigde haar stem niet in zo veel woorden aan."} Dit is de eerste volledige zin van de spreker, geen samenvatting van haar standpunt.</p>}
+        {f.tegenspraak && <p className="klein geenletterlijk"><b>Let op:</b> {f.opmerkingNl || "wat de fractie aankondigde, komt niet overeen met hoe zij stemde."}</p>}
+        {g.richting === "geen" && <p className="klein geenletterlijk">Deze fractie bracht bij deze stemming geen enkele stem uit.</p>}
+        {f.geenCitaat ? <p className="vertaling">Geen citaat beschikbaar. {f.opmerkingNl ?? ""}</p> : f.vertalingNl ? <>
           <blockquote>“{f.vertalingNl}”</blockquote>
           <p className="vertaling">Vertaling: {f.vertalingBron || "Claude"}. De Franse tekst is leidend.</p>
           <details className="frans"><summary>Franse tekst</summary>
             <p lang="fr">« {f.tekstFr} »</p>
-            {verslag?.url && <p className="klein"><a href={verslag.url}>Verslag van de zitting van {datumNl(verslag.datum)}</a> (compte rendu {verslag.id})</p>}
+            {(f.verslagUrl ?? verslag?.url) && <p className="klein"><a href={f.verslagUrl ?? verslag.url}>Verslag van de zitting van {datumNl(verslag?.datum)}</a> (compte rendu {verslag?.id})</p>}
           </details>
         </> : <>
           <blockquote lang="fr">« {f.tekstFr} »</blockquote>
           <p className="vertaling">Nederlandse vertaling volgt.</p>
-          {verslag?.url && <p className="klein"><a href={verslag.url}>Verslag van de zitting van {datumNl(verslag.datum)}</a> (compte rendu {verslag.id})</p>}
+          {(f.verslagUrl ?? verslag?.url) && <p className="klein"><a href={f.verslagUrl ?? verslag.url}>Verslag van de zitting van {datumNl(verslag?.datum)}</a> (compte rendu {verslag?.id})</p>}
         </>}
       </details>)}
     </details>)}</div>

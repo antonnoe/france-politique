@@ -3,7 +3,7 @@
 import { notFound } from "next/navigation";
 import { leesDossier } from "../../../lib/dossiers/lezen.mjs";
 import { DOSSIER_CATALOGUS } from "../../../lib/dossiers/catalogus.mjs";
-import { kamerNl, kamerFr, ledenWoord, stemOpschrift, senaatNoot, hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheidTekst, nietGestemd, via493, ART493_TEKST, stappenlijn, drieRegels, voorTegen, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
+import { kamerNl, kamerFr, ledenWoord, stemOpschrift, senaatNoot, hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheidTekst, nietGestemd, via493, art493Tekst, senaatHoofd, stappenlijn, drieRegels, voorTegen, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
 import { valideerTerugknop, leesTerugId } from "../../../lib/context/terugknop.mjs";
 import { TerugBalk, GrootTerug } from "../../components/TerugBalk.js";
 import StemmingenLijst from "../../components/StemmingenLijst.js";
@@ -34,6 +34,7 @@ function Baan({ v = 0, o = 0, t = 0, n = 0, breedte = 100 }) {
 
 function Stemming({ s, dossier, anker = false, noot = null, abc493 = "" }) {
   const t = s.totaal, rijen = fractieRijen(s), ng = nietGestemd(s);
+  const tegen493 = abc493 && via493(dossier) ? art493Tekst(dossier) : "";
   const uitslag = s.uitkomstNl ? s.uitkomstNl[0].toUpperCase() + s.uitkomstNl.slice(1) : null;
   const goed = s.uitkomstCode === "adopté";
   return <div className="totaal">
@@ -42,8 +43,8 @@ function Stemming({ s, dossier, anker = false, noot = null, abc493 = "" }) {
     <div className="totbalk"><Baan v={t.voor} o={t.onthouding} t={t.tegen} n={ng?.aantal ?? 0} /></div>
     <div className="totcijfers"><span><i className="sw v" /><b>{t.voor}</b> voor</span><span><i className="sw o" /><b>{t.onthouding}</b> onthouden</span><span><i className="sw t" /><b>{t.tegen}</b> tegen</span>{ng && <span><i className="sw n" /><b>{ng.aantal}</b> niet gestemd</span>}</div>
     <p className="klein">{meerderheidTekst(s)}</p>
-    {ng && <p className="klein">Niet gestemd: {ng.aantal} {ng.aantal === 1 ? "lid" : "leden"}{ng.perFractie.length > 0 ? ` (${ng.perFractie.map((x) => `${x.afkorting} ${x.aantal}`).join(", ")})` : ""}. Wie niet stemde, telt niet mee voor de meerderheid.</p>}
-    {abc493 && via493(dossier) && <p className="art493"><b>Let op:</b> {ART493_TEKST} <a href={abc493}>Uitleg bij artikel 49.3</a></p>}
+    {ng && <p className="klein"><b>Niet gestemd: {ng.aantal} {ng.aantal === 1 ? "lid" : "leden"}</b>{ng.ledenTotaal ? ` van ${ng.ledenTotaal}` : ""}.{ng.hele.length > 0 ? ` Een hele fractie bracht geen stem uit: ${ng.hele.map((x) => `${x.afkorting} (${x.leden} leden)`).join(", ")}.` : ""}{ng.perFractie.length > 0 ? ` Overige fracties: ${ng.perFractie.map((x) => `${x.afkorting} ${x.aantal}`).join(", ")}.` : ""} Wie niet stemde, telt niet mee voor de meerderheid. {ng.uitleg}</p>}
+    {tegen493 && <p className="art493"><b>Let op:</b> {tegen493} <a href={abc493}>Uitleg bij artikel 49.3</a></p>}
     {rijen.length > 0 ? <>
       <h3>Per fractie</h3>
       <p className="klein">Gesorteerd op het aantal deelnemende leden, groot naar klein. De lengte van de balk is het aantal leden dat meestemde.</p>
@@ -75,6 +76,7 @@ export default async function DossierPagina({ params, searchParams }) {
   const noot = senaatNoot(d);
   const stappen = stappenlijn(d);
   const hoofd = hoofdStemmingen(d);
+  const sn = senaatHoofd(d);
   const regels = stemmingRegels(d);
   const onbekend = onbekendLijst(d);
   const bronnen = bronnenLijst(d);
@@ -93,7 +95,7 @@ export default async function DossierPagina({ params, searchParams }) {
         <dl>
           <div><dt>Wat</dt><dd>{kort.wat}</dd></div>
           <div><dt>Van wie</dt><dd>{kort.vanWie}</dd></div>
-          <div><dt>Stand</dt><dd>{kort.stand}{kort.via493 && <span className="art493-regel"> {ART493_TEKST} <a href={eigen("/#abc/artikel-49-3")}>Uitleg bij artikel 49.3</a></span>}</dd></div>
+          <div><dt>Stand</dt><dd>{kort.stand}{kort.via493 && <span className="art493-regel"> {art493Tekst(d)} <a href={eigen("/#abc/artikel-49-3")}>Uitleg bij artikel 49.3</a></span>}</dd></div>
         </dl>
         <div className="sprong" role="navigation" aria-label="Op deze pagina">
           <a href="#procedure">Procedure</a><a href="#stemming">Stemming</a>{voorTegen(d, hoofd[0]) && <a href="#voor-tegen">Voor en tegen</a>}<a href="#wie">Wie beslist</a><a href="#onbekend">Wat we (nog) niet weten</a><a href="#bronnen">Bronnen</a>
@@ -121,6 +123,7 @@ export default async function DossierPagina({ params, searchParams }) {
         {hoofd.length ? <>
           <h2>{hoofd.length === 1 ? `Hoe stemde de ${kamerNl(hoofd[0].kamer)}?` : "Hoe is er gestemd?"}</h2>
           <Stemming s={hoofd[0]} dossier={d} anker noot={noot} abc493={eigen("/#abc/artikel-49-3")} />
+          {sn && !sn.alBijHoofd && <details className="meer stemextra" open><summary>{kamerNl(sn.stemming.kamer)} ({kamerFr(sn.stemming.kamer)}), {datumNl(sn.stemming.datum)}: {sn.stemming.uitkomstNl ?? "stemming over het eerste deel"}</summary>{sn.reden && <p className="klein">{sn.reden}</p>}<Stemming s={sn.stemming} dossier={d} /></details>}
           {hoofd.slice(1).map(s => <details className="meer stemextra" key={s.id}><summary>{kamerNl(s.kamer)} ({kamerFr(s.kamer)}), {datumNl(s.datum)}: {s.uitkomstNl ?? "uitkomst niet vermeld"}</summary><Stemming s={s} dossier={d} /></details>)}
           {d.stemmingen.aantal > hoofd.length && <details className="meer"><summary>Alle {d.stemmingen.aantal} stemmingen over dit dossier (ook amendementen en moties)</summary>
             <p className="klein">Doorzoekbaar. Dit zijn de stemmingen in de officiële bronnen, met de Franse titel.</p><StemmingenLijst regels={regels} /></details>}

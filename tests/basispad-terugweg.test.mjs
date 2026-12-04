@@ -62,7 +62,10 @@ function onzekerVan(d) {
 test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; altijd inwerkingtreding en stemverklaringen", () => {
   for (const id of DOSSIER_IDS) {
     const l = onbekendLijst(laad(id)).join("\n");
-    assert.match(l, /inwerkingtreding/);
+    // nietVanToepassing (verworpen dossier) hoort nooit in "Wat we (nog) niet weten".
+    const nvt = laad(id).inwerkingtreding?.nietVanToepassing === true;
+    assert.equal(/inwerkingtreding/.test(l), !nvt, id);
+    if (nvt) assert.doesNotMatch(l, /afkondiging|Grondwettelijke raad|Of en wanneer|Wat de Senaat met dit dossier/, id);
     // De regel over ontbrekende stemverklaringen staat er alleen als het blok "Voor en tegen" voor de hoofdstemming niet gevuld is.
     const d = laad(id), hoofd = hoofdStemmingen(d), gevuld = hoofd.length > 0 && d.stemverklaringen?.[hoofd[0].id]?.status === "ok";
     assert.equal(/stemverklaringen/.test(l), hoofd.length > 0 && !gevuld, id);
@@ -125,7 +128,21 @@ test("herstelronde 2: 49.3-markering, meerderheidstekst, grammatica Senaatsnoot,
   const w = await import("../lib/dossiers/weergave.mjs");
   assert.equal(w.via493(laad("DLR5L17N52428")), true);
   assert.equal(w.via493(laad("DLR5L17N50453")), false);
-  assert.match(w.meerderheidTekst({ totaal: { voor: 1, tegen: 404, onthouding: 84 }, kamer: "Nationale Assemblee" }), /Nodig: 203 van de 405 uitgebrachte stemmen.*Onthoudingen tellen niet mee/);
+  const begr = hoofdStemmingen(laad("DLR5L17N52428"))[0];
+  assert.match(w.meerderheidTekst(begr), /1 van 405 uitgebrachte stemmen.*203 stemmen voor nodig.*Onthoudingen \(84\) tellen niet mee.*489 afgevaardigden/);
+  assert.match(w.art493Tekst(laad("DLR5L17N52428")), /artikel 49.*6 moties van wantrouwen; geen enkele werd aangenomen.*eerste deel/);
+  assert.equal(w.art493Tekst(laad("DLR5L17N50453")), "");
+  const pens = laad("DLR5L17N50453"), ps = hoofdStemmingen(pens)[0];
+  const ng = w.nietGestemd(ps);
+  assert.equal(ng.aantal, 241); assert.deepEqual(ng.hele.map(x => [x.afkorting, x.leden]), [["LFI-NFP", 71]]);
+  assert.match(w.drieRegels(pens, "x").stand, /^Geen wet: verworpen in eerste lezing \(31 oktober 2024\)\./);
+  assert.match(w.drieRegels(laad("DLR5L17N54608"), "x").stand, /^Nog geen wet: nieuwe lezing in de Nationale Assemblee\./);
+  const vt = w.voorTegen(pens, ps);
+  assert.deepEqual(vt.groepen.map(g => g.richting), ["voor", "tegen", "geen"]);
+  assert.equal(vt.groepen[0].fracties[0].afkorting, "RN"); assert.ok(vt.groepen[0].fracties[0].vertalingNl);
+  assert.equal(vt.groepen[2].fracties[0].afkorting, "LFI-NFP"); assert.equal(vt.groepen[2].fracties[0].geenLetterlijk, true);
+  assert.equal(w.senaatHoofd(laad("DLR5L17N52428")).stemming.id, "senat-2025-81");
+  assert.ok(w.fractieRijen(ps).some(r => r.afkorting === "LFI-NFP" && r.geenStem && r.nietStemmend === 71));
   assert.equal(w.isoNl("op 2026-02-19 en 2026-02-20"), "op 19 februari 2026 en 20 februari 2026");
   assert.doesNotMatch(w.drieRegels(laad("DLR5L17N51039"), "x", "immigratie").wat, /immigratie/);
 });
