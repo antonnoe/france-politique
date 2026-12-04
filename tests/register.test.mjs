@@ -11,10 +11,11 @@ test("contextregister: versie, vaste id's, bestemmingen en termen in twee talen"
   assert.match(reg.registerVersie, /^\d+\.\d+\.\d+$/);
   assert.equal(controleerRegister(reg), null);
   const kennis = reg.items.filter(i => i.type !== "dossier");
-  assert.equal(kennis.length, institutions.length + glossary.length);
+  assert.equal(kennis.length, institutions.length + glossary.length + 1); // plus het begrip wet-totstandkoming
+  assert.ok(reg.items.some(i => i.id === "wet-totstandkoming" && i.type === "begrip" && i.actief && i.bestemming === "/#abc/wet-totstandkoming"));
   assert.ok(kennis.every(i => i.actief === true && i.bestemming.startsWith("/#")));
   // De dossiers staan er ook in en zijn actief sinds het dossierscherm (T3) bestaat; zie tests/dossiers.test.mjs.
-  assert.ok(reg.items.filter(i => i.type === "dossier").every(i => i.actief === true && i.bestemming.startsWith("/dossier/")));
+  assert.ok(reg.items.filter(i => i.type === "dossier").every(i => typeof i.actief === "boolean" && i.bestemming.startsWith("/dossier/")));
   assert.equal(reg.basis, "/politiek");
 });
 

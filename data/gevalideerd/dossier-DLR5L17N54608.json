@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N54608",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T17:07:58.475Z",
+ "gecontroleerdOp": "2026-12-04T17:52:00.758Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -29,8 +29,11 @@
    {
     "code": "SN1",
     "naamFr": "1ère lecture (1ère assemblée saisie)",
-    "naamNl": "Eerste lezing, Sénat",
-    "instelling": "Sénat",
+    "naamNl": "Eerste lezing, Senaat",
+    "instelling": "Senaat",
+    "instellingFr": "Sénat",
+    "lezing": "eerste lezing",
+    "cmpRapport": false,
     "depotDatum": "2026-06-25",
     "eersteDatum": "2026-06-25",
     "laatsteDatum": "2026-07-08",
@@ -38,6 +41,10 @@
      {
       "act": "SN1-DEBATS-DEC",
       "datum": "2026-07-08",
+      "kamerCode": "SN",
+      "kamer": "Senaat",
+      "kamerFr": "Sénat",
+      "nl": null,
       "uitkomstFr": "adopté",
       "uitkomstNl": "aangenomen",
       "stemmingen": []
@@ -51,8 +58,11 @@
    {
     "code": "AN1",
     "naamFr": "1ère lecture (2ème assemblée saisie)",
-    "naamNl": "Eerste lezing, Assemblée nationale",
-    "instelling": "Assemblée nationale",
+    "naamNl": "Eerste lezing, Nationale Assemblee",
+    "instelling": "Nationale Assemblee",
+    "instellingFr": "Assemblée nationale",
+    "lezing": "eerste lezing",
+    "cmpRapport": false,
     "depotDatum": "2026-07-09",
     "eersteDatum": "2026-06-25",
     "laatsteDatum": "2026-11-24",
@@ -60,6 +70,10 @@
      {
       "act": "AN1-DEBATS-DEC",
       "datum": "2026-11-24",
+      "kamerCode": "AN",
+      "kamer": "Nationale Assemblee",
+      "kamerFr": "Assemblée nationale",
+      "nl": null,
       "uitkomstFr": "modifié",
       "uitkomstNl": "gewijzigd aangenomen",
       "stemmingen": [
@@ -75,8 +89,11 @@
    {
     "code": "CMP",
     "naamFr": "Commission Mixte Paritaire",
-    "naamNl": "Commission mixte paritaire (gezamenlijke commissie van beide kamers)",
-    "instelling": "Commission mixte paritaire",
+    "naamNl": "Gezamenlijke commissie van beide kamers (commission mixte paritaire)",
+    "instelling": "Gezamenlijke commissie van beide kamers",
+    "instellingFr": "Commission mixte paritaire",
+    "lezing": null,
+    "cmpRapport": true,
     "depotDatum": "2026-11-26",
     "eersteDatum": "2026-11-26",
     "laatsteDatum": "2026-12-03",
@@ -90,13 +107,17 @@
   "status": {
    "fr": "Commission Mixte Paritaire",
    "senaatFr": "en cours de discussion",
-   "nl": "Laatste vastgelegde stap: Commission mixte paritaire (gezamenlijke commissie van beide kamers) (2026-12-03); nog geen besluit in de bron. Laatste vastgelegde besluit daarvoor: Eerste lezing, Assemblée nationale, gewijzigd aangenomen op 2026-11-24. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
+   "onzeker": true,
+   "nl": "Stand onzeker: de open data kunnen achterlopen op de officiële dossierpagina's van de Nationale Assemblee en de Senaat. Laatste vastgelegde stap: Gezamenlijke commissie van beide kamers (commission mixte paritaire) (2026-12-03); nog geen besluit in de bron. Laatste vastgelegde besluit daarvoor: Eerste lezing, Nationale Assemblee, gewijzigd aangenomen op 2026-11-24. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
    }
   },
+  "stand": "Nog geen wet: stand onzeker",
+  "afgerondOp": null,
+  "actiefTot": null,
   "procedureStand": {
    "bronversie": "2026-12-04",
    "laatsteStapInBron": {
@@ -104,8 +125,39 @@
     "datum": "2026-12-03"
    },
    "mogelijkVerouderd": true,
+   "afgeleideStatus": "stand-onzeker",
    "toelichting": "De laatste stap in de open data heeft nog geen besluit; de dossierpagina van de Assemblée nationale kan nieuwer zijn dan dit bestand. Controleer de bronlink."
   },
+  "besluitenTijdlijn": [
+   {
+    "stap": "SN1",
+    "stapNl": "Eerste lezing, Senaat",
+    "act": "SN1-DEBATS-DEC",
+    "datum": "2026-07-08",
+    "kamerCode": "SN",
+    "kamer": "Senaat",
+    "kamerFr": "Sénat",
+    "nl": null,
+    "uitkomstFr": "adopté",
+    "uitkomstNl": "aangenomen",
+    "stemmingen": []
+   },
+   {
+    "stap": "AN1",
+    "stapNl": "Eerste lezing, Nationale Assemblee",
+    "act": "AN1-DEBATS-DEC",
+    "datum": "2026-11-24",
+    "kamerCode": "AN",
+    "kamer": "Nationale Assemblee",
+    "kamerFr": "Assemblée nationale",
+    "nl": null,
+    "uitkomstFr": "modifié",
+    "uitkomstNl": "gewijzigd aangenomen",
+    "stemmingen": [
+     "VTANR5L17V10102"
+    ]
+   }
+  ],
   "amendementen": {
    "assembleeNationale": {
     "totaal": 1914,
@@ -206,10 +258,14 @@
   "stemmingen": {
    "aantal": 142,
    "afwijkingen": 0,
+   "hoofdstemmingId": "VTANR5L17V10102",
    "lijst": [
     {
      "id": "senat-2025-329",
-     "kamer": "Sénat",
+     "kamerCode": "SN",
+     "kamer": "Senaat",
+     "kamerFr": "Sénat",
+     "ledenNl": "senatoren",
      "datum": "2026-07-07",
      "titelFr": "sur la motion n° 57, présentée par Mme Marianne Margaté et les membres du groupe Communiste Républicain Citoyen et Écologiste - Kanaky, tendant au renvoi en commission du projet de loi visant la relance et la décentralisation du logement",
      "rol": "gekoppeld",
@@ -236,7 +292,8 @@
       {
        "fractie": {
         "id": "UMP",
-        "afkorting": "UMP",
+        "codeBron": "UMP",
+        "afkorting": "Les Républicains",
         "naam": "Groupe Les Républicains"
        },
        "voor": 0,
@@ -247,7 +304,8 @@
       {
        "fractie": {
         "id": "SOC",
-        "afkorting": "SOC",
+        "codeBron": "SOC",
+        "afkorting": "SER",
         "naam": "Groupe Socialiste, Écologiste et Républicain"
        },
        "voor": 65,
@@ -258,7 +316,8 @@
       {
        "fractie": {
         "id": "UC",
-        "afkorting": "UC",
+        "codeBron": "UC",
+        "afkorting": "UCI",
         "naam": "Groupe Union Centriste et Indépendants"
        },
        "voor": 0,
@@ -269,7 +328,8 @@
       {
        "fractie": {
         "id": "RTLI",
-        "afkorting": "RTLI",
+        "codeBron": "RTLI",
+        "afkorting": "Les Indépendants",
         "naam": "Groupe Les Indépendants - République et Territoires"
        },
        "voor": 0,
@@ -280,7 +340,8 @@
       {
        "fractie": {
         "id": "LREM",
-        "afkorting": "LREM",
+        "codeBron": "LREM",
+        "afkorting": "RDPI",
         "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants"
        },
        "voor": 0,
@@ -291,8 +352,9 @@
       {
        "fractie": {
         "id": "CRC",
-        "afkorting": "CRC",
-        "naam": "Groupe CRCE - Kanaky"
+        "codeBron": "CRC",
+        "afkorting": "CRCE-K",
+        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky"
        },
        "voor": 18,
        "tegen": 0,
@@ -302,8 +364,9 @@
       {
        "fractie": {
         "id": "RDSE",
+        "codeBron": "RDSE",
         "afkorting": "RDSE",
-        "naam": "Groupe du RDSE"
+        "naam": "Groupe du Rassemblement Démocratique et Social Européen"
        },
        "voor": 0,
        "tegen": 16,
@@ -313,6 +376,7 @@
       {
        "fractie": {
         "id": "GEST",
+        "codeBron": "GEST",
         "afkorting": "GEST",
         "naam": "Groupe Écologiste - Solidarité et Territoires"
        },
@@ -324,19 +388,27 @@
       {
        "fractie": {
         "id": "NI",
+        "codeBron": "NI",
         "afkorting": "NI",
-        "naam": "Réunion administrative des non-inscrits"
+        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe"
        },
        "voor": 0,
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 4
       }
-     ]
+     ],
+     "omvang": "motie",
+     "opschriftNl": "Stemming over een motie, eerste lezing, Senaat",
+     "uitkomstFr": null,
+     "uitkomstNl": null
     },
     {
      "id": "senat-2025-330",
-     "kamer": "Sénat",
+     "kamerCode": "SN",
+     "kamer": "Senaat",
+     "kamerFr": "Sénat",
+     "ledenNl": "senatoren",
      "datum": "2026-07-07",
      "titelFr": "sur les amendements identiques n° 154 rectifié, présenté par M. Bernard Delcros et plusieurs de ses collègues, n° 207 rectifié bis, présenté par M. Yves Bleunven et plusieurs de ses collègues, et n° 410, présenté par le Gouvernement, à l'article 2 du projet de loi visant la relance et la décentralisation du logement",
      "rol": "gekoppeld",
@@ -363,7 +435,8 @@
       {
        "fractie": {
         "id": "UMP",
-        "afkorting": "UMP",
+        "codeBron": "UMP",
+        "afkorting": "Les Républicains",
         "naam": "Groupe Les Républicains"
        },
        "voor": 2,
@@ -374,7 +447,8 @@
       {
        "fractie": {
         "id": "SOC",
-        "afkorting": "SOC",
+        "codeBron": "SOC",
+        "afkorting": "SER",
         "naam": "Groupe Socialiste, Écologiste et Républicain"
        },
        "voor": 0,
@@ -385,7 +459,8 @@
       {
        "fractie": {
         "id": "UC",
-        "afkorting": "UC",
+        "codeBron": "UC",
+        "afkorting": "UCI",
         "naam": "Groupe Union Centriste et Indépendants"
        },
        "voor": 14,
@@ -396,7 +471,8 @@
       {
        "fractie": {
         "id": "RTLI",
-        "afkorting": "RTLI",
+        "codeBron": "RTLI",
+        "afkorting": "Les Indépendants",
         "naam": "Groupe Les Indépendants - République et Territoires"
        },
        "voor": 19,
@@ -407,7 +483,8 @@
       {
        "fractie": {
         "id": "LREM",
-        "afkorting": "LREM",
+        "codeBron": "LREM",
+        "afkorting": "RDPI",
         "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants"
        },
        "voor": 19,
@@ -418,8 +495,9 @@
       {
        "fractie": {
         "id": "CRC",
-        "afkorting": "CRC",
-        "naam": "Groupe CRCE - Kanaky"
+        "codeBron": "CRC",
+        "afkorting": "CRCE-K",
+        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky"
        },
        "voor": 0,
        "tegen": 18,
@@ -429,8 +507,9 @@
       {
        "fractie": {
         "id": "RDSE",
+        "codeBron": "RDSE",
         "afkorting": "RDSE",
-        "naam": "Groupe du RDSE"
+        "naam": "Groupe du Rassemblement Démocratique et Social Européen"
        },
        "voor": 0,
        "tegen": 0,
@@ -440,6 +519,7 @@
       {
        "fractie": {
         "id": "GEST",
+        "codeBron": "GEST",
         "afkorting": "GEST",
         "naam": "Groupe Écologiste - Solidarité et Territoires"
        },
@@ -451,19 +531,27 @@
       {
        "fractie": {
         "id": "NI",
+        "codeBron": "NI",
         "afkorting": "NI",
-        "naam": "Réunion administrative des non-inscrits"
+        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe"
        },
        "voor": 0,
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 4
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
+     "uitkomstFr": null,
+     "uitkomstNl": null
     },
     {
      "id": "senat-2025-331",
-     "kamer": "Sénat",
+     "kamerCode": "SN",
+     "kamer": "Senaat",
+     "kamerFr": "Sénat",
+     "ledenNl": "senatoren",
      "datum": "2026-07-07",
      "titelFr": "sur les amendements identiques n° 114 rectifié, présenté par M. Pierre Ouzoulias, et n° 164 rectifié ter, présenté par M. Laurent Lafon et plusieurs de ses collègues, à l'article 2 du projet de loi visant la relance et la décentralisation du logement",
      "rol": "gekoppeld",
@@ -490,7 +578,8 @@
       {
        "fractie": {
         "id": "UMP",
-        "afkorting": "UMP",
+        "codeBron": "UMP",
+        "afkorting": "Les Républicains",
         "naam": "Groupe Les Républicains"
        },
        "voor": 8,
@@ -501,7 +590,8 @@
       {
        "fractie": {
         "id": "SOC",
-        "afkorting": "SOC",
+        "codeBron": "SOC",
+        "afkorting": "SER",
         "naam": "Groupe Socialiste, Écologiste et Républicain"
        },
        "voor": 65,
@@ -512,7 +602,8 @@
       {
        "fractie": {
         "id": "UC",
-        "afkorting": "UC",
+        "codeBron": "UC",
+        "afkorting": "UCI",
         "naam": "Groupe Union Centriste et Indépendants"
        },
        "voor": 14,
@@ -523,7 +614,8 @@
       {
        "fractie": {
         "id": "RTLI",
-        "afkorting": "RTLI",
+        "codeBron": "RTLI",
+        "afkorting": "Les Indépendants",
         "naam": "Groupe Les Indépendants - République et Territoires"
        },
        "voor": 0,
@@ -534,7 +626,8 @@
       {
        "fractie": {
         "id": "LREM",
-        "afkorting": "LREM",
+        "codeBron": "LREM",
+        "afkorting": "RDPI",
         "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants"
        },
        "voor": 0,
@@ -545,8 +638,9 @@
       {
        "fractie": {
         "id": "CRC",
-        "afkorting": "CRC",
-        "naam": "Groupe CRCE - Kanaky"
+        "codeBron": "CRC",
+        "afkorting": "CRCE-K",
+        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky"
        },
        "voor": 18,
        "tegen": 0,
@@ -556,8 +650,9 @@
       {
        "fractie": {
         "id": "RDSE",
+        "codeBron": "RDSE",
         "afkorting": "RDSE",
-        "naam": "Groupe du RDSE"
+        "naam": "Groupe du Rassemblement Démocratique et Social Européen"
        },
        "voor": 16,
        "tegen": 0,
@@ -567,6 +662,7 @@
       {
        "fractie": {
         "id": "GEST",
+        "codeBron": "GEST",
         "afkorting": "GEST",
         "naam": "Groupe Écologiste - Solidarité et Territoires"
        },
@@ -578,19 +674,27 @@
       {
        "fractie": {
         "id": "NI",
+        "codeBron": "NI",
         "afkorting": "NI",
-        "naam": "Réunion administrative des non-inscrits"
+        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe"
        },
        "voor": 0,
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 4
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
+     "uitkomstFr": null,
+     "uitkomstNl": null
     },
     {
      "id": "senat-2025-332",
-     "kamer": "Sénat",
+     "kamerCode": "SN",
+     "kamer": "Senaat",
+     "kamerFr": "Sénat",
+     "ledenNl": "senatoren",
      "datum": "2026-07-07",
      "titelFr": "sur les amendements identiques n° 209 rectifié ter, présenté par Mme Sophie Primas et plusieurs de ses collègues, et n° 409 rectifié bis, présenté par Mme Martine Berthet et plusieurs de ses collègues, à l'article 4 du projet de loi visant la relance et la décentralisation du logement",
      "rol": "gekoppeld",
@@ -617,7 +721,8 @@
       {
        "fractie": {
         "id": "UMP",
-        "afkorting": "UMP",
+        "codeBron": "UMP",
+        "afkorting": "Les Républicains",
         "naam": "Groupe Les Républicains"
        },
        "voor": 130,
@@ -628,7 +733,8 @@
       {
        "fractie": {
         "id": "SOC",
-        "afkorting": "SOC",
+        "codeBron": "SOC",
+        "afkorting": "SER",
         "naam": "Groupe Socialiste, Écologiste et Républicain"
        },
        "voor": 0,
@@ -639,7 +745,8 @@
       {
        "fractie": {
         "id": "UC",
-        "afkorting": "UC",
+        "codeBron": "UC",
+        "afkorting": "UCI",
         "naam": "Groupe Union Centriste et Indépendants"
        },
        "voor": 58,
@@ -650,7 +757,8 @@
       {
        "fractie": {
         "id": "RTLI",
-        "afkorting": "RTLI",
+        "codeBron": "RTLI",
+        "afkorting": "Les Indépendants",
         "naam": "Groupe Les Indépendants - République et Territoires"
        },
        "voor": 20,
@@ -661,7 +769,8 @@
       {
        "fractie": {
         "id": "LREM",
-        "afkorting": "LREM",
+        "codeBron": "LREM",
+        "afkorting": "RDPI",
         "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants"
        },
        "voor": 1,
@@ -672,8 +781,9 @@
       {
        "fractie": {
         "id": "CRC",
-        "afkorting": "CRC",
-        "naam": "Groupe CRCE - Kanaky"
+        "codeBron": "CRC",
+        "afkorting": "CRCE-K",
+        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky"
        },
        "voor": 0,
        "tegen": 18,
@@ -683,8 +793,9 @@
       {
        "fractie": {
         "id": "RDSE",
+        "codeBron": "RDSE",
         "afkorting": "RDSE",
-        "naam": "Groupe du RDSE"
+        "naam": "Groupe du Rassemblement Démocratique et Social Européen"
        },
        "voor": 0,
        "tegen": 0,
@@ -694,6 +805,7 @@
       {
        "fractie": {
         "id": "GEST",
+        "codeBron": "GEST",
         "afkorting": "GEST",
         "naam": "Groupe Écologiste - Solidarité et Territoires"
        },
@@ -705,19 +817,27 @@
       {
        "fractie": {
         "id": "NI",
+        "codeBron": "NI",
         "afkorting": "NI",
-        "naam": "Réunion administrative des non-inscrits"
+        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe"
        },
        "voor": 0,
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 4
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
+     "uitkomstFr": null,
+     "uitkomstNl": null
     },
     {
      "id": "senat-2025-333",
-     "kamer": "Sénat",
+     "kamerCode": "SN",
+     "kamer": "Senaat",
+     "kamerFr": "Sénat",
+     "ledenNl": "senatoren",
      "datum": "2026-07-07",
      "titelFr": "sur les amendements identiques n° 3 rectifié ter, présenté par M. Vincent Capo-Canellas et plusieurs de ses collègues, et n° 210 rectifié bis, présenté par Mme Sophie Primas et plusieurs de ses collègues, à l'article 4 du projet de loi visant la relance et la décentralisation du logement",
      "rol": "gekoppeld",
@@ -744,7 +864,8 @@
       {
        "fractie": {
         "id": "UMP",
-        "afkorting": "UMP",
+        "codeBron": "UMP",
+        "afkorting": "Les Républicains",
         "naam": "Groupe Les Républicains"
        },
        "voor": 130,
@@ -755,7 +876,8 @@
       {
        "fractie": {
         "id": "SOC",
-        "afkorting": "SOC",
+        "codeBron": "SOC",
+        "afkorting": "SER",
         "naam": "Groupe Socialiste, Écologiste et Républicain"
        },
        "voor": 0,
@@ -766,7 +888,8 @@
       {
        "fractie": {
         "id": "UC",
-        "afkorting": "UC",
+        "codeBron": "UC",
+        "afkorting": "UCI",
         "naam": "Groupe Union Centriste et Indépendants"
        },
        "voor": 58,
@@ -777,7 +900,8 @@
       {
        "fractie": {
         "id": "RTLI",
-        "afkorting": "RTLI",
+        "codeBron": "RTLI",
+        "afkorting": "Les Indépendants",
         "naam": "Groupe Les Indépendants - République et Territoires"
        },
        "voor": 20,
@@ -788,8 +912,9 @@
       {
        "fractie": {
         "id": "CRC",
-        "afkorting": "CRC",
-        "naam": "Groupe CRCE - Kanaky"
+        "codeBron": "CRC",
+        "afkorting": "CRCE-K",
+        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky"
        },
        "voor": 0,
        "tegen": 18,
@@ -799,7 +924,8 @@
       {
        "fractie": {
         "id": "LREM",
-        "afkorting": "LREM",
+        "codeBron": "LREM",
+        "afkorting": "RDPI",
         "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants"
        },
        "voor": 0,
@@ -810,8 +936,9 @@
       {
        "fractie": {
         "id": "RDSE",
+        "codeBron": "RDSE",
         "afkorting": "RDSE",
-        "naam": "Groupe du RDSE"
+        "naam": "Groupe du Rassemblement Démocratique et Social Européen"
        },
        "voor": 0,
        "tegen": 0,
@@ -821,6 +948,7 @@
       {
        "fractie": {
         "id": "GEST",
+        "codeBron": "GEST",
         "afkorting": "GEST",
         "naam": "Groupe Écologiste - Solidarité et Territoires"
        },
@@ -832,19 +960,27 @@
       {
        "fractie": {
         "id": "NI",
+        "codeBron": "NI",
         "afkorting": "NI",
-        "naam": "Réunion administrative des non-inscrits"
+        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe"
        },
        "voor": 0,
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 4
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
+     "uitkomstFr": null,
+     "uitkomstNl": null
     },
     {
      "id": "VTANR5L17V9906",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-16",
      "titelFr": "l'amendement n° 763 de Mme Nosbé à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -1040,11 +1176,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9907",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-16",
      "titelFr": "l'amendement n° 760 de Mme Bentorki à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -1240,11 +1381,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9908",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-16",
      "titelFr": "l'amendement n° 422 de M. Tavernier et l'amendement identique suivant à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -1440,11 +1586,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9909",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-16",
      "titelFr": "l'amendement n° 765 de Mme Nosbé à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -1640,11 +1791,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9910",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-16",
      "titelFr": "l'amendement n° 768 de M. Piquemal à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -1840,11 +1996,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9911",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-16",
      "titelFr": "l'amendement n° 769 de M. Bompard à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -2040,11 +2201,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9912",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-16",
      "titelFr": "l'amendement n° 587 de Mme Rey-Rinchet à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -2240,11 +2406,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9913",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-16",
      "titelFr": "l'amendement n° 780 de M. Piquemal à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -2440,11 +2611,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9914",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-16",
      "titelFr": "l'amendement n° 594 de M. Nicolas Bonnet à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -2640,11 +2816,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9915",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-16",
      "titelFr": "l'amendement n° 781 de M. Piquemal à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -2840,11 +3021,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9917",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 445 de Mme Laernoes et l'amendement identique suivant de suppression de l'article 6 (examen prioritaire) du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -3040,11 +3226,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9918",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 578 de Mme Rey-Rinchet et l'amendement identique suivant à l'article 6 (examen prioritaire) du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -3240,11 +3431,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9919",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 85 de M. Falcon à l'article 6 (examen prioritaire) du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -3440,11 +3636,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9920",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 845 de M. Piquemal après l'article 6 (examen prioritaire) du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -3640,11 +3841,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9921",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 440 de M. Rolland après l'article 6 (examen prioritaire) du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -3840,11 +4046,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9922",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 783 de M. Ratenon à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -4040,11 +4251,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9923",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 898 de M. Gernigon à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -4240,11 +4456,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9924",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 326 de M. Naillet à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -4440,11 +4661,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9925",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 588 de Mme Rey-Rinchet à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -4640,11 +4866,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9926",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 785 de Mme Trouvé à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -4840,11 +5071,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9927",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 791 de Mme Trouvé à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -5040,11 +5276,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9928",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 1058 de Mme Létard à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -5240,11 +5481,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9929",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 458 de M. Tivoli à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -5440,11 +5686,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9930",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 386 de M. Tavernier à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -5640,11 +5891,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9931",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 1055 de Mme Létard à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -5840,11 +6096,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9932",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 789 de Mme Bentorki à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -6040,11 +6301,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9933",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 788 de Mme Bentorki à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -6240,11 +6506,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9934",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 787 de M. Ratenon à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -6440,11 +6711,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9935",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 223 de M. Falcon à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -6640,11 +6916,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9936",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 101 de M. Odoul à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -6840,11 +7121,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9937",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 1059 de Mme Létard à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -7040,11 +7326,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9938",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 790 de Mme Trouvé à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -7240,11 +7531,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9939",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 652 de Mme Le Meur à l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -7440,11 +7736,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9940",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -7640,11 +7941,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9941",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendemet n° 814 de M. Fournier après l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -7840,11 +8146,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9942",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendemet n° 758 de M. Piquemal après l'article premier du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -8040,11 +8351,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9943",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 704 de M. Peu et l'amendement identique suivant de suppression de l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -8240,11 +8556,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9944",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 634 de M. Tavernier à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -8440,11 +8761,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9945",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 623 de M. Tavernier à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -8640,11 +8966,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9946",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 217 de M. Roseren à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -8840,11 +9171,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9947",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 436 de M. Rolland à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -9040,11 +9376,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9948",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 341 de Mme Carteron et l'amendement identique suivant à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -9240,11 +9581,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9949",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 796 de Mme Trouvé à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -9440,11 +9786,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9950",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 163 de M. Daubié et les amendements identiques suivants à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -9640,11 +9991,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9951",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 22 de M. Falcon à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -9840,11 +10196,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9952",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 428 de M. Jolly à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -10040,11 +10401,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9953",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 498 de M. Maillot à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -10240,11 +10606,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9954",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 798 de Mme Trouvé à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -10440,11 +10811,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9955",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 806 de Mme Bentorki à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -10640,11 +11016,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9956",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 268 de M. Duparay et les amendements identiques suivants à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -10840,11 +11221,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9957",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 347 de M. Jolivet et les amendements identiques suivants à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -11040,11 +11426,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9958",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 276 de Mme Carteron et l'amendement identique suivant à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -11240,11 +11631,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9959",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 568 de Mme Mette à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -11440,11 +11836,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9960",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 808 de Mme Bentorki à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -11640,11 +12041,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9961",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 437 de M. Rolland à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -11840,11 +12246,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9962",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 803 de Mme Nosbé à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -12040,11 +12451,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9963",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 1100 de M. Cosson à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -12240,11 +12656,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9964",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 703 de M. Peu et l'amendement identique suivant à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -12440,11 +12861,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9965",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 805 de Mme Nosbé à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -12640,11 +13066,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9966",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 632 de M. Tavernier à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -12840,11 +13271,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9967",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 1098 de M. Daubié à l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -13040,11 +13476,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9968",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -13240,11 +13681,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9969",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-17",
      "titelFr": "l'amendement n° 206 de M. Daubié et l'amendement identique suivant après l'article 2 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -13440,11 +13886,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10000",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 516 de M. Ratenon et l'amendement identique suivant à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -13640,11 +14091,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10001",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -13840,11 +14296,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10002",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 521 de M. Ratenon à l'article 4 ter du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -14040,11 +14501,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10003",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 818 de Mme Bentorki de suppression de l'article 5 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -14240,11 +14706,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10004",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 831 de Mme Bentorki à l'article 5 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -14440,11 +14911,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10005",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 819 de M. Piquemal à l'article 5 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -14640,11 +15116,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10006",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'article 5 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -14840,11 +15321,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10007",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 95 de M. Falcon à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -15040,11 +15526,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10008",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 846 de M. Piquemal à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -15240,11 +15731,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10009",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 97 de M. Falcon à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -15440,11 +15936,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10010",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 1091 de M. Daubié à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -15640,11 +16141,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10011",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 570 de Mme Mette à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -15840,11 +16346,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10012",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 100 de M. Falcon à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -16040,11 +16551,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10013",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 264 de M. Falcon à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -16240,11 +16756,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10014",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 930 de M. Nicolas Bonnet à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -16440,11 +16961,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10015",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 199 de M. Roseren à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -16640,11 +17166,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10016",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 104 de M. Falcon à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -16840,11 +17371,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10017",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 912 de M. Peu à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -17040,11 +17576,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10018",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendemement n° 850 de Mme Nosbé à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -17240,11 +17781,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10019",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -17440,11 +17986,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10020",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 848 de M. Ratenon après l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -17640,11 +18191,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10021",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 902 de M. Nicolas Bonnet après l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -17840,11 +18396,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9970",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 651 de M. Tavernier et l'amendement identique suivant de suppression de l'article 2 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -18040,11 +18601,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9971",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 655 de M. Tavernier à l'article 2 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -18240,11 +18806,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9972",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'article 2 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -18440,11 +19011,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9973",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 513 de M. Piquemal et les amendements identiques suivants de suppression de l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -18640,11 +19216,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9974",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 514 de Mme Bentorki à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -18840,11 +19421,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9975",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 519 de Mme Nosbé à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -19040,11 +19626,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9976",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 33 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -19240,11 +19831,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9977",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "le sous-amendement n° 1124 du Gouvernement à l'amendement n° 342 de Mme Carteron et les amendements identiques suivants à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -19440,11 +20036,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9978",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 520 de M. Ratenon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -19640,11 +20241,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9979",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 982 de M. Bataille à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -19840,11 +20446,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9980",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 44 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -20040,11 +20651,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9981",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 43 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -20240,11 +20856,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9982",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 42 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -20440,11 +21061,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9983",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 35 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -20640,11 +21266,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9984",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 41 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -20840,11 +21471,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9985",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 40 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -21040,11 +21676,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9986",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 39 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -21240,11 +21881,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9987",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 36 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -21440,11 +22086,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9988",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 37 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -21640,11 +22291,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9989",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 605 de M. Nicolas Bonnet à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -21840,11 +22496,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9990",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 604 de M. Nicolas Bonnet à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -22040,11 +22701,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9991",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 606 de M. Nicolas Bonnet à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -22240,11 +22906,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9992",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 331 de M. Echaniz à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -22440,11 +23111,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9993",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 46 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -22640,11 +23316,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9994",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 45 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -22840,11 +23521,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9995",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 824 de Mme Pantel à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -23040,11 +23726,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9996",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 47 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -23240,11 +23931,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9997",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 926 de Mme Chatelain à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -23440,11 +24136,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9998",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 48 de M. Falcon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -23640,11 +24341,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V9999",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-18",
      "titelFr": "l'amendement n° 874 de Mme Brulebois à l'article 4 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -23840,11 +24546,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10081",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 528 de Mme Nosbé de suppression de l'article 7 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -24040,11 +24751,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10082",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 851 de M. Ratenon à l'article 7 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -24240,11 +24956,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10083",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 1083 de M. Piquemal à l'article 7 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -24440,11 +25161,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10084",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 852 de Mme Bentorki à l'article 7 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -24640,11 +25366,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10085",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 1012 de Mme Guillerm à l'article 7 bis du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -24840,11 +25571,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10086",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 529 de Mme Bentorki de suppression de l'article 8 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -25040,11 +25776,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10087",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 418 de Mme Récalde et les amendements identiques suivants à l'article 8 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -25240,11 +25981,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10088",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 862 de Mme Trouvé à l'article 8 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -25440,11 +26186,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10089",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'article 8 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -25640,11 +26391,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10090",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 762 (rect.) de M. Tavernier et l'amendement identique suivant à l'article 9 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -25840,11 +26596,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10091",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'article 9 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -26040,11 +26801,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10092",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 1133 du Gouvernement après l'article 9 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -26240,11 +27006,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10093",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 987 de Mme Bentorki après l'article 9 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -26440,11 +27211,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10094",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 110 de M. Falcon après l'article 9 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -26640,11 +27416,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10095",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 111 de M. Falcon après l'article 9 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -26840,11 +27621,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10096",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 909 de Mme Bentorki après l'article 9 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -27040,11 +27826,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10097",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 112 de M. Falcon après l'article 9 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -27240,11 +28031,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10098",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 113 de M. Falcon après l'article 9 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -27440,11 +28236,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10099",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 792 de Mme Bentorki après l'article 11 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -27640,11 +28441,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10100",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 900 de Mme Bentorki après l'article 11 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -27840,11 +28646,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10101",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-20",
      "titelFr": "l'amendement n° 972 de Mme Dufour après l'article 11 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "gekoppeld",
@@ -28040,11 +28851,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "VTANR5L17V10102",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2026-11-24",
      "titelFr": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (première lecture).",
      "rol": "besluit",
@@ -28240,7 +29056,9 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "geheel",
+     "opschriftNl": "Eindstemming over het hele wetsontwerp, eerste lezing, Nationale Assemblee"
     }
    ]
   },
@@ -28268,6 +29086,7 @@
    },
    "conseilConstitutionnel": null,
    "afkondiging": null,
+   "joUrls": [],
    "dossierUrl": "https://www.senat.fr/dossier-legislatif/pjl25-801.html",
    "koppeling": "url_an",
    "bron": {

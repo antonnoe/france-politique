@@ -1,58 +1,106 @@
 {
  "naam": "dossiers",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T17:07:58.475Z",
+ "gecontroleerdOp": "2026-12-04T17:52:36.932Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "dossiers": {
    "DLR5L17N52428": {
-    "laatsteGeslaagdeControle": "2026-12-04T17:07:58.475Z",
+    "laatsteGeslaagdeControle": "2026-12-04T17:52:36.932Z",
     "geldigheidsdatum": "2026-12-04",
     "laatsteVerversing": "geslaagd",
     "controleStatus": "ok",
     "afwijkingen": 0,
     "stemmingen": 69,
-    "inhoudGewijzigdOp": "2026-12-04T17:07:58.475Z"
+    "mogelijkVerouderd": false,
+    "laatsteStapInBron": {
+     "code": "PROM",
+     "datum": "2026-02-19"
+    },
+    "inhoudGewijzigdOp": "2026-12-04T17:52:36.932Z",
+    "stand": "Wet sinds 19 februari 2026",
+    "afgerondOp": "2026-02-19",
+    "actiefTot": "2026-08-19"
    },
    "DLR5L17N50453": {
-    "laatsteGeslaagdeControle": "2026-12-04T17:07:58.475Z",
+    "laatsteGeslaagdeControle": "2026-12-04T17:52:36.932Z",
     "geldigheidsdatum": "2026-12-04",
     "laatsteVerversing": "geslaagd",
     "controleStatus": "ok",
     "afwijkingen": 0,
     "stemmingen": 1,
-    "inhoudGewijzigdOp": "2026-12-04T17:07:58.475Z"
+    "mogelijkVerouderd": false,
+    "laatsteStapInBron": {
+     "code": "AN1",
+     "datum": "2024-10-31"
+    },
+    "inhoudGewijzigdOp": "2026-12-04T17:52:00.758Z",
+    "stand": "Verworpen in eerste lezing",
+    "afgerondOp": "2024-10-31",
+    "actiefTot": "2025-05-01"
    },
    "DLR5L17N55122": {
-    "laatsteGeslaagdeControle": "2026-12-04T17:07:58.475Z",
+    "laatsteGeslaagdeControle": "2026-12-04T17:52:36.932Z",
     "geldigheidsdatum": "2026-12-04",
     "laatsteVerversing": "geslaagd",
     "controleStatus": "ok",
     "afwijkingen": 0,
     "stemmingen": 0,
-    "inhoudGewijzigdOp": "2026-12-04T17:07:58.475Z"
+    "mogelijkVerouderd": true,
+    "laatsteStapInBron": {
+     "code": "SN1",
+     "datum": "2026-12-02"
+    },
+    "inhoudGewijzigdOp": "2026-12-04T17:52:00.758Z",
+    "stand": "Nog geen wet: stand onzeker",
+    "afgerondOp": null,
+    "actiefTot": null
    },
    "DLR5L17N51039": {
-    "laatsteGeslaagdeControle": "2026-12-04T17:07:58.475Z",
+    "laatsteGeslaagdeControle": "2026-12-04T17:52:36.932Z",
     "geldigheidsdatum": "2026-12-04",
     "laatsteVerversing": "geslaagd",
     "controleStatus": "ok",
     "afwijkingen": 0,
     "stemmingen": 3,
-    "inhoudGewijzigdOp": "2026-12-04T17:07:58.475Z"
+    "mogelijkVerouderd": false,
+    "laatsteStapInBron": {
+     "code": "PROM",
+     "datum": "2025-05-12"
+    },
+    "inhoudGewijzigdOp": "2026-12-04T17:52:36.932Z",
+    "stand": "Wet sinds 12 mei 2025",
+    "afgerondOp": "2025-05-12",
+    "actiefTot": "2025-11-12"
    },
    "DLR5L17N54608": {
-    "laatsteGeslaagdeControle": "2026-12-04T17:07:58.475Z",
+    "laatsteGeslaagdeControle": "2026-12-04T17:52:36.932Z",
     "geldigheidsdatum": "2026-12-04",
     "laatsteVerversing": "geslaagd",
     "controleStatus": "ok",
     "afwijkingen": 0,
     "stemmingen": 142,
-    "inhoudGewijzigdOp": "2026-12-04T17:07:58.475Z"
+    "mogelijkVerouderd": true,
+    "laatsteStapInBron": {
+     "code": "CMP",
+     "datum": "2026-12-03"
+    },
+    "inhoudGewijzigdOp": "2026-12-04T17:52:00.758Z",
+    "stand": "Nog geen wet: stand onzeker",
+    "afgerondOp": null,
+    "actiefTot": null
    }
   },
   "bronVersie": {
-   "dossiers": "Fri, 04 Dec 2026 11:16:26 GMT"
+   "dossiers": "Fri, 04 Dec 2026 11:16:26 GMT",
+   "scrutins": "Fri, 04 Dec 2026 11:26:26 GMT",
+   "amendementen": "Fri, 04 Dec 2026 15:21:31 GMT",
+   "acteurs": "Fri, 04 Dec 2026 01:34:10 GMT",
+   "dosleg": "Fri, 04 Dec 2026 02:41:35 GMT",
+   "ameli": "Fri, 04 Dec 2026 03:40:10 GMT",
+   "histogroupes": "Fri, 04 Dec 2026 03:04:33 GMT",
+   "verslagen": "Fri, 04 Dec 2026 03:05:39 GMT",
+   "sengroepen": null
   }
  }
 }

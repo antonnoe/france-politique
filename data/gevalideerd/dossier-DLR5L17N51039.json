@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N51039",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T17:07:58.475Z",
+ "gecontroleerdOp": "2026-12-04T17:52:36.932Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -34,8 +34,11 @@
    {
     "code": "AN1",
     "naamFr": "1ère lecture (1ère assemblée saisie)",
-    "naamNl": "Eerste lezing, Assemblée nationale",
-    "instelling": "Assemblée nationale",
+    "naamNl": "Eerste lezing, Nationale Assemblee",
+    "instelling": "Nationale Assemblee",
+    "instellingFr": "Assemblée nationale",
+    "lezing": "eerste lezing",
+    "cmpRapport": false,
     "depotDatum": "2024-12-03",
     "eersteDatum": "2024-12-03",
     "laatsteDatum": "2025-02-06",
@@ -43,6 +46,10 @@
      {
       "act": "AN1-DEBATS-DEC",
       "datum": "2025-02-06",
+      "kamerCode": "AN",
+      "kamer": "Nationale Assemblee",
+      "kamerFr": "Assemblée nationale",
+      "nl": null,
       "uitkomstFr": "adoptée",
       "uitkomstNl": "aangenomen",
       "stemmingen": [
@@ -58,8 +65,11 @@
    {
     "code": "SN1",
     "naamFr": "1ère lecture (2ème assemblée saisie)",
-    "naamNl": "Eerste lezing, Sénat",
-    "instelling": "Sénat",
+    "naamNl": "Eerste lezing, Senaat",
+    "instelling": "Senaat",
+    "instellingFr": "Sénat",
+    "lezing": "eerste lezing",
+    "cmpRapport": false,
     "depotDatum": "2025-02-06",
     "eersteDatum": "2025-02-06",
     "laatsteDatum": "2025-03-25",
@@ -67,6 +77,10 @@
      {
       "act": "SN1-DEBATS-DEC",
       "datum": "2025-03-25",
+      "kamerCode": "SN",
+      "kamer": "Senaat",
+      "kamerFr": "Sénat",
+      "nl": null,
       "uitkomstFr": "modifiée",
       "uitkomstNl": "gewijzigd aangenomen",
       "stemmingen": []
@@ -80,34 +94,49 @@
    {
     "code": "CMP",
     "naamFr": "Commission Mixte Paritaire",
-    "naamNl": "Commission mixte paritaire (gezamenlijke commissie van beide kamers)",
-    "instelling": "Commission mixte paritaire",
+    "naamNl": "Gezamenlijke commissie van beide kamers (commission mixte paritaire)",
+    "instelling": "Gezamenlijke commissie van beide kamers",
+    "instellingFr": "Commission mixte paritaire",
+    "lezing": null,
+    "cmpRapport": true,
     "depotDatum": "2025-03-26",
     "eersteDatum": "2025-03-26",
     "laatsteDatum": "2025-04-08",
     "besluiten": [
      {
+      "act": "CMP-DEC",
+      "datum": "2025-04-01",
+      "kamerCode": "CMP",
+      "kamer": "Gezamenlijke commissie van beide kamers",
+      "kamerFr": "Commission mixte paritaire",
+      "nl": null,
+      "uitkomstFr": "Accord",
+      "uitkomstNl": "akkoord",
+      "stemmingen": []
+     },
+     {
       "act": "CMP-DEBATS-SN-DEC",
       "datum": "2025-04-03",
+      "kamerCode": "SN",
+      "kamer": "Senaat",
+      "kamerFr": "Sénat",
+      "nl": "Senaat: stemming over de tekst van de gezamenlijke commissie",
       "uitkomstFr": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
-      "uitkomstNl": null,
+      "uitkomstNl": "aangenomen (tekst van de gezamenlijke commissie, artikel 45 Grondwet)",
       "stemmingen": []
      },
      {
       "act": "CMP-DEBATS-AN-DEC",
       "datum": "2025-04-08",
+      "kamerCode": "AN",
+      "kamer": "Nationale Assemblee",
+      "kamerFr": "Assemblée nationale",
+      "nl": "Nationale Assemblee: stemming over de tekst van de gezamenlijke commissie",
       "uitkomstFr": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
-      "uitkomstNl": null,
+      "uitkomstNl": "aangenomen (tekst van de gezamenlijke commissie, artikel 45 Grondwet)",
       "stemmingen": [
        "VTANR5L17V1308"
       ]
-     },
-     {
-      "act": "CMP-DEC",
-      "datum": "2025-04-01",
-      "uitkomstFr": "Accord",
-      "uitkomstNl": "akkoord",
-      "stemmingen": []
      }
     ],
     "bron": {
@@ -118,8 +147,11 @@
    {
     "code": "CC",
     "naamFr": "Conseil constitutionnel",
-    "naamNl": "Toetsing door het Conseil constitutionnel",
-    "instelling": "Conseil constitutionnel",
+    "naamNl": "Toetsing door de Grondwettelijke raad",
+    "instelling": "Grondwettelijke raad",
+    "instellingFr": "Conseil constitutionnel",
+    "lezing": null,
+    "cmpRapport": false,
     "depotDatum": null,
     "eersteDatum": "2025-04-10",
     "laatsteDatum": "2025-05-07",
@@ -133,7 +165,10 @@
     "code": "PROM",
     "naamFr": "Promulgation de la loi",
     "naamNl": "Afkondiging en publicatie",
-    "instelling": "Président van de Republiek",
+    "instelling": "President van de Republiek",
+    "instellingFr": "Président de la République",
+    "lezing": null,
+    "cmpRapport": false,
     "depotDatum": null,
     "eersteDatum": "2025-05-12",
     "laatsteDatum": "2025-05-12",
@@ -147,6 +182,7 @@
   "status": {
    "fr": "Promulgué: loi n° 2025-412",
    "senaatFr": "promulgué ou adopté (ppr)",
+   "onzeker": false,
    "nl": "Afgekondigd als wet nr. 2025-412 op 2025-05-12, gepubliceerd in het Journal officiel van 2025-05-13.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
@@ -154,6 +190,9 @@
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
    }
   },
+  "stand": "Wet sinds 12 mei 2025",
+  "afgerondOp": "2025-05-12",
+  "actiefTot": "2025-11-12",
   "procedureStand": {
    "bronversie": "2026-12-04",
    "laatsteStapInBron": {
@@ -161,8 +200,80 @@
     "datum": "2025-05-12"
    },
    "mogelijkVerouderd": false,
+   "afgeleideStatus": null,
    "toelichting": null
   },
+  "besluitenTijdlijn": [
+   {
+    "stap": "AN1",
+    "stapNl": "Eerste lezing, Nationale Assemblee",
+    "act": "AN1-DEBATS-DEC",
+    "datum": "2025-02-06",
+    "kamerCode": "AN",
+    "kamer": "Nationale Assemblee",
+    "kamerFr": "Assemblée nationale",
+    "nl": null,
+    "uitkomstFr": "adoptée",
+    "uitkomstNl": "aangenomen",
+    "stemmingen": [
+     "VTANR5L17V738"
+    ]
+   },
+   {
+    "stap": "SN1",
+    "stapNl": "Eerste lezing, Senaat",
+    "act": "SN1-DEBATS-DEC",
+    "datum": "2025-03-25",
+    "kamerCode": "SN",
+    "kamer": "Senaat",
+    "kamerFr": "Sénat",
+    "nl": null,
+    "uitkomstFr": "modifiée",
+    "uitkomstNl": "gewijzigd aangenomen",
+    "stemmingen": []
+   },
+   {
+    "stap": "CMP",
+    "stapNl": "Gezamenlijke commissie van beide kamers (commission mixte paritaire)",
+    "act": "CMP-DEC",
+    "datum": "2025-04-01",
+    "kamerCode": "CMP",
+    "kamer": "Gezamenlijke commissie van beide kamers",
+    "kamerFr": "Commission mixte paritaire",
+    "nl": null,
+    "uitkomstFr": "Accord",
+    "uitkomstNl": "akkoord",
+    "stemmingen": []
+   },
+   {
+    "stap": "CMP",
+    "stapNl": "Gezamenlijke commissie van beide kamers (commission mixte paritaire)",
+    "act": "CMP-DEBATS-SN-DEC",
+    "datum": "2025-04-03",
+    "kamerCode": "SN",
+    "kamer": "Senaat",
+    "kamerFr": "Sénat",
+    "nl": "Senaat: stemming over de tekst van de gezamenlijke commissie",
+    "uitkomstFr": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
+    "uitkomstNl": "aangenomen (tekst van de gezamenlijke commissie, artikel 45 Grondwet)",
+    "stemmingen": []
+   },
+   {
+    "stap": "CMP",
+    "stapNl": "Gezamenlijke commissie van beide kamers (commission mixte paritaire)",
+    "act": "CMP-DEBATS-AN-DEC",
+    "datum": "2025-04-08",
+    "kamerCode": "AN",
+    "kamer": "Nationale Assemblee",
+    "kamerFr": "Assemblée nationale",
+    "nl": "Nationale Assemblee: stemming over de tekst van de gezamenlijke commissie",
+    "uitkomstFr": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
+    "uitkomstNl": "aangenomen (tekst van de gezamenlijke commissie, artikel 45 Grondwet)",
+    "stemmingen": [
+     "VTANR5L17V1308"
+    ]
+   }
+  ],
   "amendementen": {
    "assembleeNationale": {
     "totaal": 470,
@@ -238,10 +349,14 @@
   "stemmingen": {
    "aantal": 3,
    "afwijkingen": 0,
+   "hoofdstemmingId": "VTANR5L17V1308",
    "lijst": [
     {
      "id": "VTANR5L17V738",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2025-02-06",
      "titelFr": "l'ensemble de la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte (première lecture).",
      "rol": "besluit",
@@ -413,7 +528,7 @@
        "fractie": {
         "id": "PO847173",
         "afkorting": "UDR",
-        "naam": "UDR"
+        "naam": "Union des droites pour la République"
        },
        "voor": 6,
        "tegen": 0,
@@ -437,11 +552,16 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "geheel",
+     "opschriftNl": "Eindstemming over het hele wetsvoorstel, eerste lezing, Nationale Assemblee"
     },
     {
      "id": "senat-2024-248",
-     "kamer": "Sénat",
+     "kamerCode": "SN",
+     "kamer": "Senaat",
+     "kamerFr": "Sénat",
+     "ledenNl": "senatoren",
      "datum": "2025-04-03",
      "titelFr": "sur l'ensemble du texte élaboré par la commission mixte paritaire sur la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte",
      "rol": "besluit",
@@ -468,7 +588,8 @@
       {
        "fractie": {
         "id": "UMP",
-        "afkorting": "UMP",
+        "codeBron": "UMP",
+        "afkorting": "Les Républicains",
         "naam": "Groupe Les Républicains"
        },
        "voor": 129,
@@ -479,7 +600,8 @@
       {
        "fractie": {
         "id": "SOC",
-        "afkorting": "SOC",
+        "codeBron": "SOC",
+        "afkorting": "SER",
         "naam": "Groupe Socialiste, Écologiste et Républicain"
        },
        "voor": 0,
@@ -490,7 +612,8 @@
       {
        "fractie": {
         "id": "UC",
-        "afkorting": "UC",
+        "codeBron": "UC",
+        "afkorting": "UCI",
         "naam": "Groupe Union Centriste et Indépendants"
        },
        "voor": 39,
@@ -501,7 +624,8 @@
       {
        "fractie": {
         "id": "RTLI",
-        "afkorting": "RTLI",
+        "codeBron": "RTLI",
+        "afkorting": "Les Indépendants",
         "naam": "Groupe Les Indépendants - République et Territoires"
        },
        "voor": 19,
@@ -512,7 +636,8 @@
       {
        "fractie": {
         "id": "LREM",
-        "afkorting": "LREM",
+        "codeBron": "LREM",
+        "afkorting": "RDPI",
         "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants"
        },
        "voor": 17,
@@ -523,8 +648,9 @@
       {
        "fractie": {
         "id": "CRC",
-        "afkorting": "CRC",
-        "naam": "Groupe CRCE - Kanaky"
+        "codeBron": "CRC",
+        "afkorting": "CRCE-K",
+        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky"
        },
        "voor": 0,
        "tegen": 18,
@@ -534,8 +660,9 @@
       {
        "fractie": {
         "id": "RDSE",
+        "codeBron": "RDSE",
         "afkorting": "RDSE",
-        "naam": "Groupe du RDSE"
+        "naam": "Groupe du Rassemblement Démocratique et Social Européen"
        },
        "voor": 0,
        "tegen": 14,
@@ -545,6 +672,7 @@
       {
        "fractie": {
         "id": "GEST",
+        "codeBron": "GEST",
         "afkorting": "GEST",
         "naam": "Groupe Écologiste - Solidarité et Territoires"
        },
@@ -556,19 +684,31 @@
       {
        "fractie": {
         "id": "NI",
+        "codeBron": "NI",
         "afkorting": "NI",
-        "naam": "Réunion administrative des non-inscrits"
+        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe"
        },
        "voor": 0,
        "tegen": 0,
        "onthouding": 4,
        "nietStemmend": 0
       }
-     ]
+     ],
+     "omvang": "geheel",
+     "opschriftNl": "Stemming over de tekst van de gezamenlijke commissie, Senaat",
+     "uitkomstFr": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
+     "uitkomstNl": "aangenomen (tekst van de gezamenlijke commissie, artikel 45 Grondwet)",
+     "uitkomstBron": {
+      "naam": "Besluit van het Sénat volgens het dossier législatif (AN)",
+      "act": "CMP-DEBATS-SN-DEC"
+     }
     },
     {
      "id": "VTANR5L17V1308",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2025-04-08",
      "titelFr": "l'ensemble de la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte (texte de la commission mixte paritaire).",
      "rol": "besluit",
@@ -740,7 +880,7 @@
        "fractie": {
         "id": "PO847173",
         "afkorting": "UDR",
-        "naam": "UDR"
+        "naam": "Union des droites pour la République"
        },
        "voor": 15,
        "tegen": 0,
@@ -764,7 +904,9 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "geheel",
+     "opschriftNl": "Stemming over de tekst van de gezamenlijke commissie, Nationale Assemblee"
     }
    ]
   },
@@ -785,11 +927,13 @@
     "datum": "2025-05-13",
     "nummer": "111",
     "nor": "MOMX2503465L",
-    "url": "http://www.legifrance.gouv.fr/WAspad/UnTexteDeJorf?numjo=MOMX2503465L"
+    "jorfId": null,
+    "url": null,
+    "urlReden": "Geen JORFTEXT-id in de open data van de Assemblée nationale of het Sénat; het oude Légifrance-formaat is niet meer bereikbaar."
    },
    "bron": {
     "naam": "Assemblée nationale, dossier législatif (PROM-PUB)",
-    "url": "http://www.legifrance.gouv.fr/WAspad/UnTexteDeJorf?numjo=MOMX2503465L"
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
    }
   },
   "conseilConstitutionnel": {
@@ -798,10 +942,10 @@
    "uitspraakNl": "in overeenstemming met de Grondwet, onder voorbehoud",
    "nummer": "881",
    "jaar": "2025",
-   "url": "http://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm",
    "bron": {
     "naam": "Conseil constitutionnel",
-    "url": "http://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm"
+    "url": "https://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm"
    }
   },
   "inwerkingtreding": {
@@ -823,6 +967,9 @@
     "wetNummer": "2025-412",
     "joDatum": "2025-05-13"
    },
+   "joUrls": [
+    "http://www.legifrance.gouv.fr/UnTexteDeJorf.do?numjo=MOMX2503465L"
+   ],
    "dossierUrl": "https://www.senat.fr/dossier-legislatif/ppl24-315.html",
    "koppeling": "senatChemin",
    "bron": {
@@ -1005,7 +1152,7 @@
      },
      {
       "afkorting": "UDR",
-      "naam": "UDR",
+      "naam": "Union des droites pour la République",
       "richting": "voor",
       "aangekondigd": [
        "voor"
@@ -1117,7 +1264,7 @@
      },
      {
       "afkorting": "UDR",
-      "naam": "UDR",
+      "naam": "Union des droites pour la République",
       "reden": "geen stemverklaring gevonden in het verslag"
      },
      {

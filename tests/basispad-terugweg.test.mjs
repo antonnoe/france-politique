@@ -32,7 +32,7 @@ test("API zonder basePath blijft werken via vercel.json; de root stuurt door naa
 test("register: dossiers actief, bestemming relatief aan basis /politiek", () => {
   const reg = bouwRegister();
   assert.equal(reg.basis, "/politiek");
-  assert.equal(reg.items.filter(i => i.type === "dossier" && i.actief).length, 5);
+  assert.equal(reg.items.filter(i => i.type === "dossier").length, 5); // actief tot afronding plus 6 maanden, zie dossiers.test.mjs
 });
 
 test("terugweg: parameter bericht=<id> (en oud terug=<id>), alleen een bevestigd id, hetzelfde tabblad via #uitleg", async () => {
@@ -67,7 +67,7 @@ test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; al
   assert.doesNotMatch(onbekendLijst(laad("DLR5L17N51039")).join("\n"), /Of en wanneer dit wet wordt/);
   // Een Sénat-stemming zonder fractiegegevens staat als onbekend.
   const zonderFracties = structuredClone(laad("DLR5L17N51039"));
-  for (const s of zonderFracties.stemmingen.lijst) if (s.kamer === "Sénat") s.fracties = { onbekend: true, reden: "x" };
+  for (const s of zonderFracties.stemmingen.lijst) if (s.kamerCode === "SN" || s.kamer === "Sénat") s.fracties = { onbekend: true, reden: "x" };
   assert.match(onbekendLijst(zonderFracties).join("\n"), /senatoren per fractie/);
 });
 

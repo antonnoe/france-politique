@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N50453",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T17:07:58.475Z",
+ "gecontroleerdOp": "2026-12-04T17:52:00.758Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -34,8 +34,11 @@
    {
     "code": "AN1",
     "naamFr": "1ère lecture (1ère assemblée saisie)",
-    "naamNl": "Eerste lezing, Assemblée nationale",
-    "instelling": "Assemblée nationale",
+    "naamNl": "Eerste lezing, Nationale Assemblee",
+    "instelling": "Nationale Assemblee",
+    "instellingFr": "Assemblée nationale",
+    "lezing": "eerste lezing",
+    "cmpRapport": false,
     "depotDatum": "2024-09-18",
     "eersteDatum": "2024-09-18",
     "laatsteDatum": "2024-10-31",
@@ -43,6 +46,10 @@
      {
       "act": "AN1-DEBATS-DEC",
       "datum": "2024-10-31",
+      "kamerCode": "AN",
+      "kamer": "Nationale Assemblee",
+      "kamerFr": "Assemblée nationale",
+      "nl": null,
       "uitkomstFr": "rejetée",
       "uitkomstNl": "verworpen",
       "stemmingen": [
@@ -59,13 +66,17 @@
   "status": {
    "fr": "1ère lecture (1ère assemblée saisie): rejetée",
    "senaatFr": null,
-   "nl": "Laatste vastgelegde besluit: Eerste lezing, Assemblée nationale, verworpen op 2024-10-31. Niet afgekondigd in de bron.",
+   "onzeker": false,
+   "nl": "Laatste vastgelegde besluit: Eerste lezing, Nationale Assemblee, verworpen op 2024-10-31. Niet afgekondigd in de bron.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/restaurer_systeme_retraite_juste_annulation_dernieres_reformes"
    }
   },
+  "stand": "Verworpen in eerste lezing",
+  "afgerondOp": "2024-10-31",
+  "actiefTot": "2025-05-01",
   "procedureStand": {
    "bronversie": "2026-12-04",
    "laatsteStapInBron": {
@@ -73,8 +84,26 @@
     "datum": "2024-10-31"
    },
    "mogelijkVerouderd": false,
+   "afgeleideStatus": null,
    "toelichting": null
   },
+  "besluitenTijdlijn": [
+   {
+    "stap": "AN1",
+    "stapNl": "Eerste lezing, Nationale Assemblee",
+    "act": "AN1-DEBATS-DEC",
+    "datum": "2024-10-31",
+    "kamerCode": "AN",
+    "kamer": "Nationale Assemblee",
+    "kamerFr": "Assemblée nationale",
+    "nl": null,
+    "uitkomstFr": "rejetée",
+    "uitkomstNl": "verworpen",
+    "stemmingen": [
+     "VTANR5L17V217"
+    ]
+   }
+  ],
   "amendementen": {
    "assembleeNationale": {
     "totaal": 72,
@@ -129,10 +158,14 @@
   "stemmingen": {
    "aantal": 1,
    "afwijkingen": 0,
+   "hoofdstemmingId": "VTANR5L17V217",
    "lijst": [
     {
      "id": "VTANR5L17V217",
-     "kamer": "Assemblée nationale",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
      "datum": "2024-10-31",
      "titelFr": "l'ensemble de la proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités (première lecture).",
      "rol": "besluit",
@@ -304,7 +337,7 @@
        "fractie": {
         "id": "PO847173",
         "afkorting": "UDR",
-        "naam": "UDR"
+        "naam": "Union des droites pour la République"
        },
        "voor": 0,
        "tegen": 0,
@@ -328,13 +361,15 @@
         "status": "bevestigd"
        }
       }
-     ]
+     ],
+     "omvang": "geheel",
+     "opschriftNl": "Eindstemming over het hele wetsvoorstel, eerste lezing, Nationale Assemblee"
     }
    ]
   },
   "uitkomst": {
    "fr": "rejetée",
-   "nl": "Verworpen in de stap «Eerste lezing, Assemblée nationale» op 2024-10-31; geen verdere lezing in de bron.",
+   "nl": "Verworpen in de stap «Eerste lezing, Nationale Assemblee» op 2024-10-31; geen verdere lezing in de bron.",
    "definitief": false,
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN)",
@@ -512,7 +547,7 @@
      },
      {
       "afkorting": "UDR",
-      "naam": "UDR",
+      "naam": "Union des droites pour la République",
       "reden": "geen stemverklaring gevonden in het verslag"
      },
      {

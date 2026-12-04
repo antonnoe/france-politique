@@ -7,6 +7,8 @@ import { DOSSIER_CATALOGUS, DOSSIER_IDS } from "../lib/dossiers/catalogus.mjs";
 import { bouwRegister, controleerRegister } from "../lib/context/register.mjs";
 import { contextItemsVoor } from "../lib/context/koppeling.mjs";
 import { lijstDossiers, leesDossier } from "../lib/dossiers/lezen.mjs";
+import { stemmingOmvang, stemmingOpschrift, senaatUitkomst, bouwStand, jorfTextId, legifranceUrl, volledigeFractienaam, uitkomstNl, verrijkStemmingen } from "../lib/dossiers/bouw.mjs";
+const NU = new Date("2026-12-04T12:00:00Z");
 
 // Echte momentopnamen (3 en 4 december 2026) uit de open data van de Assemblée nationale, zie tests/fixtures.
 const fx = (n) => JSON.parse(fs.readFileSync(new URL("./fixtures/" + n, import.meta.url), "utf8"));
@@ -99,7 +101,8 @@ test("onbekend-markering: wat niet in de bron staat blijft expliciet onbekend (i
   assert.match(a.inwerkingtreding.reden, /niet in de open data/);
   const p = bouwProcedure(lopend);
   assert.equal(p.length, 1);
-  assert.equal(p[0].instelling, "Sénat");
+  assert.equal(p[0].instelling, "Senaat");
+  assert.equal(p[0].instellingFr, "Sénat");
   assert.match(bouwStatus({ procedure: p, afkondiging: a.afkondiging, senaat: null }).nl, /nog geen besluit in de bron/);
 
   const wet = fx("dossier-DLR5L17N51039.json").dossierParlementaire; // Mayotte: afgekondigd
@@ -180,13 +183,13 @@ test("gezondheid van een dossier: ok, afwijking, terugval (verouderd of mislukt)
 
 // --- register en API ---
 test("contextregister: de vijf dossiers staan erin als actief item met specifieke termen en een stabiel pad", () => {
-  const reg = bouwRegister();
+  const reg = bouwRegister(NU);
   assert.equal(controleerRegister(reg), null);
   const dossiers = reg.items.filter((i) => i.type === "dossier");
   assert.equal(dossiers.length, 5);
   assert.deepEqual(dossiers.map((i) => i.id).sort(), [...DOSSIER_IDS].sort());
   for (const i of dossiers) {
-    assert.equal(i.actief, true); // het dossierscherm (T3) bestaat
+    assert.equal(i.actief, i.actiefTot === null || "2026-12-04" <= i.actiefTot); // actief tot afronding plus 6 maanden
     assert.equal(i.bestemming, `/dossier/${i.id}`);
     assert.ok(i.herkenningstermen.fr.length >= 1 && i.herkenningstermen.nl.length >= 1);
     for (const t of [...i.herkenningstermen.fr, ...i.herkenningstermen.nl]) assert.ok(t.trim().split(/\s+/).length >= 2, "term te algemeen: " + t);
@@ -194,7 +197,9 @@ test("contextregister: de vijf dossiers staan erin als actief item met specifiek
 });
 
 test("contextkoppeling: een dossier krijgt een link bij een volledige term en niet bij een los woord", () => {
-  assert.deepEqual(contextItemsVoor("Het Parlement bespreekt het projet de loi de finances pour 2026 en de Franse begroting voor 2026.").map(i => i.bestemming), ["/dossier/DLR5L17N52428"]);
+  const begroting = "Het Parlement bespreekt het projet de loi de finances pour 2026 en de Franse begroting voor 2026.";
+  assert.deepEqual(contextItemsVoor(begroting, new Date("2026-02-01T12:00:00Z")).map(i => i.bestemming), ["/dossier/DLR5L17N52428"]);
+  assert.deepEqual(contextItemsVoor(begroting, new Date("2026-12-04T12:00:00Z")), []); // wet sinds 19-2-2026: 6 maanden later niet meer actief
   assert.deepEqual(contextItemsVoor("De begroting en de pensioenen staan op de agenda."), []);
   assert.ok(contextItemsVoor("Het Conseil constitutionnel heeft gesproken").some((i) => i.id === "conseil")); // bestaande koppeling blijft werken
 });
@@ -217,4 +222,88 @@ test("procedurestand: een lopend dossier zonder besluit in de laatste stap is mo
   const wet = fx("dossier-DLR5L17N51039.json").dossierParlementaire;
   const b = bouwProcedureStand(bouwProcedure(wet), bouwAfkondiging(wet).afkondiging, "Fri, 04 Dec 2026 11:16:26 GMT");
   assert.equal(b.mogelijkVerouderd, false);
+});
+
+// ---------------------------------------------------------------------------
+// Herstelronde 1, gegevens
+// ---------------------------------------------------------------------------
+const opgeslagen = (id) => JSON.parse(fs.readFileSync(new URL(`../data/gevalideerd/dossier-${id}.json`, import.meta.url), "utf8")).data;
+
+test("woningbouw: laatste stap CMP zonder besluit is stand onzeker, nooit afgeleid 'loopt'; gezondheid meldt afwijking", () => {
+  const d = opgeslagen("DLR5L17N54608");
+  assert.equal(d.procedureStand.mogelijkVerouderd, true);
+  assert.equal(d.procedureStand.afgeleideStatus, "stand-onzeker");
+  assert.equal(d.status.onzeker, true);
+  assert.match(d.status.nl, /^Stand onzeker/);
+  assert.equal(d.stand, "Nog geen wet: stand onzeker");
+  assert.equal(d.actiefTot, null);
+  const g = dossierGezondheid({ x: { laatsteGeslaagdeControle: NU.toISOString(), geldigheidsdatum: "2026-12-04", controleStatus: "ok", afwijkingen: 0, mogelijkVerouderd: true, laatsteStapInBron: { code: "CMP", datum: "2026-12-03" } } }, "x", NU);
+  assert.equal(g.status, "afwijking");
+  assert.match(g.toelichting, /mogelijk verouderd/);
+});
+
+test("stemmingOmvang en opschrift: vaste regels, Nederlands, kamer en juiste woord voor de stemmers", () => {
+  assert.equal(stemmingOmvang("sur l'ensemble de la première partie du projet de loi de finances pour 2026"), "deel");
+  assert.equal(stemmingOmvang("sur l'ensemble du texte élaboré par la commission mixte paritaire sur la proposition de loi visant à"), "geheel");
+  assert.equal(stemmingOmvang("l'ensemble du projet de loi visant la relance et la décentralisation du logement (première lecture)."), "geheel");
+  assert.equal(stemmingOmvang("la motion de censure déposée en application de l'article 49, alinéa 3"), "motie");
+  const w = opgeslagen("DLR5L17N54608");
+  const h = w.stemmingen.lijst.find((s) => s.id === w.stemmingen.hoofdstemmingId);
+  assert.equal(h.opschriftNl, "Eindstemming over het hele wetsontwerp, eerste lezing, Nationale Assemblee");
+  assert.equal(h.kamer, "Nationale Assemblee"); assert.equal(h.kamerFr, "Assemblée nationale"); assert.equal(h.ledenNl, "afgevaardigden");
+  assert.match(h.titelFr, /l'ensemble du projet de loi/); // de Franse titel blijft beschikbaar
+});
+
+test("begroting: hoofdstemming is geen Sénat-stemming over het eerste deel zonder uitkomst; elke stemming heeft kamer en ledenwoord", () => {
+  const d = opgeslagen("DLR5L17N52428");
+  const h = d.stemmingen.lijst.find((s) => s.id === d.stemmingen.hoofdstemmingId);
+  assert.equal(h.kamerCode, "AN");
+  assert.equal(h.uitkomstNl, "verworpen");
+  assert.match(h.opschriftNl, /eerste deel/);
+  for (const s of d.stemmingen.lijst) { assert.ok(["Nationale Assemblee", "Senaat"].includes(s.kamer)); assert.equal(s.ledenNl, s.kamerCode === "SN" ? "senatoren" : "afgevaardigden"); }
+  // Sénat-fracties: geen interne codes meer
+  const codes = new Set(["UMP", "LREM", "CRC", "RTLI", "SOC", "UC"]);
+  for (const s of d.stemmingen.lijst.filter((x) => x.kamerCode === "SN" && Array.isArray(x.fracties))) for (const f of s.fracties) { assert.ok(!codes.has(f.fractie.afkorting), f.fractie.afkorting); assert.ok(f.fractie.naam.length > 3); }
+});
+
+test("Sénat-uitkomst: alleen uit het besluit van dezelfde datum en niet tegenstrijdig met de tellingen", () => {
+  const proc = [{ besluiten: [{ kamerCode: "SN", datum: "2025-04-03", act: "CMP-DEBATS-SN-DEC", uitkomstFr: "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution", uitkomstNl: "x" }] }];
+  assert.equal(senaatUitkomst({ datum: "2025-04-03", totaal: { voor: 204, tegen: 121 } }, proc).uitkomstNl, "x");
+  assert.equal(senaatUitkomst({ datum: "2025-04-03", totaal: { voor: 100, tegen: 200 } }, proc), null); // tegenspraak: niet overnemen
+  assert.equal(senaatUitkomst({ datum: "2025-04-04", totaal: { voor: 204, tegen: 121 } }, proc), null);
+  const m = opgeslagen("DLR5L17N51039");
+  const sn = m.stemmingen.lijst.find((s) => s.id === "senat-2024-248");
+  assert.equal(sn.uitkomstNl, uitkomstNl(sn.uitkomstFr)); assert.match(sn.uitkomstNl, /aangenomen/);
+  assert.deepEqual(m.besluitenTijdlijn.filter((b) => b.stap === "CMP").map((b) => [b.datum, b.kamerCode]), [["2025-04-01", "CMP"], ["2025-04-03", "SN"], ["2025-04-08", "AN"]]);
+});
+
+test("UDR: volledige fractienaam uit het opvolgende organ van dezelfde afkorting (echte AMO30-organen)", () => {
+  const o = (n) => { const x = fx(n).organe; return { uid: x.uid, libelle: x.libelle, libelleAbrev: x.libelleAbrev, dateDebut: x.viMoDe.dateDebut, dateFin: x.viMoDe.dateFin }; };
+  const oud = o("organe-PO847173-UDR-oud.json"), nieuw = o("organe-PO872880-UDR.json");
+  assert.equal(oud.libelle, "UDR");
+  assert.equal(volledigeFractienaam(oud, [oud, nieuw]), "Union des droites pour la République");
+  assert.equal(volledigeFractienaam(nieuw, [oud, nieuw]), "Union des droites pour la République");
+  assert.equal(volledigeFractienaam(oud, [oud]), "UDR"); // geen volledige naam in de bron: blijft staan
+  for (const id of DOSSIER_IDS) for (const s of opgeslagen(id).stemmingen.lijst) if (Array.isArray(s.fracties)) for (const f of s.fracties) assert.notEqual(f.fractie.naam, "UDR");
+});
+
+test("Légifrance: alleen het huidige formaat op basis van een JORFTEXT-id uit de bron", () => {
+  assert.equal(jorfTextId("http://www.legifrance.gouv.fr/WAspad/UnTexteDeJorf?numjo=CPPX2524517L", "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054969274"), "JORFTEXT000054969274");
+  assert.equal(legifranceUrl("JORFTEXT000054969274"), "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054969274");
+  assert.equal(legifranceUrl(null), null);
+  for (const id of DOSSIER_IDS) { const a = opgeslagen(id).afkondiging; if (a.onbekend) continue; assert.ok(a.jo.url === null || /^https:\/\/www\.legifrance\.gouv\.fr\/jorf\/id\/JORFTEXT\d{12}$/.test(a.jo.url)); assert.doesNotMatch(JSON.stringify(a), /WAspad|UnTexteDeJorf/); }
+  assert.equal(opgeslagen("DLR5L17N52428").afkondiging.jo.url, "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054969274");
+});
+
+test("stand en geldigheidsperiode: korte zin (max 120 tekens) uit de procedurestand; afgerond plus 6 maanden", () => {
+  const verwacht = { DLR5L17N51039: "Wet sinds 12 mei 2025", DLR5L17N52428: "Wet sinds 19 februari 2026", DLR5L17N50453: "Verworpen in eerste lezing", DLR5L17N54608: "Nog geen wet: stand onzeker" };
+  for (const [id, stand] of Object.entries(verwacht)) assert.equal(opgeslagen(id).stand, stand);
+  assert.equal(opgeslagen("DLR5L17N51039").actiefTot, "2025-11-12");
+  assert.equal(opgeslagen("DLR5L17N50453").actiefTot, "2025-05-01");
+  for (const id of DOSSIER_IDS) assert.ok(opgeslagen(id).stand.length <= 120);
+  const reg = bouwRegister(NU);
+  for (const i of reg.items.filter((x) => x.type === "dossier")) assert.ok(typeof i.stand === "string" && "actiefTot" in i);
+  assert.equal(reg.items.find((i) => i.id === "DLR5L17N54608").actief, true);
+  assert.equal(reg.items.find((i) => i.id === "DLR5L17N51039").actief, false);
+  assert.equal(bouwStand({ procedure: [{ code: "AN1", lezing: "eerste lezing", instelling: "Nationale Assemblee", laatsteDatum: "2026-01-01", besluiten: [] }], afkondiging: { onbekend: true }, procedureStand: { mogelijkVerouderd: false }, uitkomst: { onbekend: true } }).stand, "Nog geen wet: eerste lezing in de Nationale Assemblee");
 });

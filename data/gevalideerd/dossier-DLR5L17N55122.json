@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N55122",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T17:07:58.475Z",
+ "gecontroleerdOp": "2026-12-04T17:52:00.758Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -29,8 +29,11 @@
    {
     "code": "SN1",
     "naamFr": "1ère lecture (1ère assemblée saisie)",
-    "naamNl": "Eerste lezing, Sénat",
-    "instelling": "Sénat",
+    "naamNl": "Eerste lezing, Senaat",
+    "instelling": "Senaat",
+    "instellingFr": "Sénat",
+    "lezing": "eerste lezing",
+    "cmpRapport": false,
     "depotDatum": "2026-10-14",
     "eersteDatum": "2026-10-14",
     "laatsteDatum": "2026-12-02",
@@ -44,13 +47,17 @@
   "status": {
    "fr": "1ère lecture (1ère assemblée saisie)",
    "senaatFr": "en cours de discussion",
-   "nl": "Laatste vastgelegde stap: Eerste lezing, Sénat (2026-12-02); nog geen besluit in de bron. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
+   "onzeker": true,
+   "nl": "Stand onzeker: de open data kunnen achterlopen op de officiële dossierpagina's van de Nationale Assemblee en de Senaat. Laatste vastgelegde stap: Eerste lezing, Senaat (2026-12-02); nog geen besluit in de bron. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
    }
   },
+  "stand": "Nog geen wet: stand onzeker",
+  "afgerondOp": null,
+  "actiefTot": null,
   "procedureStand": {
    "bronversie": "2026-12-04",
    "laatsteStapInBron": {
@@ -58,8 +65,10 @@
     "datum": "2026-12-02"
    },
    "mogelijkVerouderd": true,
+   "afgeleideStatus": "stand-onzeker",
    "toelichting": "De laatste stap in de open data heeft nog geen besluit; de dossierpagina van de Assemblée nationale kan nieuwer zijn dan dit bestand. Controleer de bronlink."
   },
+  "besluitenTijdlijn": [],
   "amendementen": {
    "assembleeNationale": {
     "onbekend": true,
@@ -89,6 +98,7 @@
   "stemmingen": {
    "aantal": 0,
    "afwijkingen": 0,
+   "hoofdstemmingId": null,
    "lijst": [],
    "opmerking": "Geen stemmingen in de bron voor dit dossier."
   },
@@ -116,6 +126,7 @@
    },
    "conseilConstitutionnel": null,
    "afkondiging": null,
+   "joUrls": [],
    "dossierUrl": "https://www.senat.fr/dossier-legislatif/pjl26-072.html",
    "koppeling": "senatChemin",
    "bron": {
