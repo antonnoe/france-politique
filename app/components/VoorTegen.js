@@ -5,7 +5,7 @@ import { voorTegen, datumNl, stemOpschrift } from "../../lib/dossiers/weergave.m
 import { REGEL_TEKST, GEEN_AANKONDIGING } from "../../lib/dossiers/verklaringen.mjs";
 
 /** Hoofdschakelaar (regie 04-12-2026): uit tot de regisseur hem aanzet na keuring van de selectie en vertaling. */
-export const VOOR_TEGEN_AAN = false;
+export const VOOR_TEGEN_AAN = true;
 
 /** Eén aankondiging: de Nederlandse vertaling met de Franse tekst achter een klik; zonder vertaling de Franse tekst zelf. */
 function Aankondiging({ a, verslagLink }) {

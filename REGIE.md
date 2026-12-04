@@ -55,3 +55,6 @@ Regelversie 6: nooit inkorten (volledige zin in de eigen woorden van de fractie;
 
 ## Herstel regelversie 6 (04-12-2026, keuring HOR)
 Ontkenning (ne pouvons (pas), ne ... pas/plus) en "un/une texte" werken nu bij approuver, soutenir, rejeter en s'opposer zoals bij voter. Stemverklaringen herbouwd: alleen HOR (begroting 2026) wijzigde. Vier vertalingen herzien. Label "Verdeelde stem" bij twee aankondigingen. VOOR_TEGEN_AAN blijft false.
+
+## 04-12-2026: Voor en tegen aan
+Na de gerichte herkeuring (één punt: HOR begroting 2026, alinea 3937869) en herstel in 62f68f7 is het blok aangezet (VOOR_TEGEN_AAN true). Regelversie 6: alleen de eerste letterlijke zin over het eigen stemgedrag, nooit ingekort, met vertaling door Claude.
