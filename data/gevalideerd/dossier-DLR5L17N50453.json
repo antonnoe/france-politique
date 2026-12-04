@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N50453",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T18:22:31.407Z",
+ "gecontroleerdOp": "2026-12-04T18:26:03.503Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -465,7 +465,8 @@
    "uitkomstFr": "rejetée"
   },
   "artikel493": {
-   "gebruikt": false
+   "gebruikt": false,
+   "geldt": false
   },
   "tijdlijn": [
    {
@@ -483,18 +484,22 @@
    }
   ],
   "afkondiging": {
+   "onbekend": true,
    "nietVanToepassing": true,
    "reden": "Het wetsvoorstel is verworpen; er is geen wet en dus geen afkondiging, uitspraak van de Grondwettelijke raad of inwerkingtreding."
   },
   "conseilConstitutionnel": {
+   "onbekend": true,
    "nietVanToepassing": true,
    "reden": "Het wetsvoorstel is verworpen; er is geen wet en dus geen afkondiging, uitspraak van de Grondwettelijke raad of inwerkingtreding."
   },
   "inwerkingtreding": {
+   "onbekend": true,
    "nietVanToepassing": true,
    "reden": "Het wetsvoorstel is verworpen; er is geen wet en dus geen afkondiging, uitspraak van de Grondwettelijke raad of inwerkingtreding."
   },
   "senaat": {
+   "onbekend": true,
    "nietVanToepassing": true,
    "reden": "Verworpen in de eerste kamer; het Sénat heeft het wetsvoorstel niet behandeld."
   },

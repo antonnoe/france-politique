@@ -1,12 +1,12 @@
 {
  "naam": "dossiers",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T18:24:38.197Z",
+ "gecontroleerdOp": "2026-12-04T18:26:03.503Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "dossiers": {
    "DLR5L17N52428": {
-    "laatsteGeslaagdeControle": "2026-12-04T18:24:38.197Z",
+    "laatsteGeslaagdeControle": "2026-12-04T18:26:03.503Z",
     "geldigheidsdatum": "2026-12-04",
     "laatsteVerversing": "geslaagd",
     "controleStatus": "ok",
@@ -20,10 +20,10 @@
      "code": "PROM",
      "datum": "2026-02-19"
     },
-    "inhoudGewijzigdOp": "2026-12-04T18:22:31.407Z"
+    "inhoudGewijzigdOp": "2026-12-04T18:25:31.712Z"
    },
    "DLR5L17N50453": {
-    "laatsteGeslaagdeControle": "2026-12-04T18:24:38.197Z",
+    "laatsteGeslaagdeControle": "2026-12-04T18:26:03.503Z",
     "geldigheidsdatum": "2026-12-04",
     "laatsteVerversing": "geslaagd",
     "controleStatus": "ok",
@@ -37,10 +37,10 @@
      "code": "AN1",
      "datum": "2024-10-31"
     },
-    "inhoudGewijzigdOp": "2026-12-04T18:22:31.407Z"
+    "inhoudGewijzigdOp": "2026-12-04T18:26:03.503Z"
    },
    "DLR5L17N55122": {
-    "laatsteGeslaagdeControle": "2026-12-04T18:24:38.197Z",
+    "laatsteGeslaagdeControle": "2026-12-04T18:26:03.503Z",
     "geldigheidsdatum": "2026-12-04",
     "laatsteVerversing": "geslaagd",
     "controleStatus": "ok",
@@ -54,10 +54,10 @@
      "code": "SN1",
      "datum": "2026-12-02"
     },
-    "inhoudGewijzigdOp": "2026-12-04T18:22:31.407Z"
+    "inhoudGewijzigdOp": "2026-12-04T18:25:31.712Z"
    },
    "DLR5L17N51039": {
-    "laatsteGeslaagdeControle": "2026-12-04T18:24:38.197Z",
+    "laatsteGeslaagdeControle": "2026-12-04T18:26:03.503Z",
     "geldigheidsdatum": "2026-12-04",
     "laatsteVerversing": "geslaagd",
     "controleStatus": "ok",
@@ -71,10 +71,10 @@
      "code": "PROM",
      "datum": "2025-05-12"
     },
-    "inhoudGewijzigdOp": "2026-12-04T18:22:31.407Z"
+    "inhoudGewijzigdOp": "2026-12-04T18:25:31.712Z"
    },
    "DLR5L17N54608": {
-    "laatsteGeslaagdeControle": "2026-12-04T18:24:38.197Z",
+    "laatsteGeslaagdeControle": "2026-12-04T18:26:03.503Z",
     "geldigheidsdatum": "2026-12-04",
     "laatsteVerversing": "geslaagd",
     "controleStatus": "ok",
@@ -88,7 +88,7 @@
      "code": "ANNLEC",
      "datum": "2026-12-04"
     },
-    "inhoudGewijzigdOp": "2026-12-04T18:22:31.407Z"
+    "inhoudGewijzigdOp": "2026-12-04T18:25:31.712Z"
    }
   },
   "bronVersie": {

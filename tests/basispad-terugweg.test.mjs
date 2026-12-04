@@ -51,6 +51,14 @@ test("terugknop-component: geen target=_blank (zelfde tabblad)", () => {
   for (const f of ["../app/components/Terugknop.js", "../app/components/TerugBalk.js"]) assert.ok(!/target=/.test(fs.readFileSync(new URL(f, import.meta.url), "utf8")), f);
 });
 
+/** Dossier met een te oud bronbestand: de stand is dan onzeker (de schermen moeten dat blijven tonen). */
+function onzekerVan(d) {
+  const c = structuredClone(d);
+  Object.assign(c.procedureStand, { mogelijkVerouderd: true, bronOud: true, afgeleideStatus: "stand-onzeker" });
+  c.status.onzeker = true; c.stand = "Nog geen wet: stand onzeker";
+  return c;
+}
+
 test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; altijd inwerkingtreding en stemverklaringen", () => {
   for (const id of DOSSIER_IDS) {
     const l = onbekendLijst(laad(id)).join("\n");
@@ -59,7 +67,9 @@ test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; al
     const d = laad(id), hoofd = hoofdStemmingen(d), gevuld = hoofd.length > 0 && d.stemverklaringen?.[hoofd[0].id]?.status === "ok";
     assert.equal(/stemverklaringen/.test(l), hoofd.length > 0 && !gevuld, id);
   }
-  const lopend = laad("DLR5L17N54608");
+  // Sinds herstelronde 2 is een lopende stap zonder besluit normaal; "onzeker" (mogelijkVerouderd) geldt alleen bij een te oud bronbestand.
+  assert.equal(laad("DLR5L17N54608").procedureStand.mogelijkVerouderd, false);
+  const lopend = onzekerVan(laad("DLR5L17N54608"));
   assert.equal(lopend.procedureStand.mogelijkVerouderd, true);
   assert.match(onbekendLijst(lopend).join("\n"), /stand van de officiële gegevens op 4 december 2026, recentere stappen kunnen nog ontbreken/);
   assert.match(onbekendLijst(lopend).join("\n"), /Of en wanneer dit wet wordt/);
@@ -72,13 +82,14 @@ test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; al
 });
 
 test("dossierscherm: drie regels, stappenlijn met grijze vervolgstappen, hoofdstemming en sortering per fractie", () => {
-  const d = laad("DLR5L17N54608");
+  const d = onzekerVan(laad("DLR5L17N54608"));
   const k = drieRegels(d, "Wat");
   assert.match(k.stand, /^Nog geen wet\./);
   assert.match(k.stand, /recentere stappen kunnen nog ontbreken/);
   const st = stappenlijn(d);
   // Stand onzeker (mogelijkVerouderd): nooit "Loopt" tonen, alleen de laatste stap uit de bron.
-  assert.deepEqual(st.map(s => s.soort).slice(0, 3), ["klaar", "klaar", "onzeker"]);
+  assert.deepEqual(st.map(s => s.soort).slice(0, 4), ["klaar", "klaar", "mis", "onzeker"]); // CMP: geen akkoord; nieuwe lezing loopt (hier met een te oud bronbestand)
+  assert.deepEqual(stappenlijn(laad("DLR5L17N54608")).map(s => s.soort).slice(0, 4), ["klaar", "klaar", "mis", "nu"]);
   assert.ok(!st.some(s => /Loopt/.test(s.sub)));
   assert.match(k.stand, /stand is onzeker/);
   assert.ok(st.some(s => s.soort === "later" && /artikel 45/.test(s.sub)));
@@ -102,7 +113,7 @@ test("schermen: kamerwoorden, Nederlandse namen, opschrift uit kamer en lezing, 
   assert.equal(w.ledenWoord({ kamer: "Sénat" }), "senatoren");
   assert.equal(w.ledenWoord({ kamer: "Assemblée nationale" }), "afgevaardigden");
   assert.equal(w.kamerNl("Assemblée nationale"), "Nationale Assemblee");
-  const d = laad("DLR5L17N54608");
+  const d = onzekerVan(laad("DLR5L17N54608"));
   assert.equal(w.stemOpschrift(hoofdStemmingen(d)[0], d), "Eindstemming over het hele wetsontwerp, eerste lezing, Nationale Assemblee");
   assert.match(w.senaatNoot(d), /senatoren per fractie/);
   assert.ok(w.onbekendLijst(d).some(t => /senatoren per fractie/.test(t)));

@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N52428",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T18:22:31.407Z",
+ "gecontroleerdOp": "2026-12-04T18:25:31.712Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -12452,6 +12452,7 @@
   "afloop": null,
   "artikel493": {
    "gebruikt": true,
+   "geldt": true,
    "besluiten": [
     {
      "stap": "ANNLEC",
