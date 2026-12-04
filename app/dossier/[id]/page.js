@@ -3,7 +3,7 @@
 import { notFound } from "next/navigation";
 import { leesDossier } from "../../../lib/dossiers/lezen.mjs";
 import { DOSSIER_CATALOGUS } from "../../../lib/dossiers/catalogus.mjs";
-import { kamerNl, kamerFr, ledenWoord, stemOpschrift, senaatNoot, hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheidTekst, nietGestemd, via493, art493Tekst, art493Deel, senaatHoofd, stappenlijn, drieRegels, voorTegen, keuzeVoorTegen, stemKop, uitkomstBovenaan, fractieLegenda, standMelding, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
+import { uitkomstVoor, eersteDeelVerworpen, kamerNl, kamerFr, ledenWoord, stemOpschrift, senaatNoot, hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheidTekst, nietGestemd, via493, art493Tekst, art493Deel, senaatHoofd, stappenlijn, drieRegels, voorTegen, keuzeVoorTegen, stemKop, uitkomstBovenaan, fractieLegenda, standMelding, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
 import { valideerTerugknop, leesTerugId } from "../../../lib/context/terugknop.mjs";
 import { TerugBalk, GrootTerug } from "../../components/TerugBalk.js";
 import StemmingenLijst from "../../components/StemmingenLijst.js";
@@ -35,11 +35,14 @@ function Baan({ v = 0, o = 0, t = 0, n = 0, breedte = 100 }) {
 function Stemming({ s, dossier, noot = null, abc493 = "", ondergeschikt = false }) {
   const t = s.totaal, rijen = fractieRijen(s), ng = nietGestemd(s), legenda = fractieLegenda(s);
   const tegen493 = abc493 ? art493Deel(dossier) : "";
-  const uitslag = s.uitkomstNl ? s.uitkomstNl[0].toUpperCase() + s.uitkomstNl.slice(1) : null;
-  const goed = s.uitkomstCode === "adopté";
+  const uitk = uitkomstVoor(s), deelUitleg = eersteDeelVerworpen(dossier, s);
+  const uitslag = uitk ? uitk.nl[0].toUpperCase() + uitk.nl.slice(1) : null;
+  const goed = !!uitk?.goed;
   return <div className="totaal">
     {ondergeschikt ? <><h3 className="stemkop">{stemKop(s, dossier)}</h3><p className="klein">{kamerNl(s.kamer)}, {datumNl(s.datum)}.</p></> : <p className="klein">{stemOpschrift(s, dossier)}, {datumNl(s.datum)}.</p>}
-    {uitslag ? <div className="uitslag"><span className="vink">{goed ? "✓" : "×"}</span> {ondergeschikt ? "Uitslag van deze stemming: " + uitslag[0].toLowerCase() + uitslag.slice(1) : uitslag}</div> : <div className="uitslag">Uitkomst niet vermeld in de bron</div>}
+    {uitslag ? <div className="uitslag"><span className="vink">{goed ? "✓" : "×"}</span> {ondergeschikt ? "Uitslag van deze stemming: " + uitslag[0].toLowerCase() + uitslag.slice(1) : uitslag}{uitk.afgeleid && <small className="klein"> (afgeleid uit de telling)</small>}</div> : <div className="uitslag">Uitkomst niet vermeld in de bron</div>}
+    {uitk?.afgeleid && <p className="klein">{uitk.uitleg}</p>}
+    {deelUitleg && <p className="klein">{deelUitleg.tekst} <a href={deelUitleg.bron}>Bron: Assemblée nationale</a></p>}
     <div className="totbalk"><Baan v={t.voor} o={t.onthouding} t={t.tegen} n={ng?.aantal ?? 0} /></div>
     <div className="totcijfers"><span><i className="sw v" /><b>{t.voor}</b> voor</span><span><i className="sw o" /><b>{t.onthouding}</b> onthouden</span><span><i className="sw t" /><b>{t.tegen}</b> tegen</span>{ng && <span><i className="sw n" /><b>{ng.aantal}</b> niet gestemd</span>}</div>
     <p className="klein">{meerderheidTekst(s)}</p>
@@ -101,7 +104,7 @@ export default async function DossierPagina({ params, searchParams }) {
         <dl>
           <div><dt>Wat</dt><dd>{kort.wat}</dd></div>
           <div><dt>Van wie</dt><dd>{kort.vanWie}</dd></div>
-          <div><dt>Stand</dt><dd>{kort.stand}{kort.via493 && <span className="art493-regel"> {art493Tekst(d)} <a href={eigen("/#abc/artikel-49-3")}>Uitleg bij artikel 49.3</a></span>}</dd></div>
+          <div><dt>Stand</dt><dd>{kort.stand}{kort.via493 && <span className="art493-regel"> {art493Tekst(d)} <a href={eigen(`/?dossier=${id}#abc/artikel-49-3`)}>Uitleg bij artikel 49.3</a></span>}</dd></div>
         </dl>
         {melding && <p className="standmelding"><b>Over de stand van dit dossier.</b> {melding.tekst}</p>}
         <div className="sprong" role="navigation" aria-label="Op deze pagina">
@@ -118,7 +121,7 @@ export default async function DossierPagina({ params, searchParams }) {
         <dl className="begrippen woorden"><div><dt>Lezing</dt><dd>Een ronde waarin een kamer de tekst behandelt en erover stemt.</dd></div>
           <div><dt>Paritaire commissie (commission mixte paritaire)</dt><dd>Een gezamenlijke commissie van Assemblée en Senaat die een compromis zoekt als de kamers verschillende teksten hebben aangenomen.</dd></div>
           <div><dt>Fractie</dt><dd>De parlementaire groep waarin leden samen optreden. Een fractie is niet hetzelfde als een partij.</dd></div>
-          <div><dt>Afkondiging</dt><dd>De ondertekening door de president waarmee een aangenomen wet kracht krijgt; daarna volgt de publicatie in het Journal officiel. <a href={eigen("/#abc/wet-totstandkoming")}>Meer in het ABC</a></dd></div></dl>
+          <div><dt>Afkondiging</dt><dd>De ondertekening door de president waarmee een aangenomen wet kracht krijgt; daarna volgt de publicatie in het Journal officiel. <a href={eigen(`/?dossier=${id}#abc/wet-totstandkoming`)}>Meer in het ABC</a></dd></div></dl>
         <details className="meer"><summary>Waarom deze stappen?</summary>
           <p>Een wet moet in dezelfde tekst door beide kamers worden aangenomen. Zijn de kamers het niet eens, dan zoekt een gezamenlijke commissie van beide kamers een compromis. Lukt dat niet, dan volgt een nieuwe lezing en kan de regering de Nationale Assemblee het laatste woord geven (artikel 45 van de Grondwet). Een aangenomen wet kan nog worden getoetst door de Grondwettelijke raad (Conseil constitutionnel) en wordt daarna afgekondigd door de president. De grijze stappen zijn mogelijke vervolgstappen, geen voorspelling.</p>
           {d.amendementen?.assembleeNationale && !d.amendementen.assembleeNationale.onbekend && <p>In de Nationale Assemblee werden {d.amendementen.assembleeNationale.totaal.toLocaleString("nl-NL")} amendementen ingediend{(() => { const a = d.amendementen.assembleeNationale.perStatus.find(x => x.fr === "Adopté"); return a ? `, waarvan er ${a.aantal} werden aangenomen` : ""; })()} (stand open data {datumNl(d.procedureStand?.bronversie)}).</p>}
@@ -130,7 +133,7 @@ export default async function DossierPagina({ params, searchParams }) {
         {hoofd.length ? <>
           <h2>{hoofd.length === 1 ? `Hoe stemde de ${kamerNl(hoofd[0].kamer)}?` : "Hoe is er gestemd?"}</h2>
           {uitk && <div className="uitkomst"><span className="eyebrow">Uitkomst</span><p className="uitkomstkop">{uitk.kop}</p><p className="klein">{uitk.uitleg}</p></div>}
-          <Stemming s={hoofd[0]} dossier={d} noot={noot} abc493={eigen("/#abc/artikel-49-3")} ondergeschikt={!!uitk} />
+          <Stemming s={hoofd[0]} dossier={d} noot={noot} abc493={eigen(`/?dossier=${id}#abc/artikel-49-3`)} ondergeschikt={!!uitk} />
           {vtKeuze.stemming && <VoorTegen dossier={d} stemming={vtKeuze.stemming} melding={vtKeuze.melding} anker />}
           {sn && !sn.alBijHoofd && <details className="meer stemextra" open><summary>{kamerNl(sn.stemming.kamer)} ({kamerFr(sn.stemming.kamer)}), {datumNl(sn.stemming.datum)}: {sn.stemming.uitkomstNl ?? "stemming over het eerste deel"}</summary>{sn.reden && <p className="klein">{sn.reden}</p>}<Stemming s={sn.stemming} dossier={d} /></details>}
           {hoofd.slice(1).map(s => <details className="meer stemextra" key={s.id}><summary>{kamerNl(s.kamer)} ({kamerFr(s.kamer)}), {datumNl(s.datum)}: {s.uitkomstNl ?? "uitkomst niet vermeld"}</summary><Stemming s={s} dossier={d} /></details>)}

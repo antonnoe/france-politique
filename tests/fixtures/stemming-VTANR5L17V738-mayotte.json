@@ -1,0 +1,301 @@
+{
+ "id": "VTANR5L17V738",
+ "kamerCode": "AN",
+ "kamer": "Nationale Assemblee",
+ "kamerFr": "Assemblée nationale",
+ "ledenNl": "afgevaardigden",
+ "datum": "2025-02-06",
+ "titelFr": "l'ensemble de la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte (première lecture).",
+ "rol": "besluit",
+ "uitkomstFr": "l'Assemblée nationale a adopté",
+ "uitkomstCode": "adopté",
+ "uitkomstNl": "aangenomen",
+ "totaal": {
+  "voor": 162,
+  "tegen": 93,
+  "onthouding": 3,
+  "nietStemmend": 2
+ },
+ "reconciliatie": {
+  "status": "ok"
+ },
+ "fractieOpStemdatum": {
+  "status": "bevestigd",
+  "bevestigd": 12,
+  "afwijkend": 0,
+  "onbekend": 0,
+  "nietGecontroleerd": 0
+ },
+ "meerderheid": {
+  "votanten": 258,
+  "uitgebracht": 255,
+  "vereist": 128,
+  "voor": 162,
+  "tegen": 93,
+  "onthoudingen": 3,
+  "onthoudingenTellenMee": false,
+  "gehaald": true,
+  "uitgebrachtKlopt": true,
+  "vereistBerekend": false,
+  "uitlegNl": "162 van 255 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 128 stemmen voor nodig. Onthoudingen (3) tellen niet mee.",
+  "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+  "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+ },
+ "bron": {
+  "naam": "Assemblée nationale, Scrutins",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/738"
+ },
+ "nietGestemd": {
+  "fractiesZonderStem": [],
+  "aantalZonderStemTotaal": 318,
+  "ledenTotaal": 576,
+  "nonVotantsBron": 2,
+  "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+  "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
+ },
+ "fracties": [
+  {
+   "fractie": {
+    "id": "PO845401",
+    "afkorting": "RN",
+    "naam": "Rassemblement National",
+    "naamVoluit": "Rassemblement National",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 88,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 124,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 36,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845407",
+    "afkorting": "EPR",
+    "naam": "Ensemble pour la République",
+    "naamVoluit": "Ensemble pour la République",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 18,
+   "tegen": 2,
+   "onthouding": 0,
+   "nietStemmend": 2,
+   "leden": 95,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 75,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845413",
+    "afkorting": "LFI-NFP",
+    "naam": "La France insoumise - Nouveau Front Populaire",
+    "naamVoluit": "La France insoumise - Nouveau Front Populaire",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 32,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 71,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 39,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845419",
+    "afkorting": "SOC",
+    "naam": "Socialistes et apparentés",
+    "naamVoluit": "Socialistes et apparentés",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 38,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 66,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 28,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845425",
+    "afkorting": "DR",
+    "naam": "Droite Républicaine",
+    "naamVoluit": "Droite Républicaine",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 28,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 47,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 19,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845439",
+    "afkorting": "ECOS",
+    "naam": "Écologiste et Social",
+    "naamVoluit": "Écologiste et Social",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 12,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 38,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 26,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845454",
+    "afkorting": "DEM",
+    "naam": "Les Démocrates",
+    "naamVoluit": "Les Démocrates",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 8,
+   "tegen": 2,
+   "onthouding": 3,
+   "nietStemmend": 0,
+   "leden": 36,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 23,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845470",
+    "afkorting": "HOR",
+    "naam": "Horizons & Indépendants",
+    "naamVoluit": "Horizons & Indépendants",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 12,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 33,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 21,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845485",
+    "afkorting": "LIOT",
+    "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+    "naamVoluit": "Libertés, Indépendants, Outre-mer et Territoires",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 2,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 23,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 21,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845514",
+    "afkorting": "GDR",
+    "naam": "Gauche Démocrate et Républicaine",
+    "naamVoluit": "Gauche Démocrate et Républicaine",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 4,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 17,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 13,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO847173",
+    "afkorting": "UDR",
+    "naam": "Union des droites pour la République",
+    "naamVoluit": "Union des droites pour la République",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 6,
+   "tegen": 0,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 16,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 10,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO840056",
+    "afkorting": "NI",
+    "naam": "Non inscrit",
+    "naamVoluit": "Non inscrit",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 3,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 10,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 7,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  }
+ ],
+ "omvang": "geheel",
+ "opschriftNl": "Eindstemming over het hele wetsvoorstel, eerste lezing, Nationale Assemblee",
+ "onderwerpNl": "Of de Nationale Assemblee het hele wetsvoorstel aanneemt, in eerste lezing."
+}

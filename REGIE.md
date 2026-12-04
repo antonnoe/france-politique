@@ -35,3 +35,6 @@ Besluiten opdrachtgever (letterlijk):
 - "NL vertaling is wel belangrijk"
 - Nieuwe ronde: "ja, en als het mogelijk is verbreden en verdiepen"
 Aanname regisseur (gemeld): verbreden = lopende dossiers erbij (begroting 2027, sociale zekerheid 2027); verdiepen = per stemverklaring waar het over ging, fractie met volledige naam en officiële status. Geen nieuw ontwerp, bestaande schermen uitbreiden.
+
+## Herstelronde 1 van ronde 2 (04-12-2026)
+Z1 (aankondigingen verbreed, Sansu en Feld), M1 (regelversie 4: kernzin uit een venster, verwijten uitgesloten, `geenArgument`), controletabel in docs/voortegen-controle.md, alle 52 vertalingen opnieuw (tweede lezing tegen het Frans), alle stemgroepen open, K1-K3, standMelding "website", terugbalk 49.3 met dossier, register 1.5.0 met `laatsteStapDatum`. `VOOR_TEGEN_AAN` blijft `false` tot de volgende keuring. noindex blijft aan.

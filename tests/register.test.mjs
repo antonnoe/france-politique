@@ -27,3 +27,18 @@ test("terugknop: alleen een gevalideerd nieuws-id, nooit een vrije url", async (
   assert.deepEqual(await valideerTerugknop("abc-123", async () => ({ status: "unavailable", items: [] })), { geldig: false });
   assert.equal(isNieuwsId("a/b"), false);
 });
+
+import fs from "node:fs";
+test("register 1.5.0: dossier-items hebben laatsteStapDatum (ISO-datum), zodat de nieuwssite kan zien of een bericht is ingehaald", () => {
+  const reg = bouwRegister(new Date("2026-12-04T12:00:00Z"));
+  assert.equal(reg.registerVersie, "1.5.0");
+  const dossiers = reg.items.filter((i) => i.type === "dossier");
+  assert.ok(dossiers.length >= 7);
+  for (const d of dossiers) assert.match(d.laatsteStapDatum, /^\d{4}-\d{2}-\d{2}$/, d.id);
+  assert.equal(dossiers.find((d) => d.id === "DLR5L17N54629").laatsteStapDatum, "2026-11-19");
+});
+
+test("het artikel-49.3-scherm en de wet-totstandkoming-link geven het dossier mee, zodat de terugbalk bericht én dossier bewaart", () => {
+  const src = fs.readFileSync(new URL("../app/dossier/[id]/page.js", import.meta.url), "utf8");
+  for (const a of ["artikel-49-3", "wet-totstandkoming"]) for (const m of src.matchAll(new RegExp(`eigen\\(([^)]*${a}[^)]*)\\)`, "g"))) assert.match(m[1], /\?dossier=\$\{id\}#abc\//, a);
+});

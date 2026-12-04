@@ -13,7 +13,7 @@ export default function Achtergrond({ id, dossier = null }) {
   return <>
     <section className="kortweg">
       <span className="eyebrow">Achtergrond bij het nieuws</span>
-      <h1>{inst ? `Wat doet ${item.title === "President" ? "de president" : item.title === "Premier en regering" ? "de premier met de regering" : "de " + item.title.toLowerCase()}?` : item.title}</h1>
+      <h1>{inst ? `Wat doet ${item.title === "President" ? "de president" : item.title === "Premier en regering" ? "de premier met de regering" : "de " + item.title}?` : item.title}</h1>
       <p className="frtitel" lang="fr">{item.fr}</p>
       {inst && !dossier && <div className="geendossier"><b>Bij dit bericht hoort (nog) geen wetsdossier.</b> We koppelen een dossier alleen als het verband vaststaat in de officiële gegevens. Een vermoed of verzonnen dossier tonen we niet. Hieronder staat uitleg over de instelling die in het bericht wordt genoemd.</div>}
     </section>

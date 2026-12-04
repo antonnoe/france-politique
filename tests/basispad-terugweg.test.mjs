@@ -141,7 +141,8 @@ test("herstelronde 2: 49.3-markering, meerderheidstekst, grammatica Senaatsnoot,
   assert.match(w.drieRegels(laad("DLR5L17N54608"), "x").stand, /^Nog geen wet: nieuwe lezing in de Nationale Assemblee\./);
   const vt = w.voorTegen(pens, ps);
   assert.deepEqual(vt.groepen.map(g => g.richting), ["voor", "tegen", "geen"]);
-  assert.equal(vt.groepen[0].fracties[0].afkorting, "RN"); assert.ok(vt.groepen[0].fracties[0].vertalingNl);
+  assert.equal(vt.groepen[0].fracties[0].afkorting, "RN"); assert.equal(vt.groepen[0].fracties[0].geenCitaat, true); // regelversie 4: geen zin die aan alle uitsluitingen voldoet, dus alleen de spreker en de link
+  assert.ok(vt.groepen[1].fracties.some(f => f.vertalingNl));
   assert.equal(vt.groepen[2].fracties[0].afkorting, "LFI-NFP"); assert.equal(vt.groepen[2].fracties[0].geenLetterlijk, true);
   assert.equal(w.senaatHoofd(laad("DLR5L17N52428")).stemming.id, "senat-2025-81");
   assert.ok(w.fractieRijen(ps).some(r => r.afkorting === "LFI-NFP" && r.geenStem && r.nietStemmend === 71));

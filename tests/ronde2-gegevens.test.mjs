@@ -68,7 +68,7 @@ test("stand bij achterlopende bron: bronOud, lopende stap zonder besluit, of rec
   const basis = { id: "DLR5L17N54608", afgerondOp: null, afloop: null, procedureStand: { bronversie: "2026-12-04", bronOud: false, laatsteStapInBron: { code: "ANNLEC", datum: "2026-12-04" } }, procedurestappen: [{ code: "ANNLEC", laatsteDatum: "2026-12-04", besluiten: [] }] };
   const a = bepaalStandMelding(basis, { nu: NU });
   assert.deepEqual(a.standMeldingRedenen, ["lopende-stap"]);
-  assert.equal(a.standMelding, "Dit is de achtergrond volgens de officiële gegevens van 4 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar gegevens heeft bijgewerkt.");
+  assert.equal(a.standMelding, "Dit is de achtergrond volgens de officiële gegevens van 4 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.");
   // oude lopende stap (weken geleden) is geen aanwijzing
   assert.equal(bepaalStandMelding({ ...basis, procedureStand: { ...basis.procedureStand, laatsteStapInBron: { code: "ANNLEC", datum: "2026-11-01" } } }, { nu: NU }).standMelding, null);
   // bronOud

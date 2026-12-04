@@ -1,0 +1,302 @@
+{
+ "id": "VTANR5L17V9759",
+ "kamerCode": "AN",
+ "kamer": "Nationale Assemblee",
+ "kamerFr": "Assemblée nationale",
+ "ledenNl": "afgevaardigden",
+ "datum": "2026-11-04",
+ "titelFr": "la première partie du projet de loi de finances pour 2027 (première lecture).",
+ "rol": "besluit",
+ "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+ "uitkomstCode": "rejeté",
+ "uitkomstNl": "verworpen",
+ "totaal": {
+  "voor": 0,
+  "tegen": 458,
+  "onthouding": 2,
+  "nietStemmend": 1
+ },
+ "reconciliatie": {
+  "status": "ok"
+ },
+ "fractieOpStemdatum": {
+  "status": "bevestigd",
+  "bevestigd": 12,
+  "afwijkend": 0,
+  "onbekend": 0,
+  "nietGecontroleerd": 0
+ },
+ "meerderheid": {
+  "votanten": 460,
+  "uitgebracht": 458,
+  "vereist": 230,
+  "voor": 0,
+  "tegen": 458,
+  "onthoudingen": 2,
+  "onthoudingenTellenMee": false,
+  "gehaald": false,
+  "uitgebrachtKlopt": true,
+  "vereistBerekend": false,
+  "uitlegNl": "0 van 458 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 230 stemmen voor nodig. Onthoudingen (2) tellen niet mee.",
+  "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+  "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+ },
+ "bron": {
+  "naam": "Assemblée nationale, Scrutins",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9759"
+ },
+ "nietGestemd": {
+  "fractiesZonderStem": [],
+  "aantalZonderStemTotaal": 114,
+  "ledenTotaal": 574,
+  "nonVotantsBron": 1,
+  "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+  "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
+ },
+ "fracties": [
+  {
+   "fractie": {
+    "id": "PO845401",
+    "afkorting": "RN",
+    "naam": "Rassemblement National",
+    "naamVoluit": "Rassemblement National",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 117,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 121,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 4,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845407",
+    "afkorting": "EPR",
+    "naam": "Ensemble pour la République",
+    "naamVoluit": "Ensemble pour la République",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 63,
+   "onthouding": 0,
+   "nietStemmend": 1,
+   "leden": 90,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 27,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845413",
+    "afkorting": "LFI-NFP",
+    "naam": "La France insoumise - Nouveau Front Populaire",
+    "naamVoluit": "La France insoumise - Nouveau Front Populaire",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 68,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 70,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 2,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845419",
+    "afkorting": "SOC",
+    "naam": "Socialistes et apparentés",
+    "naamVoluit": "Socialistes et apparentés",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 27,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 68,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 41,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845425",
+    "afkorting": "DR",
+    "naam": "Droite Républicaine",
+    "naamVoluit": "Droite Républicaine",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 38,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 46,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 8,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845439",
+    "afkorting": "ECOS",
+    "naam": "Écologiste et Social",
+    "naamVoluit": "Écologiste et Social",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 27,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 38,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 11,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845454",
+    "afkorting": "DEM",
+    "naam": "Les Démocrates",
+    "naamVoluit": "Les Démocrates",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 27,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 37,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 10,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845470",
+    "afkorting": "HOR",
+    "naam": "Horizons & Indépendants",
+    "naamVoluit": "Horizons & Indépendants",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 35,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 35,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845485",
+    "afkorting": "LIOT",
+    "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+    "naamVoluit": "Libertés, Indépendants, Outre-mer et Territoires",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 20,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 24,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 4,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO872880",
+    "afkorting": "UDR",
+    "naam": "Union des droites pour la République",
+    "naamVoluit": "Union des droites pour la République",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 14,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 17,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 3,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO845514",
+    "afkorting": "GDR",
+    "naam": "Gauche Démocrate et Républicaine",
+    "naamVoluit": "Gauche Démocrate et Républicaine",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 15,
+   "onthouding": 2,
+   "nietStemmend": 0,
+   "leden": 17,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 0,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  },
+  {
+   "fractie": {
+    "id": "PO840056",
+    "afkorting": "NI",
+    "naam": "Non inscrit",
+    "naamVoluit": "Non inscrit",
+    "statusOfficieel": null,
+    "statusOfficieelBron": null
+   },
+   "voor": 0,
+   "tegen": 7,
+   "onthouding": 0,
+   "nietStemmend": 0,
+   "leden": 11,
+   "geenStemUitgebracht": false,
+   "aantalZonderStem": 4,
+   "fractieOpStemdatum": {
+    "status": "bevestigd"
+   }
+  }
+ ],
+ "omvang": "deel",
+ "opschriftNl": "Stemming over het eerste deel van het wetsontwerp, eerste lezing, Nationale Assemblee",
+ "onderwerpNl": "Of de Nationale Assemblee het eerste deel van het wetsontwerp aanneemt, in eerste lezing.",
+ "hoofdstemmingReden": "Geen stemming over het geheel in de bron; dit is de nieuwste stemming over een deel van de tekst."
+}
