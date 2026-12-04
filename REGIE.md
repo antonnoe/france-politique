@@ -1,0 +1,23 @@
+# REGIE: France Politique versie 1
+
+Gestart 04-12-2026. Regisseur: Claude (claude.ai-sessie). Leidend document: docs/ambitie.md (ambitie van de opdrachtgever, letterlijk).
+
+## Doel
+Versie 1 is af als punt 15 van docs/ambitie.md werkt voor de vijf testonderwerpen uit punt 11 (begroting, pensioenen, kernenergie, immigratie, wonen): een lezer gaat vanuit een politiek nieuwsbericht op nieuws.infofrankrijk.com met één tik naar de politieke achtergrond (dossier met procedure en stemmingen per fractie, instituties, begrippen) en komt terug bij precies dat bericht. Daarna live en indexeerbaar.
+
+## Besluiten opdrachtgever (letterlijk of zo dicht mogelijk bij zijn woorden)
+1. "we gaan starten met A": versie 1 zoals in het doel hierboven; hemicycle, tijdlijnen, relatiekaarten, geschiedenis, Raad van de EU en het volledige datamodel zijn latere uitbreidingen.
+2. Kader voor de link "uitleg" bij politieke nieuwsberichten: "een staatsrechtelijke duiding, nooit een politieke mening". En: "de tool wordt juist interessant als we voor en tegen-argumenten op een neutrale manier kunnen weergeven."
+3. "Audits door Claude." (Vervangt voor deze ronde de rol van ChatGPT als auditor uit punt 14 van docs/ambitie.md.)
+4. "Volledig zelfstandige uitvoering."
+5. Adres (nieuws.infofrankrijk.com/politiek of politiek.infofrankrijk.com): nog open bij de opdrachtgever; pas nodig bij live zetten.
+
+## Taken
+| # | Taak | Hangt af van | Status |
+|---|---|---|---|
+| T1 | Dossiergegevens: automatisch, gevalideerd, dagelijks ververst, API /api/v1/dossiers en /api/v1/dossiers/[id] voor de vijf dossiers uit docs/proef-dossiers.md | - | loopt |
+| T2 | Gebruiksontwerp en mock-up: link "uitleg" in een nieuwsbericht, dossierscherm, terugweg (390 px en laptop) | - | loopt |
+| T3 | Dossierscherm bouwen volgens goedgekeurde mock-up | T1, T2 + akkoord | wacht |
+| T4 | Link "uitleg" in Nieuwsvoorziening (register importeren, alleen bij geldige bestemming, nieuws blijft werken als France Politique uitvalt) | T2 + akkoord | wacht |
+| T5 | Eisenkeuring en reiskeuring live | T3, T4 | wacht |
+| T6 | Live: adres, noindex eraf, sitemap, abonneepagina-verwijzing controleren | T5 + adreskeuze | wacht |
