@@ -40,7 +40,7 @@ export default function Explorer() {
     const c = p.get("channel");
     if (["infofrankrijk", "infopoche"].includes(c)) C(c);
     // Alleen een id wordt overgenomen; de server bevestigt of het een nieuwsbericht is.
-    Terug(p.get("terug") || "");
+    Terug(p.get("bericht") || p.get("terug") || "");
     return () => window.removeEventListener("hashchange", read);
   }, []);
   useEffect(() => { if (focus) document.getElementById(focus)?.scrollIntoView({ block: "start" }); }, [tab, focus]);
@@ -48,7 +48,7 @@ export default function Explorer() {
   const [seats, refreshSeats] = useData("assembly", tab === "landschap" || tab === "politici");
   const [news, refreshNews] = useData("news", tab === "home" || tab === "nieuws" || tab === "landschap", channel);
 
-  return <main className={embed ? "shell embed" : "shell"}>
+  return <><Terugknop id={terug} /><main className={embed ? "shell embed" : "shell"}>
     <header>
       <a href="#home" className="brand"><span className="emblem">FP</span><span>France Politique<small>De Franse politiek begrijpen</small></span></a>
       <span className="edition">FR · EU</span>
@@ -56,7 +56,6 @@ export default function Explorer() {
     <nav aria-label="Hoofdnavigatie">{tabs.map(([id, title]) => <a key={id} href={"#" + id} aria-current={tab === id ? "page" : undefined}>{title}</a>)}</nav>
     {tab === "home" ? <Start tabs={tabs} news={news} refreshNews={refreshNews} /> : <>
       <div className="heading"><a href="#home" className="small">← Start</a><h1>{labels[tab]}</h1></div>
-      <Terugknop id={terug} />
       {tab === "landschap" && <Landschap seats={seats} refreshSeats={refreshSeats} news={news} selected={selected} setSelected={S} />}
       {tab === "instituties" && <Instituties />}
       {tab === "politici" && <Politici selected={selected} />}
@@ -66,6 +65,7 @@ export default function Explorer() {
       {tab === "abc" && <Abc query={query} setQuery={Q} />}
       {tab === "bronnen" && <Bronnen />}
     </>}
+    <Terugknop id={terug} onderaan />
     <footer><span>France Politique · Politiek neutraal · Geen stemadvies</span><a href="#bronnen">Bronnen en betrouwbaarheid</a></footer>
-  </main>;
+  </main></>;
 }

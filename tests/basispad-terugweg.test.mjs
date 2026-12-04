@@ -1,0 +1,93 @@
+// Tests voor T3: basePath /politiek, de API zonder basePath, de terugweg en het onbekend-blok.
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import config from "../next.config.mjs";
+import { BASIS, metBasis } from "../lib/pad.mjs";
+import { leesTerugId, valideerTerugknop } from "../lib/context/terugknop.mjs";
+import { onbekendLijst, hoofdStemmingen, fractieRijen, fractieTekst, stappenlijn, drieRegels, stemmingRegels, datumNl } from "../lib/dossiers/weergave.mjs";
+import { DOSSIER_IDS } from "../lib/dossiers/catalogus.mjs";
+import { bouwRegister } from "../lib/context/register.mjs";
+
+const laad = (id) => JSON.parse(fs.readFileSync(new URL(`../data/gevalideerd/dossier-${id}.json`, import.meta.url), "utf8")).data;
+
+test("basePath: /politiek, en alle interne paden gaan via metBasis", async () => {
+  assert.equal(config.basePath, "/politiek");
+  assert.equal(BASIS, "/politiek");
+  assert.equal(metBasis("/api/v1/context"), "/politiek/api/v1/context");
+  assert.equal(metBasis("dossier/x"), "/politiek/dossier/x");
+});
+
+test("API zonder basePath blijft werken via vercel.json; de root stuurt door naar /politiek", async () => {
+  const v = JSON.parse(fs.readFileSync(new URL("../vercel.json", import.meta.url), "utf8"));
+  const api = v.rewrites.find(r => r.source === "/api/v1/:path*");
+  assert.ok(api);
+  assert.equal(api.destination, "/politiek/api/v1/:path*");
+  // De bestemming ligt binnen de basePath van de app, dus de route bestaat echt onder /politiek/api/v1/.
+  assert.ok(fs.existsSync(new URL("../app/api/v1/context/route.js", import.meta.url)));
+  const red = (await config.redirects()).find(r => r.source === "/");
+  assert.ok(red && red.basePath === false && red.destination === "/politiek" && red.permanent === false);
+});
+
+test("register: dossiers actief, bestemming relatief aan basis /politiek", () => {
+  const reg = bouwRegister();
+  assert.equal(reg.basis, "/politiek");
+  assert.equal(reg.items.filter(i => i.type === "dossier" && i.actief).length, 5);
+});
+
+test("terugweg: parameter bericht=<id> (en oud terug=<id>), alleen een bevestigd id, hetzelfde tabblad via #uitleg", async () => {
+  assert.equal(leesTerugId(new URLSearchParams("bericht=abc-123")), "abc-123");
+  assert.equal(leesTerugId(new URLSearchParams("terug=abc-123")), "abc-123");
+  assert.equal(leesTerugId({ bericht: ["abc-1", "x"] }), "abc-1");
+  assert.equal(leesTerugId({}), "");
+  const nieuws = async () => ({ status: "live", items: [{ id: "55fdeaca-d7e7-4973-bb23-e4086fbbd107", title: "Titel" }] });
+  const ok = await valideerTerugknop("55fdeaca-d7e7-4973-bb23-e4086fbbd107", nieuws);
+  assert.equal(ok.url, "https://nieuws.infofrankrijk.com/bericht/55fdeaca-d7e7-4973-bb23-e4086fbbd107#uitleg");
+  for (const kwaad of ["https://evil.example", "//evil.example/x", "javascript:alert(1)", "55fdeaca-d7e7-4973-bb23-e4086fbbd107/../x", "onbekend"]) assert.deepEqual(await valideerTerugknop(kwaad, nieuws), { geldig: false });
+  assert.deepEqual(await valideerTerugknop("55fdeaca-d7e7-4973-bb23-e4086fbbd107", async () => ({ status: "unavailable", items: [] })), { geldig: false });
+});
+
+test("terugknop-component: geen target=_blank (zelfde tabblad)", () => {
+  for (const f of ["../app/components/Terugknop.js", "../app/components/TerugBalk.js"]) assert.ok(!/target=/.test(fs.readFileSync(new URL(f, import.meta.url), "utf8")), f);
+});
+
+test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; altijd inwerkingtreding en stemverklaringen", () => {
+  for (const id of DOSSIER_IDS) {
+    const l = onbekendLijst(laad(id)).join("\n");
+    assert.match(l, /inwerkingtreding/);
+    assert.match(l, /stemverklaringen/);
+  }
+  const lopend = laad("DLR5L17N54608");
+  assert.equal(lopend.procedureStand.mogelijkVerouderd, true);
+  assert.match(onbekendLijst(lopend).join("\n"), /stand van de officiële gegevens op 4 december 2026, recentere stappen kunnen nog ontbreken/);
+  assert.match(onbekendLijst(lopend).join("\n"), /Of en wanneer dit wet wordt/);
+  // Een afgekondigde wet krijgt geen "of het wet wordt".
+  assert.doesNotMatch(onbekendLijst(laad("DLR5L17N51039")).join("\n"), /Of en wanneer dit wet wordt/);
+  // Een Sénat-stemming zonder fractiegegevens staat als onbekend.
+  const zonderFracties = structuredClone(laad("DLR5L17N51039"));
+  for (const s of zonderFracties.stemmingen.lijst) if (s.kamer === "Sénat") s.fracties = { onbekend: true, reden: "x" };
+  assert.match(onbekendLijst(zonderFracties).join("\n"), /senatoren per fractie/);
+});
+
+test("dossierscherm: drie regels, stappenlijn met grijze vervolgstappen, hoofdstemming en sortering per fractie", () => {
+  const d = laad("DLR5L17N54608");
+  const k = drieRegels(d, "Wat");
+  assert.match(k.stand, /^Nog geen wet\./);
+  assert.match(k.stand, /recentere stappen kunnen nog ontbreken/);
+  const st = stappenlijn(d);
+  assert.deepEqual(st.map(s => s.soort).slice(0, 3), ["klaar", "klaar", "nu"]);
+  assert.ok(st.some(s => s.soort === "later" && /artikel 45/.test(s.sub)));
+  const hoofd = hoofdStemmingen(d);
+  assert.equal(hoofd.length, 1);
+  assert.equal(hoofd[0].id, "VTANR5L17V10102");
+  assert.equal(stemmingRegels(d).length, d.stemmingen.aantal);
+  const rijen = fractieRijen(hoofd[0]);
+  assert.ok(rijen.every((r, i) => i === 0 || rijen[i - 1].totaal >= r.totaal));
+  assert.equal(rijen[0].breedte, 100);
+  assert.equal(fractieTekst({ voor: 11, tegen: 1, onthouding: 42, nietStemmend: 0 }), "11 voor, 1 tegen, 42 onthouden");
+  const wet = drieRegels(laad("DLR5L17N52428"), "x");
+  assert.match(wet.stand, /^Dit is wet: afgekondigd als wet nr\. 2026-103 op 19 februari 2026/);
+  assert.equal(datumNl("2026-12-04"), "4 december 2026");
+  // Begroting: de motie van wantrouwen is geen hoofdstemming.
+  assert.ok(hoofdStemmingen(laad("DLR5L17N52428")).every(s => !/motion/i.test(s.titelFr)));
+});

@@ -1,0 +1,141 @@
+// Dossierscherm: een wetgevingsdossier volgens de goedgekeurde mock-up (docs/mockup-v1.html, scherm 2).
+// Alle gegevens komen uit de gevalideerde opslag (T1); er wordt hier niets zelf bedacht. Server-component: werkt zonder JavaScript.
+import { notFound } from "next/navigation";
+import { leesDossier } from "../../../lib/dossiers/lezen.mjs";
+import { DOSSIER_CATALOGUS } from "../../../lib/dossiers/catalogus.mjs";
+import { hoofdStemmingen, stemmingRegels, fractieRijen, fractieTekst, meerderheid, stappenlijn, drieRegels, onbekendLijst, bronnenLijst, datumNl } from "../../../lib/dossiers/weergave.mjs";
+import { valideerTerugknop, leesTerugId } from "../../../lib/context/terugknop.mjs";
+import { TerugBalk, GrootTerug } from "../../components/TerugBalk.js";
+import StemmingenLijst from "../../components/StemmingenLijst.js";
+import { metBasis } from "../../../lib/pad.mjs";
+
+export async function generateMetadata({ params }) {
+  const { id } = await params;
+  const cat = DOSSIER_CATALOGUS.find(d => d.id === id);
+  return { title: cat ? `${cat.titelNl} | France Politique` : "Dossier | France Politique" };
+}
+
+const STIP = { klaar: "✓", mis: "×", nu: "●", later: "" };
+const INSTELLINGEN = [
+  ["assemblee", "Nationale vergadering", "Assemblée nationale", "Rechtstreeks gekozen. Stemt over wetten en kan, als de kamers het oneens blijven, het laatste woord krijgen (artikel 45 Grondwet)."],
+  ["senat", "Senaat", "Sénat", "Indirect gekozen. Beide kamers moeten dezelfde tekst aannemen."],
+  ["premier", "Regering", "Gouvernement", "Kan wetsontwerpen indienen en kan de Assemblée nationale het laatste woord laten geven."],
+  ["conseil", "Grondwettelijke raad", "Conseil constitutionnel", "Toetst de wet aan de grondwet, als hij wordt ingeschakeld."]
+];
+
+function Baan({ v = 0, o = 0, t = 0, n = 0, breedte = 100 }) {
+  const seg = (k, w, tekst) => w > 0 ? <span className={"seg " + k} style={{ flex: w }} title={`${w} ${tekst}`} /> : null;
+  return <span className="baan" style={{ width: breedte + "%" }} role="img" aria-label={[v && `${v} voor`, o && `${o} onthouden`, t && `${t} tegen`, n && `${n} niet gestemd`].filter(Boolean).join(", ")}>
+    {seg("v", v, "voor")}{seg("o", o, "onthouden")}{seg("t", t, "tegen")}{seg("n", n, "niet gestemd")}
+  </span>;
+}
+
+function Stemming({ s }) {
+  const t = s.totaal, m = meerderheid(t), rijen = fractieRijen(s);
+  const uitslag = s.uitkomstNl ? s.uitkomstNl[0].toUpperCase() + s.uitkomstNl.slice(1) : null;
+  const goed = s.uitkomstCode === "adopté";
+  return <div className="totaal">
+    <p className="klein"><span lang="fr">{s.titelFr}</span> · {s.kamer}, {datumNl(s.datum)}</p>
+    {uitslag ? <div className="uitslag"><span className="vink">{goed ? "✓" : "×"}</span> {uitslag}</div> : <div className="uitslag">Uitkomst niet vermeld in de bron</div>}
+    <div className="totbalk"><Baan v={t.voor} o={t.onthouding} t={t.tegen} /></div>
+    <div className="totcijfers"><span><i className="sw v" /><b>{t.voor}</b> voor</span><span><i className="sw o" /><b>{t.onthouding}</b> onthouden</span><span><i className="sw t" /><b>{t.tegen}</b> tegen</span></div>
+    <p className="klein">Nodig: een meerderheid van de uitgebrachte stemmen, dus {m.nodig} van de {m.uitgebracht}. In totaal namen {m.deelnemers} afgevaardigden deel.</p>
+    {rijen.length > 0 ? <>
+      <h3>Per fractie</h3>
+      <p className="klein">Gesorteerd op het aantal deelnemende leden, groot naar klein. De lengte van de balk is het aantal leden dat meestemde.</p>
+      <div>{rijen.map(r => <div className="frij" key={r.afkorting + r.naam}>
+        <div className="flabel"><b>{r.afkorting}</b><small>{r.naam}</small></div>
+        <div className="fbar"><Baan v={r.voor} o={r.onthouding} t={r.tegen} n={r.nietStemmend} breedte={r.breedte} /><span className="fwaarde">{fractieTekst(r)}</span></div>
+      </div>)}</div>
+      <details className="tabel"><summary>Toon als tabel</summary>
+        <table><thead><tr><th>Fractie</th><th>Voor</th><th>Tegen</th><th>Onthouden</th><th>Niet gestemd</th></tr></thead>
+          <tbody>{rijen.map(r => <tr key={r.afkorting + r.naam}><td>{r.afkorting}</td><td>{r.voor}</td><td>{r.tegen}</td><td>{r.onthouding}</td><td>{r.nietStemmend}</td></tr>)}</tbody></table></details>
+    </> : <p className="senaat">{s.kamer === "Sénat" ? "Hoe de senatoren per fractie stemden, staat niet in de open gegevens van de Senaat. Dat tonen we dus niet." : "De verdeling per fractie is voor deze stemming niet beschikbaar of niet gecontroleerd. Dat tonen we dus niet."}</p>}
+    <p className="bronregel">Bron: {s.bron?.naam ?? "Assemblée nationale"}{s.bron?.url ? <>, <a href={s.bron.url}>stemming {s.id}</a></> : null}.{s.fractieOpStemdatum?.status === "bevestigd" ? " Fractie op de stemdatum gecontroleerd: telling klopt per fractie." : ""}</p>
+  </div>;
+}
+
+export default async function DossierPagina({ params, searchParams }) {
+  const { id } = await params;
+  const r = leesDossier(id);
+  if (r.fout) notFound();
+  const d = r.dossier;
+  const cat = DOSSIER_CATALOGUS.find(c => c.id === id);
+  const sp = await searchParams;
+  let terug = { geldig: false };
+  try { terug = await valideerTerugknop(leesTerugId(sp)); } catch { /* nieuws onbereikbaar: dan geen terugknop, de uitleg blijft werken */ }
+  const kort = drieRegels(d, cat?.wat);
+  const stappen = stappenlijn(d);
+  const hoofd = hoofdStemmingen(d);
+  const regels = stemmingRegels(d);
+  const onbekend = onbekendLijst(d);
+  const bronnen = bronnenLijst(d);
+  const controleDatum = datumNl(d.controle?.laatsteGeslaagdeControle);
+  const eigen = (pad) => metBasis(pad);
+
+  return <div className="fp">
+    <TerugBalk terug={terug} />
+    <div className="fpkop"><a className="brand" href={eigen("/")}><span className="emblem">FP</span><span>France Politique<small>De Franse politiek begrijpen</small></span></a></div>
+    <main className="fpmain">
+      <section className="kortweg">
+        <span className="eyebrow">Wetsdossier</span>
+        <h1>{d.titelNl}</h1>
+        {d.titelFr && <p className="frtitel" lang="fr">{d.titelFr}</p>}
+        <dl>
+          <div><dt>Wat</dt><dd>{kort.wat}</dd></div>
+          <div><dt>Van wie</dt><dd>{kort.vanWie}</dd></div>
+          <div><dt>Stand</dt><dd>{kort.stand}</dd></div>
+        </dl>
+        <div className="sprong" role="navigation" aria-label="Op deze pagina">
+          <a href="#procedure">Procedure</a><a href="#stemming">Stemming</a><a href="#wie">Wie beslist</a><a href="#onbekend">Onbekend</a><a href="#bronnen">Bronnen</a>
+        </div>
+      </section>
+
+      <section className="blok" id="procedure">
+        <h2>Waar staat het nu?</h2>
+        {stappen.length ? <ol className="stappen">{stappen.map((s, i) => <li key={i} className={s.soort}>
+          <span className="stip" aria-hidden="true">{STIP[s.soort]}</span><span><b>{s.titel}</b><small>{s.sub}</small></span>
+        </li>)}</ol> : <p>Er zijn nog geen procedurestappen vastgelegd in de bron.</p>}
+        <details className="meer"><summary>Waarom deze stappen?</summary>
+          <p>Een wet moet in dezelfde tekst door beide kamers worden aangenomen. Zijn de kamers het niet eens, dan zoekt een gezamenlijke commissie van beide kamers een compromis. Lukt dat niet, dan volgt een nieuwe lezing en kan de regering de Assemblée nationale het laatste woord geven (artikel 45 van de Grondwet). Een aangenomen wet kan nog worden getoetst door de Grondwettelijke raad en wordt daarna afgekondigd door de president. De grijze stappen zijn mogelijke vervolgstappen, geen voorspelling.</p>
+          {d.amendementen?.assembleeNationale && !d.amendementen.assembleeNationale.onbekend && <p>In de Assemblée nationale werden {d.amendementen.assembleeNationale.totaal.toLocaleString("nl-NL")} amendementen ingediend{(() => { const a = d.amendementen.assembleeNationale.perStatus.find(x => x.fr === "Adopté"); return a ? `, waarvan er ${a.aantal} werden aangenomen` : ""; })()} (stand open data {datumNl(d.procedureStand?.bronversie)}).</p>}
+        </details>
+        <p className="bronregel">Bron: <a href={d.titelBron?.url}>Assemblée nationale, dossierpagina</a> en open data dossiers législatifs; stand {datumNl(d.procedureStand?.bronversie)}.</p>
+      </section>
+
+      <section className="blok" id="stemming">
+        {hoofd.length ? <>
+          <h2>{hoofd.length === 1 ? `Hoe stemde de ${hoofd[0].kamer === "Sénat" ? "Senaat" : "Assemblée nationale"}?` : "Hoe is er gestemd?"}</h2>
+          <Stemming s={hoofd[0]} />
+          {hoofd.slice(1).map(s => <details className="meer stemextra" key={s.id}><summary>{s.kamer}, {datumNl(s.datum)}: {s.uitkomstNl ?? "uitkomst niet vermeld"}</summary><Stemming s={s} /></details>)}
+          {d.stemmingen.aantal > hoofd.length && <details className="meer"><summary>Alle {d.stemmingen.aantal} stemmingen over dit dossier (ook amendementen en moties)</summary>
+            <p className="klein">Doorzoekbaar. Dit zijn de stemmingen in de officiële bronnen, met de Franse titel.</p><StemmingenLijst regels={regels} /></details>}
+        </> : <>
+          <h2>Hoe is er gestemd?</h2>
+          <p>{d.stemmingen?.aantal > 0 ? "Er is geen stemming over het hele dossier in de bron." : "Er zijn in de bron nog geen stemmingen over dit dossier."}</p>
+          {d.stemmingen?.aantal > 0 && <details className="meer"><summary>Alle {d.stemmingen.aantal} stemmingen</summary><StemmingenLijst regels={regels} /></details>}
+        </>}
+      </section>
+
+      <section className="blok" id="wie">
+        <h2>Wie beslist?</h2>
+        <div className="insts">{INSTELLINGEN.map(([k, nlNaam, frNaam, tekst]) => <a className="inst" key={k} href={eigen(`/#instituties/${k}`)}><b>{nlNaam}</b><small lang="fr">{frNaam}</small><span>{tekst}</span></a>)}</div>
+        <p className="klein">Tik op een instelling voor de uitleg in Wie beslist?</p>
+      </section>
+
+      <section className="blok onbekend" id="onbekend">
+        <h2>Wat we (nog) niet weten</h2>
+        <ul>{onbekend.map((t, i) => <li key={i}>{t}</li>)}</ul>
+        <p className="klein">We vatten de wettekst zelf niet samen. De officiële tekst staat bij de bronnen.</p>
+      </section>
+
+      <section className="blok bronnen" id="bronnen"><details><summary><h2>Bronnen en controle</h2></summary>
+        <ol>{bronnen.map(b => <li key={b.url}><a href={b.url}>{b.titel}</a><small>{b.url.replace(/^https?:\/\//, "")}</small></li>)}</ol>
+        <p className="klein">Gegevens automatisch opgehaald{controleDatum ? ` en gecontroleerd op ${controleDatum}` : ""}. Fout gezien? Meld het, dan kijken we het na.</p>
+      </details></section>
+
+      <GrootTerug terug={terug} />
+      <p className="neutraal">France Politique · een staatsrechtelijke duiding, nooit een politieke mening · geen stemadvies</p>
+    </main>
+  </div>;
+}

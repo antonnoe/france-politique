@@ -13,13 +13,14 @@ test("contextregister: versie, vaste id's, bestemmingen en termen in twee talen"
   const kennis = reg.items.filter(i => i.type !== "dossier");
   assert.equal(kennis.length, institutions.length + glossary.length);
   assert.ok(kennis.every(i => i.actief === true && i.bestemming.startsWith("/#")));
-  // De dossiers staan er ook in, maar inactief tot het dossierscherm (T3) bestaat; zie tests/dossiers.test.mjs.
-  assert.ok(reg.items.filter(i => i.type === "dossier").every(i => i.actief === false && i.bestemming.startsWith("/dossier/")));
+  // De dossiers staan er ook in en zijn actief sinds het dossierscherm (T3) bestaat; zie tests/dossiers.test.mjs.
+  assert.ok(reg.items.filter(i => i.type === "dossier").every(i => i.actief === true && i.bestemming.startsWith("/dossier/")));
+  assert.equal(reg.basis, "/politiek");
 });
 
 test("terugknop: alleen een gevalideerd nieuws-id, nooit een vrije url", async () => {
   const nieuws = async () => ({ status: "live", items: [{ id: "abc-123", title: "Titel" }] });
-  assert.deepEqual(await valideerTerugknop("abc-123", nieuws), { geldig: true, id: "abc-123", titel: "Titel", url: "https://nieuws.infofrankrijk.com/bericht/abc-123" });
+  assert.deepEqual(await valideerTerugknop("abc-123", nieuws), { geldig: true, id: "abc-123", titel: "Titel", url: "https://nieuws.infofrankrijk.com/bericht/abc-123#uitleg" });
   for (const kwaad of ["https://evil.example/x", "//evil.example", "javascript:alert(1)", "abc-123/../x", "abc-123?x=1", "", null, undefined, "onbekend-id"])
     assert.deepEqual(await valideerTerugknop(kwaad, nieuws), { geldig: false }, String(kwaad));
   assert.deepEqual(await valideerTerugknop("abc-123", async () => ({ status: "unavailable", items: [] })), { geldig: false });

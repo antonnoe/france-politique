@@ -18,7 +18,7 @@ Versie 1 is af als punt 15 van docs/ambitie.md werkt voor de vijf testonderwerpe
 |---|---|---|---|
 | T1 | Dossiergegevens: automatisch, gevalideerd, dagelijks ververst, API /api/v1/dossiers en /api/v1/dossiers/[id] voor de vijf dossiers uit docs/proef-dossiers.md | - | klaar 04-12-2026 (zie docs/implementation.md, Dossiers); live te controleren op /api/v1/dossiers |
 | T2 | Gebruiksontwerp en mock-up: link "uitleg" in een nieuwsbericht, dossierscherm, terugweg (390 px en laptop) | - | klaar, goedgekeurd |
-| T3 | Dossierscherm bouwen volgens goedgekeurde mock-up | T1, T2 + akkoord | wacht |
+| T3 | Dossierscherm bouwen volgens goedgekeurde mock-up | T1, T2 + akkoord | gebouwd 04-12-2026 (basePath /politiek, dossierscherm, terugweg, huisstijl, register actief); niet gebouwd: voor en tegen (stemverklaringen), zie docs/implementation.md; live keuring volgt in T5 |
 | T4 | Link "uitleg" in Nieuwsvoorziening (register importeren, alleen bij geldige bestemming, nieuws blijft werken als France Politique uitvalt) | T2 + akkoord | wacht |
 | T5 | Eisenkeuring en reiskeuring live | T3, T4 | wacht |
 | T6 | Live: adres, noindex eraf, sitemap, abonneepagina-verwijzing controleren | T5 + adreskeuze | wacht |

@@ -179,22 +179,23 @@ test("gezondheid van een dossier: ok, afwijking, terugval (verouderd of mislukt)
 });
 
 // --- register en API ---
-test("contextregister: de vijf dossiers staan erin als inactief item met specifieke termen en een stabiel pad", () => {
+test("contextregister: de vijf dossiers staan erin als actief item met specifieke termen en een stabiel pad", () => {
   const reg = bouwRegister();
   assert.equal(controleerRegister(reg), null);
   const dossiers = reg.items.filter((i) => i.type === "dossier");
   assert.equal(dossiers.length, 5);
   assert.deepEqual(dossiers.map((i) => i.id).sort(), [...DOSSIER_IDS].sort());
   for (const i of dossiers) {
-    assert.equal(i.actief, false); // tot het dossierscherm (T3) er is
+    assert.equal(i.actief, true); // het dossierscherm (T3) bestaat
     assert.equal(i.bestemming, `/dossier/${i.id}`);
     assert.ok(i.herkenningstermen.fr.length >= 1 && i.herkenningstermen.nl.length >= 1);
     for (const t of [...i.herkenningstermen.fr, ...i.herkenningstermen.nl]) assert.ok(t.trim().split(/\s+/).length >= 2, "term te algemeen: " + t);
   }
 });
 
-test("contextkoppeling: een inactief dossier krijgt nooit een link, ook niet bij een volledige term", () => {
-  assert.deepEqual(contextItemsVoor("Het Parlement bespreekt het projet de loi de finances pour 2026 en de Franse begroting voor 2026."), []);
+test("contextkoppeling: een dossier krijgt een link bij een volledige term en niet bij een los woord", () => {
+  assert.deepEqual(contextItemsVoor("Het Parlement bespreekt het projet de loi de finances pour 2026 en de Franse begroting voor 2026.").map(i => i.bestemming), ["/dossier/DLR5L17N52428"]);
+  assert.deepEqual(contextItemsVoor("De begroting en de pensioenen staan op de agenda."), []);
   assert.ok(contextItemsVoor("Het Conseil constitutionnel heeft gesproken").some((i) => i.id === "conseil")); // bestaande koppeling blijft werken
 });
 
