@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N52428",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T17:52:36.932Z",
+ "gecontroleerdOp": "2026-12-04T18:22:31.407Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -35,6 +35,9 @@
   },
   "procedurestappen": [
    {
+    "stapDatum": "2025-11-21",
+    "stapDatumNl": "21 november 2025",
+    "stapDatumSoort": "besluit",
     "code": "AN1",
     "naamFr": "1ère lecture (1ère assemblée saisie)",
     "naamNl": "Eerste lezing, Nationale Assemblee",
@@ -66,6 +69,9 @@
     }
    },
    {
+    "stapDatum": "2025-12-15",
+    "stapDatumNl": "15 december 2025",
+    "stapDatumSoort": "besluit",
     "code": "SN1",
     "naamFr": "1ère lecture (2ème assemblée saisie)",
     "naamNl": "Eerste lezing, Senaat",
@@ -95,6 +101,9 @@
     }
    },
    {
+    "stapDatum": "2026-01-02",
+    "stapDatumNl": "2 januari 2026",
+    "stapDatumSoort": "besluit",
     "code": "CMP",
     "naamFr": "Commission Mixte Paritaire",
     "naamNl": "Gezamenlijke commissie van beide kamers (commission mixte paritaire)",
@@ -112,7 +121,7 @@
       "kamerCode": "CMP",
       "kamer": "Gezamenlijke commissie van beide kamers",
       "kamerFr": "Commission mixte paritaire",
-      "nl": null,
+      "nl": "Gezamenlijke commissie van beide kamers: geen akkoord",
       "uitkomstFr": "Désaccord",
       "uitkomstNl": "geen akkoord",
       "stemmingen": []
@@ -124,6 +133,9 @@
     }
    },
    {
+    "stapDatum": "2026-01-27",
+    "stapDatumNl": "27 januari 2026",
+    "stapDatumSoort": "besluit",
     "code": "ANNLEC",
     "naamFr": "Nouvelle Lecture",
     "naamNl": "Nieuwe lezing, Nationale Assemblee",
@@ -153,6 +165,9 @@
     }
    },
    {
+    "stapDatum": "2026-01-29",
+    "stapDatumNl": "29 januari 2026",
+    "stapDatumSoort": "besluit",
     "code": "SNNLEC",
     "naamFr": "Nouvelle Lecture",
     "naamNl": "Nieuwe lezing, Senaat",
@@ -182,6 +197,9 @@
     }
    },
    {
+    "stapDatum": "2026-02-02",
+    "stapDatumNl": "2 februari 2026",
+    "stapDatumSoort": "besluit",
     "code": "ANLDEF",
     "naamFr": "Lecture définitive",
     "naamNl": "Definitieve lezing, Nationale Assemblee",
@@ -211,6 +229,9 @@
     }
    },
    {
+    "stapDatum": "2026-02-19",
+    "stapDatumNl": "19 februari 2026",
+    "stapDatumSoort": "laatste-handeling",
     "code": "CC",
     "naamFr": "Conseil constitutionnel",
     "naamNl": "Toetsing door de Grondwettelijke raad",
@@ -228,6 +249,9 @@
     }
    },
    {
+    "stapDatum": "2026-02-19",
+    "stapDatumNl": "19 februari 2026",
+    "stapDatumSoort": "laatste-handeling",
     "code": "PROM",
     "naamFr": "Promulgation de la loi",
     "naamNl": "Afkondiging en publicatie",
@@ -249,7 +273,7 @@
    "fr": "Promulgué: loi n° 2026-103",
    "senaatFr": "promulgué ou adopté (ppr)",
    "onzeker": false,
-   "nl": "Afgekondigd als wet nr. 2026-103 op 2026-02-19, gepubliceerd in het Journal officiel van 2026-02-20.",
+   "nl": "Afgekondigd als wet nr. 2026-103 op 19 februari 2026, gepubliceerd in het Journal officiel van 20 februari 2026.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
@@ -261,6 +285,7 @@
   "actiefTot": "2026-08-19",
   "procedureStand": {
    "bronversie": "2026-12-04",
+   "bronOud": false,
    "laatsteStapInBron": {
     "code": "PROM",
     "datum": "2026-02-19"
@@ -306,7 +331,7 @@
     "kamerCode": "CMP",
     "kamer": "Gezamenlijke commissie van beide kamers",
     "kamerFr": "Commission mixte paritaire",
-    "nl": null,
+    "nl": "Gezamenlijke commissie van beide kamers: geen akkoord",
     "uitkomstFr": "Désaccord",
     "uitkomstNl": "geen akkoord",
     "stemmingen": []
@@ -457,6 +482,13 @@
    "aantal": 69,
    "afwijkingen": 0,
    "hoofdstemmingId": "VTANR5L17V4241",
+   "hoofdstemmingSenaat": {
+    "id": "senat-2025-81",
+    "omvang": "deel",
+    "fractiesPerFractie": true,
+    "reden": "Het Sénat stemde over het geheel van een deel van de tekst; een stemming over het hele wetsontwerp staat niet in de open data.",
+    "fractiesReden": null
+   },
    "lijst": [
     {
      "id": "VTANR5L17V4241",
@@ -486,9 +518,32 @@
       "onbekend": 0,
       "nietGecontroleerd": 0
      },
+     "meerderheid": {
+      "votanten": 489,
+      "uitgebracht": 405,
+      "vereist": 203,
+      "voor": 1,
+      "tegen": 404,
+      "onthoudingen": 84,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "1 van 405 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 203 stemmen voor nodig. Onthoudingen (84) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
      "bron": {
       "naam": "Assemblée nationale, Scrutins",
       "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4241"
+     },
+     "nietGestemd": {
+      "fractiesZonderStem": [],
+      "aantalZonderStemTotaal": 86,
+      "ledenTotaal": 575,
+      "nonVotantsBron": 1,
+      "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+      "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
      },
      "fracties": [
       {
@@ -501,6 +556,9 @@
        "tegen": 117,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 123,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 6,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -515,6 +573,9 @@
        "tegen": 7,
        "onthouding": 66,
        "nietStemmend": 1,
+       "leden": 91,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 18,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -529,6 +590,9 @@
        "tegen": 71,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 71,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -543,6 +607,9 @@
        "tegen": 57,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 69,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 12,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -557,6 +624,9 @@
        "tegen": 33,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 49,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 16,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -571,6 +641,9 @@
        "tegen": 37,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 38,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -585,6 +658,9 @@
        "tegen": 0,
        "onthouding": 15,
        "nietStemmend": 0,
+       "leden": 36,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 21,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -599,6 +675,9 @@
        "tegen": 34,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 34,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -613,6 +692,9 @@
        "tegen": 14,
        "onthouding": 2,
        "nietStemmend": 0,
+       "leden": 22,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 5,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -627,6 +709,9 @@
        "tegen": 16,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -641,6 +726,9 @@
        "tegen": 13,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 16,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 3,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -655,6 +743,9 @@
        "tegen": 5,
        "onthouding": 1,
        "nietStemmend": 0,
+       "leden": 9,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 3,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -678,6 +769,21 @@
       "tegen": 244,
       "onthouding": 81,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 343,
+      "uitgebracht": 262,
+      "vereist": 132,
+      "voor": 18,
+      "tegen": 244,
+      "onthoudingen": 81,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "18 van 262 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 132 stemmen voor nodig. Onthoudingen (81) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -822,6 +928,21 @@
       "onthouding": 23,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 345,
+      "uitgebracht": 322,
+      "vereist": 162,
+      "voor": 128,
+      "tegen": 194,
+      "onthoudingen": 23,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "128 van 322 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 162 stemmen voor nodig. Onthoudingen (23) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-63.html"
@@ -964,6 +1085,21 @@
       "tegen": 221,
       "onthouding": 2,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 345,
+      "uitgebracht": 343,
+      "vereist": 172,
+      "voor": 122,
+      "tegen": 221,
+      "onthoudingen": 2,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "122 van 343 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 172 stemmen voor nodig. Onthoudingen (2) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -1108,6 +1244,21 @@
       "onthouding": 0,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 32,
+      "tegen": 309,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "32 van 341 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-65.html"
@@ -1250,6 +1401,21 @@
       "tegen": 135,
       "onthouding": 1,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 340,
+      "uitgebracht": 339,
+      "vereist": 170,
+      "voor": 204,
+      "tegen": 135,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "204 van 339 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 170 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -1394,6 +1560,21 @@
       "onthouding": 0,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 124,
+      "tegen": 217,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "124 van 341 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-67.html"
@@ -1536,6 +1717,21 @@
       "tegen": 166,
       "onthouding": 0,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 175,
+      "tegen": 166,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "175 van 341 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 171 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -1680,6 +1876,21 @@
       "onthouding": 21,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 320,
+      "vereist": 161,
+      "voor": 202,
+      "tegen": 118,
+      "onthoudingen": 21,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "202 van 320 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 161 stemmen voor nodig. Onthoudingen (21) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-69.html"
@@ -1822,6 +2033,21 @@
       "tegen": 210,
       "onthouding": 7,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 337,
+      "vereist": 169,
+      "voor": 127,
+      "tegen": 210,
+      "onthoudingen": 7,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "127 van 337 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 169 stemmen voor nodig. Onthoudingen (7) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -1966,6 +2192,21 @@
       "onthouding": 6,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 345,
+      "uitgebracht": 339,
+      "vereist": 170,
+      "voor": 170,
+      "tegen": 169,
+      "onthoudingen": 6,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "170 van 339 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 170 stemmen voor nodig. Onthoudingen (6) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-71.html"
@@ -2108,6 +2349,21 @@
       "tegen": 3,
       "onthouding": 3,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 338,
+      "tegen": 3,
+      "onthoudingen": 3,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "338 van 341 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 171 stemmen voor nodig. Onthoudingen (3) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -2252,6 +2508,21 @@
       "onthouding": 15,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 342,
+      "uitgebracht": 327,
+      "vereist": 164,
+      "voor": 324,
+      "tegen": 3,
+      "onthoudingen": 15,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "324 van 327 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 164 stemmen voor nodig. Onthoudingen (15) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-74.html"
@@ -2394,6 +2665,21 @@
       "tegen": 46,
       "onthouding": 71,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 345,
+      "uitgebracht": 274,
+      "vereist": 138,
+      "voor": 228,
+      "tegen": 46,
+      "onthoudingen": 71,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "228 van 274 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 138 stemmen voor nodig. Onthoudingen (71) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -2538,6 +2824,21 @@
       "onthouding": 22,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 342,
+      "uitgebracht": 320,
+      "vereist": 161,
+      "voor": 298,
+      "tegen": 22,
+      "onthoudingen": 22,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "298 van 320 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 161 stemmen voor nodig. Onthoudingen (22) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-76.html"
@@ -2680,6 +2981,21 @@
       "tegen": 206,
       "onthouding": 36,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 308,
+      "vereist": 155,
+      "voor": 102,
+      "tegen": 206,
+      "onthoudingen": 36,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "102 van 308 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 155 stemmen voor nodig. Onthoudingen (36) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -2824,6 +3140,21 @@
       "onthouding": 0,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 327,
+      "uitgebracht": 327,
+      "vereist": 164,
+      "voor": 120,
+      "tegen": 207,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "120 van 327 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 164 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-101.html"
@@ -2966,6 +3297,21 @@
       "tegen": 206,
       "onthouding": 18,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 323,
+      "vereist": 162,
+      "voor": 117,
+      "tegen": 206,
+      "onthoudingen": 18,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "117 van 323 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 162 stemmen voor nodig. Onthoudingen (18) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -3110,6 +3456,21 @@
       "onthouding": 0,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 324,
+      "uitgebracht": 324,
+      "vereist": 163,
+      "voor": 117,
+      "tegen": 207,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "117 van 324 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 163 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-103.html"
@@ -3252,6 +3613,21 @@
       "tegen": 3,
       "onthouding": 34,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 246,
+      "uitgebracht": 212,
+      "vereist": 107,
+      "voor": 209,
+      "tegen": 3,
+      "onthoudingen": 34,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "209 van 212 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 107 stemmen voor nodig. Onthoudingen (34) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -3396,6 +3772,21 @@
       "onthouding": 3,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 338,
+      "vereist": 170,
+      "voor": 216,
+      "tegen": 122,
+      "onthoudingen": 3,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "216 van 338 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 170 stemmen voor nodig. Onthoudingen (3) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-77.html"
@@ -3538,6 +3929,21 @@
       "tegen": 100,
       "onthouding": 3,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 325,
+      "uitgebracht": 322,
+      "vereist": 162,
+      "voor": 222,
+      "tegen": 100,
+      "onthoudingen": 3,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "222 van 322 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 162 stemmen voor nodig. Onthoudingen (3) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -3682,6 +4088,21 @@
       "onthouding": 1,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 340,
+      "vereist": 171,
+      "voor": 166,
+      "tegen": 174,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "166 van 340 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-79.html"
@@ -3824,6 +4245,21 @@
       "tegen": 100,
       "onthouding": 1,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 340,
+      "vereist": 171,
+      "voor": 240,
+      "tegen": 100,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "240 van 340 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 171 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -3968,6 +4404,21 @@
       "onthouding": 42,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 345,
+      "uitgebracht": 303,
+      "vereist": 152,
+      "voor": 198,
+      "tegen": 105,
+      "onthoudingen": 42,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "198 van 303 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 152 stemmen voor nodig. Onthoudingen (42) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-81.html"
@@ -4110,6 +4561,21 @@
       "tegen": 323,
       "onthouding": 17,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 324,
+      "vereist": 163,
+      "voor": 1,
+      "tegen": 323,
+      "onthoudingen": 17,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "1 van 324 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 163 stemmen voor nodig. Onthoudingen (17) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -4254,6 +4720,21 @@
       "onthouding": 0,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 135,
+      "tegen": 206,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "135 van 341 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-83.html"
@@ -4396,6 +4877,21 @@
       "tegen": 205,
       "onthouding": 2,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 339,
+      "vereist": 170,
+      "voor": 134,
+      "tegen": 205,
+      "onthoudingen": 2,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "134 van 339 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 170 stemmen voor nodig. Onthoudingen (2) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -4540,6 +5036,21 @@
       "onthouding": 0,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 135,
+      "tegen": 206,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "135 van 341 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-85.html"
@@ -4682,6 +5193,21 @@
       "tegen": 206,
       "onthouding": 19,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 322,
+      "vereist": 162,
+      "voor": 116,
+      "tegen": 206,
+      "onthoudingen": 19,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "116 van 322 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 162 stemmen voor nodig. Onthoudingen (19) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -4826,6 +5352,21 @@
       "onthouding": 16,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 325,
+      "vereist": 163,
+      "voor": 208,
+      "tegen": 117,
+      "onthoudingen": 16,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "208 van 325 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 163 stemmen voor nodig. Onthoudingen (16) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-87.html"
@@ -4968,6 +5509,21 @@
       "tegen": 16,
       "onthouding": 83,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 258,
+      "vereist": 130,
+      "voor": 242,
+      "tegen": 16,
+      "onthoudingen": 83,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "242 van 258 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 130 stemmen voor nodig. Onthoudingen (83) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -5112,6 +5668,21 @@
       "onthouding": 1,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 340,
+      "vereist": 171,
+      "voor": 115,
+      "tegen": 225,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "115 van 340 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-89.html"
@@ -5254,6 +5825,21 @@
       "tegen": 208,
       "onthouding": 0,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 133,
+      "tegen": 208,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "133 van 341 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -5398,6 +5984,21 @@
       "onthouding": 0,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 322,
+      "tegen": 19,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "322 van 341 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 171 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-91.html"
@@ -5540,6 +6141,21 @@
       "tegen": 207,
       "onthouding": 0,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 344,
+      "vereist": 173,
+      "voor": 137,
+      "tegen": 207,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "137 van 344 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 173 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -5684,6 +6300,21 @@
       "onthouding": 1,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 343,
+      "vereist": 172,
+      "voor": 137,
+      "tegen": 206,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "137 van 343 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 172 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-93.html"
@@ -5826,6 +6457,21 @@
       "tegen": 207,
       "onthouding": 0,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 344,
+      "vereist": 173,
+      "voor": 137,
+      "tegen": 207,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "137 van 344 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 173 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -5970,6 +6616,21 @@
       "onthouding": 0,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 344,
+      "vereist": 173,
+      "voor": 137,
+      "tegen": 207,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "137 van 344 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 173 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-95.html"
@@ -6112,6 +6773,21 @@
       "tegen": 207,
       "onthouding": 0,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 344,
+      "vereist": 173,
+      "voor": 137,
+      "tegen": 207,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "137 van 344 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 173 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -6256,6 +6932,21 @@
       "onthouding": 16,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 328,
+      "vereist": 165,
+      "voor": 123,
+      "tegen": 205,
+      "onthoudingen": 16,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "123 van 328 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 165 stemmen voor nodig. Onthoudingen (16) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-97.html"
@@ -6398,6 +7089,21 @@
       "tegen": 224,
       "onthouding": 19,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 325,
+      "vereist": 163,
+      "voor": 101,
+      "tegen": 224,
+      "onthoudingen": 19,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "101 van 325 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 163 stemmen voor nodig. Onthoudingen (19) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -6542,6 +7248,21 @@
       "onthouding": 19,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 325,
+      "vereist": 163,
+      "voor": 101,
+      "tegen": 224,
+      "onthoudingen": 19,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "101 van 325 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 163 stemmen voor nodig. Onthoudingen (19) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-99.html"
@@ -6684,6 +7405,21 @@
       "tegen": 222,
       "onthouding": 2,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 339,
+      "vereist": 170,
+      "voor": 117,
+      "tegen": 222,
+      "onthoudingen": 2,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "117 van 339 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 170 stemmen voor nodig. Onthoudingen (2) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -6828,6 +7564,21 @@
       "onthouding": 3,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 343,
+      "uitgebracht": 340,
+      "vereist": 171,
+      "voor": 129,
+      "tegen": 211,
+      "onthoudingen": 3,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "129 van 340 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (3) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-106.html"
@@ -6970,6 +7721,21 @@
       "tegen": 211,
       "onthouding": 1,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 343,
+      "uitgebracht": 342,
+      "vereist": 172,
+      "voor": 131,
+      "tegen": 211,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "131 van 342 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 172 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -7114,6 +7880,21 @@
       "onthouding": 0,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 119,
+      "tegen": 222,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "119 van 341 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-108.html"
@@ -7256,6 +8037,21 @@
       "tegen": 205,
       "onthouding": 0,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 342,
+      "uitgebracht": 342,
+      "vereist": 172,
+      "voor": 137,
+      "tegen": 205,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "137 van 342 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 172 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -7400,6 +8196,21 @@
       "onthouding": 5,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 345,
+      "uitgebracht": 340,
+      "vereist": 171,
+      "voor": 123,
+      "tegen": 217,
+      "onthoudingen": 5,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "123 van 340 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (5) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-110.html"
@@ -7542,6 +8353,21 @@
       "tegen": 205,
       "onthouding": 4,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 337,
+      "vereist": 169,
+      "voor": 132,
+      "tegen": 205,
+      "onthoudingen": 4,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "132 van 337 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 169 stemmen voor nodig. Onthoudingen (4) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -7686,6 +8512,21 @@
       "onthouding": 18,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 323,
+      "vereist": 162,
+      "voor": 195,
+      "tegen": 128,
+      "onthoudingen": 18,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "195 van 323 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 162 stemmen voor nodig. Onthoudingen (18) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-112.html"
@@ -7828,6 +8669,21 @@
       "tegen": 136,
       "onthouding": 5,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 336,
+      "vereist": 169,
+      "voor": 200,
+      "tegen": 136,
+      "onthoudingen": 5,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "200 van 336 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 169 stemmen voor nodig. Onthoudingen (5) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -7972,6 +8828,21 @@
       "onthouding": 26,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 315,
+      "vereist": 158,
+      "voor": 197,
+      "tegen": 118,
+      "onthoudingen": 26,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "197 van 315 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 158 stemmen voor nodig. Onthoudingen (26) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-114.html"
@@ -8114,6 +8985,21 @@
       "tegen": 134,
       "onthouding": 20,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 321,
+      "vereist": 161,
+      "voor": 187,
+      "tegen": 134,
+      "onthoudingen": 20,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "187 van 321 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 161 stemmen voor nodig. Onthoudingen (20) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -8258,6 +9144,21 @@
       "onthouding": 4,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 342,
+      "uitgebracht": 338,
+      "vereist": 170,
+      "voor": 132,
+      "tegen": 206,
+      "onthoudingen": 4,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "132 van 338 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 170 stemmen voor nodig. Onthoudingen (4) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-118.html"
@@ -8400,6 +9301,21 @@
       "tegen": 137,
       "onthouding": 17,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 324,
+      "vereist": 163,
+      "voor": 187,
+      "tegen": 137,
+      "onthoudingen": 17,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "187 van 324 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 163 stemmen voor nodig. Onthoudingen (17) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -8544,6 +9460,21 @@
       "onthouding": 0,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 136,
+      "tegen": 205,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "136 van 341 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-120.html"
@@ -8686,6 +9617,21 @@
       "tegen": 202,
       "onthouding": 0,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 341,
+      "uitgebracht": 341,
+      "vereist": 171,
+      "voor": 139,
+      "tegen": 202,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "139 van 341 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 171 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -8830,6 +9776,21 @@
       "onthouding": 4,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 340,
+      "vereist": 171,
+      "voor": 185,
+      "tegen": 155,
+      "onthoudingen": 4,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "185 van 340 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 171 stemmen voor nodig. Onthoudingen (4) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-122.html"
@@ -8973,6 +9934,21 @@
       "onthouding": 19,
       "nietStemmend": null
      },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 325,
+      "vereist": 163,
+      "voor": 225,
+      "tegen": 100,
+      "onthoudingen": 19,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "225 van 325 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 163 stemmen voor nodig. Onthoudingen (19) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
      "bron": {
       "naam": "Sénat, scrutins publics",
       "url": "https://www.senat.fr/scrutin-public/2025/scr2025-123.html"
@@ -9115,6 +10091,21 @@
       "tegen": 139,
       "onthouding": 0,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 344,
+      "vereist": 173,
+      "voor": 205,
+      "tegen": 139,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "205 van 344 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 173 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -9272,9 +10263,60 @@
       "onbekend": 0,
       "nietGecontroleerd": 0
      },
+     "meerderheid": {
+      "votanten": 269,
+      "uitgebracht": 269,
+      "vereist": 288,
+      "voor": 269,
+      "tegen": 0,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "269 van 269 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 288 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
      "bron": {
       "naam": "Assemblée nationale, Scrutins",
       "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5154"
+     },
+     "nietGestemd": {
+      "fractiesZonderStem": [
+       {
+        "fractie": {
+         "id": "PO845407",
+         "afkorting": "EPR",
+         "naam": "Ensemble pour la République"
+        },
+        "leden": 91,
+        "nietStemmend": 1
+       },
+       {
+        "fractie": {
+         "id": "PO845454",
+         "afkorting": "DEM",
+         "naam": "Les Démocrates"
+        },
+        "leden": 36,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845470",
+         "afkorting": "HOR",
+         "naam": "Horizons & Indépendants"
+        },
+        "leden": 34,
+        "nietStemmend": 0
+       }
+      ],
+      "aantalZonderStemTotaal": 306,
+      "ledenTotaal": 575,
+      "nonVotantsBron": 1,
+      "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+      "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
      },
      "fracties": [
       {
@@ -9287,6 +10329,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 122,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9301,6 +10346,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 1,
+       "leden": 91,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 91,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9315,6 +10363,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 71,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9329,6 +10380,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 69,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 64,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9343,6 +10397,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 49,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 48,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9357,6 +10414,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 38,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 2,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9371,6 +10431,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 36,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 36,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9385,6 +10448,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 34,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 34,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9399,6 +10465,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 22,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 20,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9413,6 +10482,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 3,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9427,6 +10499,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 16,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9441,6 +10516,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 10,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 8,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9477,9 +10555,105 @@
       "onbekend": 0,
       "nietGecontroleerd": 0
      },
+     "meerderheid": {
+      "votanten": 142,
+      "uitgebracht": 142,
+      "vereist": 288,
+      "voor": 142,
+      "tegen": 0,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "142 van 142 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 288 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
      "bron": {
       "naam": "Assemblée nationale, Scrutins",
       "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5155"
+     },
+     "nietGestemd": {
+      "fractiesZonderStem": [
+       {
+        "fractie": {
+         "id": "PO845407",
+         "afkorting": "EPR",
+         "naam": "Ensemble pour la République"
+        },
+        "leden": 91,
+        "nietStemmend": 1
+       },
+       {
+        "fractie": {
+         "id": "PO845413",
+         "afkorting": "LFI-NFP",
+         "naam": "La France insoumise - Nouveau Front Populaire"
+        },
+        "leden": 71,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845419",
+         "afkorting": "SOC",
+         "naam": "Socialistes et apparentés"
+        },
+        "leden": 69,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845439",
+         "afkorting": "ECOS",
+         "naam": "Écologiste et Social"
+        },
+        "leden": 38,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845454",
+         "afkorting": "DEM",
+         "naam": "Les Démocrates"
+        },
+        "leden": 36,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845470",
+         "afkorting": "HOR",
+         "naam": "Horizons & Indépendants"
+        },
+        "leden": 34,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845485",
+         "afkorting": "LIOT",
+         "naam": "Libertés, Indépendants, Outre-mer et Territoires"
+        },
+        "leden": 22,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845514",
+         "afkorting": "GDR",
+         "naam": "Gauche Démocrate et Républicaine"
+        },
+        "leden": 17,
+        "nietStemmend": 0
+       }
+      ],
+      "aantalZonderStemTotaal": 433,
+      "ledenTotaal": 575,
+      "nonVotantsBron": 1,
+      "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+      "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
      },
      "fracties": [
       {
@@ -9492,6 +10666,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 122,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9506,6 +10683,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 1,
+       "leden": 91,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 91,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9520,6 +10700,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 71,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 71,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9534,6 +10717,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 69,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 69,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9548,6 +10734,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 49,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 47,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9562,6 +10751,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 38,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 38,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9576,6 +10768,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 36,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 36,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9590,6 +10785,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 34,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 34,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9604,6 +10802,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 22,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 22,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9618,6 +10819,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 17,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9632,6 +10836,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 16,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9646,6 +10853,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 10,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 8,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9682,9 +10892,60 @@
       "onbekend": 0,
       "nietGecontroleerd": 0
      },
+     "meerderheid": {
+      "votanten": 267,
+      "uitgebracht": 267,
+      "vereist": 289,
+      "voor": 267,
+      "tegen": 0,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "267 van 267 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 289 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
      "bron": {
       "naam": "Assemblée nationale, Scrutins",
       "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5193"
+     },
+     "nietGestemd": {
+      "fractiesZonderStem": [
+       {
+        "fractie": {
+         "id": "PO845407",
+         "afkorting": "EPR",
+         "naam": "Ensemble pour la République"
+        },
+        "leden": 91,
+        "nietStemmend": 1
+       },
+       {
+        "fractie": {
+         "id": "PO845454",
+         "afkorting": "DEM",
+         "naam": "Les Démocrates"
+        },
+        "leden": 36,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845470",
+         "afkorting": "HOR",
+         "naam": "Horizons & Indépendants"
+        },
+        "leden": 34,
+        "nietStemmend": 0
+       }
+      ],
+      "aantalZonderStemTotaal": 309,
+      "ledenTotaal": 576,
+      "nonVotantsBron": 2,
+      "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+      "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
      },
      "fracties": [
       {
@@ -9697,6 +10958,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 122,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9711,6 +10975,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 1,
+       "leden": 91,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 91,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9725,6 +10992,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 71,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9739,6 +11009,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 69,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 64,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9753,6 +11026,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 49,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 48,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9767,6 +11043,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 38,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 3,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9781,6 +11060,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 36,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 36,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9795,6 +11077,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 34,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 34,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9809,6 +11094,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 22,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 20,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9823,6 +11111,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 3,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9837,6 +11128,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 16,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9851,6 +11145,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 1,
+       "leden": 11,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 9,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9887,9 +11184,105 @@
       "onbekend": 0,
       "nietGecontroleerd": 0
      },
+     "meerderheid": {
+      "votanten": 140,
+      "uitgebracht": 140,
+      "vereist": 289,
+      "voor": 140,
+      "tegen": 0,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "140 van 140 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 289 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
      "bron": {
       "naam": "Assemblée nationale, Scrutins",
       "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5194"
+     },
+     "nietGestemd": {
+      "fractiesZonderStem": [
+       {
+        "fractie": {
+         "id": "PO845407",
+         "afkorting": "EPR",
+         "naam": "Ensemble pour la République"
+        },
+        "leden": 91,
+        "nietStemmend": 1
+       },
+       {
+        "fractie": {
+         "id": "PO845413",
+         "afkorting": "LFI-NFP",
+         "naam": "La France insoumise - Nouveau Front Populaire"
+        },
+        "leden": 71,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845419",
+         "afkorting": "SOC",
+         "naam": "Socialistes et apparentés"
+        },
+        "leden": 69,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845439",
+         "afkorting": "ECOS",
+         "naam": "Écologiste et Social"
+        },
+        "leden": 38,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845454",
+         "afkorting": "DEM",
+         "naam": "Les Démocrates"
+        },
+        "leden": 36,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845470",
+         "afkorting": "HOR",
+         "naam": "Horizons & Indépendants"
+        },
+        "leden": 34,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845485",
+         "afkorting": "LIOT",
+         "naam": "Libertés, Indépendants, Outre-mer et Territoires"
+        },
+        "leden": 22,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845514",
+         "afkorting": "GDR",
+         "naam": "Gauche Démocrate et Républicaine"
+        },
+        "leden": 17,
+        "nietStemmend": 0
+       }
+      ],
+      "aantalZonderStemTotaal": 436,
+      "ledenTotaal": 576,
+      "nonVotantsBron": 2,
+      "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+      "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
      },
      "fracties": [
       {
@@ -9902,6 +11295,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 122,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 2,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9916,6 +11312,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 1,
+       "leden": 91,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 91,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9930,6 +11329,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 71,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 71,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9944,6 +11346,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 69,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 69,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9958,6 +11363,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 49,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 47,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9972,6 +11380,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 38,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 38,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -9986,6 +11397,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 36,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 36,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10000,6 +11414,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 34,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 34,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10014,6 +11431,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 22,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 22,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10028,6 +11448,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 17,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10042,6 +11465,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 16,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10056,6 +11482,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 1,
+       "leden": 11,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 9,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10078,6 +11507,21 @@
       "tegen": 247,
       "onthouding": 81,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 346,
+      "uitgebracht": 265,
+      "vereist": 133,
+      "voor": 18,
+      "tegen": 247,
+      "onthoudingen": 81,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "18 van 265 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 133 stemmen voor nodig. Onthoudingen (81) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -10221,6 +11665,21 @@
       "tegen": 32,
       "onthouding": 27,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 262,
+      "uitgebracht": 235,
+      "vereist": 118,
+      "voor": 203,
+      "tegen": 32,
+      "onthoudingen": 27,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "203 van 235 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 118 stemmen voor nodig. Onthoudingen (27) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -10378,9 +11837,60 @@
       "onbekend": 0,
       "nietGecontroleerd": 0
      },
+     "meerderheid": {
+      "votanten": 260,
+      "uitgebracht": 260,
+      "vereist": 289,
+      "voor": 260,
+      "tegen": 0,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "260 van 260 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 289 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
      "bron": {
       "naam": "Assemblée nationale, Scrutins",
       "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5284"
+     },
+     "nietGestemd": {
+      "fractiesZonderStem": [
+       {
+        "fractie": {
+         "id": "PO845407",
+         "afkorting": "EPR",
+         "naam": "Ensemble pour la République"
+        },
+        "leden": 92,
+        "nietStemmend": 2
+       },
+       {
+        "fractie": {
+         "id": "PO845454",
+         "afkorting": "DEM",
+         "naam": "Les Démocrates"
+        },
+        "leden": 36,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845470",
+         "afkorting": "HOR",
+         "naam": "Horizons & Indépendants"
+        },
+        "leden": 34,
+        "nietStemmend": 0
+       }
+      ],
+      "aantalZonderStemTotaal": 317,
+      "ledenTotaal": 577,
+      "nonVotantsBron": 2,
+      "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+      "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
      },
      "fracties": [
       {
@@ -10393,6 +11903,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 122,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 4,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10407,6 +11920,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 2,
+       "leden": 92,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 92,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10421,6 +11937,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 71,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 0,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10435,6 +11954,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 69,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 64,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10449,6 +11971,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 49,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 48,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10463,6 +11988,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 38,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 6,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10477,6 +12005,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 36,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 36,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10491,6 +12022,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 34,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 34,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10505,6 +12039,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 22,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 21,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10519,6 +12056,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10533,6 +12073,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 3,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10547,6 +12090,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 10,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 8,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10583,9 +12129,105 @@
       "onbekend": 0,
       "nietGecontroleerd": 0
      },
+     "meerderheid": {
+      "votanten": 135,
+      "uitgebracht": 135,
+      "vereist": 289,
+      "voor": 135,
+      "tegen": 0,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "135 van 135 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 289 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
      "bron": {
       "naam": "Assemblée nationale, Scrutins",
       "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5285"
+     },
+     "nietGestemd": {
+      "fractiesZonderStem": [
+       {
+        "fractie": {
+         "id": "PO845407",
+         "afkorting": "EPR",
+         "naam": "Ensemble pour la République"
+        },
+        "leden": 92,
+        "nietStemmend": 2
+       },
+       {
+        "fractie": {
+         "id": "PO845413",
+         "afkorting": "LFI-NFP",
+         "naam": "La France insoumise - Nouveau Front Populaire"
+        },
+        "leden": 71,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845419",
+         "afkorting": "SOC",
+         "naam": "Socialistes et apparentés"
+        },
+        "leden": 69,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845439",
+         "afkorting": "ECOS",
+         "naam": "Écologiste et Social"
+        },
+        "leden": 38,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845454",
+         "afkorting": "DEM",
+         "naam": "Les Démocrates"
+        },
+        "leden": 36,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845470",
+         "afkorting": "HOR",
+         "naam": "Horizons & Indépendants"
+        },
+        "leden": 34,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845485",
+         "afkorting": "LIOT",
+         "naam": "Libertés, Indépendants, Outre-mer et Territoires"
+        },
+        "leden": 22,
+        "nietStemmend": 0
+       },
+       {
+        "fractie": {
+         "id": "PO845514",
+         "afkorting": "GDR",
+         "naam": "Gauche Démocrate et Républicaine"
+        },
+        "leden": 17,
+        "nietStemmend": 0
+       }
+      ],
+      "aantalZonderStemTotaal": 442,
+      "ledenTotaal": 577,
+      "nonVotantsBron": 2,
+      "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+      "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
      },
      "fracties": [
       {
@@ -10598,6 +12240,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 122,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 7,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10612,6 +12257,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 2,
+       "leden": 92,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 92,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10626,6 +12274,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 71,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 71,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10640,6 +12291,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 69,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 69,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10654,6 +12308,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 49,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 47,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10668,6 +12325,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 38,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 38,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10682,6 +12342,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 36,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 36,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10696,6 +12359,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 34,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 34,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10710,6 +12376,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 22,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 22,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10724,6 +12393,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10738,6 +12410,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": true,
+       "aantalZonderStem": 17,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10752,6 +12427,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 10,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 8,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -10771,6 +12449,199 @@
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2026"
    }
   },
+  "afloop": null,
+  "artikel493": {
+   "gebruikt": true,
+   "besluiten": [
+    {
+     "stap": "ANNLEC",
+     "stapNl": "Nieuwe lezing, Nationale Assemblee",
+     "datum": "2026-01-27",
+     "datumNl": "27 januari 2026",
+     "kamer": "Nationale Assemblee",
+     "uitkomstFr": "considéré comme adopté par l'Assemblée nationale en application de l'article 49, alinéa 3 de la Constitution",
+     "uitkomstNl": "geacht aangenomen (artikel 49.3)",
+     "act": "ANNLEC-DEBATS-DEC"
+    },
+    {
+     "stap": "ANLDEF",
+     "stapNl": "Definitieve lezing, Nationale Assemblee",
+     "datum": "2026-02-02",
+     "datumNl": "2 februari 2026",
+     "kamer": "Nationale Assemblee",
+     "uitkomstFr": "considéré comme adopté par l'Assemblée nationale en application de l'article 49, alinéa 3 de la Constitution",
+     "uitkomstNl": "geacht aangenomen (artikel 49.3)",
+     "act": "ANLDEF-DEBATS-DEC"
+    }
+   ],
+   "uitlegNl": "Voor deze tekst heeft de regering artikel 49, lid 3 van de Grondwet gebruikt: de tekst geldt als aangenomen door de Nationale Assemblee zonder stemming over het geheel, tenzij een motie van wantrouwen wordt aangenomen.",
+   "motiesVanWantrouwen": [
+    {
+     "id": "VTANR5L17V5154",
+     "datum": "2026-01-23",
+     "datumNl": "23 januari 2026",
+     "uitkomstNl": "verworpen",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "voor": 269,
+     "vereist": 288
+    },
+    {
+     "id": "VTANR5L17V5155",
+     "datum": "2026-01-23",
+     "datumNl": "23 januari 2026",
+     "uitkomstNl": "verworpen",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "voor": 142,
+     "vereist": 288
+    },
+    {
+     "id": "VTANR5L17V5193",
+     "datum": "2026-01-27",
+     "datumNl": "27 januari 2026",
+     "uitkomstNl": "verworpen",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "voor": 267,
+     "vereist": 289
+    },
+    {
+     "id": "VTANR5L17V5194",
+     "datum": "2026-01-27",
+     "datumNl": "27 januari 2026",
+     "uitkomstNl": "verworpen",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "voor": 140,
+     "vereist": 289
+    },
+    {
+     "id": "VTANR5L17V5284",
+     "datum": "2026-02-02",
+     "datumNl": "2 februari 2026",
+     "uitkomstNl": "verworpen",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "voor": 260,
+     "vereist": 289
+    },
+    {
+     "id": "VTANR5L17V5285",
+     "datum": "2026-02-02",
+     "datumNl": "2 februari 2026",
+     "uitkomstNl": "verworpen",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "voor": 135,
+     "vereist": 289
+    }
+   ],
+   "bron": {
+    "naam": "Assemblée nationale, dossier législatif (besluit \"considéré comme adopté\")",
+    "url": null
+   }
+  },
+  "tijdlijn": [
+   {
+    "soort": "besluit",
+    "stap": "AN1",
+    "act": "AN1-DEBATS-DEC",
+    "datum": "2025-11-21",
+    "datumNl": "21 november 2025",
+    "kamerCode": "AN",
+    "kamer": "Nationale Assemblee",
+    "kamerFr": "Assemblée nationale",
+    "tekstNl": "Eerste lezing, Nationale Assemblee: verworpen",
+    "uitkomstFr": "rejeté",
+    "uitkomstNl": "verworpen"
+   },
+   {
+    "soort": "besluit",
+    "stap": "SN1",
+    "act": "SN1-DEBATS-DEC",
+    "datum": "2025-12-15",
+    "datumNl": "15 december 2025",
+    "kamerCode": "SN",
+    "kamer": "Senaat",
+    "kamerFr": "Sénat",
+    "tekstNl": "Eerste lezing, Senaat: gewijzigd aangenomen",
+    "uitkomstFr": "modifié",
+    "uitkomstNl": "gewijzigd aangenomen"
+   },
+   {
+    "soort": "besluit",
+    "stap": "CMP",
+    "act": "CMP-DEC",
+    "datum": "2026-01-02",
+    "datumNl": "2 januari 2026",
+    "kamerCode": "CMP",
+    "kamer": "Gezamenlijke commissie van beide kamers",
+    "kamerFr": "Commission mixte paritaire",
+    "tekstNl": "Gezamenlijke commissie van beide kamers: geen akkoord",
+    "uitkomstFr": "Désaccord",
+    "uitkomstNl": "geen akkoord"
+   },
+   {
+    "soort": "besluit",
+    "stap": "ANNLEC",
+    "act": "ANNLEC-DEBATS-DEC",
+    "datum": "2026-01-27",
+    "datumNl": "27 januari 2026",
+    "kamerCode": "AN",
+    "kamer": "Nationale Assemblee",
+    "kamerFr": "Assemblée nationale",
+    "tekstNl": "Nieuwe lezing, Nationale Assemblee: geacht aangenomen (artikel 49.3)",
+    "uitkomstFr": "considéré comme adopté par l'Assemblée nationale en application de l'article 49, alinéa 3 de la Constitution",
+    "uitkomstNl": "geacht aangenomen (artikel 49.3)"
+   },
+   {
+    "soort": "besluit",
+    "stap": "SNNLEC",
+    "act": "SNNLEC-DEBATS-DEC",
+    "datum": "2026-01-29",
+    "datumNl": "29 januari 2026",
+    "kamerCode": "SN",
+    "kamer": "Senaat",
+    "kamerFr": "Sénat",
+    "tekstNl": "Nieuwe lezing, Senaat: verworpen",
+    "uitkomstFr": "rejeté",
+    "uitkomstNl": "verworpen"
+   },
+   {
+    "soort": "besluit",
+    "stap": "ANLDEF",
+    "act": "ANLDEF-DEBATS-DEC",
+    "datum": "2026-02-02",
+    "datumNl": "2 februari 2026",
+    "kamerCode": "AN",
+    "kamer": "Nationale Assemblee",
+    "kamerFr": "Assemblée nationale",
+    "tekstNl": "Definitieve lezing, Nationale Assemblee: geacht aangenomen (artikel 49.3)",
+    "uitkomstFr": "considéré comme adopté par l'Assemblée nationale en application de l'article 49, alinéa 3 de la Constitution",
+    "uitkomstNl": "geacht aangenomen (artikel 49.3)"
+   },
+   {
+    "soort": "grondwettelijke-raad",
+    "stap": "CC",
+    "act": null,
+    "datum": "2026-02-19",
+    "datumNl": "19 februari 2026",
+    "kamerCode": "CC",
+    "kamer": "Grondwettelijke raad",
+    "kamerFr": "Conseil constitutionnel",
+    "tekstNl": "Toetsing door de Grondwettelijke raad",
+    "uitkomstFr": null,
+    "uitkomstNl": null
+   },
+   {
+    "soort": "afkondiging",
+    "stap": "PROM",
+    "act": null,
+    "datum": "2026-02-19",
+    "datumNl": "19 februari 2026",
+    "kamerCode": "PROM",
+    "kamer": "President van de Republiek",
+    "kamerFr": "Président de la République",
+    "tekstNl": "Afkondiging en publicatie",
+    "uitkomstFr": null,
+    "uitkomstNl": null
+   }
+  ],
   "afkondiging": {
    "datum": "2026-02-19",
    "wetNummer": "2026-103",
@@ -10848,7 +12719,7 @@
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
   "stemverklaringen": {
    "VTANR5L17V4241": {
-    "regelVersie": 1,
+    "regelVersie": 2,
     "verslag": {
      "id": "CRSANR5L17S2026O1N066",
      "datum": "2025-11-21",
@@ -10857,12 +12728,45 @@
     },
     "fracties": [
      {
+      "afkorting": "RN",
+      "naam": "Rassemblement National",
+      "fractieInStemming": true,
+      "richting": "tegen",
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "eerste-zin",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "spreker": {
+       "naam": "M. Jean-Philippe Tanguy",
+       "id": "795778"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": null,
+      "kernzin": null,
+      "tekstFr": "Vous êtes si bonne comédienne que pendant cent vingt-cinq heures, nous avons réussi à parler de nombreux sujets sauf de l’essentiel, à savoir le seul vrai budget qui existe, celui que Les Républicains soutiennent – nous le voyons au Sénat où vous appliquez doctement le projet de loi de finances déposé par M. Lecornu –, celui que les socialistes n’ont pas voulu censurer, qu’ils ont laissé prospérer.",
+      "paragraaf": {
+       "aankondiging": null,
+       "kernzin": null,
+       "citaat": "3938156"
+      },
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "U bent zo’n goede toneelspeelster dat we er in honderdvijfentwintig uur in zijn geslaagd over talloze onderwerpen te praten, behalve over de kern: de enige echte begroting die bestaat, die welke Les Républicains steunen – we zien het in de Senaat, waar u het door de heer Lecornu ingediende wetsontwerp op de financiële wet plichtmatig toepast –, die welke de socialisten niet hebben willen laten afkeuren en die ze hebben laten voortbestaan.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "96162c7c6a8d970c85d7554dfa5309dc"
+     },
+     {
       "afkorting": "EPR",
       "naam": "Ensemble pour la République",
+      "fractieInStemming": true,
       "richting": "onthouding",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "onthouding"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "M. Paul Midy",
        "id": "795664"
@@ -10873,38 +12777,84 @@
       "tekstFr": "S’il doit ne rester qu’un seul groupe pour construire le compromis, ce sera le nôtre. Pour toutes ces raisons, nous nous abstiendrons.",
       "paragraaf": {
        "aankondiging": "3938197",
-       "kernzin": "3938197"
+       "kernzin": "3938197",
+       "citaat": "3938197"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "Als er maar één fractie moet overblijven om het compromis op te bouwen, dan zal dat de onze zijn. Om al deze redenen zullen wij ons onthouden.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "ea46891782b466abd6ffc5caa525fbb4"
+     },
+     {
+      "afkorting": "LFI-NFP",
+      "naam": "La France insoumise - Nouveau Front Populaire",
+      "fractieInStemming": true,
+      "richting": "tegen",
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "eerste-zin",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "spreker": {
+       "naam": "Mme Mathilde Feld",
+       "id": "841251"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": null,
+      "kernzin": null,
+      "tekstFr": "En Macronie, les premiers ministres illégitimes et leurs budgets se suivent et se ressemblent, dans la longue agonie d’un régime en bout de course.",
+      "paragraaf": {
+       "aankondiging": null,
+       "kernzin": null,
+       "citaat": "3938199"
+      },
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "In het Macronisme volgen onwettige premiers en hun begrotingen elkaar op en lijken ze op elkaar, in de lange doodsstrijd van een uitgeput regime.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "755b015c0881017c1b1ce3c3b645171d"
      },
      {
       "afkorting": "SOC",
       "naam": "Socialistes et apparentés",
+      "fractieInStemming": true,
       "richting": "tegen",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "tegen"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "M. Boris Vallaud",
        "id": "719930"
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Mercredi, à l’issue de son examen en commission, cette seconde partie n’a pas recueilli une seule voix en sa faveur ; et puisqu’il n’est pas une voix, dans le camp du gouvernement, en faveur de la première partie du texte, les socialistes voteront contre.",
-      "kernzin": "…c’est-à-dire toutes les économies que vous comptez faire sur les politiques publiques, sur l’éducation, sur les services publics, l’écologie, l’agriculture, les collectivités locales, les territoires d’outre-mer.",
-      "tekstFr": "…c’est-à-dire toutes les économies que vous comptez faire sur les politiques publiques, sur l’éducation, sur les services publics, l’écologie, l’agriculture, les collectivités locales, les territoires d’outre-mer. Mercredi, à l’issue de son examen en commission, cette seconde partie n’a pas recueilli une seule voix en sa faveur ; et puisqu’il n’est pas une voix, dans le camp du gouvernement, en faveur de la première partie du texte, les socialistes voteront contre.",
+      "kernzin": "Lors de l’examen du budget de la sécurité sociale, les députés Socialistes et apparentés ont fait la démonstration de leur capacité à faire des compromis, votant même, parce qu’il y allait de l’intérêt de nos débats, pour la partie consacrée aux recettes ; mais ce soir, le compte n’y est pas.",
+      "tekstFr": "Lors de l’examen du budget de la sécurité sociale, les députés Socialistes et apparentés ont fait la démonstration de leur capacité à faire des compromis, votant même, parce qu’il y allait de l’intérêt de nos débats, pour la partie consacrée aux recettes ; mais ce soir, le compte n’y est pas. […] Mercredi, à l’issue de son examen en commission, cette seconde partie n’a pas recueilli une seule voix en sa faveur ; et puisqu’il n’est pas une voix, dans le camp du gouvernement, en faveur de la première partie du texte, les socialistes voteront contre.",
       "paragraaf": {
        "aankondiging": "3938239",
-       "kernzin": "3938239"
+       "kernzin": "3938237",
+       "citaat": "3938239"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "Bij de behandeling van de begroting van de sociale zekerheid hebben de Socialistische en aanverwante afgevaardigden laten zien dat zij tot compromissen in staat zijn: zij stemden zelfs, omdat het belang van ons debat daarom vroeg, voor het deel over de ontvangsten; maar vanavond klopt de rekening niet. […] Woensdag, na de behandeling in de commissie, heeft dit tweede deel geen enkele stem voor gekregen; en aangezien er in het kamp van de regering geen enkele stem is voor het eerste deel van de tekst, zullen de socialisten tegen stemmen.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "c4e970eb6cb260c319f986b80a252a9a"
      },
      {
       "afkorting": "DR",
       "naam": "Droite Républicaine",
+      "fractieInStemming": true,
       "richting": "tegen",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "tegen"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "M. Nicolas Ray",
        "id": "793094"
@@ -10915,17 +12865,26 @@
       "tekstFr": "Enfin, ce budget est dangereux, car ces nouvelles taxes vont pénaliser nos entreprises, asphyxier notre économie. Pour toutes ces raisons, le groupe Droite républicaine votera contre la première partie de ce PLF ; pour autant, nous resterons, lors de la deuxième lecture et de la commission mixte paritaire, au rendez-vous de la responsabilité en vue de donner, d’ici à la fin de l’année, un budget juste et sérieux à la France et aux Français.",
       "paragraaf": {
        "aankondiging": "3938260",
-       "kernzin": "3938260"
+       "kernzin": "3938260",
+       "citaat": "3938260"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "Tot slot is deze begroting gevaarlijk, want deze nieuwe belastingen zullen onze bedrijven benadelen en onze economie doen stikken. Om al deze redenen zal de fractie Droite républicaine tegen het eerste deel van dit wetsontwerp op de financiële wet stemmen; toch blijven wij bij de tweede lezing en in de gezamenlijke commissie klaarstaan om verantwoordelijkheid te nemen, zodat Frankrijk en de Fransen voor het einde van het jaar een rechtvaardige en serieuze begroting krijgen.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "6290d2d4ed502d4ef1251ea92d45e6be"
      },
      {
       "afkorting": "ECOS",
       "naam": "Écologiste et Social",
+      "fractieInStemming": true,
       "richting": "tegen",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "tegen"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "M. Tristan Lahais",
        "id": "841223"
@@ -10936,17 +12895,54 @@
       "tekstFr": "Nous avons mis sur la table la taxe Zucman, le CIR, le pacte Dutreil : nous n’avons pas reçu, je le répète, les réponses attendues, qui nous auraient permis de discuter des politiques relatives à l’éducation, à l’action sociale, aux transitions économique et écologique. Conscients de la responsabilité qui est la nôtre, nous voterons contre ce texte, tout en appelant le gouvernement et ceux qui le soutiennent à prendre également conscience de la gravité de la situation – à se ressaisir.",
       "paragraaf": {
        "aankondiging": "3938274",
-       "kernzin": "3938274"
+       "kernzin": "3938274",
+       "citaat": "3938274"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "We hebben de Zucman-belasting, het CIR en het pacte Dutreil op tafel gelegd: we hebben, ik herhaal het, niet de verwachte antwoorden gekregen, waarmee we hadden kunnen praten over het beleid inzake onderwijs, sociale actie en de economische en ecologische transities. Ons bewust van onze verantwoordelijkheid zullen wij tegen deze tekst stemmen, terwijl wij de regering en haar steuners oproepen zich ook bewust te worden van de ernst van de situatie en zich te herpakken.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "d0676754fb1cf36170727ed413c61a71"
+     },
+     {
+      "afkorting": "DEM",
+      "naam": "Les Démocrates",
+      "fractieInStemming": true,
+      "richting": "onthouding",
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "eerste-zin",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "spreker": {
+       "naam": "M. Marc Fesneau",
+       "id": "719938"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": null,
+      "kernzin": null,
+      "tekstFr": "Nous parvenons au terme de cette première étape qu’est l’examen de la première partie du PLF, après un mois de travail exigeant.",
+      "paragraaf": {
+       "aankondiging": null,
+       "kernzin": null,
+       "citaat": "3937845"
+      },
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "We zijn aan het einde gekomen van deze eerste fase, de behandeling van het eerste deel van de PLF, na een maand veeleisend werk.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "14a80ad36c95f106770d6e2b398e8637"
      },
      {
       "afkorting": "HOR",
       "naam": "Horizons & Indépendants",
+      "fractieInStemming": true,
       "richting": "tegen",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "tegen"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "Mme Félicie Gérard",
        "id": "794470"
@@ -10957,17 +12953,26 @@
       "tekstFr": "Nous ne pouvons approuver un texte devenu irresponsable et matériellement impossible à exécuter. Pour toutes ces raisons, le groupe Horizons & indépendants votera contre la première partie du projet de loi de finances pour 2026 telle que notre assemblée l’a modifiée.",
       "paragraaf": {
        "aankondiging": "3937869",
-       "kernzin": "3937869"
+       "kernzin": "3937869",
+       "citaat": "3937869"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "Wij kunnen geen tekst goedkeuren die onverantwoord is geworden en materieel onuitvoerbaar. Om al deze redenen zal de fractie Horizons & indépendants tegen het eerste deel van het wetsontwerp op de financiële wet voor 2026 stemmen, zoals onze assemblee het heeft gewijzigd.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "ef74f1801f7e99b795dcdcf43c87d7d8"
      },
      {
       "afkorting": "LIOT",
       "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+      "fractieInStemming": true,
       "richting": "tegen",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "tegen"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "M. Jean-Pierre Bataille",
        "id": "267763"
@@ -10978,50 +12983,79 @@
       "tekstFr": "Je pense aux collègues ultramarins qui seront privés, pour la deuxième année consécutive, du débat sur la mission Outre-mer : leur permettre de mener leur combat difficile, à la fois si lointain et si proche, était pourtant pour nous une priorité Face à ce constat, le groupe LIOT votera très majoritairement contre la première partie du projet de loi de finances pour 2026.",
       "paragraaf": {
        "aankondiging": "3937875",
-       "kernzin": "3937875"
+       "kernzin": "3937875",
+       "citaat": "3937875"
       },
-      "vertalingNl": null
-     }
-    ],
-    "ontbreekt": [
-     {
-      "afkorting": "RN",
-      "naam": "Rassemblement National",
-      "reden": "geen stemverklaring gevonden in het verslag"
-     },
-     {
-      "afkorting": "LFI-NFP",
-      "naam": "La France insoumise - Nouveau Front Populaire",
-      "reden": "geen stemverklaring gevonden in het verslag"
-     },
-     {
-      "afkorting": "DEM",
-      "naam": "Les Démocrates",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "Ik denk aan de collega’s uit de overzeese gebieden, die voor het tweede jaar op rij het debat over de missie Overzeese gebieden wordt onthouden: hun de kans geven hun moeilijke strijd te voeren, die zo veraf en tegelijk zo dichtbij is, was voor ons nochtans een prioriteit. Gezien deze vaststelling zal de fractie LIOT met grote meerderheid tegen het eerste deel van het wetsontwerp op de financiële wet voor 2026 stemmen.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "06a9a482232c6760c11fdb42c7f195a7"
      },
      {
       "afkorting": "GDR",
       "naam": "Gauche Démocrate et Républicaine",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "fractieInStemming": true,
+      "richting": "tegen",
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "eerste-zin",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "spreker": {
+       "naam": "M. Emmanuel Maurel",
+       "id": "842271"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": null,
+      "kernzin": null,
+      "tekstFr": "Je ne voudrais pas qu’on laisse prospérer l’idée d’une assemblée pagailleuse, incohérente et qui serait vouée à l’impuissance.",
+      "paragraaf": {
+       "aankondiging": null,
+       "kernzin": null,
+       "citaat": "3938124"
+      },
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "Ik zou niet willen dat men het idee laat bestaan van een rommelige, onsamenhangende assemblee die tot onmacht gedoemd is.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "df7d36fa4af18acc4f6f4d3f1b54e043"
      },
      {
       "afkorting": "UDR",
       "naam": "Union des droites pour la République",
-      "reden": "geen stemverklaring gevonden in het verslag"
-     },
+      "fractieInStemming": true,
+      "richting": "tegen",
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "eerste-zin",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "spreker": {
+       "naam": "M. Gérault Verny",
+       "id": "840809"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": null,
+      "kernzin": null,
+      "tekstFr": "Dans cet hémicycle, tout le monde – le gouvernement compris –, à l’exception des derniers idéologues soviétiques, sait très bien dans quelle situation intenable nous sommes.",
+      "paragraaf": {
+       "aankondiging": null,
+       "kernzin": null,
+       "citaat": "3938139"
+      },
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066",
+      "vertalingNl": "In deze zaal weet iedereen – de regering inbegrepen –, op de laatste Sovjet-ideologen na, heel goed in welke onhoudbare situatie wij zitten.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "f79069146274cc041e52310426eb3a5a"
+     }
+    ],
+    "ontbreekt": [
      {
       "afkorting": "NI",
       "naam": "Non inscrit",
       "reden": "geen stemverklaring gevonden in het verslag"
      }
     ],
-    "meldingen": [
-     "RN: geen stemaankondiging in de interventie",
-     "LFI-NFP: geen stemaankondiging in de interventie",
-     "DEM: geen stemaankondiging in de interventie",
-     "GDR: geen stemaankondiging in de interventie",
-     "UDR: geen stemaankondiging in de interventie"
-    ],
+    "meldingen": [],
     "status": "ok",
     "sectieRef": "3938120"
    }

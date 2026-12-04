@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N51039",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T17:52:36.932Z",
+ "gecontroleerdOp": "2026-12-04T18:22:31.407Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -32,6 +32,9 @@
   },
   "procedurestappen": [
    {
+    "stapDatum": "2025-02-06",
+    "stapDatumNl": "6 februari 2025",
+    "stapDatumSoort": "besluit",
     "code": "AN1",
     "naamFr": "1ère lecture (1ère assemblée saisie)",
     "naamNl": "Eerste lezing, Nationale Assemblee",
@@ -63,6 +66,9 @@
     }
    },
    {
+    "stapDatum": "2025-03-25",
+    "stapDatumNl": "25 maart 2025",
+    "stapDatumSoort": "besluit",
     "code": "SN1",
     "naamFr": "1ère lecture (2ème assemblée saisie)",
     "naamNl": "Eerste lezing, Senaat",
@@ -92,6 +98,9 @@
     }
    },
    {
+    "stapDatum": "2025-04-08",
+    "stapDatumNl": "8 april 2025",
+    "stapDatumSoort": "besluit",
     "code": "CMP",
     "naamFr": "Commission Mixte Paritaire",
     "naamNl": "Gezamenlijke commissie van beide kamers (commission mixte paritaire)",
@@ -109,7 +118,7 @@
       "kamerCode": "CMP",
       "kamer": "Gezamenlijke commissie van beide kamers",
       "kamerFr": "Commission mixte paritaire",
-      "nl": null,
+      "nl": "Gezamenlijke commissie van beide kamers: akkoord",
       "uitkomstFr": "Accord",
       "uitkomstNl": "akkoord",
       "stemmingen": []
@@ -145,6 +154,9 @@
     }
    },
    {
+    "stapDatum": "2025-05-07",
+    "stapDatumNl": "7 mei 2025",
+    "stapDatumSoort": "laatste-handeling",
     "code": "CC",
     "naamFr": "Conseil constitutionnel",
     "naamNl": "Toetsing door de Grondwettelijke raad",
@@ -162,6 +174,9 @@
     }
    },
    {
+    "stapDatum": "2025-05-12",
+    "stapDatumNl": "12 mei 2025",
+    "stapDatumSoort": "laatste-handeling",
     "code": "PROM",
     "naamFr": "Promulgation de la loi",
     "naamNl": "Afkondiging en publicatie",
@@ -183,7 +198,7 @@
    "fr": "Promulgué: loi n° 2025-412",
    "senaatFr": "promulgué ou adopté (ppr)",
    "onzeker": false,
-   "nl": "Afgekondigd als wet nr. 2025-412 op 2025-05-12, gepubliceerd in het Journal officiel van 2025-05-13.",
+   "nl": "Afgekondigd als wet nr. 2025-412 op 12 mei 2025, gepubliceerd in het Journal officiel van 13 mei 2025.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
@@ -195,6 +210,7 @@
   "actiefTot": "2025-11-12",
   "procedureStand": {
    "bronversie": "2026-12-04",
+   "bronOud": false,
    "laatsteStapInBron": {
     "code": "PROM",
     "datum": "2025-05-12"
@@ -240,7 +256,7 @@
     "kamerCode": "CMP",
     "kamer": "Gezamenlijke commissie van beide kamers",
     "kamerFr": "Commission mixte paritaire",
-    "nl": null,
+    "nl": "Gezamenlijke commissie van beide kamers: akkoord",
     "uitkomstFr": "Accord",
     "uitkomstNl": "akkoord",
     "stemmingen": []
@@ -350,6 +366,13 @@
    "aantal": 3,
    "afwijkingen": 0,
    "hoofdstemmingId": "VTANR5L17V1308",
+   "hoofdstemmingSenaat": {
+    "id": "senat-2024-248",
+    "omvang": "geheel",
+    "fractiesPerFractie": true,
+    "reden": null,
+    "fractiesReden": null
+   },
    "lijst": [
     {
      "id": "VTANR5L17V738",
@@ -379,9 +402,32 @@
       "onbekend": 0,
       "nietGecontroleerd": 0
      },
+     "meerderheid": {
+      "votanten": 258,
+      "uitgebracht": 255,
+      "vereist": 128,
+      "voor": 162,
+      "tegen": 93,
+      "onthoudingen": 3,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "162 van 255 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 128 stemmen voor nodig. Onthoudingen (3) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
      "bron": {
       "naam": "Assemblée nationale, Scrutins",
       "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/738"
+     },
+     "nietGestemd": {
+      "fractiesZonderStem": [],
+      "aantalZonderStemTotaal": 318,
+      "ledenTotaal": 576,
+      "nonVotantsBron": 2,
+      "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+      "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
      },
      "fracties": [
       {
@@ -394,6 +440,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 124,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 36,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -408,6 +457,9 @@
        "tegen": 2,
        "onthouding": 0,
        "nietStemmend": 2,
+       "leden": 95,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 75,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -422,6 +474,9 @@
        "tegen": 32,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 71,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 39,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -436,6 +491,9 @@
        "tegen": 38,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 66,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 28,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -450,6 +508,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 47,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 19,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -464,6 +525,9 @@
        "tegen": 12,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 38,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 26,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -478,6 +542,9 @@
        "tegen": 2,
        "onthouding": 3,
        "nietStemmend": 0,
+       "leden": 36,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 23,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -492,6 +559,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 33,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 21,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -506,6 +576,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 23,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 21,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -520,6 +593,9 @@
        "tegen": 4,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 13,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -534,6 +610,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 16,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 10,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -548,6 +627,9 @@
        "tegen": 3,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 10,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 7,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -570,6 +652,21 @@
       "tegen": 121,
       "onthouding": 20,
       "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 345,
+      "uitgebracht": 325,
+      "vereist": 163,
+      "voor": 204,
+      "tegen": 121,
+      "onthoudingen": 20,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "204 van 325 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 163 stemmen voor nodig. Onthoudingen (20) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
      },
      "bron": {
       "naam": "Sénat, scrutins publics",
@@ -731,9 +828,32 @@
       "onbekend": 0,
       "nietGecontroleerd": 0
      },
+     "meerderheid": {
+      "votanten": 524,
+      "uitgebracht": 513,
+      "vereist": 257,
+      "voor": 339,
+      "tegen": 174,
+      "onthoudingen": 11,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "339 van 513 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 257 stemmen voor nodig. Onthoudingen (11) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
      "bron": {
       "naam": "Assemblée nationale, Scrutins",
       "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1308"
+     },
+     "nietGestemd": {
+      "fractiesZonderStem": [],
+      "aantalZonderStemTotaal": 52,
+      "ledenTotaal": 576,
+      "nonVotantsBron": 2,
+      "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+      "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
      },
      "fracties": [
       {
@@ -746,6 +866,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 123,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -760,6 +883,9 @@
        "tegen": 0,
        "onthouding": 4,
        "nietStemmend": 2,
+       "leden": 94,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 17,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -774,6 +900,9 @@
        "tegen": 65,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 71,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 6,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -788,6 +917,9 @@
        "tegen": 61,
        "onthouding": 3,
        "nietStemmend": 0,
+       "leden": 66,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 2,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -802,6 +934,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 48,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -816,6 +951,9 @@
        "tegen": 32,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 38,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 6,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -830,6 +968,9 @@
        "tegen": 1,
        "onthouding": 3,
        "nietStemmend": 0,
+       "leden": 36,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 2,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -844,6 +985,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 33,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -858,6 +1002,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 23,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 10,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -872,6 +1019,9 @@
        "tegen": 13,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 4,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -886,6 +1036,9 @@
        "tegen": 0,
        "onthouding": 0,
        "nietStemmend": 0,
+       "leden": 16,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -900,6 +1053,9 @@
        "tegen": 2,
        "onthouding": 1,
        "nietStemmend": 0,
+       "leden": 11,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
        "fractieOpStemdatum": {
         "status": "bevestigd"
        }
@@ -919,6 +1075,103 @@
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
    }
   },
+  "afloop": null,
+  "artikel493": {
+   "gebruikt": false
+  },
+  "tijdlijn": [
+   {
+    "soort": "besluit",
+    "stap": "AN1",
+    "act": "AN1-DEBATS-DEC",
+    "datum": "2025-02-06",
+    "datumNl": "6 februari 2025",
+    "kamerCode": "AN",
+    "kamer": "Nationale Assemblee",
+    "kamerFr": "Assemblée nationale",
+    "tekstNl": "Eerste lezing, Nationale Assemblee: aangenomen",
+    "uitkomstFr": "adoptée",
+    "uitkomstNl": "aangenomen"
+   },
+   {
+    "soort": "besluit",
+    "stap": "SN1",
+    "act": "SN1-DEBATS-DEC",
+    "datum": "2025-03-25",
+    "datumNl": "25 maart 2025",
+    "kamerCode": "SN",
+    "kamer": "Senaat",
+    "kamerFr": "Sénat",
+    "tekstNl": "Eerste lezing, Senaat: gewijzigd aangenomen",
+    "uitkomstFr": "modifiée",
+    "uitkomstNl": "gewijzigd aangenomen"
+   },
+   {
+    "soort": "besluit",
+    "stap": "CMP",
+    "act": "CMP-DEC",
+    "datum": "2025-04-01",
+    "datumNl": "1 april 2025",
+    "kamerCode": "CMP",
+    "kamer": "Gezamenlijke commissie van beide kamers",
+    "kamerFr": "Commission mixte paritaire",
+    "tekstNl": "Gezamenlijke commissie van beide kamers: akkoord",
+    "uitkomstFr": "Accord",
+    "uitkomstNl": "akkoord"
+   },
+   {
+    "soort": "besluit",
+    "stap": "CMP",
+    "act": "CMP-DEBATS-SN-DEC",
+    "datum": "2025-04-03",
+    "datumNl": "3 april 2025",
+    "kamerCode": "SN",
+    "kamer": "Senaat",
+    "kamerFr": "Sénat",
+    "tekstNl": "Senaat: stemming over de tekst van de gezamenlijke commissie",
+    "uitkomstFr": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
+    "uitkomstNl": "aangenomen (tekst van de gezamenlijke commissie, artikel 45 Grondwet)"
+   },
+   {
+    "soort": "besluit",
+    "stap": "CMP",
+    "act": "CMP-DEBATS-AN-DEC",
+    "datum": "2025-04-08",
+    "datumNl": "8 april 2025",
+    "kamerCode": "AN",
+    "kamer": "Nationale Assemblee",
+    "kamerFr": "Assemblée nationale",
+    "tekstNl": "Nationale Assemblee: stemming over de tekst van de gezamenlijke commissie",
+    "uitkomstFr": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
+    "uitkomstNl": "aangenomen (tekst van de gezamenlijke commissie, artikel 45 Grondwet)"
+   },
+   {
+    "soort": "grondwettelijke-raad",
+    "stap": "CC",
+    "act": null,
+    "datum": "2025-05-07",
+    "datumNl": "7 mei 2025",
+    "kamerCode": "CC",
+    "kamer": "Grondwettelijke raad",
+    "kamerFr": "Conseil constitutionnel",
+    "tekstNl": "Toetsing door de Grondwettelijke raad",
+    "uitkomstFr": null,
+    "uitkomstNl": null
+   },
+   {
+    "soort": "afkondiging",
+    "stap": "PROM",
+    "act": null,
+    "datum": "2025-05-12",
+    "datumNl": "12 mei 2025",
+    "kamerCode": "PROM",
+    "kamer": "President van de Republiek",
+    "kamerFr": "Président de la République",
+    "tekstNl": "Afkondiging en publicatie",
+    "uitkomstFr": null,
+    "uitkomstNl": null
+   }
+  ],
   "afkondiging": {
    "datum": "2025-05-12",
    "wetNummer": "2025-412",
@@ -995,7 +1248,7 @@
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
   "stemverklaringen": {
    "VTANR5L17V738": {
-    "regelVersie": 1,
+    "regelVersie": 2,
     "verslag": {
      "id": "CRSANR5L17S2025O1N094",
      "datum": "2025-02-06",
@@ -1006,10 +1259,15 @@
      {
       "afkorting": "RN",
       "naam": "Rassemblement National",
+      "fractieInStemming": true,
       "richting": "voor",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "voor"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "Mme Anchya Bamana",
        "id": "842279"
@@ -1020,38 +1278,84 @@
       "tekstFr": "J’ai bien compris que l’on « blablate » sur Mayotte et que l’on ne veut pas s’attaquer franchement à ses problèmes. Notre groupe votera sans hésiter pour ce texte.",
       "paragraaf": {
        "aankondiging": "3623978",
-       "kernzin": "3623975"
+       "kernzin": "3623975",
+       "citaat": "3623978"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "Ik heb goed begrepen dat men over Mayotte ‘wauwelt’ en niet openlijk de problemen ervan wil aanpakken. Onze fractie zal zonder aarzelen voor deze tekst stemmen.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "b3b44bd295a1d2d21eab480ea3aa9d09"
      },
      {
       "afkorting": "EPR",
       "naam": "Ensemble pour la République",
+      "fractieInStemming": true,
       "richting": "voor",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "voor"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "M. Vincent Caure",
        "id": "842311"
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Nous voterons pour cette proposition, puisque le ministre s’est engagé à faire en sorte que le texte retourne pour une deuxième lecture à l’Assemblée.",
-      "kernzin": "…vous avez été responsables tout au long de la journée d’une obstruction délibérée.",
-      "tekstFr": "…vous avez été responsables tout au long de la journée d’une obstruction délibérée. Nous voterons pour cette proposition, puisque le ministre s’est engagé à faire en sorte que le texte retourne pour une deuxième lecture à l’Assemblée.",
+      "kernzin": "Nous partageons tous le constat d’une situation hors-norme à Mayotte, en termes migratoires et d’évolution démographique.",
+      "tekstFr": "Nous partageons tous le constat d’une situation hors-norme à Mayotte, en termes migratoires et d’évolution démographique. […] Nous voterons pour cette proposition, puisque le ministre s’est engagé à faire en sorte que le texte retourne pour une deuxième lecture à l’Assemblée.",
       "paragraaf": {
        "aankondiging": "3623989",
-       "kernzin": "3623987"
+       "kernzin": "3623982",
+       "citaat": "3623989"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "Wij delen allemaal de vaststelling van een buitengewone situatie op Mayotte, wat migratie en demografische ontwikkeling betreft. […] Wij zullen voor dit voorstel stemmen, omdat de minister zich ertoe heeft verbonden ervoor te zorgen dat de tekst voor een tweede lezing naar de Assemblee terugkeert.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "9780cc8173017df8702fbd4ebeea3d28"
+     },
+     {
+      "afkorting": "LFI-NFP",
+      "naam": "La France insoumise - Nouveau Front Populaire",
+      "fractieInStemming": true,
+      "richting": "tegen",
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "eerste-zin",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "spreker": {
+       "naam": "M. Ugo Bernalicis",
+       "id": "720430"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": null,
+      "kernzin": null,
+      "tekstFr": "Avec ce texte, ce sont d’abord les principes qui sont mis en cause.",
+      "paragraaf": {
+       "aankondiging": null,
+       "kernzin": null,
+       "citaat": "3623994"
+      },
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "Met deze tekst worden in de eerste plaats de beginselen in het geding gebracht.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "3d2ca56efd7afa83a8878aa83102b0d1"
      },
      {
       "afkorting": "SOC",
       "naam": "Socialistes et apparentés",
+      "fractieInStemming": true,
       "richting": "tegen",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "tegen"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "Mme Colette Capdevielle",
        "id": "608264"
@@ -1062,17 +1366,82 @@
       "tekstFr": "Notre groupe votera contre ce texte et le combattra jusqu’au bout de la procédure législative, soyez-en assurés.",
       "paragraaf": {
        "aankondiging": "3624021",
-       "kernzin": null
+       "kernzin": null,
+       "citaat": "3624021"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "Onze fractie zal tegen deze tekst stemmen en hem tot het einde van de wetgevingsprocedure bestrijden, wees daar zeker van.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "fa769421d15df5df89cf4897bef1b980"
+     },
+     {
+      "afkorting": "DR",
+      "naam": "Droite Républicaine",
+      "fractieInStemming": true,
+      "richting": "voor",
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "eerste-zin",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "spreker": {
+       "naam": "M. Ian Boucard",
+       "id": "721816"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": null,
+      "kernzin": null,
+      "tekstFr": "Je serai relativement bref, ces débats ayant été passionnés, passionnants, et longs.",
+      "paragraaf": {
+       "aankondiging": null,
+       "kernzin": null,
+       "citaat": "3623869"
+      },
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "Ik zal betrekkelijk kort zijn, aangezien deze debatten hartstochtelijk, boeiend en lang zijn geweest.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "311e8ebbbfb7af4bded4c8066a475ea7"
+     },
+     {
+      "afkorting": "ECOS",
+      "naam": "Écologiste et Social",
+      "fractieInStemming": true,
+      "richting": "tegen",
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "eerste-zin",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging in het verslag; hieronder staat de eerste volledige zin van de spreker.",
+      "spreker": {
+       "naam": "Mme Dominique Voynet",
+       "id": "2940"
+      },
+      "aantalInterventiesVanGroep": 1,
+      "aankondiging": null,
+      "kernzin": null,
+      "tekstFr": "Pauvre Mayotte, prétexte à polémiques minables, où chacun se lance des demi-vérités et des vrais mensonges à la figure !",
+      "paragraaf": {
+       "aankondiging": null,
+       "kernzin": null,
+       "citaat": "3623875"
+      },
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "Arm Mayotte, voorwendsel voor armzalige polemieken, waar iedereen elkaar halve waarheden en echte leugens naar het hoofd slingert!",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "358995e4fff91f0342e362c9a4d2f4fa"
      },
      {
       "afkorting": "DEM",
       "naam": "Les Démocrates",
+      "fractieInStemming": true,
       "richting": "voor",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "voor"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "Mme Marina Ferrari",
        "id": "795120"
@@ -1083,17 +1452,26 @@
       "tekstFr": "En ce qui concerne la question migratoire, nous ne céderons ni au diktat ou aux solutions des extrêmes, ni à l’aveuglement face à la réalité. En cela la proposition de loi va dans le bon sens et c’est pourquoi nous la voterons, en attendant la seconde lecture à l’occasion de laquelle, j’y insiste, nous serons très vigilants.",
       "paragraaf": {
        "aankondiging": "3623905",
-       "kernzin": "3623905"
+       "kernzin": "3623905",
+       "citaat": "3623905"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "Wat de migratievraag betreft: wij zullen niet zwichten voor het dictaat of de oplossingen van de uitersten, noch voor blindheid voor de werkelijkheid. In dat opzicht gaat het wetsvoorstel in de goede richting en daarom zullen wij ervoor stemmen, in afwachting van de tweede lezing, waarbij wij, ik benadruk het, zeer waakzaam zullen zijn.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "f4ec2ff36b2233038ce48dd50c783d93"
      },
      {
       "afkorting": "HOR",
       "naam": "Horizons & Indépendants",
+      "fractieInStemming": true,
       "richting": "voor",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "voor"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "Mme Naïma Moutchou",
        "id": "720908"
@@ -1104,17 +1482,26 @@
       "tekstFr": "Le groupe Horizons & indépendants votera le texte.",
       "paragraaf": {
        "aankondiging": "3623909",
-       "kernzin": null
+       "kernzin": null,
+       "citaat": "3623909"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "De fractie Horizons & indépendants zal voor de tekst stemmen.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "90692286e49316516489b4c2b4df85ce"
      },
      {
       "afkorting": "LIOT",
       "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+      "fractieInStemming": true,
       "richting": "voor",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "voor"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "Mme Estelle Youssouffa",
        "id": "796078"
@@ -1125,38 +1512,56 @@
       "tekstFr": "Le groupe LIOT votera pour la limitation du droit du sol à Mayotte.",
       "paragraaf": {
        "aankondiging": "3623923",
-       "kernzin": null
+       "kernzin": null,
+       "citaat": "3623923"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "De fractie LIOT zal stemmen voor de beperking van het geboorterecht (droit du sol) op Mayotte.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "02abb7ac3d0c45e7ac563b657d867cc8"
      },
      {
       "afkorting": "GDR",
       "naam": "Gauche Démocrate et Républicaine",
+      "fractieInStemming": true,
       "richting": "tegen",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "tegen"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "Mme Émeline K/Bidi",
        "id": "795998"
       },
       "aantalInterventiesVanGroep": 1,
       "aankondiging": "Nous voterons bien évidemment contre cette proposition de loi mais sachez que nous ne le faisons pas pour des raisons purement idéologiques,…",
-      "kernzin": "C’est ce qui pose problème à Mayotte : les Français ne peuvent plus y vivre correctement parce que vous considérez que le vrai problème, ce sont les étrangers, ce qui est complètement faux.",
-      "tekstFr": "C’est ce qui pose problème à Mayotte : les Français ne peuvent plus y vivre correctement parce que vous considérez que le vrai problème, ce sont les étrangers, ce qui est complètement faux. Nous voterons bien évidemment contre cette proposition de loi mais sachez que nous ne le faisons pas pour des raisons purement idéologiques,…",
+      "kernzin": "Vous serez alors bien obligés d’admettre qu’il faut pour Mayotte bien plus qu’une modification du droit du sol ; il lui faut un projet d’ampleur, non pas pour empêcher que des étrangers ne viennent dans l’île mais pour espérer que les Mahorais puissent y rester en vivant dignement, alors qu’ils sont contraints, pour ceux qui sont Français, à fuir leur propre département pour aller chercher ailleurs des conditions de vie décentes.",
+      "tekstFr": "Vous serez alors bien obligés d’admettre qu’il faut pour Mayotte bien plus qu’une modification du droit du sol ; il lui faut un projet d’ampleur, non pas pour empêcher que des étrangers ne viennent dans l’île mais pour espérer que les Mahorais puissent y rester en vivant dignement, alors qu’ils sont contraints, pour ceux qui sont Français, à fuir leur propre département pour aller chercher ailleurs des conditions de vie décentes. […] Nous voterons bien évidemment contre cette proposition de loi mais sachez que nous ne le faisons pas pour des raisons purement idéologiques,…",
       "paragraaf": {
        "aankondiging": "3623946",
-       "kernzin": "3623946"
+       "kernzin": "3623942",
+       "citaat": "3623946"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "U zult dan wel moeten erkennen dat Mayotte veel meer nodig heeft dan een wijziging van het geboorterecht (droit du sol); het heeft een groots project nodig, niet om te verhinderen dat vreemdelingen op het eiland komen, maar om te kunnen hopen dat de Mahoranen er waardig kunnen blijven wonen, terwijl zij – voor zover zij Fransen zijn – gedwongen zijn hun eigen departement te ontvluchten om elders fatsoenlijke levensomstandigheden te zoeken. […] Wij zullen uiteraard tegen dit wetsvoorstel stemmen, maar weet dat wij dat niet om louter ideologische redenen doen,…",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "056174567f33e25b36bb972c86d40580"
      },
      {
       "afkorting": "UDR",
       "naam": "Union des droites pour la République",
+      "fractieInStemming": true,
       "richting": "voor",
+      "letterlijkeStemaankondiging": true,
+      "citaatSoort": "stemaankondiging",
       "aangekondigd": [
        "voor"
       ],
+      "komtOvereenMetStemming": true,
+      "opmerkingNl": null,
       "spreker": {
        "naam": "M. Éric Michoux",
        "id": "841769"
@@ -1167,43 +1572,28 @@
       "tekstFr": "Une petite action valant mieux que le statu quo, tout ce qui est à même de soulager le fardeau de nos compatriotes mahorais est bon à prendre. Nous voterons cette proposition de loi, malgré son manque d’ambition.",
       "paragraaf": {
        "aankondiging": "3623961",
-       "kernzin": "3623961"
+       "kernzin": "3623961",
+       "citaat": "3623961"
       },
-      "vertalingNl": null
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094",
+      "vertalingNl": "Een kleine stap is beter dan de status quo: alles wat de last van onze Mahorese landgenoten kan verlichten, is welkom. Wij zullen voor dit wetsvoorstel stemmen, ondanks het gebrek aan ambitie.",
+      "vertalingBron": "Claude, Franse tekst is leidend",
+      "vertalingHash": "a2903158e532283669e2d043dab68cbb"
      }
     ],
     "ontbreekt": [
-     {
-      "afkorting": "LFI-NFP",
-      "naam": "La France insoumise - Nouveau Front Populaire",
-      "reden": "geen stemverklaring gevonden in het verslag"
-     },
-     {
-      "afkorting": "DR",
-      "naam": "Droite Républicaine",
-      "reden": "geen stemverklaring gevonden in het verslag"
-     },
-     {
-      "afkorting": "ECOS",
-      "naam": "Écologiste et Social",
-      "reden": "geen stemverklaring gevonden in het verslag"
-     },
      {
       "afkorting": "NI",
       "naam": "Non inscrit",
       "reden": "geen stemverklaring gevonden in het verslag"
      }
     ],
-    "meldingen": [
-     "LFI-NFP: geen stemaankondiging in de interventie",
-     "DR: geen stemaankondiging in de interventie",
-     "ECOS: geen stemaankondiging in de interventie"
-    ],
+    "meldingen": [],
     "status": "ok",
     "sectieRef": "3623867"
    },
    "VTANR5L17V1308": {
-    "regelVersie": 1,
+    "regelVersie": 2,
     "verslag": {
      "id": "CRSANR5L17S2025O1N164",
      "datum": "2025-04-08",
@@ -1215,62 +1605,62 @@
      {
       "afkorting": "RN",
       "naam": "Rassemblement National",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "EPR",
       "naam": "Ensemble pour la République",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "LFI-NFP",
       "naam": "La France insoumise - Nouveau Front Populaire",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "SOC",
       "naam": "Socialistes et apparentés",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "DR",
       "naam": "Droite Républicaine",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "ECOS",
       "naam": "Écologiste et Social",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "DEM",
       "naam": "Les Démocrates",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "HOR",
       "naam": "Horizons & Indépendants",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "LIOT",
       "naam": "Libertés, Indépendants, Outre-mer et Territoires",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "GDR",
       "naam": "Gauche Démocrate et Républicaine",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "UDR",
       "naam": "Union des droites pour la République",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      },
      {
       "afkorting": "NI",
       "naam": "Non inscrit",
-      "reden": "geen stemverklaring gevonden in het verslag"
+      "reden": "geen sectie met stemverklaringen voor deze stemming in het verslag"
      }
     ],
     "meldingen": [

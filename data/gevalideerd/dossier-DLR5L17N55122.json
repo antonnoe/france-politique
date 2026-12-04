@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N55122",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-04T17:52:00.758Z",
+ "gecontroleerdOp": "2026-12-04T18:22:31.407Z",
  "geldigheidsdatum": "2026-12-04",
  "data": {
   "schemaVersie": 1,
@@ -27,6 +27,9 @@
   },
   "procedurestappen": [
    {
+    "stapDatum": "2026-12-02",
+    "stapDatumNl": "2 december 2026",
+    "stapDatumSoort": "laatste-handeling",
     "code": "SN1",
     "naamFr": "1ère lecture (1ère assemblée saisie)",
     "naamNl": "Eerste lezing, Senaat",
@@ -47,26 +50,27 @@
   "status": {
    "fr": "1ère lecture (1ère assemblée saisie)",
    "senaatFr": "en cours de discussion",
-   "onzeker": true,
-   "nl": "Stand onzeker: de open data kunnen achterlopen op de officiële dossierpagina's van de Nationale Assemblee en de Senaat. Laatste vastgelegde stap: Eerste lezing, Senaat (2026-12-02); nog geen besluit in de bron. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
+   "onzeker": false,
+   "nl": "Laatste vastgelegde stap: Eerste lezing, Senaat (2 december 2026); nog geen besluit in de bron. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
    }
   },
-  "stand": "Nog geen wet: stand onzeker",
+  "stand": "Nog geen wet: eerste lezing in de Senaat",
   "afgerondOp": null,
   "actiefTot": null,
   "procedureStand": {
    "bronversie": "2026-12-04",
+   "bronOud": false,
    "laatsteStapInBron": {
     "code": "SN1",
     "datum": "2026-12-02"
    },
-   "mogelijkVerouderd": true,
-   "afgeleideStatus": "stand-onzeker",
-   "toelichting": "De laatste stap in de open data heeft nog geen besluit; de dossierpagina van de Assemblée nationale kan nieuwer zijn dan dit bestand. Controleer de bronlink."
+   "mogelijkVerouderd": false,
+   "afgeleideStatus": null,
+   "toelichting": null
   },
   "besluitenTijdlijn": [],
   "amendementen": {
@@ -99,6 +103,10 @@
    "aantal": 0,
    "afwijkingen": 0,
    "hoofdstemmingId": null,
+   "hoofdstemmingSenaat": {
+    "id": null,
+    "reden": "Geen stemming over het geheel (of over het geheel van een deel) van het Sénat in de open data."
+   },
    "lijst": [],
    "opmerking": "Geen stemmingen in de bron voor dit dossier."
   },
@@ -106,6 +114,25 @@
    "onbekend": true,
    "reden": "Nog geen definitieve uitkomst in de bron."
   },
+  "afloop": null,
+  "artikel493": {
+   "gebruikt": false
+  },
+  "tijdlijn": [
+   {
+    "soort": "stap-loopt",
+    "stap": "SN1",
+    "act": null,
+    "datum": "2026-12-02",
+    "datumNl": "2 december 2026",
+    "kamerCode": "SN1",
+    "kamer": "Senaat",
+    "kamerFr": "Sénat",
+    "tekstNl": "Eerste lezing, Senaat",
+    "uitkomstFr": null,
+    "uitkomstNl": null
+   }
+  ],
   "afkondiging": {
    "onbekend": true,
    "reden": "Niet afgekondigd, of nog niet in de bron (geen PROM-PUB-act)."
