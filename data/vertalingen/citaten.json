@@ -3,7 +3,7 @@
  "vertalingen": {
   "22c30ca1a9a18b7e0a710db1cb20a835": {
    "tekstFr": "À ce stade, nous ne pouvons pas voter pour ce budget.",
-   "vertalingNl": "Op dit moment kunnen wij niet voor deze begroting stemmen.",
+   "vertalingNl": "In dit stadium kunnen wij niet voor deze begroting stemmen.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "3d1caf949ea402931c15850b79b46970": {
@@ -19,7 +19,7 @@
   },
   "8ee208d9c4913bf7f039eb07ecf87ecd": {
    "tekstFr": "Sans suspense, le groupe Écologiste et social s’opposera à la première partie du projet de loi de finances, […] ayant dorénavant la certitude d’un rejet large, quasi unanime, qui constitue lui-même l’expression d’un échec aux causes diverses.",
-   "vertalingNl": "Zonder spanning zal de fractie Écologiste et social zich verzetten tegen het eerste deel van het wetsontwerp op de begroting, […] met voortaan de zekerheid van een brede, bijna unanieme verwerping, die zelf de uitdrukking is van een mislukking met uiteenlopende oorzaken.",
+   "vertalingNl": "Het zal niemand verbazen: de fractie Écologiste et social zal zich verzetten tegen het eerste deel van het wetsontwerp op de begroting, […] met voortaan de zekerheid van een brede, bijna unanieme verwerping, die zelf de uitdrukking is van een mislukking met uiteenlopende oorzaken.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "9e61b185dbac3d377e8067d8cd59d943": {
@@ -204,7 +204,7 @@
   },
   "d039fda5aa6fd58d4856e0105c635f52": {
    "tekstFr": "Mes chers collègues, nous aurions voté pour un budget imparfait s’il avait permis d’engager un effort crédible et partagé, mais nous ne pouvons pas voter un budget dans lequel des recettes existantes sont supprimées et des recettes inexistantes sont créées, et qui laisse la facture aux générations suivantes.",
-   "vertalingNl": "Beste collega’s, wij zouden voor een onvolmaakte begroting hebben gestemd als die had toegestaan een geloofwaardige en gedeelde inspanning te leveren, maar wij kunnen niet stemmen voor een begroting waarin bestaande ontvangsten worden geschrapt en niet-bestaande ontvangsten worden gecreëerd, en die de rekening aan de volgende generaties overlaat.",
+   "vertalingNl": "Beste collega’s, wij zouden voor een onvolmaakte begroting hebben gestemd als die een geloofwaardige en gedeelde inspanning mogelijk had gemaakt, maar wij kunnen niet stemmen voor een begroting waarin bestaande ontvangsten worden geschrapt en niet-bestaande ontvangsten worden gecreëerd, en die de rekening aan de volgende generaties overlaat.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   },
   "da0f2c1c841fbe780a9bf02ed46d0b0e": {
@@ -225,6 +225,11 @@
   "1ce8a11ea0652e3ce582560d202e0a64": {
    "tekstFr": "Aujourd’hui, votre budget sera largement rejeté, et notre groupe participera à ce rejet.",
    "vertalingNl": "Vandaag zal uw begroting met ruime meerderheid worden verworpen, en onze fractie zal aan die verwerping deelnemen.",
+   "vertalingBron": "Claude, Franse tekst is leidend"
+  },
+  "0efe89c60d3383251d8727647af7e029": {
+   "tekstFr": "Nous ne pouvons approuver un texte devenu irresponsable et matériellement impossible à exécuter.",
+   "vertalingNl": "Wij kunnen een tekst die onverantwoord en materieel onuitvoerbaar is geworden niet goedkeuren.",
    "vertalingBron": "Claude, Franse tekst is leidend"
   }
  }

@@ -207,7 +207,7 @@ main.fpmain { max-width: 1180px; margin: 0 auto; padding: 8px 32px 40px; }
 .citaat .frans > summary .knop2 { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 2px solid #800000; border-radius: 999px; color: #800000; font: 700 13.5px Mulish, sans-serif; background: #fff; }
 .citaat .frans > summary .knop2:after { content: " ▾"; margin-left: 6px; }
 .citaat .frans[open] > summary .knop2:after { content: " ▴"; }
-.fstatus { display: block; }
+.fstatus, .fverdeeld { display: block; }
 @media (max-width: 480px) { .citaat.fr-uitklap > summary { grid-template-columns: 1fr; } .citaat.fr-uitklap > summary .knop { grid-column: 1; grid-row: auto; margin-top: 8px; } }
 .pgroep > summary { min-height: 48px; }
 .pgroep > summary:after { content: "Toon"; margin-left: auto; padding: 4px 12px; border: 2px solid #800000; border-radius: 999px; font: 700 13px Mulish, sans-serif; color: #800000; }
@@ -215,3 +215,4 @@ main.fpmain { max-width: 1180px; margin: 0 auto; padding: 8px 32px 40px; }
 .citaat.fr-uitklap[open] > summary:after, .citaat.fr-uitklap > summary:after { content: none !important; float: none; }
 .standmelding { margin-bottom: 14px; }
 .pgroep > summary .teller { white-space: nowrap; }
+.citaat .fverdeeld { display: inline-block; align-self: flex-start; font: 600 12px Poppins, sans-serif; color: #800000; background: #f6ecea; border-radius: 4px; padding: 1px 7px; }

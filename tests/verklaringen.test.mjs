@@ -269,6 +269,14 @@ test("Z1: verbrede herkenning: participer au rejet, rejeter, soutenir, mérite d
   assert.deepEqual(r("Le groupe GDR s’opposera à ce projet de loi."), ["tegen"]);
   assert.deepEqual(r("Notre groupe votera contre ce texte."), ["tegen"]);
   assert.deepEqual(r("Nous soutiendrons les agriculteurs."), []); // geen tekst als object
+  // herstel 04-12 (keuring): "un texte" telt als de tekst zelf en ontkenning werkt voor approuver/soutenir/rejeter/s'opposer zoals bij voter
+  assert.deepEqual(r("Nous ne pouvons approuver un texte devenu irresponsable et matériellement impossible à exécuter."), ["tegen"]);
+  assert.deepEqual(r("Nous ne pouvons pas approuver ce texte."), ["tegen"]);
+  assert.deepEqual(r("Nous ne pouvons plus soutenir ce texte."), ["tegen"]);
+  assert.deepEqual(r("Nous ne soutenons plus ce texte."), ["tegen"]);
+  assert.deepEqual(r("Nous ne pouvons pas rejeter ce texte."), ["voor"]);
+  assert.deepEqual(r("Nous ne pouvons pas nous opposer à ce texte."), []); // "nous opposer": geen vorm van s'opposer in de lijst, ongewijzigd
+  assert.deepEqual(r("Nous pouvons approuver ce texte."), ["voor"]);
   assert.deepEqual(r("Si nous rejetons ce texte, le déficit explosera."), []); // voorwaardelijk
   assert.deepEqual(r("Le groupe RN rejettera ce texte."), []); // andermans stem
   assert.deepEqual([...aankondigingRichtingen("Le groupe LIOT soutiendra ce texte.", { afkorting: "LIOT", naam: "Libertés, indépendants, outre-mer et territoires" })], ["voor"]);

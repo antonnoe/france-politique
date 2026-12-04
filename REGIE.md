@@ -52,3 +52,6 @@ Regelversie 5: per fractie alleen de letterlijke stemaankondiging (spreker, vers
 
 ## Uitvoering besluiten 22:58 (04-12-2026, avond)
 Regelversie 6: nooit inkorten (volledige zin in de eigen woorden van de fractie; […] alleen voor een weggelaten tussenroep van een ander), alleen zinnen over het eigen stemgedrag, bij meerdere geldige zinnen de EERSTE, bij een verdeelde stem twee (wonen SOC). Stemverklaringen herbouwd, vertalingen herzien (44), weergave aangepast (legendavakje, knoptekst, dubbele stemmingsregel). `VOOR_TEGEN_AAN` blijft `false`. Controletabel: docs/voortegen-controle.md.
+
+## Herstel regelversie 6 (04-12-2026, keuring HOR)
+Ontkenning (ne pouvons (pas), ne ... pas/plus) en "un/une texte" werken nu bij approuver, soutenir, rejeter en s'opposer zoals bij voter. Stemverklaringen herbouwd: alleen HOR (begroting 2026) wijzigde. Vier vertalingen herzien. Label "Verdeelde stem" bij twee aankondigingen. VOOR_TEGEN_AAN blijft false.

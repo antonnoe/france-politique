@@ -46,6 +46,7 @@ export default function VoorTegen({ dossier, stemming, anker = false, melding = 
         return <details className={"citaat fr-uitklap " + g.kleur + (f.geenLetterlijk || f.geenCitaat ? " zonderaank" : "")} key={f.afkorting}>
           <summary><span className="fkop"><b>{f.afkorting}</b> <span className="fnaam">{naam(f)}</span></span>
             <small>{f.spreker?.naam ? `${f.spreker.naam}, namens de fractie` : "namens de fractie"}</small>
+            {f.tweede && !(f.geenLetterlijk || f.geenCitaat) && <small className="fverdeeld">Verdeelde stem</small>}
             {f.statusOfficieel && <small className="fstatus">Officiële status: {f.statusOfficieel}</small>}
             <span className="knop" aria-hidden="true" /></summary>
           {f.tegenspraak && <p className="klein geenletterlijk"><b>Let op:</b> {f.opmerkingNl || "wat de fractie aankondigde, komt niet overeen met hoe zij stemde."}</p>}
