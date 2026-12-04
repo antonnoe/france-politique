@@ -28,3 +28,10 @@ Versie 1 is af als punt 15 van docs/ambitie.md werkt voor de vijf testonderwerpe
 - Blok "Voor en tegen" uitgezet (VOOR_TEGEN_AAN in app/components/VoorTegen.js): bevindingen Z1 (begroting DEM: aankondiging "nous nous abstiendrons" gemist), Z2 (pensioenen RN: citaat gaat over een andere tekst), M1 (terugvalregel levert polemische zinnen in plaats van argumenten), M2 (kernzinregel niet consequent), M3 (4 van 21 getoetste vertalingen fout of ingekleurd).
 - Open voor een volgende ronde: Z3 woningbouw CMP-datum (bron: 3 december, tool: 4 december), M4 Mayotte CMP-akkoord niet zichtbaar, verslaglinks zonder paragraafanker, intro "vlak voor de eindstemming" bij begroting, startpagina "Vijf wetten".
 - Reiskeuring: begroting toont de verworpen deelstemming als hoofduitslag boven de 49.3-uitleg; fractieafkortingen zonder omschrijving; pensioendossier (2024) leest als actuele pensioenkwestie.
+
+## Ronde 2 (04-12-2026, avond)
+Besluiten opdrachtgever (letterlijk):
+- "als 'De open data van de Assemblée lopen soms uren achter op de website' dan eerdere achtergronden melden en aangeven dat een actuele rapportage zal worden gegeven als de Assemblée haar website heeft bijgewerkt."
+- "NL vertaling is wel belangrijk"
+- Nieuwe ronde: "ja, en als het mogelijk is verbreden en verdiepen"
+Aanname regisseur (gemeld): verbreden = lopende dossiers erbij (begroting 2027, sociale zekerheid 2027); verdiepen = per stemverklaring waar het over ging, fractie met volledige naam en officiële status. Geen nieuw ontwerp, bestaande schermen uitbreiden.
