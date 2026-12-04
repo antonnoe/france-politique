@@ -23,13 +23,13 @@ jobs:
           npm run start -- --hostname 127.0.0.1 > /tmp/france-politique.log 2>&1 &
           trap 'cat /tmp/france-politique.log' EXIT
           for i in $(seq 1 30); do
-            if curl -fsS http://127.0.0.1:3000/api/v1/knowledge > /tmp/knowledge.json; then break; fi
+            if curl -fsS http://127.0.0.1:3000/politiek/api/v1/knowledge > /tmp/knowledge.json; then break; fi
             sleep 2
           done
           node -e 'const d=require("/tmp/knowledge.json"); if(d.version!==1 || d.institutions.length<5 || d.glossary.length<5) process.exit(1)'
-          curl -fsS http://127.0.0.1:3000/api/v1/dossiers > /tmp/dossiers.json
+          curl -fsS http://127.0.0.1:3000/politiek/api/v1/dossiers > /tmp/dossiers.json
           node -e 'const d=require("/tmp/dossiers.json"); if(d.version!==1 || d.dossiers.length!==5) process.exit(1)'
-          curl -fsS http://127.0.0.1:3000/ | grep -q 'France Politique'
+          curl -fsSL http://127.0.0.1:3000/politiek | grep -q 'France Politique'
       - name: Probe upstream source contracts
         run: |
           node --input-type=module -e 'import {getAssembly,getNews,getElection,getDeputies,getEuroparl} from "./lib/live.mjs"; const tasks=[["assembly",getAssembly()],["deputies",getDeputies()],["europarl",getEuroparl()],["news",getNews("infofrankrijk")],...["candidates","programmes","measures"].map(k=>[k,getElection(k)])]; const out=await Promise.all(tasks.map(async ([name,p])=>{const d=await p; return {name,status:d.status,count:d.rows?.length??d.items?.length??0,checked:d.checked,updated:d.updated};})); console.log(JSON.stringify(out,null,2)); if(out.some(d=>d.status==="unavailable"||d.status==="snapshot")) {console.error("One or more live sources not verified");process.exit(1)}'
