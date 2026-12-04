@@ -43347,7 +43347,7 @@
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
   "stemverklaringen": {
    "VTANR5L17V10102": {
-    "regelVersie": 5,
+    "regelVersie": 6,
     "verslag": {
      "id": "CRSANR5L17S2027O1N073",
      "datum": "2026-11-24",
@@ -43450,6 +43450,7 @@
       "letterlijkeStemaankondiging": true,
       "citaatSoort": "stemaankondiging",
       "aangekondigd": [
+       "voor",
        "onthouding"
       ],
       "komtOvereenMetStemming": true,
@@ -43459,17 +43460,37 @@
        "id": "794854"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade.",
-      "tekstFr": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade.",
+      "aankondiging": "Pour répondre aux attentes des habitants des communes concernées par les incendies, mes collègues girondins, mobilisés à leurs côtés depuis des semaines, voteront en faveur du projet de loi.",
+      "tekstFr": "Pour répondre aux attentes des habitants des communes concernées par les incendies, mes collègues girondins, mobilisés à leurs côtés depuis des semaines, voteront en faveur du projet de loi.",
       "paragraaf": {
-       "aankondiging": "4237961",
-       "citaat": "4237961"
+       "aankondiging": "4237894",
+       "citaat": "4237894"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4237961",
-      "vertalingNl": "De rest van onze fractie zal de paritaire commissie de kans geven om de tekst te verbeteren en de meest problematische bepalingen te schrappen, en zal zich dus in dit stadium onthouden.",
-      "toelichtingNl": "De paritaire commissie (commission mixte paritaire, CMP) is een commissie met evenveel afgevaardigden en senatoren die een gezamenlijke tekst probeert op te stellen.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4237894",
+      "tweedeAankondiging": {
+       "aankondiging": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade.",
+       "tekstFr": "Le reste de notre groupe laissera sa chance à la commission mixte paritaire (CMP) pour améliorer le texte et supprimer ses dispositions les plus problématiques, et s’abstiendra donc à ce stade.",
+       "aangekondigd": [
+        "onthouding"
+       ],
+       "spreker": {
+        "naam": "M. Iñaki Echaniz",
+        "id": "794854"
+       },
+       "paragraaf": {
+        "aankondiging": "4237961",
+        "citaat": "4237961"
+       },
+       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4237961",
+       "vertalingNl": "De rest van onze fractie zal de paritaire commissie de kans geven om de tekst te verbeteren en de meest problematische bepalingen te schrappen, en zal zich dus in dit stadium onthouden.",
+       "toelichtingNl": "De paritaire commissie (commission mixte paritaire, CMP) is een commissie met evenveel afgevaardigden en senatoren die een gezamenlijke tekst probeert op te stellen.",
+       "vertalingBron": "Claude, Franse tekst is leidend",
+       "vertalingHash": "0a170b77b0507722c53f479433bb85c3"
+      },
+      "vertalingNl": "Om tegemoet te komen aan de verwachtingen van de inwoners van de gemeenten die door de branden zijn getroffen, zullen mijn collega’s uit de Gironde, die zich al weken aan hun zijde inzetten, voor het wetsontwerp stemmen.",
+      "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "0a170b77b0507722c53f479433bb85c3"
+      "vertalingHash": "f89699cc05d677dfd61e2460fcd1ac4d"
      },
      {
       "afkorting": "DR",
@@ -43495,7 +43516,7 @@
        "citaat": "4237972"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N073#4237972",
-      "vertalingNl": "Mijnheer de minister, u zult hebben begrepen dat de fractie Droite républicaine voor uw wetsontwerp zal stemmen.",
+      "vertalingNl": "Mijnheer de minister, u hebt het begrepen: de fractie Droite républicaine zal voor uw wetsontwerp stemmen.",
       "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "c0782a0bbf239774cd7512ce9fbd7254"

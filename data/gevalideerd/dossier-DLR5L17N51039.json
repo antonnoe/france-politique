@@ -1374,7 +1374,7 @@
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
   "stemverklaringen": {
    "VTANR5L17V738": {
-    "regelVersie": 5,
+    "regelVersie": 6,
     "verslag": {
      "id": "CRSANR5L17S2025O1N094",
      "datum": "2025-02-06",
@@ -1567,17 +1567,17 @@
        "id": "795120"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "En cela la proposition de loi va dans le bon sens et c’est pourquoi nous la voterons, en attendant la seconde lecture à l’occasion de laquelle, j’y insiste, nous serons très vigilants.",
-      "tekstFr": "En cela la proposition de loi va dans le bon sens et c’est pourquoi nous la voterons, en attendant la seconde lecture à l’occasion de laquelle, j’y insiste, nous serons très vigilants.",
+      "aankondiging": "Parce que le ministre a pris l’engagement de rectifier cette erreur au cours de la navette parlementaire, nous voterons le texte.",
+      "tekstFr": "Parce que le ministre a pris l’engagement de rectifier cette erreur au cours de la navette parlementaire, nous voterons le texte.",
       "paragraaf": {
-       "aankondiging": "3623905",
-       "citaat": "3623905"
+       "aankondiging": "3623901",
+       "citaat": "3623901"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623905",
-      "vertalingNl": "Hierin gaat het wetsvoorstel in de goede richting en daarom zullen wij ervoor stemmen, in afwachting van de tweede lezing, waarbij wij, ik benadruk het, zeer waakzaam zullen zijn.",
-      "toelichtingNl": null,
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623901",
+      "vertalingNl": "Omdat de minister zich ertoe heeft verbonden deze fout recht te zetten tijdens de navette parlementaire, zullen wij voor de tekst stemmen.",
+      "toelichtingNl": "De navette parlementaire is het heen en weer van een wetsvoorstel tussen de Nationale Assemblee en de Senaat, tot beide kamers dezelfde tekst hebben.",
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "9accf79ae9333896bf44d7518952c6b9"
+      "vertalingHash": "73a707427bb5b93a02c55d362e624a1f"
      },
      {
       "afkorting": "HOR",
@@ -1678,6 +1678,12 @@
       ],
       "komtOvereenMetStemming": true,
       "opmerkingNl": null,
+      "afgewezenAankondigingen": [
+       {
+        "tekst": "Je note que cinq de nos collègues DR ont eu le courage de la cohérence et de voter en faveur de cet amendement.",
+        "reden": "gaat over een amendement, niet over deze stemming"
+       }
+      ],
       "spreker": {
        "naam": "M. Éric Michoux",
        "id": "841769"
@@ -1690,7 +1696,7 @@
        "citaat": "3623961"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N094#3623961",
-      "vertalingNl": "Wij zullen voor dit wetsvoorstel stemmen, ondanks het gebrek aan ambitie.",
+      "vertalingNl": "Wij zullen voor dit wetsvoorstel stemmen, ondanks zijn gebrek aan ambitie.",
       "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "9a669179022bd7e5c558aeff2f0e67dc"
@@ -1708,7 +1714,7 @@
     "sectieRef": "3623867"
    },
    "VTANR5L17V1308": {
-    "regelVersie": 5,
+    "regelVersie": 6,
     "verslag": {
      "id": "CRSANR5L17S2025O1N164",
      "datum": "2025-04-08",

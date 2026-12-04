@@ -35,7 +35,13 @@ test("richting volgt de feitelijke stem van de fractie; de aankondiging past erb
   const verwacht = { RN: "voor", EPR: "voor", "LFI-NFP": "tegen", SOC: "onthouding", DR: "voor", ECOS: "tegen", DEM: "voor", HOR: "voor", LIOT: "voor", GDR: "tegen", UDR: "voor" };
   for (const [a, r] of Object.entries(verwacht)) { assert.equal(per(a).richting, r, a); assert.ok(per(a).aangekondigd.includes(r), a); }
   assert.deepEqual(per("LIOT").aangekondigd.sort(), ["onthouding", "voor"]); // "votera majoritairement pour ; certains s'abstiendront"
-  assert.match(per("SOC").aankondiging, /s’abstiendra donc à ce stade/);
+  // verdeelde stem (regelversie 6): SOC heeft twee aankondigingen, in verslagvolgorde: eerst de Girondijnse collega's (4237894), dan de rest van de fractie (4237961)
+  assert.match(per("SOC").aankondiging, /mes collègues girondins, .* voteront en faveur du projet de loi\.$/);
+  assert.equal(per("SOC").paragraaf.aankondiging, "4237894");
+  assert.match(per("SOC").tweedeAankondiging.aankondiging, /s’abstiendra donc à ce stade/);
+  assert.equal(per("SOC").tweedeAankondiging.paragraaf.aankondiging, "4237961");
+  assert.ok(per("SOC").tweedeAankondiging.verslagUrl.endsWith("#4237961"));
+  assert.deepEqual(per("SOC").aangekondigd.sort(), ["onthouding", "voor"]);
 });
 
 test("alles letterlijk: elke aankondiging en kernzin staat woordelijk in het verslag, met spreker en paragraaf", () => {
@@ -66,7 +72,7 @@ test("aankondigingsregel: voorwaardelijk, ontkend, andermans stem en onthouding"
   assert.deepEqual([...aankondigingRichtingen("Nous nous abstiendrons.", f)], ["onthouding"]);
   assert.deepEqual([...aankondigingRichtingen("Nous voterons pour cette proposition.", f)], ["voor"]);
   // varianten uit de verslagen
-  assert.deepEqual([...aankondigingRichtingen("Ce budget ne sera pas voté.", f)], ["tegen"]);
+  assert.deepEqual([...aankondigingRichtingen("Ce budget ne sera pas voté.", f)], []); // regelversie 6: uitkomstzin, geen eigen stemgedrag
   assert.deepEqual([...aankondigingRichtingen("Nous allons donc voter contre.", f)], ["tegen"]);
   assert.deepEqual([...aankondigingRichtingen("Notre groupe votera pour.", f)], ["voor"]);
   assert.deepEqual([...aankondigingRichtingen("Le groupe Les Démocrates s’abstiendra.", f)], ["onthouding"]);
@@ -96,7 +102,7 @@ test("controle weigert een verklaring die niet bij de stemming past; een vertali
   const vreemd = structuredClone(sv); vreemd.fracties[0].afkorting = "XX";
   assert.match(valideerStemverklaringen(vreemd, stemming).join(), /fractie niet in de stemming/);
   assert.match(valideerStemverklaringen({ ...sv, regelVersie: 99 }, stemming).join(), /regelversie/);
-  assert.equal(REGEL_VERSIE, 5);
+  assert.equal(REGEL_VERSIE, 6);
 });
 
 test("vertaling: gekoppeld aan de hash van de Franse tekst; nieuwe of gewijzigde tekst geeft vertaling volgt (null)", () => {
@@ -238,7 +244,7 @@ test("paragraafanker: verslagUrl wijst naar de paragraaf (id_syceron) van het ci
 });
 
 // ---- Regelversie 4 (04-12-2026, herstelronde 1 van ronde 2): Z1 verbrede aankondigingen, M1 venster-kernzin ----
-import { REGEL_TEKST, kortAankondiging } from "../lib/dossiers/verklaringen.mjs";
+import { REGEL_TEKST, verdeeldeStem } from "../lib/dossiers/verklaringen.mjs";
 const plfXml = fx("verslag-CRSANR5L17S2027O1N056-explications-plf2027.xml"), plfSt = vaste("stemming-VTANR5L17V9759-plf2027.json");
 const mayXml = fx("verslag-CRSANR5L17S2025O1N094-explications-mayotte.xml"), maySt = vaste("stemming-VTANR5L17V738-mayotte.json");
 const VIJF = [
@@ -250,9 +256,12 @@ test("Z1: verbrede herkenning: participer au rejet, rejeter, soutenir, mérite d
   const f = { afkorting: "GDR", naam: "Gauche démocrate et républicaine" };
   const r = (z) => [...aankondigingRichtingen(z, f)];
   assert.deepEqual(r("Aujourd’hui, votre budget sera largement rejeté, et notre groupe participera à ce rejet."), ["tegen"]);
-  assert.deepEqual(r("Ce budget est dangereux ; il mérite d’être rejeté."), ["tegen"]);
-  assert.deepEqual(r("Ce texte ne mérite pas d’être adopté."), ["tegen"]);
-  assert.deepEqual(r("Ce texte mérite d’être adopté."), ["voor"]);
+  // regelversie 6: normatieve zinnen en uitkomstzinnen over de tekst tellen niet; wel als de zin ook een eigen stemzin bevat
+  assert.deepEqual(r("Ce budget est dangereux ; il mérite d’être rejeté."), []);
+  assert.deepEqual(r("Ce texte ne mérite pas d’être adopté."), []);
+  assert.deepEqual(r("Ce texte mérite d’être adopté."), []);
+  assert.deepEqual(r("Ce budget ne sera pas voté. Personne ne le votera, tant vous en avez honte !"), []);
+  assert.deepEqual(r("Ce budget ne sera pas voté et nous voterons contre."), ["tegen"]);
   assert.deepEqual(r("Nous rejetterons ce texte."), ["tegen"]);
   assert.deepEqual(r("Nous ne rejetterons pas ce texte."), ["voor"]);
   assert.deepEqual(r("Les députés du groupe GDR soutiendront ce projet de loi."), ["voor"]);
@@ -272,9 +281,10 @@ test("Z1 met de echte verslagen: Sansu (GDR, PLF 2027, alinea 4222542) en Feld (
   assert.equal(gdr.spreker.naam, "M. Nicolas Sansu"); assert.equal(gdr.paragraaf.aankondiging, "4222542");
   assert.match(gdr.aankondiging, /notre groupe participera à ce rejet\.$/); assert.deepEqual(gdr.aangekondigd, ["tegen"]); assert.equal(gdr.komtOvereenMetStemming, true);
   const beg = bouwStemverklaringen(begrotingXml, begrotingSt, onderwerpVan("DLR5L17N52428"));
+  // regelversie 6: "Ce budget est dangereux ; il mérite d'être rejeté." is een oordeel over de tekst, geen eigen stemzin; Feld heeft er geen andere: geen aankondiging
   const lfi = beg.fracties.find((x) => x.afkorting === "LFI-NFP");
-  assert.equal(lfi.citaatSoort, "stemaankondiging"); assert.equal(lfi.spreker.naam, "Mme Mathilde Feld"); assert.equal(lfi.paragraaf.aankondiging, "3938199");
-  assert.match(lfi.aankondiging, /il mérite d’être rejeté\.$/); assert.deepEqual(lfi.aangekondigd, ["tegen"]); assert.equal(lfi.komtOvereenMetStemming, true);
+  assert.equal(lfi.citaatSoort, "geen-aankondiging"); assert.equal(lfi.spreker.naam, "Mme Mathilde Feld"); assert.equal(lfi.tekstFr, null);
+  assert.ok(lfi.verslagUrl.endsWith("#3938199"));
   assert.deepEqual(valideerStemverklaringen(plf, plfSt), []); assert.deepEqual(valideerStemverklaringen(beg, begrotingSt), []);
 });
 
@@ -339,4 +349,96 @@ test("opgeslagen dossiers (regelversie 5): elke getoonde aankondiging heeft een 
     }
   }
   assert.ok(n >= 40);
+});
+
+// ---- Regelversie 6 (besluiten 04-12-2026, 22:58): nooit inkorten, alleen eigen stemgedrag, de EERSTE zin telt, bij een verdeelde stem twee ----
+test("regelversie 6, begroting 2026: RN (Tanguy, 3938182) en LFI-NFP (Feld, 3938199) hebben geen letterlijke stemaankondiging; ECOS neemt de eerste (3938262); GDR en UDR ook niet", () => {
+  const r = bouwStemverklaringen(begrotingXml, begrotingSt, {});
+  const per2 = (a) => r.fracties.find((f) => f.afkorting === a);
+  for (const a of ["RN", "LFI-NFP"]) { assert.equal(per2(a).citaatSoort, "geen-aankondiging", a); assert.equal(per2(a).tekstFr, null, a); assert.equal(per2(a).opmerkingNl, GEEN_AANKONDIGING); }
+  assert.ok(per2("RN").verslagUrl.endsWith("#3938156")) // eerste alinea van de spreker; assert.equal(per2("RN").spreker.naam, "M. Jean-Philippe Tanguy");
+  const ecos = per2("ECOS");
+  assert.equal(ecos.paragraaf.aankondiging, "3938262"); assert.equal(ecos.spreker.naam, "M. Tristan Lahais");
+  assert.match(ecos.tekstFr, /^Sans suspense, le groupe Écologiste et social s’opposera à la première partie du projet de loi de finances, \[…\] ayant dorénavant la certitude d’un rejet large, quasi unanime, qui constitue lui-même l’expression d’un échec aux causes diverses\.$/);
+  assert.deepEqual(ecos.aangekondigd, ["tegen"]); assert.equal(ecos.komtOvereenMetStemming, true);
+  // de afgewezen zin van RN staat niet als aankondiging; "ne sera pas voté" is een uitkomstzin
+  assert.deepEqual(valideerStemverklaringen(r, begrotingSt), []);
+});
+
+test("regelversie 6, PLF 2027: EPR neemt 4222510 (de eerste geldige aankondiging); GDR blijft de volledige zin met 'participera à ce rejet'", () => {
+  const r = bouwStemverklaringen(plfXml, plfSt, onderwerpVan("DLR5L17N54629"));
+  const epr = r.fracties.find((f) => f.afkorting === "EPR");
+  assert.equal(epr.paragraaf.aankondiging, "4222510");
+  assert.equal(epr.tekstFr, "Le groupe Ensemble pour la République votera contre la première partie du projet de loi de finances.");
+  assert.equal(r.fracties.find((f) => f.afkorting === "GDR").tekstFr, "Aujourd’hui, votre budget sera largement rejeté, et notre groupe participera à ce rejet.");
+});
+
+test("regelversie 6, woningbouw: verdeelde stem. SOC heeft twee aankondigingen (4237894 en 4237961, in volgorde), LIOT (4238223) blijft één volledige zin", () => {
+  const soc = per("SOC"), liot = per("LIOT");
+  assert.equal(soc.paragraaf.aankondiging, "4237894"); assert.equal(soc.tweedeAankondiging.paragraaf.aankondiging, "4237961");
+  assert.equal(soc.tweedeAankondiging.spreker.naam, "M. Iñaki Echaniz");
+  assert.equal(liot.paragraaf.aankondiging, "4238223"); assert.equal(liot.tweedeAankondiging, undefined);
+  assert.equal(liot.tekstFr, "Notre groupe votera majoritairement pour ; certains s’abstiendront.");
+  // een tweede zin telt alleen bij een andere richting EN een zin die de verdeling zelf noemt
+  const set = (...x) => new Set(x);
+  assert.equal(verdeeldeStem("Mes collègues voteront pour.", set("voor"), "Le reste de notre groupe s’abstiendra.", set("onthouding")), true);
+  assert.equal(verdeeldeStem("Nous voterons pour.", set("voor"), "Nous nous abstiendrons.", set("onthouding")), false); // geen verdeling genoemd: de eerste telt
+  assert.equal(verdeeldeStem("Certains voteront pour.", set("voor"), "D’autres voteront pour aussi.", set("voor")), false); // zelfde richting
+  // alle andere fracties hebben precies één aankondiging
+  for (const f of sv.fracties) if (f.afkorting !== "SOC") assert.equal(f.tweedeAankondiging, undefined, f.afkorting);
+  assert.deepEqual(valideerStemverklaringen(sv, stemming), []);
+});
+
+test("regelversie 6: nooit inkorten; […] alleen waar een tussenroep van een ander is weggelaten (GDR Mayotte 3623946/3623949)", () => {
+  const r = bouwStemverklaringen(mayXml, maySt, {});
+  const gdr = r.fracties.find((f) => f.afkorting === "GDR");
+  assert.equal(gdr.paragraaf.aankondiging, "3623946");
+  assert.match(gdr.tekstFr, /idéologiques, \[…\] mais parce que nous sommes convaincus/); assert.match(gdr.tekstFr, /aucun problème à Mayotte\.$/);
+  assert.ok(mayXml.includes('id_syceron="3623949"'));
+  // elke aankondiging in alle vijf de verslagen: nooit ingekort (eindigt op een zineinde, nooit op "[…]") en een […] staat alleen tussen twee zinsdelen
+  for (const [, x, st] of [["", pensioenXml, pensioenSt], ["", begrotingXml, begrotingSt], ["", xml, stemming], ["", mayXml, maySt], ["", plfXml, plfSt]]) {
+    for (const f of bouwStemverklaringen(x, st, {}).fracties) for (const a of [f, f.tweedeAankondiging]) if (a?.tekstFr) {
+      assert.doesNotMatch(a.tekstFr, /\[…\]\s*$/, f.afkorting); assert.match(a.tekstFr, /[.!?…»”]$/, f.afkorting);
+    }
+  }
+});
+
+test("regelversie 6: uitkomst- en oordeelzinnen tellen niet, een eigen stemzin in dezelfde zin wel; stemmoment en amendement zijn geen aankondiging", () => {
+  const f = { afkorting: "RN", naam: "Rassemblement national" };
+  const r = (z) => [...aankondigingRichtingen(z, f)];
+  assert.deepEqual(r("Ce budget ne sera pas voté."), []);
+  assert.deepEqual(r("Personne ne le votera, tant vous en avez honte !"), []);
+  assert.deepEqual(r("Ce budget est dangereux ; il mérite d’être rejeté."), []);
+  assert.deepEqual(r("Le texte sur lequel nous votons n’a plus grand-chose à voir avec celui de la commission."), []);
+  assert.deepEqual(r("Ce soir, nous ne votons pas sur la copie finale du texte."), []);
+  assert.deepEqual(r("Nous votons contre ce texte."), ["tegen"]);
+  assert.deepEqual(r("Je note que cinq de nos collègues ont eu le courage de voter en faveur de cet amendement."), ["voor"]); // de zin zelf blijft herkend; de toets hieronder wijst hem af
+  assert.match(aankondigingAfwijzing("Je note que cinq de nos collègues ont eu le courage de voter en faveur de cet amendement.", {}), /amendement/);
+  assert.deepEqual(r("À ce stade, nous ne pouvons pas voter pour ce budget.").sort(), ["onthouding", "tegen"]); // niet voor: tegen of onthouding
+  const mayUdr = bouwStemverklaringen(mayXml, maySt, {}).fracties.find((x) => x.afkorting === "UDR");
+  assert.equal(mayUdr.tekstFr, "Nous voterons cette proposition de loi, malgré son manque d’ambition."); assert.equal(mayUdr.paragraaf.aankondiging, "3623961");
+});
+
+test("regelversie 6: de opgeslagen vertalingen volgen de besluiten (volledige zinnen, taalcorrecties, geen haakjes)", () => {
+  const v = Object.values(leesVertalingen());
+  const nl = (begin) => v.find((x) => x.tekstFr.startsWith(begin))?.vertalingNl;
+  assert.match(nl("Aujourd’hui, votre budget sera largement rejeté"), /met ruime meerderheid worden verworpen/);
+  assert.match(nl("Aussi, parce que nous avons de la considération"), /of überhaupt een spel/); assert.match(nl("Aussi, parce que nous avons de la considération"), /om consequent te zijn/);
+  assert.match(nl("Le groupe UDR votera contre ce mauvais budget"), /niet waarheidsgetrouw/);
+  assert.match(nl("Nous voterons cette proposition de loi, malgré"), /zijn gebrek aan ambitie/);
+  assert.match(nl("Vous l’aurez compris"), /^U hebt het begrepen:/); assert.match(nl("Monsieur le ministre, vous aurez compris"), /u hebt het begrepen:/);
+  for (const x of v) assert.doesNotMatch(x.vertalingNl, /[()]/, x.vertalingNl.slice(0, 50));
+});
+
+test("weergave regelversie 6: tweede aankondiging (SOC wonen) met vertaling; knop 'Bekijk in het verslag' zonder aankondiging; legendavakje geen stem is geen leeg vakje; geen dubbele stemmingsregel", () => {
+  const dossier = leesGevalideerd("dossier-DLR5L17N54608").data;
+  const vt = voorTegen(dossier, dossier.stemmingen.lijst.find((s) => s.id === "VTANR5L17V10102"));
+  const soc = vt.groepen.flatMap((g) => g.fracties).find((f) => f.afkorting === "SOC");
+  assert.ok(soc.tweede?.vertalingNl && /onthouden/.test(soc.tweede.vertalingNl)); assert.ok(soc.vertalingNl && /Gironde/.test(soc.vertalingNl));
+  const lees = (p) => fs.readFileSync(new URL("../" + p, import.meta.url), "utf8");
+  const css = lees("app/dossier.css"), scherm = lees("app/components/VoorTegen.js");
+  assert.match(css, /\.zonderaank > summary \.knop:before \{ content: "Bekijk in het verslag"/);
+  assert.match(css, /\.sw\.n, \.seg\.n \{ background: repeating-linear-gradient/); assert.doesNotMatch(css, /\.sw\.n \{ background: #fff/);
+  assert.match(scherm, /melding\.includes\(stemOpschrift\(stemming, dossier\)\)/); // de stemming staat niet nog eens als eigen regel als de melding haar al noemt
+  assert.match(scherm, /zonderaank/); assert.equal((scherm.match(/VOOR_TEGEN_AAN = false/g) ?? []).length, 1);
 });

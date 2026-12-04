@@ -563,7 +563,7 @@
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
   "stemverklaringen": {
    "VTANR5L17V217": {
-    "regelVersie": 5,
+    "regelVersie": 6,
     "verslag": {
      "id": "CRSANR5L17S2025O1N030",
      "datum": "2024-10-31",
@@ -677,17 +677,17 @@
        "id": "719930"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "Les socialistes voteront donc contre cette réforme […]",
-      "tekstFr": "Les socialistes voteront donc contre cette réforme […]",
+      "aankondiging": "Les socialistes voteront donc contre cette réforme – et vous pouvez ajouter mon nom et le nom de beaucoup d’autres ici sur la longue liste des ennemis de l’extrême droite, ceux qui ne céderont jamais rien et qui ne mentiront jamais au peuple.",
+      "tekstFr": "Les socialistes voteront donc contre cette réforme – et vous pouvez ajouter mon nom et le nom de beaucoup d’autres ici sur la longue liste des ennemis de l’extrême droite, ceux qui ne céderont jamais rien et qui ne mentiront jamais au peuple.",
       "paragraaf": {
        "aankondiging": "3547058",
        "citaat": "3547058"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3547058",
-      "vertalingNl": "De socialisten zullen dus tegen deze hervorming stemmen […]",
+      "vertalingNl": "De socialisten zullen dus tegen deze hervorming stemmen, en u mag mijn naam en de naam van velen anderen hier toevoegen aan de lange lijst van de vijanden van extreemrechts, degenen die nooit iets zullen toegeven en die het volk nooit zullen voorliegen.",
       "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "d8d8c53e805e93dd564bd30bdc1cc13d"
+      "vertalingHash": "dadb96a1e743f94c3b09e971a6293cf3"
      },
      {
       "afkorting": "DR",
@@ -735,17 +735,17 @@
        "id": "795636"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "Nous ne voterons donc pas ce non-texte […]",
-      "tekstFr": "Nous ne voterons donc pas ce non-texte […]",
+      "aankondiging": "Nous ne voterons donc pas ce non-texte, parce qu’il ment aux Français sur ses intentions, […] comme vous mentez sur l’ensemble de votre œuvre.",
+      "tekstFr": "Nous ne voterons donc pas ce non-texte, parce qu’il ment aux Français sur ses intentions, […] comme vous mentez sur l’ensemble de votre œuvre.",
       "paragraaf": {
        "aankondiging": "3547094",
        "citaat": "3547094"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3547094",
-      "vertalingNl": "Wij zullen dus niet voor deze niet-tekst stemmen […]",
+      "vertalingNl": "Wij zullen dus niet voor deze niet-tekst stemmen, omdat die de Fransen voorliegt over zijn bedoelingen, […] zoals u liegt over uw hele werk.",
       "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "f30b6aa3c24192de9092d5c8a0fe5689"
+      "vertalingHash": "2bd77c890bc45c3c9ab7ddee12583568"
      },
      {
       "afkorting": "DEM",
@@ -793,17 +793,17 @@
        "id": "794234"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "Comme de nombreux autres groupes, nous voterons contre ce texte […]",
-      "tekstFr": "Comme de nombreux autres groupes, nous voterons contre ce texte […]",
+      "aankondiging": "Comme de nombreux autres groupes, nous voterons contre ce texte, pour des raisons de fond et par responsabilité, contrairement aux collègues du NFP qui voteront contre pour des raisons politiques – afin de se réserver la primeur d’une abrogation irresponsable et délétère.",
+      "tekstFr": "Comme de nombreux autres groupes, nous voterons contre ce texte, pour des raisons de fond et par responsabilité, contrairement aux collègues du NFP qui voteront contre pour des raisons politiques – afin de se réserver la primeur d’une abrogation irresponsable et délétère.",
       "paragraaf": {
        "aankondiging": "3548160",
        "citaat": "3548160"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2025O1N030#3548160",
-      "vertalingNl": "Net als veel andere fracties zullen wij tegen deze tekst stemmen […]",
+      "vertalingNl": "Net als veel andere fracties zullen wij tegen deze tekst stemmen, om inhoudelijke redenen en uit verantwoordelijkheid, in tegenstelling tot de collega’s van het NFP die tegen zullen stemmen om politieke redenen, om zich de primeur voor te behouden van een onverantwoordelijke en schadelijke afschaffing.",
       "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "86593e94031180222cbd15392fe27f93"
+      "vertalingHash": "e584cdff655f309e50b0253b5cfc9e76"
      },
      {
       "afkorting": "LIOT",

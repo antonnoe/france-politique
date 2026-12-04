@@ -14,7 +14,7 @@ if (cmd === "ontbrekend") {
   const bekend = leesVertalingen(), uit = new Map();
   for (const cat of DOSSIER_CATALOGUS) {
     const sv = leesGevalideerd(dossierNaam(cat.id))?.data?.stemverklaringen ?? {};
-    for (const v of Object.values(sv)) for (const f of v.fracties ?? []) if (f.tekstFr && !bekend[tekstHash(f.tekstFr)]) uit.set(tekstHash(f.tekstFr), { tekstFr: f.tekstFr });
+    for (const v of Object.values(sv)) for (const f of v.fracties ?? []) for (const x of [f, f.tweedeAankondiging]) if (x?.tekstFr && !bekend[tekstHash(x.tekstFr)]) uit.set(tekstHash(x.tekstFr), { tekstFr: x.tekstFr });
   }
   console.log(JSON.stringify([...uit.values()], null, 1));
 } else if (cmd === "voeg" && bestand) {
@@ -30,7 +30,7 @@ if (cmd === "ontbrekend") {
   const uit = new Map();
   for (const cat of DOSSIER_CATALOGUS) {
     const sv = leesGevalideerd(dossierNaam(cat.id))?.data?.stemverklaringen ?? {};
-    for (const v of Object.values(sv)) for (const f of v.fracties ?? []) if (f.tekstFr) uit.set(tekstHash(f.tekstFr), { tekstFr: f.tekstFr });
+    for (const v of Object.values(sv)) for (const f of v.fracties ?? []) for (const x of [f, f.tweedeAankondiging]) if (x?.tekstFr) uit.set(tekstHash(x.tekstFr), { tekstFr: x.tekstFr });
   }
   console.log(JSON.stringify([...uit.values()], null, 1));
 } else { console.error("gebruik: ontbrekend | alle | voeg <bestand> | vervang <bestand>"); process.exit(1); }

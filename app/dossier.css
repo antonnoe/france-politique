@@ -173,7 +173,7 @@ main.fpmain { max-width: 1180px; margin: 0 auto; padding: 8px 32px 40px; }
 .art493, .art493-regel { background: #fbf6ea; border-left: 3px solid #95631b; padding: 8px 12px; border-radius: 8px; font-size: 14px; line-height: 1.5; margin: 8px 0 0; }
 .art493-regel { display: block; }
 .begrippen.woorden { margin-top: 12px; }
-.sw.n { background: #fff; box-shadow: inset 0 0 0 1px #9d9391; }
+.sw.n, .seg.n { background: repeating-linear-gradient(135deg, #cfc8c6 0 3px, #ece7e5 3px 6px); box-shadow: inset 0 0 0 1px #9d9391; } /* gestreept grijs: geen leeg selectievakje */
 .terugbalk a.dossierterug { min-height: 40px; border-top: 1px solid #f0e9e8; font-size: 14px; }
 .citaat .geenletterlijk { background: #fff; border: 1px dashed #95631b; border-radius: 8px; padding: 6px 10px; }
 .citaat .frans { margin: 6px 0; } .citaat .frans > summary { cursor: pointer; font-weight: 700; color: #800000; min-height: 36px; display: flex; align-items: center; }
@@ -199,6 +199,9 @@ main.fpmain { max-width: 1180px; margin: 0 auto; padding: 8px 32px 40px; }
 .citaat.fr-uitklap > summary .knop { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
 .citaat.fr-uitklap > summary .knop:before { content: "Lees de verklaring"; display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 2px solid #800000; border-radius: 999px; color: #800000; font: 700 13.5px Mulish, sans-serif; white-space: nowrap; background: #fff; }
 .citaat.fr-uitklap[open] > summary .knop:before { content: "Sluiten"; background: #800000; color: #fff; }
+.citaat.fr-uitklap.zonderaank > summary .knop:before { content: "Bekijk in het verslag"; }
+.citaat.fr-uitklap.zonderaank[open] > summary .knop:before { content: "Sluiten"; }
+.citaat .tweede { margin-top: 10px; padding-top: 8px; border-top: 1px solid #f0e9e8; }
 .citaat .frans > summary { list-style: none; }
 .citaat .frans > summary::-webkit-details-marker { display: none; }
 .citaat .frans > summary .knop2 { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 2px solid #800000; border-radius: 999px; color: #800000; font: 700 13.5px Mulish, sans-serif; background: #fff; }

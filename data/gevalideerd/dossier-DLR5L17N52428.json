@@ -14822,7 +14822,7 @@
   "stemverklaringenBronversie": "Fri, 04 Dec 2026 03:05:39 GMT",
   "stemverklaringen": {
    "VTANR5L17V4241": {
-    "regelVersie": 5,
+    "regelVersie": 6,
     "verslag": {
      "id": "CRSANR5L17S2026O1N066",
      "datum": "2025-11-21",
@@ -14835,29 +14835,27 @@
       "naam": "Rassemblement National",
       "fractieInStemming": true,
       "richting": "tegen",
-      "letterlijkeStemaankondiging": true,
-      "citaatSoort": "stemaankondiging",
-      "aangekondigd": [
-       "tegen"
-      ],
-      "komtOvereenMetStemming": true,
-      "opmerkingNl": null,
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "geen-aankondiging",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging gevonden; lees het betoog in het verslag.",
       "spreker": {
        "naam": "M. Jean-Philippe Tanguy",
        "id": "795778"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "Ce budget ne sera pas voté.",
-      "tekstFr": "Ce budget ne sera pas voté.",
+      "aankondiging": null,
+      "tekstFr": null,
       "paragraaf": {
-       "aankondiging": "3938182",
-       "citaat": "3938182"
+       "aankondiging": null,
+       "citaat": "3938156"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938182",
-      "vertalingNl": "Deze begroting wordt niet aangenomen.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938156",
+      "vertalingNl": null,
       "toelichtingNl": null,
-      "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "f31a0dbf0dfc59cd2471bad67c559bdb"
+      "vertalingBron": null,
+      "vertalingHash": null
      },
      {
       "afkorting": "EPR",
@@ -14867,6 +14865,7 @@
       "letterlijkeStemaankondiging": true,
       "citaatSoort": "stemaankondiging",
       "aangekondigd": [
+       "tegen",
        "onthouding"
       ],
       "komtOvereenMetStemming": true,
@@ -14876,46 +14875,44 @@
        "id": "795664"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "Pour toutes ces raisons, nous nous abstiendrons.",
-      "tekstFr": "Pour toutes ces raisons, nous nous abstiendrons.",
+      "aankondiging": "À ce stade, nous ne pouvons pas voter pour ce budget.",
+      "tekstFr": "À ce stade, nous ne pouvons pas voter pour ce budget.",
       "paragraaf": {
-       "aankondiging": "3938197",
-       "citaat": "3938197"
+       "aankondiging": "3938192",
+       "citaat": "3938192"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938197",
-      "vertalingNl": "Om al deze redenen zullen wij ons onthouden.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938192",
+      "vertalingNl": "Op dit moment kunnen wij niet voor deze begroting stemmen.",
       "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "ca564d1257c8885fcc8cdd134bc1ff99"
+      "vertalingHash": "22c30ca1a9a18b7e0a710db1cb20a835"
      },
      {
       "afkorting": "LFI-NFP",
       "naam": "La France insoumise - Nouveau Front Populaire",
       "fractieInStemming": true,
       "richting": "tegen",
-      "letterlijkeStemaankondiging": true,
-      "citaatSoort": "stemaankondiging",
-      "aangekondigd": [
-       "tegen"
-      ],
-      "komtOvereenMetStemming": true,
-      "opmerkingNl": null,
+      "letterlijkeStemaankondiging": false,
+      "citaatSoort": "geen-aankondiging",
+      "aangekondigd": [],
+      "komtOvereenMetStemming": null,
+      "opmerkingNl": "Geen letterlijke stemaankondiging gevonden; lees het betoog in het verslag.",
       "spreker": {
        "naam": "Mme Mathilde Feld",
        "id": "841251"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "Ce budget est dangereux ; il mérite d’être rejeté.",
-      "tekstFr": "Ce budget est dangereux ; il mérite d’être rejeté.",
+      "aankondiging": null,
+      "tekstFr": null,
       "paragraaf": {
-       "aankondiging": "3938199",
+       "aankondiging": null,
        "citaat": "3938199"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938199",
-      "vertalingNl": "Deze begroting is gevaarlijk; ze verdient het om te worden verworpen.",
+      "vertalingNl": null,
       "toelichtingNl": null,
-      "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "39b73d3935c82c4dc54440456692d8c4"
+      "vertalingBron": null,
+      "vertalingHash": null
      },
      {
       "afkorting": "SOC",
@@ -14992,17 +14989,17 @@
        "id": "841223"
       },
       "aantalInterventiesVanGroep": 1,
-      "aankondiging": "Conscients de la responsabilité qui est la nôtre, nous voterons contre ce texte, tout en appelant le gouvernement et ceux qui le soutiennent à prendre également conscience de la gravité de la situation – à se ressaisir.",
-      "tekstFr": "Conscients de la responsabilité qui est la nôtre, nous voterons contre ce texte, tout en appelant le gouvernement et ceux qui le soutiennent à prendre également conscience de la gravité de la situation – à se ressaisir.",
+      "aankondiging": "Sans suspense, le groupe Écologiste et social s’opposera à la première partie du projet de loi de finances, […] ayant dorénavant la certitude d’un rejet large, quasi unanime, qui constitue lui-même l’expression d’un échec aux causes diverses.",
+      "tekstFr": "Sans suspense, le groupe Écologiste et social s’opposera à la première partie du projet de loi de finances, […] ayant dorénavant la certitude d’un rejet large, quasi unanime, qui constitue lui-même l’expression d’un échec aux causes diverses.",
       "paragraaf": {
-       "aankondiging": "3938274",
-       "citaat": "3938274"
+       "aankondiging": "3938262",
+       "citaat": "3938262"
       },
-      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938274",
-      "vertalingNl": "Bewust van onze verantwoordelijkheid zullen wij tegen deze tekst stemmen, terwijl wij de regering en degenen die haar steunen oproepen zich ook bewust te worden van de ernst van de situatie en zich te herpakken.",
+      "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3938262",
+      "vertalingNl": "Zonder spanning zal de fractie Écologiste et social zich verzetten tegen het eerste deel van het wetsontwerp op de begroting, […] met voortaan de zekerheid van een brede, bijna unanieme verwerping, die zelf de uitdrukking is van een mislukking met uiteenlopende oorzaken.",
       "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
-      "vertalingHash": "2d999ff55f2f6e84f70897a4702b0723"
+      "vertalingHash": "8ee208d9c4913bf7f039eb07ecf87ecd"
      },
      {
       "afkorting": "DEM",
@@ -15034,7 +15031,7 @@
        "citaat": "3937852"
       },
       "verslagUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N066#3937852",
-      "vertalingNl": "Daarom, omdat wij respect hebben voor het parlementaire werk, dat van iedereen, en omdat wij niet denken dat het een spel van poses is, noch een spel in het algemeen, zullen wij ons uit consequentie en uit verantwoordelijkheid onthouden.",
+      "vertalingNl": "Daarom, omdat wij respect hebben voor het parlementaire werk, dat van iedereen, en omdat wij niet denken dat het gaat om een spel van poses of überhaupt een spel, zullen wij ons, om consequent te zijn en uit verantwoordelijkheid, onthouden.",
       "toelichtingNl": null,
       "vertalingBron": "Claude, Franse tekst is leidend",
       "vertalingHash": "9e61b185dbac3d377e8067d8cd59d943"
