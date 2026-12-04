@@ -1,13 +1,12 @@
 "use client";
 // Nieuwsberichten met herkenbare contextlinks naar de kennisbank.
-import { institutions, glossary } from "../../lib/knowledge.mjs";
+import { contextItemsVoor } from "../../lib/context/koppeling.mjs";
 import { Source } from "./Bron.js";
-import { date, normal } from "./hulp.js";
+import { date } from "./hulp.js";
 
-/** Links naar instituties of begrippen die letterlijk in kop of samenvatting voorkomen. */
-const cardLinks = (n) => [...institutions, ...glossary]
-  .filter(i => [i.fr, i.title].filter(s => s.length > 4).some(s => normal(n.title + " " + n.summary).includes(normal(s))))
-  .map(i => <a key={i.id} href={"#" + (institutions.includes(i) ? "instituties" : "abc") + "/" + i.id}>{i.title}</a>);
+/** Links naar instituties of begrippen die met een volledige term uit het register in kop of samenvatting staan. */
+const cardLinks = (n) => contextItemsVoor(n.title + " " + n.summary)
+  .map(i => <a key={i.id} href={i.bestemming.slice(1)}>{i.titel}</a>);
 
 export default function NewsList({ items }) {
   return items.map(n => <article className="panel news" key={n.id}>
