@@ -15,7 +15,7 @@ test("standMelding: leeg zonder veld, tekst en kort label met veld", () => {
 
 test("onderwerpZin en stemKop: zonder veld het opschrift, met veld Stemming over ...", () => {
   const d = begroting(), s = hoofdStemmingen(d)[0];
-  assert.equal(stemKop(s, d), s.opschriftNl);
+  assert.equal(stemKop({ ...s, onderwerpNl: null }, d), s.opschriftNl);
   assert.equal(stemKop({ ...s, onderwerpNl: "Stemming over het eerste deel van het wetsontwerp." }, d), "Stemming over het eerste deel van het wetsontwerp");
   assert.equal(onderwerpZin({ onderwerpNl: "Het eerste deel" }), "het eerste deel");
   assert.equal(onderwerpZin({}), "");
