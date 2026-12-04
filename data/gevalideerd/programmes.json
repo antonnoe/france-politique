@@ -1,8 +1,8 @@
 {
  "naam": "programmes",
  "bron": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
- "gecontroleerdOp": "2026-12-03T16:21:33.787Z",
- "geldigheidsdatum": "2026-11-30",
+ "gecontroleerdOp": "2026-12-04T03:30:50.722Z",
+ "geldigheidsdatum": "2026-12-03",
  "data": {
   "columns": [
    "identifiant_candidat",
@@ -26,16 +26,16 @@
     "candidat": "Anasse Kazib",
     "parti": "Révolution permanente",
     "candidature": "déclarée",
-    "statut_programme": "aucun",
-    "titre_programme": "",
+    "statut_programme": "premieres-propositions",
+    "titre_programme": "Notre programme — premières mesures (programme 2027 en cours d'élaboration) et dépliant de campagne « Faire entendre la voix de notre classe »",
     "publie_le": "",
-    "adresse_programme": "",
-    "format": "",
+    "adresse_programme": "https://anasse2027.fr/programme",
+    "format": "site et PDF (dépliant de 4 pages)",
     "publication_annoncee": "",
-    "source_url": "",
+    "source_url": "https://anasse2027.fr/programme",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/anasse-kazib",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "antoine-mikolajczak",
@@ -51,7 +51,7 @@
     "source_url": "https://parti-equinoxe.fr/programme-2027/",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/antoine-mikolajczak",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "bernard-cazeneuve",
@@ -67,7 +67,7 @@
     "source_url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/bernard-cazeneuve",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "bruno-retailleau",
@@ -81,9 +81,9 @@
     "format": "site",
     "publication_annoncee": "",
     "source_url": "https://www.avecretailleau.fr/projet",
-    "analyse_swipe_your_president": "",
+    "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/bruno-retailleau",
     "page_candidat": "https://swipeyourpresident.com/candidats/bruno-retailleau",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "clara-egger",
@@ -99,7 +99,7 @@
     "source_url": "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/",
     "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/clara-egger",
     "page_candidat": "https://swipeyourpresident.com/candidats/clara-egger",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "david-lisnard",
@@ -115,7 +115,7 @@
     "source_url": "https://www.unenouvelleenergie.fr/notre-programme/",
     "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/david-lisnard",
     "page_candidat": "https://swipeyourpresident.com/candidats/david-lisnard",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "delphine-batho",
@@ -131,7 +131,7 @@
     "source_url": "https://www.delphinebatho.fr/la-politique-de-la-beaute-une-nouvelle-ecologie/",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/delphine-batho",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "dominique-de-villepin",
@@ -147,7 +147,7 @@
     "source_url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
     "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/dominique-de-villepin",
     "page_candidat": "https://swipeyourpresident.com/candidats/dominique-de-villepin",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "edouard-philippe",
@@ -163,7 +163,7 @@
     "source_url": "https://www.edouardphilippe.fr/programme",
     "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/edouard-philippe",
     "page_candidat": "https://swipeyourpresident.com/candidats/edouard-philippe",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "eric-zemmour",
@@ -176,10 +176,10 @@
     "adresse_programme": "",
     "format": "",
     "publication_annoncee": "",
-    "source_url": "https://www.parti-reconquete.fr",
+    "source_url": "https://leprogrammepourlafrance.fr/",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/eric-zemmour",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "fabien-roussel",
@@ -195,7 +195,7 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/fabien-roussel",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "florian-philippot",
@@ -208,10 +208,10 @@
     "adresse_programme": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
     "format": "PDF (livret du mouvement, page « Projet pour la France » des Patriotes)",
     "publication_annoncee": "",
-    "source_url": "https://les-patriotes.fr/projet-pour-la-france/",
+    "source_url": "https://les-patriotes.fr/projetpourlafrance/",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/florian-philippot",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "francis-lalanne",
@@ -227,7 +227,7 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/francis-lalanne",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "francois-asselineau",
@@ -243,7 +243,7 @@
     "source_url": "https://upr.fr/notre-programme",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/francois-asselineau",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "gabriel-attal",
@@ -251,15 +251,15 @@
     "parti": "Renaissance",
     "candidature": "déclarée",
     "statut_programme": "premieres-propositions",
-    "titre_programme": "Mes engagements pour la France — mes chantiers capitaux",
+    "titre_programme": "Prenons un temps d'avance — Ma vision pour la France",
     "publie_le": "",
     "adresse_programme": "https://attalpresident.fr/programme",
-    "format": "site",
+    "format": "site et livret",
     "publication_annoncee": "",
     "source_url": "https://attalpresident.fr/programme",
-    "analyse_swipe_your_president": "",
+    "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/gabriel-attal",
     "page_candidat": "https://swipeyourpresident.com/candidats/gabriel-attal",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "gilles-platret",
@@ -275,7 +275,7 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/gilles-platret",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "jean-luc-melenchon",
@@ -291,7 +291,7 @@
     "source_url": "https://lafranceinsoumise.fr/2026/11/02/avenir-en-commun-nouvelle-france/",
     "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/jean-luc-melenchon",
     "page_candidat": "https://swipeyourpresident.com/candidats/jean-luc-melenchon",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "juan-branco",
@@ -307,7 +307,7 @@
     "source_url": "https://ruches.org/le-projet",
     "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/juan-branco",
     "page_candidat": "https://swipeyourpresident.com/candidats/juan-branco",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "marine-le-pen",
@@ -323,7 +323,7 @@
     "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/marine-le-pen",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "marine-tondelier",
@@ -339,7 +339,7 @@
     "source_url": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne",
     "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/marine-tondelier",
     "page_candidat": "https://swipeyourpresident.com/candidats/marine-tondelier",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "natacha-polony",
@@ -355,7 +355,7 @@
     "source_url": "https://natachapolony2027.fr",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/natacha-polony",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "nathalie-arthaud",
@@ -371,7 +371,7 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/nathalie-arthaud",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "nicolas-dupont-aignan",
@@ -387,7 +387,7 @@
     "source_url": "https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "raphael-glucksmann",
@@ -403,7 +403,7 @@
     "source_url": "https://glucks2027.fr/revolution-ecologique/",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/raphael-glucksmann",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "selma-labib",
@@ -419,7 +419,7 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/selma-labib",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "teddy-riner",
@@ -435,7 +435,7 @@
     "source_url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/teddy-riner",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    },
    {
     "identifiant_candidat": "xavier-bertrand",
@@ -451,10 +451,10 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/xavier-bertrand",
-    "verifie_le": "2026-11-23"
+    "verifie_le": "2026-11-30"
    }
   ],
-  "updated": "2026-11-30T06:21:47.264000+00:00",
+  "updated": "2026-12-03T21:58:01.376000+00:00",
   "licence": "Licence Ouverte 2.0"
  }
 }

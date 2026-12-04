@@ -1,8 +1,8 @@
 {
  "naam": "candidates",
  "bron": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
- "gecontroleerdOp": "2026-12-03T16:21:33.304Z",
- "geldigheidsdatum": "2026-11-30",
+ "gecontroleerdOp": "2026-12-04T03:30:50.169Z",
+ "geldigheidsdatum": "2026-12-03",
  "data": {
   "columns": [
    "candidat",
@@ -161,7 +161,7 @@
     "famille_politique": "Le centre et l'héritage macroniste",
     "wikidata": "Q3579995",
     "annee_de_naissance": "1970",
-    "positions_sourcees": "68",
+    "positions_sourcees": "69",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/edouard-philippe"
    },
@@ -273,7 +273,7 @@
     "famille_politique": "Le centre et l'héritage macroniste",
     "wikidata": "Q30339350",
     "annee_de_naissance": "1989",
-    "positions_sourcees": "72",
+    "positions_sourcees": "75",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/gabriel-attal"
    },
@@ -347,8 +347,8 @@
     "parti": "Parti socialiste",
     "sigle": "PS",
     "statut": "retiré",
-    "etat_de_la_candidature": "Le PS a désigné Raphaël Glucksmann le 11 octobre 2026",
-    "date_etat": "2026-10-11",
+    "etat_de_la_candidature": "Candidature retirée le 3 décembre 2026 au profit de Raphaël Glucksmann",
+    "date_etat": "2026-12-03",
     "precision_date_etat": "jour",
     "famille_politique": "",
     "wikidata": "",
@@ -395,8 +395,8 @@
     "parti": "Les Écologistes",
     "sigle": "Écologistes",
     "statut": "candidature pressentie",
-    "etat_de_la_candidature": "Candidate des Écologistes, à faire valider par le vote des militants le 13 décembre 2026",
-    "date_etat": "2026-12-13",
+    "etat_de_la_candidature": "Accord avec LFI derrière Jean-Luc Mélenchon annoncé le 30 novembre 2026, soumis au vote des militants des Écologistes (résultat le 13 décembre 2026)",
+    "date_etat": "2026-11-30",
     "precision_date_etat": "jour",
     "famille_politique": "Les écologistes",
     "wikidata": "Q29917987",
@@ -566,7 +566,7 @@
     "page_candidat": "https://swipeyourpresident.com/candidats/xavier-bertrand"
    }
   ],
-  "updated": "2026-11-30T06:20:32.145000+00:00",
+  "updated": "2026-12-03T21:57:04.674000+00:00",
   "licence": "Licence Ouverte 2.0"
  }
 }
