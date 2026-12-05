@@ -1,0 +1,5183 @@
+{
+ "naam": "deputies",
+ "bron": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
+ "gecontroleerdOp": "2026-12-05T03:29:34.268Z",
+ "geldigheidsdatum": "2026-12-04",
+ "data": {
+  "rows": [
+   {
+    "id": "841729",
+    "name": "Abdelkader Lahmar",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "7",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "267780",
+    "name": "Agnès Firmin Le Bodo",
+    "region": "Normandie",
+    "department": "Seine-Maritime",
+    "district": "7",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "759832",
+    "name": "Agnès Pannier-Runacher",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "1008",
+    "name": "Alain David",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "4",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "793342",
+    "name": "Alexandra Martin (Alpes-Maritimes)",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-Maritimes",
+    "district": "8",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "793944",
+    "name": "Alexandra Martin (Gironde)",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841067",
+    "name": "Alexandre Allegret-Pilot",
+    "region": "Occitanie",
+    "department": "Gard",
+    "district": "5",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "840135",
+    "name": "Alexandre Dufosset",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "18",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794590",
+    "name": "Alexandre Loubet",
+    "region": "Grand Est",
+    "department": "Moselle",
+    "district": "7",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794994",
+    "name": "Alexandre Portier",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "9",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "794570",
+    "name": "Alexandre Sabatou",
+    "region": "Hauts-de-France",
+    "department": "Oise",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "721210",
+    "name": "Alexis Corbière",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "7",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "794030",
+    "name": "Alexis Jolly",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Isère",
+    "district": "6",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "857021",
+    "name": "Alim Latrèche",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Isère",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841151",
+    "name": "Alix Fruchon",
+    "region": "Centre-Val de Loire",
+    "department": "Indre",
+    "district": "2",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "795200",
+    "name": "Alma Dufour",
+    "region": "Normandie",
+    "department": "Seine-Maritime",
+    "district": "4",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "842155",
+    "name": "Aly Diouara",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "5",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "721004",
+    "name": "Amélia Lakrafi",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "10",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841657",
+    "name": "Anaïs Belouassa-Cherifi",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "794894",
+    "name": "Anaïs Sabatini",
+    "region": "Occitanie",
+    "department": "Pyrénées-Orientales",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "842279",
+    "name": "Anchya Bamana",
+    "region": "Mayotte",
+    "department": "Mayotte",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794106",
+    "name": "Andrée Taurinya",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Loire",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "794130",
+    "name": "Andy Kerbrat",
+    "region": "Pays de la Loire",
+    "department": "Loire-Atlantique",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "793230",
+    "name": "Angélique Ranc",
+    "region": "Grand Est",
+    "department": "Aube",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794270",
+    "name": "Anna Pic",
+    "region": "Normandie",
+    "department": "Manche",
+    "district": "4",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "719388",
+    "name": "Annaïg Le Meur",
+    "region": "Bretagne",
+    "department": "Finistère",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "805166",
+    "name": "Anne Bergantz",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "2",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "721024",
+    "name": "Anne Genetet",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "11",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "842255",
+    "name": "Anne Sicard",
+    "region": "Ile-de-France",
+    "department": "Val-d'Oise",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793744",
+    "name": "Anne Stambach-Terrenoir",
+    "region": "Occitanie",
+    "department": "Haute-Garonne",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "795026",
+    "name": "Anne-Cécile Violland",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Haute-Savoie",
+    "district": "5",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "774954",
+    "name": "Anne-Laure Blin",
+    "region": "Pays de la Loire",
+    "department": "Maine-et-Loire",
+    "district": "3",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "841927",
+    "name": "Anne-Sophie Ronceret",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "10",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "722102",
+    "name": "Annie Vidal",
+    "region": "Normandie",
+    "department": "Seine-Maritime",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841487",
+    "name": "Anthony Boulogne",
+    "region": "Grand Est",
+    "department": "Meurthe-et-Moselle",
+    "district": "6",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794330",
+    "name": "Anthony Brosse",
+    "region": "Centre-Val de Loire",
+    "department": "Loiret",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841605",
+    "name": "Antoine Golliot",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "5",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795746",
+    "name": "Antoine Léaument",
+    "region": "Ile-de-France",
+    "department": "Essonne",
+    "district": "10",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "878242",
+    "name": "Antoine Valentin",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Haute-Savoie",
+    "district": "3",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "794118",
+    "name": "Antoine Vermorel",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Loire",
+    "district": "5",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "794946",
+    "name": "Antoine Villedieu",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Haute-Saône",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841885",
+    "name": "Arnaud Bonnet",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "8",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "795672",
+    "name": "Arnaud Le Gall",
+    "region": "Ile-de-France",
+    "department": "Val-d'Oise",
+    "district": "9",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841845",
+    "name": "Arnaud Saint-Martin",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841091",
+    "name": "Arnaud Simion",
+    "region": "Occitanie",
+    "department": "Haute-Garonne",
+    "district": "6",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "793394",
+    "name": "Arthur Delaporte",
+    "region": "Normandie",
+    "department": "Calvados",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "793214",
+    "name": "Audrey Abadie-Amiel",
+    "region": "Occitanie",
+    "department": "Ariège",
+    "district": "2",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "841621",
+    "name": "Auguste Evrard",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "8",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795164",
+    "name": "Aurélie Trouvé",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "9",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841761",
+    "name": "Aurélien Dutremble",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Saône-et-Loire",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841515",
+    "name": "Aurélien Le Coq",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "720100",
+    "name": "Aurélien Pradié",
+    "region": "Occitanie",
+    "department": "Lot",
+    "district": "1",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "826635",
+    "name": "Aurélien Rousseau",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "7",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795982",
+    "name": "Aurélien Saintoul",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "11",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "720952",
+    "name": "Aurélien Taché",
+    "region": "Ile-de-France",
+    "department": "Val-d'Oise",
+    "district": "10",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "842263",
+    "name": "Ayda Hadizadeh",
+    "region": "Ile-de-France",
+    "department": "Val-d'Oise",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "796090",
+    "name": "Aymeric Caron",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "18",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "840983",
+    "name": "Bartolomé Lenoir",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Creuse",
+    "district": "1",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "720846",
+    "name": "Bastien Lachaud",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "6",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "795730",
+    "name": "Bastien Marchive",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Deux-Sèvres",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "842211",
+    "name": "Béatrice Bellay",
+    "region": "Martinique",
+    "department": "Martinique",
+    "district": "3",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "721844",
+    "name": "Béatrice Piron",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "3",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "795410",
+    "name": "Béatrice Roullaud",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "6",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "720362",
+    "name": "Belkhir Belhaddad",
+    "region": "Grand Est",
+    "department": "Moselle",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "796118",
+    "name": "Bénédicte Auzanot",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Vaucluse",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "722382",
+    "name": "Benjamin Dirx",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Saône-et-Loire",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "795636",
+    "name": "Benjamin Lucas-Lundy",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "8",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "840997",
+    "name": "Benoît Biteau",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Charente-Maritime",
+    "district": "2",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "842183",
+    "name": "Benoît Blanchard",
+    "region": "Ile-de-France",
+    "department": "Val-d'Oise",
+    "district": "4",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "841135",
+    "name": "Benoit Gilhet",
+    "region": "Occitanie",
+    "department": "Hérault",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795334",
+    "name": "Benoît Larrouquis",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "842037",
+    "name": "Bérenger Cernon",
+    "region": "Ile-de-France",
+    "department": "Essonne",
+    "district": "8",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "840701",
+    "name": "Bernard Chaix",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-Maritimes",
+    "district": "3",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "840107",
+    "name": "Bernard Chaumeil",
+    "region": "Occitanie",
+    "department": "Hérault",
+    "district": "7",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "719032",
+    "name": "Bertrand Bouyx",
+    "region": "Normandie",
+    "department": "Calvados",
+    "district": "5",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "720190",
+    "name": "Bertrand Sorre",
+    "region": "Normandie",
+    "department": "Manche",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "721336",
+    "name": "Blandine Brocard",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "5",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "841713",
+    "name": "Boris Tavernier",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "2",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "719930",
+    "name": "Boris Vallaud",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Landes",
+    "district": "3",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "643184",
+    "name": "Brigitte Klinkert",
+    "region": "Grand Est",
+    "department": "Haut-Rhin",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "720446",
+    "name": "Brigitte Liso",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "4",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "720822",
+    "name": "Bruno Bilde",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "12",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "840159",
+    "name": "Bruno Clavet",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "722284",
+    "name": "Bruno Fuchs",
+    "region": "Grand Est",
+    "department": "Haut-Rhin",
+    "district": "6",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "795616",
+    "name": "Carlos Martens Bilongo",
+    "region": "Ile-de-France",
+    "department": "Val-d'Oise",
+    "district": "8",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "721612",
+    "name": "Carole Guillerm",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "12",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "793548",
+    "name": "Caroline Colombier",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Charente",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794670",
+    "name": "Caroline Parmentier",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "9",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795046",
+    "name": "Caroline Yadan",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "8",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841059",
+    "name": "Catherine Dellong Meng",
+    "region": "Occitanie",
+    "department": "Gard",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "840947",
+    "name": "Catherine Hervieu",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Côte-d'Or",
+    "district": "2",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "795954",
+    "name": "Catherine Ibled",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "13",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841981",
+    "name": "Catherine Rimbert",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Vaucluse",
+    "district": "5",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "721750",
+    "name": "Céline Calvez",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841853",
+    "name": "Céline Hervieu",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "11",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841893",
+    "name": "Céline Thiébault-Martinez",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "9",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841595",
+    "name": "Cendrine Chazé",
+    "region": "Normandie",
+    "department": "Orne",
+    "district": "3",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "793528",
+    "name": "Chantal Bouloux",
+    "region": "Bretagne",
+    "department": "Côtes-d'Armor",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "643192",
+    "name": "Chantal Jourdan",
+    "region": "Normandie",
+    "department": "Orne",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841207",
+    "name": "Charles Alloncle",
+    "region": "Occitanie",
+    "department": "Hérault",
+    "district": "9",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "942",
+    "name": "Charles de Courson",
+    "region": "Grand Est",
+    "department": "Marne",
+    "district": "5",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "793980",
+    "name": "Charles Fournier",
+    "region": "Centre-Val de Loire",
+    "department": "Indre-et-Loire",
+    "district": "1",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "795528",
+    "name": "Charles Rodwell",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "794802",
+    "name": "Charles Sitzenstuhl",
+    "region": "Grand Est",
+    "department": "Bas-Rhin",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "720480",
+    "name": "Charlotte Parmentier-Lecocq",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "6",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "793322",
+    "name": "Christelle D'Intorni",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-Maritimes",
+    "district": "5",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "643104",
+    "name": "Christelle Minard",
+    "region": "Centre-Val de Loire",
+    "department": "Eure-et-Loir",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "643143",
+    "name": "Christian Baptiste",
+    "region": "Guadeloupe",
+    "department": "Guadeloupe",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "793102",
+    "name": "Christian Girard",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-de-Haute-Provence",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793780",
+    "name": "Christine Arrighi",
+    "region": "Occitanie",
+    "department": "Haute-Garonne",
+    "district": "9",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "794718",
+    "name": "Christine Engrand",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "6",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "719756",
+    "name": "Christine Le Nabour",
+    "region": "Bretagne",
+    "department": "Ille-et-Vilaine",
+    "district": "5",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "793672",
+    "name": "Christine Loir",
+    "region": "Normandie",
+    "department": "Eure",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "608172",
+    "name": "Christine Pirès Beaune",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Puy-de-Dôme",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "794434",
+    "name": "Christophe Bentz",
+    "region": "Grand Est",
+    "department": "Haute-Marne",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793772",
+    "name": "Christophe Bex",
+    "region": "Occitanie",
+    "department": "Haute-Garonne",
+    "district": "7",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "719024",
+    "name": "Christophe Blanchet",
+    "region": "Normandie",
+    "department": "Calvados",
+    "district": "4",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "794206",
+    "name": "Christophe Marion",
+    "region": "Centre-Val de Loire",
+    "department": "Loir-et-Cher",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "842147",
+    "name": "Christophe Mongardien",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "13",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "721486",
+    "name": "Christophe Naegelen",
+    "region": "Grand Est",
+    "department": "Vosges",
+    "district": "3",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "841367",
+    "name": "Christophe Proença",
+    "region": "Occitanie",
+    "department": "Lot",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795326",
+    "name": "Christopher Weissberg",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "842029",
+    "name": "Claire Lejeune",
+    "region": "Ile-de-France",
+    "department": "Essonne",
+    "district": "7",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841563",
+    "name": "Claire Marais-Beuil",
+    "region": "Hauts-de-France",
+    "department": "Oise",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "342196",
+    "name": "Claudia Rouaux",
+    "region": "Bretagne",
+    "department": "Ille-et-Vilaine",
+    "district": "3",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795310",
+    "name": "Clémence Guetté",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "588884",
+    "name": "Clémentine Autain",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "11",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "608264",
+    "name": "Colette Capdevielle",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Pyrénées-Atlantiques",
+    "district": "5",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841359",
+    "name": "Constance de Pélichy",
+    "region": "Centre-Val de Loire",
+    "department": "Loiret",
+    "district": "3",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "345722",
+    "name": "Constance Le Grip",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "6",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "840979",
+    "name": "Corentin Le Fur",
+    "region": "Bretagne",
+    "department": "Côtes-d'Armor",
+    "district": "3",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "719512",
+    "name": "Corinne Vignon",
+    "region": "Occitanie",
+    "department": "Haute-Garonne",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "794008",
+    "name": "Cyrielle Chatelain",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Isère",
+    "district": "2",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "793334",
+    "name": "Cyril Tribuiani",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-Maritimes",
+    "district": "6",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "722374",
+    "name": "Cyrille Isaac-Sibille",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "12",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "841419",
+    "name": "Damien Girard",
+    "region": "Bretagne",
+    "department": "Morbihan",
+    "district": "5",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "795422",
+    "name": "Damien Maudet",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Haute-Vienne",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "795540",
+    "name": "Daniel Grenon",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Yonne",
+    "district": "1",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "719798",
+    "name": "Daniel Labaronne",
+    "region": "Centre-Val de Loire",
+    "department": "Indre-et-Loire",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841801",
+    "name": "Danièle Carteron",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Haute-Savoie",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "721960",
+    "name": "Danièle Obono",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "17",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "719890",
+    "name": "Danielle Brulebois",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Jura",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "796018",
+    "name": "Danielle Simonnet",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "15",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "642905",
+    "name": "David Duizidou-Agest",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Pyrénées-Atlantiques",
+    "district": "3",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "841587",
+    "name": "David Magnier",
+    "region": "Hauts-de-France",
+    "department": "Oise",
+    "district": "7",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793796",
+    "name": "David Taupiac",
+    "region": "Occitanie",
+    "department": "Gers",
+    "district": "2",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "795876",
+    "name": "Davy Rimane",
+    "region": "Guyane",
+    "department": "Guyane",
+    "district": "2",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "335999",
+    "name": "Delphine Batho",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Deux-Sèvres",
+    "district": "2",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "794702",
+    "name": "Delphine Lingemann",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Puy-de-Dôme",
+    "district": "4",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "841665",
+    "name": "Denis Fégné",
+    "region": "Occitanie",
+    "department": "Hautes-Pyrénées",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "720146",
+    "name": "Denis Masséglia",
+    "region": "Pays de la Loire",
+    "department": "Maine-et-Loire",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "719404",
+    "name": "Didier Le Gac",
+    "region": "Bretagne",
+    "department": "Finistère",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "794838",
+    "name": "Didier Lemaire",
+    "region": "Grand Est",
+    "department": "Haut-Rhin",
+    "district": "3",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "795124",
+    "name": "Didier Padey",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Savoie",
+    "district": "1",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "841919",
+    "name": "Dieynaba Diop",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "9",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841993",
+    "name": "Dominique Paillat",
+    "region": "Pays de la Loire",
+    "department": "Vendée",
+    "district": "2",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "607553",
+    "name": "Dominique Potier",
+    "region": "Grand Est",
+    "department": "Meurthe-et-Moselle",
+    "district": "5",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "2940",
+    "name": "Dominique Voynet",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Doubs",
+    "district": "2",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "840175",
+    "name": "Dorine Bregman",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "7",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "840075",
+    "name": "Eddy Casterman",
+    "region": "Hauts-de-France",
+    "department": "Aisne",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "796106",
+    "name": "Édouard Bénard",
+    "region": "Normandie",
+    "department": "Seine-Maritime",
+    "district": "3",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "840745",
+    "name": "Édouard Jordan",
+    "region": "Occitanie",
+    "department": "Aude",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795762",
+    "name": "Elie Califer",
+    "region": "Guadeloupe",
+    "department": "Guadeloupe",
+    "district": "4",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "342384",
+    "name": "Élisa Martin",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Isère",
+    "district": "3",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "717161",
+    "name": "Élisabeth Borne",
+    "region": "Normandie",
+    "department": "Calvados",
+    "district": "6",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "842141",
+    "name": "Élisabeth de Maistre",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "9",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "795108",
+    "name": "Élise Leboucher",
+    "region": "Pays de la Loire",
+    "department": "Sarthe",
+    "district": "4",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "721896",
+    "name": "Elsa Faucillon",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "1",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "795998",
+    "name": "Émeline K/Bidi",
+    "region": "Réunion",
+    "department": "Réunion",
+    "district": "4",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "841377",
+    "name": "Emeline Rey-Rinchet",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Lot-et-Garonne",
+    "district": "3",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "794954",
+    "name": "Emeric Salmon",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Haute-Saône",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "721410",
+    "name": "Émilie Bonnivard",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Savoie",
+    "district": "3",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "720668",
+    "name": "Emmanuel Blairy",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841351",
+    "name": "Emmanuel Duplessy",
+    "region": "Centre-Val de Loire",
+    "department": "Loiret",
+    "district": "2",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "794786",
+    "name": "Emmanuel Fernandes",
+    "region": "Grand Est",
+    "department": "Bas-Rhin",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "840801",
+    "name": "Emmanuel Fouquart",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "13",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794114",
+    "name": "Emmanuel Mandon",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Loire",
+    "district": "3",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "842271",
+    "name": "Emmanuel Maurel",
+    "region": "Ile-de-France",
+    "department": "Val-d'Oise",
+    "district": "3",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "840849",
+    "name": "Emmanuel Riotte",
+    "region": "Centre-Val de Loire",
+    "department": "Cher",
+    "district": "3",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "793382",
+    "name": "Emmanuel Taché",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "16",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "842299",
+    "name": "Emmanuel Tjibaou",
+    "region": "Nouvelle-Calédonie",
+    "department": "Nouvelle-Calédonie",
+    "district": "2",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "841709",
+    "name": "Emmanuelle Hoffman",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "4",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "642695",
+    "name": "Éric Bothorel",
+    "region": "Bretagne",
+    "department": "Côtes-d'Armor",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "330240",
+    "name": "Éric Ciotti",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-Maritimes",
+    "district": "1",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "721202",
+    "name": "Éric Coquerel",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "642734",
+    "name": "Éric Gérard",
+    "region": "Centre-Val de Loire",
+    "department": "Eure-et-Loir",
+    "district": "3",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "642725",
+    "name": "Eric Liégeon",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Doubs",
+    "district": "5",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "795100",
+    "name": "Éric Martineau",
+    "region": "Pays de la Loire",
+    "department": "Sarthe",
+    "district": "3",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "841769",
+    "name": "Éric Michoux",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Saône-et-Loire",
+    "district": "4",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "718784",
+    "name": "Éric Pauget",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-Maritimes",
+    "district": "7",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "795466",
+    "name": "Ersilia Soudais",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "7",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "719558",
+    "name": "Erwan Balanant",
+    "region": "Bretagne",
+    "department": "Finistère",
+    "district": "8",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "841463",
+    "name": "Estelle Mercier",
+    "region": "Grand Est",
+    "department": "Meurthe-et-Moselle",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "796078",
+    "name": "Estelle Youssouffa",
+    "region": "Mayotte",
+    "department": "Mayotte",
+    "district": "1",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "610002",
+    "name": "Eva Sas",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "8",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "840829",
+    "name": "Fabrice Barusseau",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Charente-Maritime",
+    "district": "3",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "718838",
+    "name": "Fabrice Brun",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Ardèche",
+    "district": "3",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "841327",
+    "name": "Fabrice Roussel",
+    "region": "Pays de la Loire",
+    "department": "Loire-Atlantique",
+    "district": "5",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "606573",
+    "name": "Fanny Dombre Coste",
+    "region": "Occitanie",
+    "department": "Hérault",
+    "district": "3",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795588",
+    "name": "Farida Amrani",
+    "region": "Ile-de-France",
+    "department": "Essonne",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "795156",
+    "name": "Fatiha Keloua Hachi",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "8",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "794470",
+    "name": "Félicie Gérard",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "7",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "794418",
+    "name": "Florence Goulet",
+    "region": "Grand Est",
+    "department": "Meuse",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841813",
+    "name": "Florence Herouin-Léautey",
+    "region": "Normandie",
+    "department": "Seine-Maritime",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "840869",
+    "name": "Florence Joubert",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Dordogne",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793432",
+    "name": "Franck Allisio",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "12",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "719118",
+    "name": "François Cormier-Bouligeon",
+    "region": "Centre-Val de Loire",
+    "department": "Cher",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "794234",
+    "name": "François Gernigon",
+    "region": "Pays de la Loire",
+    "department": "Maine-et-Loire",
+    "district": "1",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "1654",
+    "name": "François Hollande",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Corrèze",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "719778",
+    "name": "François Jolivet",
+    "region": "Centre-Val de Loire",
+    "department": "Indre",
+    "district": "1",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "793756",
+    "name": "François Piquemal",
+    "region": "Occitanie",
+    "department": "Haute-Garonne",
+    "district": "4",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "722142",
+    "name": "François Ruffin",
+    "region": "Hauts-de-France",
+    "department": "Somme",
+    "district": "1",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "841047",
+    "name": "François-Xavier Ceccoli",
+    "region": "Corse",
+    "department": "Haute-Corse",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "794798",
+    "name": "Françoise Buffet",
+    "region": "Grand Est",
+    "department": "Bas-Rhin",
+    "district": "4",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "795258",
+    "name": "Frantz Gumbs",
+    "region": "Saint-Barthélemy et Saint-Martin",
+    "department": "Saint-Barthélemy et Saint-Martin",
+    "district": "1",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "793246",
+    "name": "Frédéric Falcon",
+    "region": "Occitanie",
+    "department": "Aude",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "796010",
+    "name": "Frédéric Maillot",
+    "region": "Réunion",
+    "department": "Réunion",
+    "district": "6",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "721182",
+    "name": "Frédéric Petit",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "7",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "795350",
+    "name": "Frédéric Valletoux",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "2",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "841479",
+    "name": "Frédéric Weber",
+    "region": "Grand Est",
+    "department": "Meurthe-et-Moselle",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841575",
+    "name": "Frédéric-Pierre Vos",
+    "region": "Hauts-de-France",
+    "department": "Oise",
+    "district": "5",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "719272",
+    "name": "Frédérique Meunier",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Corrèze",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "722190",
+    "name": "Gabriel Attal",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "10",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "840067",
+    "name": "Gabriel Tomatis",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-Maritimes",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "842187",
+    "name": "Gabrielle Cathala",
+    "region": "Ile-de-France",
+    "department": "Val-d'Oise",
+    "district": "6",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "842073",
+    "name": "Gaëtan Dussausaye",
+    "region": "Grand Est",
+    "department": "Vosges",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "719914",
+    "name": "Geneviève Darrieussecq",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Landes",
+    "district": "1",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "720256",
+    "name": "Géraldine Bannier",
+    "region": "Pays de la Loire",
+    "department": "Mayenne",
+    "district": "2",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "793592",
+    "name": "Géraldine Grangier",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Doubs",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "774958",
+    "name": "Gérard Leseul",
+    "region": "Normandie",
+    "department": "Seine-Maritime",
+    "district": "5",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "840809",
+    "name": "Gérault Verny",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "14",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "793290",
+    "name": "Gisèle Lelouis",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "719338",
+    "name": "Graziella Melchior",
+    "region": "Bretagne",
+    "department": "Finistère",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "842001",
+    "name": "Guillaume Bigot",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Territoire de Belfort",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "840143",
+    "name": "Guillaume Florquin",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "20",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "333285",
+    "name": "Guillaume Garot",
+    "region": "Pays de la Loire",
+    "department": "Mayenne",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "721296",
+    "name": "Guillaume Gouffier Valente",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "6",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "719372",
+    "name": "Guillaume Kasbarian",
+    "region": "Centre-Val de Loire",
+    "department": "Eure-et-Loir",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "793736",
+    "name": "Hadrien Clouet",
+    "region": "Occitanie",
+    "department": "Haute-Garonne",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841183",
+    "name": "Hanane Mansouri",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Isère",
+    "district": "8",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "794354",
+    "name": "Hélène Laporte",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Lot-et-Garonne",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793452",
+    "name": "Hendrik Davi",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "5",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "793992",
+    "name": "Henri Alfandari",
+    "region": "Centre-Val de Loire",
+    "department": "Indre-et-Loire",
+    "district": "3",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "642988",
+    "name": "Hervé de Lépinau",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Vaucluse",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "340343",
+    "name": "Hervé Saulignac",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Ardèche",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "793508",
+    "name": "Hubert Brigand",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Côte-d'Or",
+    "district": "4",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "794830",
+    "name": "Hubert Ott",
+    "region": "Grand Est",
+    "department": "Haut-Rhin",
+    "district": "2",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "721816",
+    "name": "Ian Boucard",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Territoire de Belfort",
+    "district": "1",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "794938",
+    "name": "Idir Boumertit",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "14",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "794854",
+    "name": "Iñaki Echaniz",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Pyrénées-Atlantiques",
+    "district": "4",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "796046",
+    "name": "Isabelle Delyon",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Var",
+    "district": "7",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "720552",
+    "name": "Isabelle Rauch",
+    "region": "Grand Est",
+    "department": "Moselle",
+    "district": "9",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "774960",
+    "name": "Isabelle Santiago",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "9",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841107",
+    "name": "Jacques Oberti",
+    "region": "Occitanie",
+    "department": "Haute-Garonne",
+    "district": "10",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841543",
+    "name": "Jean Bodart",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "13",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "721584",
+    "name": "Jean Terlier",
+    "region": "Occitanie",
+    "department": "Tarn",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "267318",
+    "name": "Jean-Carles Grelier",
+    "region": "Pays de la Loire",
+    "department": "Sarthe",
+    "district": "5",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "794154",
+    "name": "Jean-Claude Raux",
+    "region": "Pays de la Loire",
+    "department": "Loire-Atlantique",
+    "district": "6",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "795136",
+    "name": "Jean-François Coulomme",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Savoie",
+    "district": "4",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "719528",
+    "name": "Jean-François Portarrieu",
+    "region": "Occitanie",
+    "department": "Haute-Garonne",
+    "district": "5",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "793270",
+    "name": "Jean-François Rousset",
+    "region": "Occitanie",
+    "department": "Aveyron",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "721062",
+    "name": "Jean-Hugues Ratenon",
+    "region": "Réunion",
+    "department": "Réunion",
+    "district": "5",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "606545",
+    "name": "Jean-Louis Roumégas",
+    "region": "Occitanie",
+    "department": "Hérault",
+    "district": "1",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "643089",
+    "name": "Jean-Louis Thiériot",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "3",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "342240",
+    "name": "Jean-Luc Bourgeaux",
+    "region": "Bretagne",
+    "department": "Ille-et-Vilaine",
+    "district": "7",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "722366",
+    "name": "Jean-Luc Fugit",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "11",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "2952",
+    "name": "Jean-Luc Warsmann",
+    "region": "Grand Est",
+    "department": "Ardennes",
+    "district": "3",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "722134",
+    "name": "Jean-Marie Fiévet",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Deux-Sèvres",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841339",
+    "name": "Jean-Michel Brard",
+    "region": "Pays de la Loire",
+    "department": "Loire-Atlantique",
+    "district": "9",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "720354",
+    "name": "Jean-Michel Jacques",
+    "region": "Bretagne",
+    "department": "Morbihan",
+    "district": "6",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "335612",
+    "name": "Jean-Paul Lecoq",
+    "region": "Normandie",
+    "department": "Seine-Maritime",
+    "district": "8",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "720728",
+    "name": "Jean-Paul Mattei",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Pyrénées-Atlantiques",
+    "district": "2",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "610654",
+    "name": "Jean-Philippe Nilor",
+    "region": "Martinique",
+    "department": "Martinique",
+    "district": "4",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "795778",
+    "name": "Jean-Philippe Tanguy",
+    "region": "Hauts-de-France",
+    "department": "Somme",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "267763",
+    "name": "Jean-Pierre Bataille",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "15",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "607090",
+    "name": "Jean-Pierre Vigier",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Haute-Loire",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "719472",
+    "name": "Jean-René Cazeneuve",
+    "region": "Occitanie",
+    "department": "Gers",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "795868",
+    "name": "Jean-Victor Castor",
+    "region": "Guyane",
+    "department": "Guyane",
+    "district": "1",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "794182",
+    "name": "Jean-Yves Bonnefoy",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Loire",
+    "district": "6",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "266793",
+    "name": "Jean-Yves Bony",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Cantal",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "794022",
+    "name": "Jérémie Iordanoff",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Isère",
+    "district": "5",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "793398",
+    "name": "Jérémie Patrier-Leitus",
+    "region": "Normandie",
+    "department": "Calvados",
+    "district": "3",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "793134",
+    "name": "Jérôme Buisson",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Ain",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "720390",
+    "name": "Jérôme End",
+    "region": "Grand Est",
+    "department": "Moselle",
+    "district": "4",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "1567",
+    "name": "Jérôme Guedj",
+    "region": "Ile-de-France",
+    "department": "Essonne",
+    "district": "6",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795298",
+    "name": "Jérôme Legavre",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "12",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "720334",
+    "name": "Jimmy Pahun",
+    "region": "Bretagne",
+    "department": "Morbihan",
+    "district": "2",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "720992",
+    "name": "Jiovanny William",
+    "region": "Martinique",
+    "department": "Martinique",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "793166",
+    "name": "Jocelyn Dessigny",
+    "region": "Hauts-de-France",
+    "department": "Aisne",
+    "district": "5",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "642764",
+    "name": "Joël Aviragnet",
+    "region": "Occitanie",
+    "department": "Haute-Garonne",
+    "district": "8",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "840817",
+    "name": "Joël Bruneau",
+    "region": "Normandie",
+    "department": "Calvados",
+    "district": "1",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "793354",
+    "name": "Joëlle Mélin",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "9",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841737",
+    "name": "Jonathan Gery",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "8",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793218",
+    "name": "Jordan Guitton",
+    "region": "Grand Est",
+    "department": "Aube",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793182",
+    "name": "Jorys Bovet",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Allier",
+    "district": "2",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "793158",
+    "name": "José Beaurain",
+    "region": "Hauts-de-France",
+    "department": "Aisne",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793362",
+    "name": "José Gonzalez",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "10",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "842227",
+    "name": "Joseph Rivière",
+    "region": "Réunion",
+    "department": "Réunion",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795962",
+    "name": "Joséphine Missoffe",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "14",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "722390",
+    "name": "Josiane Corneloup",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Saône-et-Loire",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "720720",
+    "name": "Josy Poueyto",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Pyrénées-Atlantiques",
+    "district": "1",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "794982",
+    "name": "Julie Delpech",
+    "region": "Pays de la Loire",
+    "department": "Sarthe",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "794146",
+    "name": "Julie Laernoes",
+    "region": "Pays de la Loire",
+    "department": "Loire-Atlantique",
+    "district": "4",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "796026",
+    "name": "Julie Lechanteux",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Var",
+    "district": "5",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "842045",
+    "name": "Julie Ozenne",
+    "region": "Ile-de-France",
+    "department": "Essonne",
+    "district": "9",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "794710",
+    "name": "Julien Brugerolles",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Puy-de-Dôme",
+    "district": "5",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "712015",
+    "name": "Julien Dive",
+    "region": "Hauts-de-France",
+    "department": "Aisne",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "841139",
+    "name": "Julien Gabarron",
+    "region": "Occitanie",
+    "department": "Hérault",
+    "district": "6",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841451",
+    "name": "Julien Guibert",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Nièvre",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841873",
+    "name": "Julien Limongi",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795552",
+    "name": "Julien Odoul",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Yonne",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793254",
+    "name": "Julien Rancoule",
+    "region": "Occitanie",
+    "department": "Aude",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794058",
+    "name": "Justine Gruet",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Jura",
+    "district": "3",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "795844",
+    "name": "Karen Erodi",
+    "region": "Occitanie",
+    "department": "Tarn",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "795454",
+    "name": "Karim Ben Cheikh",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "9",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "841315",
+    "name": "Karim Benbrahim",
+    "region": "Pays de la Loire",
+    "department": "Loire-Atlantique",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "774962",
+    "name": "Karine Lebon",
+    "region": "Réunion",
+    "department": "Réunion",
+    "district": "2",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "795722",
+    "name": "Karl Olive",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "12",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "793608",
+    "name": "Katiana Levavasseur",
+    "region": "Normandie",
+    "department": "Eure",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793616",
+    "name": "Kévin Mauvieux",
+    "region": "Normandie",
+    "department": "Eure",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794582",
+    "name": "Kévin Pfeffer",
+    "region": "Grand Est",
+    "department": "Moselle",
+    "district": "6",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "720138",
+    "name": "Laetitia Saint-Paul",
+    "region": "Pays de la Loire",
+    "department": "Maine-et-Loire",
+    "district": "4",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "795912",
+    "name": "Laure Lavalette",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Var",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "817203",
+    "name": "Laure Miller",
+    "region": "Grand Est",
+    "department": "Marne",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841079",
+    "name": "Laurence Gardet",
+    "region": "Occitanie",
+    "department": "Gard",
+    "district": "6",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794442",
+    "name": "Laurence Robert-Dehault",
+    "region": "Grand Est",
+    "department": "Haute-Marne",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793262",
+    "name": "Laurent Alexandre",
+    "region": "Occitanie",
+    "department": "Aveyron",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "606793",
+    "name": "Laurent Baumel",
+    "region": "Centre-Val de Loire",
+    "department": "Indre-et-Loire",
+    "district": "4",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "793716",
+    "name": "Laurent Croizier",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Doubs",
+    "district": "1",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "794598",
+    "name": "Laurent Jacobelli",
+    "region": "Grand Est",
+    "department": "Moselle",
+    "district": "8",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793644",
+    "name": "Laurent Leclercq",
+    "region": "Centre-Val de Loire",
+    "department": "Eure-et-Loir",
+    "district": "4",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "840765",
+    "name": "Laurent Lhardit",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "605782",
+    "name": "Laurent Marcangeli",
+    "region": "Corse",
+    "department": "Corse-du-Sud",
+    "district": "1",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "841931",
+    "name": "Laurent Mazaury",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "11",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "267285",
+    "name": "Laurent Wauquiez",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Haute-Loire",
+    "district": "1",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "841701",
+    "name": "Léa Balage El Mariky",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "3",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "719550",
+    "name": "Liliana Tanguy",
+    "region": "Bretagne",
+    "department": "Finistère",
+    "district": "7",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "719922",
+    "name": "Lionel Causse",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Landes",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "870009",
+    "name": "Lionel Duparay",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Saône-et-Loire",
+    "district": "5",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "793298",
+    "name": "Lionel Tivoli",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-Maritimes",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793194",
+    "name": "Lionel Vuibert",
+    "region": "Grand Est",
+    "department": "Ardennes",
+    "district": "1",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "795362",
+    "name": "Lisa Belluco",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Vienne",
+    "district": "1",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "720230",
+    "name": "Lise Magnier",
+    "region": "Grand Est",
+    "department": "Marne",
+    "district": "4",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "793656",
+    "name": "Lisette Pollet",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Drôme",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "719578",
+    "name": "Loïc Prud'homme",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "3",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "795318",
+    "name": "Louis Boyard",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "3",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "794810",
+    "name": "Louise Morel",
+    "region": "Grand Est",
+    "department": "Bas-Rhin",
+    "district": "6",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "720370",
+    "name": "Ludovic Mendes",
+    "region": "Grand Est",
+    "department": "Moselle",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "795482",
+    "name": "Manon Meunier",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Haute-Vienne",
+    "district": "3",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "793444",
+    "name": "Manuel Bompard",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "4",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "840721",
+    "name": "Marc Chavent",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Ain",
+    "district": "5",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "841613",
+    "name": "Marc de Fleurian",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "7",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795884",
+    "name": "Marc Ferracci",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "6",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "719938",
+    "name": "Marc Fesneau",
+    "region": "Centre-Val de Loire",
+    "department": "Loir-et-Cher",
+    "district": "1",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "840793",
+    "name": "Marc Pena",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "11",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795820",
+    "name": "Marcellin Nadeau",
+    "region": "Martinique",
+    "department": "Martinique",
+    "district": "2",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "794686",
+    "name": "Marianne Maximi",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Puy-de-Dôme",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "721852",
+    "name": "Marie Lebec",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "4",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841215",
+    "name": "Marie Mesmeur",
+    "region": "Bretagne",
+    "department": "Ille-et-Vilaine",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "793664",
+    "name": "Marie Pochon",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Drôme",
+    "district": "3",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "341981",
+    "name": "Marie Récalde",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "6",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795270",
+    "name": "Marie-Agnès Poussier-Winsback",
+    "region": "Normandie",
+    "department": "Seine-Maritime",
+    "district": "9",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "795010",
+    "name": "Marie-Charlotte Garin",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "3",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "332523",
+    "name": "Marie-Christine Dalloz",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Jura",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "721932",
+    "name": "Marie-France Lorho",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Vaucluse",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "840665",
+    "name": "Marie-José Allemand",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Hautes-Alpes",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "342415",
+    "name": "Marie-Noëlle Battistel",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Isère",
+    "district": "4",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "879389",
+    "name": "Marie-Philippe Lubet",
+    "region": "Centre-Val de Loire",
+    "department": "Loiret",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "722252",
+    "name": "Marie-Pierre Rixain",
+    "region": "Ile-de-France",
+    "department": "Essonne",
+    "district": "4",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "793924",
+    "name": "Marie-Sophie Bernadeau",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "10",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "335054",
+    "name": "Marietta Karamanli",
+    "region": "Pays de la Loire",
+    "department": "Sarthe",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795900",
+    "name": "Marine Hamelet",
+    "region": "Occitanie",
+    "department": "Tarn-et-Garonne",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "720614",
+    "name": "Marine Le Pen",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "11",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "822617",
+    "name": "Martine Froger",
+    "region": "Occitanie",
+    "department": "Ariège",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841251",
+    "name": "Mathilde Feld",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "12",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "794082",
+    "name": "Mathilde Hignet",
+    "region": "Bretagne",
+    "department": "Ille-et-Vilaine",
+    "district": "4",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "720892",
+    "name": "Mathilde Panot",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "10",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841955",
+    "name": "Matthias Renault",
+    "region": "Hauts-de-France",
+    "department": "Somme",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794166",
+    "name": "Matthias Tavel",
+    "region": "Pays de la Loire",
+    "department": "Loire-Atlantique",
+    "district": "8",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "840889",
+    "name": "Matthieu Bloch",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Doubs",
+    "district": "3",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "794530",
+    "name": "Matthieu Marchio",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "16",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "721234",
+    "name": "Maud Petit",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "4",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "720976",
+    "name": "Max Mathiasin",
+    "region": "Guadeloupe",
+    "department": "Guadeloupe",
+    "district": "3",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "841495",
+    "name": "Maxime Amblard",
+    "region": "Grand Est",
+    "department": "Meuse",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795516",
+    "name": "Maxime Laisney",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "10",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841395",
+    "name": "Maxime Michelet",
+    "region": "Grand Est",
+    "department": "Marne",
+    "district": "3",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "793816",
+    "name": "Mélanie Thomin",
+    "region": "Bretagne",
+    "department": "Finistère",
+    "district": "6",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "794910",
+    "name": "Melouka Hadj-Mimoune",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "6",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795240",
+    "name": "Mereana Reid Arbelot",
+    "region": "Polynésie française",
+    "department": "Polynésie Française",
+    "district": "3",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "794502",
+    "name": "Michaël Taverne",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "12",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "368",
+    "name": "Michel Barnier",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "719138",
+    "name": "Michel Castellani",
+    "region": "Corse",
+    "department": "Haute-Corse",
+    "district": "1",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "794430",
+    "name": "Michel Criaud",
+    "region": "Bretagne",
+    "department": "Morbihan",
+    "district": "1",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "794734",
+    "name": "Michel Guiniot",
+    "region": "Hauts-de-France",
+    "department": "Oise",
+    "district": "6",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "1630",
+    "name": "Michel Herbillon",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "8",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "720022",
+    "name": "Michel Lauzzana",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Lot-et-Garonne",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "794770",
+    "name": "Michèle Martinez",
+    "region": "Occitanie",
+    "department": "Pyrénées-Orientales",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "267794",
+    "name": "Michèle Tabarot",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-Maritimes",
+    "district": "9",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "794094",
+    "name": "Mickaël Bouloux",
+    "region": "Bretagne",
+    "department": "Ille-et-Vilaine",
+    "district": "8",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "793520",
+    "name": "Mickaël Cosson",
+    "region": "Bretagne",
+    "department": "Côtes-d'Armor",
+    "district": "1",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "757225",
+    "name": "Mikaele Seo",
+    "region": "Wallis-et-Futuna",
+    "department": "Wallis-et-Futuna",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "840235",
+    "name": "Moerani Frébault",
+    "region": "Polynésie française",
+    "department": "Polynésie Française",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "840757",
+    "name": "Monique Griseti",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "840195",
+    "name": "Muriel Fiol",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Var",
+    "district": "6",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793532",
+    "name": "Murielle Lepvraud",
+    "region": "Bretagne",
+    "department": "Côtes-d'Armor",
+    "district": "4",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "795228",
+    "name": "Nadège Abomangoli",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "10",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "840857",
+    "name": "Nadine Lechon",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Dordogne",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "721916",
+    "name": "Natalia Pouzyreff",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "6",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "795402",
+    "name": "Nathalie Coggia",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841431",
+    "name": "Nathalie Colin-Oesterlé",
+    "region": "Grand Est",
+    "department": "Moselle",
+    "district": "3",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "795644",
+    "name": "Nathalie Da Conceicao Carvalho",
+    "region": "Ile-de-France",
+    "department": "Essonne",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793872",
+    "name": "Nathalie Oziol",
+    "region": "Occitanie",
+    "department": "Hérault",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841507",
+    "name": "Nicolas Bonnet",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Puy-de-Dôme",
+    "district": "3",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "793146",
+    "name": "Nicolas Dragon",
+    "region": "Hauts-de-France",
+    "department": "Aisne",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "719436",
+    "name": "Nicolas Meizonnet",
+    "region": "Occitanie",
+    "department": "Gard",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795176",
+    "name": "Nicolas Metzdorf",
+    "region": "Nouvelle-Calédonie",
+    "department": "Nouvelle-Calédonie",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "793094",
+    "name": "Nicolas Ray",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Allier",
+    "district": "3",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "605745",
+    "name": "Nicolas Sansu",
+    "region": "Centre-Val de Loire",
+    "department": "Cher",
+    "district": "2",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "793948",
+    "name": "Nicolas Thierry",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "2",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "842121",
+    "name": "Nicolas Tryzna",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "7",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "722162",
+    "name": "Nicolas Turquois",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Vienne",
+    "district": "4",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "720154",
+    "name": "Nicole Dubré-Chirat",
+    "region": "Pays de la Loire",
+    "department": "Maine-et-Loire",
+    "district": "6",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "720342",
+    "name": "Nicole Le Peih",
+    "region": "Bretagne",
+    "department": "Morbihan",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "721110",
+    "name": "Nicole Sanquer",
+    "region": "Polynésie française",
+    "department": "Polynésie Française",
+    "district": "2",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "840939",
+    "name": "Océane Godard",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Côte-d'Or",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "718674",
+    "name": "Olga Givernet",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Ain",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "721764",
+    "name": "Olivia Grégoire",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "12",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "642935",
+    "name": "Olivier Becht",
+    "region": "Grand Est",
+    "department": "Haut-Rhin",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "609332",
+    "name": "Olivier Faure",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "11",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "840773",
+    "name": "Olivier Fayssat",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "6",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "720960",
+    "name": "Olivier Serva",
+    "region": "Guadeloupe",
+    "department": "Guadeloupe",
+    "district": "1",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "841439",
+    "name": "Pascal Jenft",
+    "region": "Grand Est",
+    "department": "Moselle",
+    "district": "5",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795374",
+    "name": "Pascal Lecamp",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Vienne",
+    "district": "3",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "840837",
+    "name": "Pascal Markowsky",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Charente-Maritime",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "331973",
+    "name": "Pascale Got",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "5",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841825",
+    "name": "Patrice Martin",
+    "region": "Normandie",
+    "department": "Seine-Maritime",
+    "district": "6",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "721632",
+    "name": "Patricia Lemoine",
+    "region": "Ile-de-France",
+    "department": "Seine-et-Marne",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "794262",
+    "name": "Patricia Maussion",
+    "region": "Pays de la Loire",
+    "department": "Maine-et-Loire",
+    "district": "7",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "608416",
+    "name": "Patrick Hetzel",
+    "region": "Grand Est",
+    "department": "Bas-Rhin",
+    "district": "7",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "840903",
+    "name": "Paul Christophle",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Drôme",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795664",
+    "name": "Paul Midy",
+    "region": "Ile-de-France",
+    "department": "Essonne",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "607619",
+    "name": "Paul Molac",
+    "region": "Bretagne",
+    "department": "Morbihan",
+    "district": "4",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "795596",
+    "name": "Paul Vannier",
+    "region": "Ile-de-France",
+    "department": "Val-d'Oise",
+    "district": "5",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "719286",
+    "name": "Paul-André Colombani",
+    "region": "Corse",
+    "department": "Corse-du-Sud",
+    "district": "2",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "718820",
+    "name": "Pauline Cestrières",
+    "region": "Occitanie",
+    "department": "Aveyron",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841633",
+    "name": "Peio Dufau",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Pyrénées-Atlantiques",
+    "district": "6",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "796070",
+    "name": "Perceval Gaillard",
+    "region": "Réunion",
+    "department": "Réunion",
+    "district": "7",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "720560",
+    "name": "Perrine Goulet",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Nièvre",
+    "district": "1",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "794562",
+    "name": "Philippe Ballard",
+    "region": "Hauts-de-France",
+    "department": "Oise",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "569",
+    "name": "Philippe Bonnecarrère",
+    "region": "Occitanie",
+    "department": "Tarn",
+    "district": "1",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "793624",
+    "name": "Philippe Brun",
+    "region": "Normandie",
+    "department": "Eure",
+    "district": "4",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "794658",
+    "name": "Philippe Fait",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "4",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "266797",
+    "name": "Philippe Gosselin",
+    "region": "Normandie",
+    "department": "Manche",
+    "district": "1",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "346782",
+    "name": "Philippe Juvin",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "3",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "721984",
+    "name": "Philippe Latombe",
+    "region": "Pays de la Loire",
+    "department": "Vendée",
+    "district": "1",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "795974",
+    "name": "Philippe Lottiaux",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Var",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "643157",
+    "name": "Philippe Naillet",
+    "region": "Réunion",
+    "department": "Réunion",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "796050",
+    "name": "Philippe Schreck",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Var",
+    "district": "8",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795864",
+    "name": "Pierre Cazeneuve",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "7",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "718850",
+    "name": "Pierre Cordier",
+    "region": "Grand Est",
+    "department": "Ardennes",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "722070",
+    "name": "Pierre Henriet",
+    "region": "Pays de la Loire",
+    "department": "Vendée",
+    "district": "5",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "794518",
+    "name": "Pierre Marle",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "14",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "793852",
+    "name": "Pierre Meurin",
+    "region": "Occitanie",
+    "department": "Gard",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "840955",
+    "name": "Pierre Pribetich",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Côte-d'Or",
+    "district": "3",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841973",
+    "name": "Pierre-Henri Carbonnel",
+    "region": "Occitanie",
+    "department": "Tarn-et-Garonne",
+    "district": "1",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "841023",
+    "name": "Pierre-Yves Cadalen",
+    "region": "Bretagne",
+    "department": "Finistère",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841295",
+    "name": "Pierrick Courbon",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Loire",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "721158",
+    "name": "Pieyre-Alexandre Anglade",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "4",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "610968",
+    "name": "Pouria Amirshahi",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "5",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "795920",
+    "name": "Prisca Thevenot",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "8",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "842105",
+    "name": "Raphaël Arnault",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Vaucluse",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "721314",
+    "name": "Raphaël Schellenberger",
+    "region": "Grand Est",
+    "department": "Haut-Rhin",
+    "district": "4",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "840967",
+    "name": "René Lioret",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Côte-d'Or",
+    "district": "5",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "817211",
+    "name": "René Pilato",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Charente",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "720092",
+    "name": "Richard Ramos",
+    "region": "Centre-Val de Loire",
+    "department": "Loiret",
+    "district": "6",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "841837",
+    "name": "Robert Le Bourgeois",
+    "region": "Normandie",
+    "department": "Seine-Maritime",
+    "district": "10",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795084",
+    "name": "Rodrigo Arenas",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "10",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "794198",
+    "name": "Roger Chudeau",
+    "region": "Centre-Val de Loire",
+    "department": "Loir-et-Cher",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794494",
+    "name": "Roger Vicot",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "11",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "793374",
+    "name": "Romain Baubry",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "15",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793122",
+    "name": "Romain Daubié",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Ain",
+    "district": "2",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "842195",
+    "name": "Romain Eskenazi",
+    "region": "Ile-de-France",
+    "department": "Val-d'Oise",
+    "district": "7",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "840781",
+    "name": "Romain Tonussi",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "8",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793556",
+    "name": "Sabine Gervais",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Charente-Maritime",
+    "district": "1",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "719822",
+    "name": "Sabine Thillaye",
+    "region": "Centre-Val de Loire",
+    "department": "Indre-et-Loire",
+    "district": "5",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "795808",
+    "name": "Sabrina Sebaihi",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "4",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "722150",
+    "name": "Sacha Houlié",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Vienne",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "840119",
+    "name": "Sandra Delannoy",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "3",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "719080",
+    "name": "Sandra Marsaud",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Charente",
+    "district": "2",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "794778",
+    "name": "Sandra Regol",
+    "region": "Grand Est",
+    "department": "Bas-Rhin",
+    "district": "1",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "794762",
+    "name": "Sandrine Dogor-Such",
+    "region": "Occitanie",
+    "department": "Pyrénées-Orientales",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "720038",
+    "name": "Sandrine Josso",
+    "region": "Pays de la Loire",
+    "department": "Loire-Atlantique",
+    "district": "7",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "795390",
+    "name": "Sandrine Lalanne",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "719412",
+    "name": "Sandrine Le Feur",
+    "region": "Bretagne",
+    "department": "Finistère",
+    "district": "4",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841191",
+    "name": "Sandrine Nosbé",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Isère",
+    "district": "9",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "795076",
+    "name": "Sandrine Rousseau",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "9",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "841717",
+    "name": "Sandrine Runel",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "4",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "791824",
+    "name": "Sarah Legrain",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "16",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "720468",
+    "name": "Sébastien Chenu",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "19",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793464",
+    "name": "Sébastien Delogu",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Bouches-du-Rhône",
+    "district": "7",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "842085",
+    "name": "Sébastien Humbert",
+    "region": "Grand Est",
+    "department": "Vosges",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "267200",
+    "name": "Sébastien Huyghe",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "793708",
+    "name": "Sébastien Peytavie",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Dordogne",
+    "district": "4",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "841243",
+    "name": "Sébastien Saint-Pasteur",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "7",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "794138",
+    "name": "Ségolène Amiot",
+    "region": "Pays de la Loire",
+    "department": "Loire-Atlantique",
+    "district": "3",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "793696",
+    "name": "Serge Muller",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Dordogne",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841531",
+    "name": "Shéhérazade Bentorki",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "8",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "791812",
+    "name": "Sophia Chikirou",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "6",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "794886",
+    "name": "Sophie Blanc",
+    "region": "Occitanie",
+    "department": "Pyrénées-Orientales",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "607193",
+    "name": "Sophie Errante",
+    "region": "Pays de la Loire",
+    "department": "Loire-Atlantique",
+    "district": "10",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "719640",
+    "name": "Sophie Mette",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "9",
+    "group": "Les Démocrates",
+    "abbreviation": "Dem"
+   },
+   {
+    "id": "719632",
+    "name": "Sophie Panonacle",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Gironde",
+    "district": "8",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "841381",
+    "name": "Sophie Pantel",
+    "region": "Occitanie",
+    "department": "Lozère",
+    "district": "1",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "840657",
+    "name": "Sophie Ricourt Vaginay",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Alpes-de-Haute-Provence",
+    "district": "2",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "736201",
+    "name": "Sophie Taillé-Polian",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "11",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "842097",
+    "name": "Sophie-Laurence Roy",
+    "region": "Bourgogne-Franche-Comté",
+    "department": "Yonne",
+    "district": "2",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "720838",
+    "name": "Soumya Bourouaha",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "4",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "842013",
+    "name": "Steevy Gustave",
+    "region": "Ile-de-France",
+    "department": "Essonne",
+    "district": "3",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "643175",
+    "name": "Stella Dupont",
+    "region": "Pays de la Loire",
+    "department": "Maine-et-Loire",
+    "district": "2",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "722000",
+    "name": "Stéphane Buchou",
+    "region": "Pays de la Loire",
+    "department": "Vendée",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "795430",
+    "name": "Stéphane Delautrette",
+    "region": "Nouvelle-Aquitaine",
+    "department": "Haute-Vienne",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841471",
+    "name": "Stéphane Hablot",
+    "region": "Grand Est",
+    "department": "Meurthe-et-Moselle",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "795244",
+    "name": "Stéphane Lenormand",
+    "region": "Saint-Pierre-et-Miquelon",
+    "department": "Saint-Pierre-et-Miquelon",
+    "district": "1",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "721270",
+    "name": "Stéphane Peu",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "2",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "795966",
+    "name": "Stéphane Rambaud",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Var",
+    "district": "3",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "607395",
+    "name": "Stéphane Travert",
+    "region": "Normandie",
+    "department": "Manche",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "721474",
+    "name": "Stéphane Viry",
+    "region": "Grand Est",
+    "department": "Vosges",
+    "district": "1",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "793892",
+    "name": "Stéphanie Galzy",
+    "region": "Occitanie",
+    "department": "Hérault",
+    "district": "5",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "687214",
+    "name": "Sylvain Berrios",
+    "region": "Ile-de-France",
+    "department": "Val-de-Marne",
+    "district": "1",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "793912",
+    "name": "Sylvain Carrière",
+    "region": "Occitanie",
+    "department": "Hérault",
+    "district": "8",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "717379",
+    "name": "Sylvain Maillard",
+    "region": "Ile-de-France",
+    "department": "Paris",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "719968",
+    "name": "Sylvie Bonnet",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Loire",
+    "district": "4",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "794870",
+    "name": "Sylvie Ferrer",
+    "region": "Occitanie",
+    "department": "Hautes-Pyrénées",
+    "district": "1",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841645",
+    "name": "Théo Bernhardt",
+    "region": "Grand Est",
+    "department": "Bas-Rhin",
+    "district": "8",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "642847",
+    "name": "Thibault Bazin",
+    "region": "Grand Est",
+    "department": "Meurthe-et-Moselle",
+    "district": "4",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "840915",
+    "name": "Thibaut Monnier",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Drôme",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "332228",
+    "name": "Thierry Benoit",
+    "region": "Bretagne",
+    "department": "Ille-et-Vilaine",
+    "district": "6",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "794678",
+    "name": "Thierry Frappé",
+    "region": "Hauts-de-France",
+    "department": "Pas-de-Calais",
+    "district": "10",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "794750",
+    "name": "Thierry Liger",
+    "region": "Normandie",
+    "department": "Orne",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "841199",
+    "name": "Thierry Perez",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Isère",
+    "district": "10",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841681",
+    "name": "Thierry Sother",
+    "region": "Grand Est",
+    "department": "Bas-Rhin",
+    "district": "3",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "841553",
+    "name": "Thierry Tesson",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "17",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "722358",
+    "name": "Thomas Gassilloud",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "10",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "842125",
+    "name": "Thomas Lam",
+    "region": "Ile-de-France",
+    "department": "Hauts-de-Seine",
+    "district": "2",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "794322",
+    "name": "Thomas Ménagé",
+    "region": "Centre-Val de Loire",
+    "department": "Loiret",
+    "district": "4",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "796062",
+    "name": "Thomas Portes",
+    "region": "Ile-de-France",
+    "department": "Seine-Saint-Denis",
+    "district": "3",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "841749",
+    "name": "Tiffany Joncour",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Rhône",
+    "district": "13",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "793632",
+    "name": "Timothée Houssin",
+    "region": "Normandie",
+    "department": "Eure",
+    "district": "5",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841223",
+    "name": "Tristan Lahais",
+    "region": "Bretagne",
+    "department": "Ille-et-Vilaine",
+    "district": "2",
+    "group": "Écologiste et Social",
+    "abbreviation": "EcoS"
+   },
+   {
+    "id": "720430",
+    "name": "Ugo Bernalicis",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   },
+   {
+    "id": "227089",
+    "name": "Valérie Létard",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "21",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "840673",
+    "name": "Valérie Rossi",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Hautes-Alpes",
+    "district": "2",
+    "group": "Socialistes et apparentés",
+    "abbreviation": "SOC"
+   },
+   {
+    "id": "309643",
+    "name": "Véronique Besse",
+    "region": "Pays de la Loire",
+    "department": "Vendée",
+    "district": "4",
+    "group": "Non inscrit",
+    "abbreviation": "NI"
+   },
+   {
+    "id": "794578",
+    "name": "Véronique Ludmann",
+    "region": "Hauts-de-France",
+    "department": "Oise",
+    "district": "4",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "721426",
+    "name": "Véronique Riotton",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Haute-Savoie",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "842311",
+    "name": "Vincent Caure",
+    "region": "Français établis hors de France",
+    "department": "Français établis hors de France",
+    "district": "3",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "330909",
+    "name": "Vincent Descoeur",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Cantal",
+    "district": "1",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "712014",
+    "name": "Vincent Ledoux",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "10",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "266808",
+    "name": "Vincent Rolland",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Savoie",
+    "district": "2",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "722336",
+    "name": "Vincent Thiébaut",
+    "region": "Grand Est",
+    "department": "Bas-Rhin",
+    "district": "9",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "840685",
+    "name": "Vincent Trébuchet",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Ardèche",
+    "district": "2",
+    "group": "Union des droites pour la République",
+    "abbreviation": "UDR"
+   },
+   {
+    "id": "794486",
+    "name": "Violette Spillebout",
+    "region": "Hauts-de-France",
+    "department": "Nord",
+    "district": "9",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "608826",
+    "name": "Virginie Duby-Muller",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Haute-Savoie",
+    "district": "4",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "794278",
+    "name": "Xavier Albertini",
+    "region": "Grand Est",
+    "department": "Marne",
+    "district": "1",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "330008",
+    "name": "Xavier Breton",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Ain",
+    "district": "1",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "721458",
+    "name": "Xavier Roseren",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Haute-Savoie",
+    "district": "6",
+    "group": "Horizons & Indépendants",
+    "abbreviation": "HOR"
+   },
+   {
+    "id": "721908",
+    "name": "Yaël Braun-Pivet",
+    "region": "Ile-de-France",
+    "department": "Yvelines",
+    "district": "5",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "795786",
+    "name": "Yaël Ménaché",
+    "region": "Hauts-de-France",
+    "department": "Somme",
+    "district": "5",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "795908",
+    "name": "Yannick Chenevard",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "department": "Var",
+    "district": "1",
+    "group": "Ensemble pour la République",
+    "abbreviation": "EPR"
+   },
+   {
+    "id": "267042",
+    "name": "Yannick Favennec-Bécot",
+    "region": "Pays de la Loire",
+    "department": "Mayenne",
+    "district": "3",
+    "group": "Libertés, Indépendants, Outre-mer et Territoires",
+    "abbreviation": "LIOT"
+   },
+   {
+    "id": "793174",
+    "name": "Yannick Monnet",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Allier",
+    "district": "1",
+    "group": "Gauche Démocrate et Républicaine",
+    "abbreviation": "GDR"
+   },
+   {
+    "id": "794038",
+    "name": "Yannick Neuder",
+    "region": "Auvergne-Rhône-Alpes",
+    "department": "Isère",
+    "district": "7",
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
+   },
+   {
+    "id": "793832",
+    "name": "Yoann Gillet",
+    "region": "Occitanie",
+    "department": "Gard",
+    "district": "1",
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
+   },
+   {
+    "id": "841947",
+    "name": "Zahia Hamdane",
+    "region": "Hauts-de-France",
+    "department": "Somme",
+    "district": "2",
+    "group": "La France insoumise - Nouveau Front Populaire",
+    "abbreviation": "LFI-NFP"
+   }
+  ],
+  "legislatuur": 17,
+  "updated": "2026-12-04",
+  "fractiecontrole": {
+   "ok": true,
+   "gecontroleerdeFracties": 12,
+   "afwijkingen": []
+  }
+ }
+}

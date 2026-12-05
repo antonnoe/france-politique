@@ -1,7 +1,7 @@
 {
  "naam": "europarl",
  "bron": "https://data.europarl.europa.eu/",
- "gecontroleerdOp": "2026-12-04T03:30:48.493Z",
+ "gecontroleerdOp": "2026-12-05T03:29:36.441Z",
  "geldigheidsdatum": null,
  "data": {
   "rows": [
@@ -84,11 +84,6 @@
     "id": "person/256919",
     "name": "Christophe GOMART",
     "group": "PPE"
-   },
-   {
-    "id": "person/197557",
-    "name": "Christophe GRUDLER",
-    "group": "Renew"
    },
    {
     "id": "person/256906",
@@ -417,12 +412,12 @@
     "count": 29
    },
    {
-    "name": "Renew",
+    "name": "S&D",
     "count": 13
    },
    {
-    "name": "S&D",
-    "count": 13
+    "name": "Renew",
+    "count": 12
    },
    {
     "name": "The Left",
