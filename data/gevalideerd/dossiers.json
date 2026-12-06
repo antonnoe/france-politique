@@ -1,7 +1,7 @@
 {
  "naam": "dossiers",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-05T03:30:41.550Z",
+ "gecontroleerdOp": "2026-12-06T03:31:41.191Z",
  "geldigheidsdatum": null,
  "data": {
   "dossiers": {
@@ -24,7 +24,7 @@
     "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z",
     "laatsteStapDatum": "2026-02-19",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-05T03:30:41.550Z"
+    "laatstePoging": "2026-12-06T03:31:41.191Z"
    },
    "DLR5L17N50453": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -45,7 +45,7 @@
     "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z",
     "laatsteStapDatum": "2024-10-31",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-05T03:30:41.550Z"
+    "laatstePoging": "2026-12-06T03:31:41.191Z"
    },
    "DLR5L17N55122": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -66,7 +66,7 @@
     "inhoudGewijzigdOp": "2026-12-04T20:33:28.972Z",
     "laatsteStapDatum": "2026-12-02",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-05T03:30:41.550Z"
+    "laatstePoging": "2026-12-06T03:31:41.191Z"
    },
    "DLR5L17N51039": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -87,7 +87,7 @@
     "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z",
     "laatsteStapDatum": "2025-05-12",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-05T03:30:41.550Z"
+    "laatstePoging": "2026-12-06T03:31:41.191Z"
    },
    "DLR5L17N54608": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -108,7 +108,7 @@
     "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z",
     "laatsteStapDatum": "2026-12-04",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-05T03:30:41.550Z"
+    "laatstePoging": "2026-12-06T03:31:41.191Z"
    },
    "DLR5L17N54629": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -129,7 +129,7 @@
     "inhoudGewijzigdOp": "2026-12-04T20:37:34.014Z",
     "laatsteStapDatum": "2026-11-19",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-05T03:30:41.550Z"
+    "laatstePoging": "2026-12-06T03:31:41.191Z"
    },
    "DLR5L17N54951": {
     "laatsteGeslaagdeControle": "2026-12-04T20:37:34.014Z",
@@ -150,7 +150,7 @@
     "inhoudGewijzigdOp": "2026-12-04T20:34:44.687Z",
     "laatsteStapDatum": "2026-12-02",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-05T03:30:41.550Z"
+    "laatstePoging": "2026-12-06T03:31:41.191Z"
    }
   },
   "bronVersie": {}
