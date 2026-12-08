@@ -1,8 +1,8 @@
 {
  "naam": "candidates",
  "bron": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
- "gecontroleerdOp": "2026-12-07T03:32:53.007Z",
- "geldigheidsdatum": "2026-12-03",
+ "gecontroleerdOp": "2026-12-08T03:30:16.728Z",
+ "geldigheidsdatum": "2026-12-07",
  "data": {
   "columns": [
    "candidat",
@@ -385,7 +385,7 @@
     "famille_politique": "La droite nationale et les souverainistes",
     "wikidata": "Q12927",
     "annee_de_naissance": "1968",
-    "positions_sourcees": "87",
+    "positions_sourcees": "88",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/marine-le-pen"
    },
@@ -566,7 +566,7 @@
     "page_candidat": "https://swipeyourpresident.com/candidats/xavier-bertrand"
    }
   ],
-  "updated": "2026-12-03T21:57:04.674000+00:00",
+  "updated": "2026-12-07T06:10:17.689000+00:00",
   "licence": "Licence Ouverte 2.0"
  }
 }

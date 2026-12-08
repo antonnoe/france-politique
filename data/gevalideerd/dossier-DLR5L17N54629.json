@@ -1,8 +1,8 @@
 {
  "naam": "dossier-DLR5L17N54629",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-07T03:40:12.907Z",
- "geldigheidsdatum": "2026-12-07",
+ "gecontroleerdOp": "2026-12-08T03:40:04.940Z",
+ "geldigheidsdatum": "2026-12-08",
  "data": {
   "schemaVersie": 1,
   "id": "DLR5L17N54629",
@@ -106,7 +106,7 @@
   "afgerondOp": null,
   "actiefTot": null,
   "procedureStand": {
-   "bronversie": "2026-12-07",
+   "bronversie": "2026-12-08",
    "bronOud": false,
    "laatsteStapInBron": {
     "code": "SN1",
@@ -35830,7 +35830,7 @@
        "fractie": {
         "id": "UMP",
         "codeBron": "UMP",
-        "afkorting": "Les Républicains",
+        "afkorting": "Groupe Les Républicains",
         "naam": "Groupe Les Républicains",
         "naamVoluit": "Groupe Les Républicains",
         "statusOfficieel": null,
@@ -35845,7 +35845,7 @@
        "fractie": {
         "id": "UC",
         "codeBron": "UC",
-        "afkorting": "UCI",
+        "afkorting": "Groupe Union Centriste et Indépendants",
         "naam": "Groupe Union Centriste et Indépendants",
         "naamVoluit": "Groupe Union Centriste et Indépendants",
         "statusOfficieel": null,
@@ -35860,7 +35860,7 @@
        "fractie": {
         "id": "SOC",
         "codeBron": "SOC",
-        "afkorting": "SER",
+        "afkorting": "Groupe Socialiste, Écologiste et Républicain",
         "naam": "Groupe Socialiste, Écologiste et Républicain",
         "naamVoluit": "Groupe Socialiste, Écologiste et Républicain",
         "statusOfficieel": null,
@@ -35875,9 +35875,9 @@
        "fractie": {
         "id": "CRC",
         "codeBron": "CRC",
-        "afkorting": "CRCE-K",
-        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
-        "naamVoluit": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+        "afkorting": "Groupe CRCE - Kanaky",
+        "naam": "Groupe CRCE - Kanaky",
+        "naamVoluit": "Groupe CRCE - Kanaky",
         "statusOfficieel": null,
         "statusOfficieelBron": null
        },
@@ -35890,9 +35890,9 @@
        "fractie": {
         "id": "RDSE",
         "codeBron": "RDSE",
-        "afkorting": "RDSE",
-        "naam": "Groupe du Rassemblement Démocratique et Social Européen",
-        "naamVoluit": "Groupe du Rassemblement Démocratique et Social Européen",
+        "afkorting": "Groupe du RDSE",
+        "naam": "Groupe du RDSE",
+        "naamVoluit": "Groupe du RDSE",
         "statusOfficieel": null,
         "statusOfficieelBron": null
        },
@@ -35905,7 +35905,7 @@
        "fractie": {
         "id": "LREM",
         "codeBron": "LREM",
-        "afkorting": "RDPI",
+        "afkorting": "Groupe Rassemblement des démocrates, progressistes et indépendants",
         "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants",
         "naamVoluit": "Groupe Rassemblement des démocrates, progressistes et indépendants",
         "statusOfficieel": null,
@@ -35920,7 +35920,7 @@
        "fractie": {
         "id": "UNT",
         "codeBron": "UNT",
-        "afkorting": "UNT",
+        "afkorting": "Groupe Union Nationale pour les Territoires",
         "naam": "Groupe Union Nationale pour les Territoires",
         "naamVoluit": "Groupe Union Nationale pour les Territoires",
         "statusOfficieel": null,
@@ -35935,7 +35935,7 @@
        "fractie": {
         "id": "GEST",
         "codeBron": "GEST",
-        "afkorting": "GEST",
+        "afkorting": "Groupe Écologiste - Solidarité et Territoires",
         "naam": "Groupe Écologiste - Solidarité et Territoires",
         "naamVoluit": "Groupe Écologiste - Solidarité et Territoires",
         "statusOfficieel": null,
@@ -35950,7 +35950,7 @@
        "fractie": {
         "id": "RTLI",
         "codeBron": "RTLI",
-        "afkorting": "Les Indépendants",
+        "afkorting": "Groupe Les Indépendants - République et Territoires",
         "naam": "Groupe Les Indépendants - République et Territoires",
         "naamVoluit": "Groupe Les Indépendants - République et Territoires",
         "statusOfficieel": null,
@@ -35965,9 +35965,9 @@
        "fractie": {
         "id": "NI",
         "codeBron": "NI",
-        "afkorting": "NI",
-        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe",
-        "naamVoluit": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe",
+        "afkorting": "Réunion administrative des non-inscrits",
+        "naam": "Réunion administrative des non-inscrits",
+        "naamVoluit": "Réunion administrative des non-inscrits",
         "statusOfficieel": null,
         "statusOfficieelBron": null
        },
@@ -39131,7 +39131,7 @@
        "fractie": {
         "id": "UMP",
         "codeBron": "UMP",
-        "afkorting": "Les Républicains",
+        "afkorting": "Groupe Les Républicains",
         "naam": "Groupe Les Républicains",
         "naamVoluit": "Groupe Les Républicains",
         "statusOfficieel": null,
@@ -39146,7 +39146,7 @@
        "fractie": {
         "id": "UC",
         "codeBron": "UC",
-        "afkorting": "UCI",
+        "afkorting": "Groupe Union Centriste et Indépendants",
         "naam": "Groupe Union Centriste et Indépendants",
         "naamVoluit": "Groupe Union Centriste et Indépendants",
         "statusOfficieel": null,
@@ -39161,7 +39161,7 @@
        "fractie": {
         "id": "SOC",
         "codeBron": "SOC",
-        "afkorting": "SER",
+        "afkorting": "Groupe Socialiste, Écologiste et Républicain",
         "naam": "Groupe Socialiste, Écologiste et Républicain",
         "naamVoluit": "Groupe Socialiste, Écologiste et Républicain",
         "statusOfficieel": null,
@@ -39176,9 +39176,9 @@
        "fractie": {
         "id": "CRC",
         "codeBron": "CRC",
-        "afkorting": "CRCE-K",
-        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
-        "naamVoluit": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+        "afkorting": "Groupe CRCE - Kanaky",
+        "naam": "Groupe CRCE - Kanaky",
+        "naamVoluit": "Groupe CRCE - Kanaky",
         "statusOfficieel": null,
         "statusOfficieelBron": null
        },
@@ -39191,9 +39191,9 @@
        "fractie": {
         "id": "RDSE",
         "codeBron": "RDSE",
-        "afkorting": "RDSE",
-        "naam": "Groupe du Rassemblement Démocratique et Social Européen",
-        "naamVoluit": "Groupe du Rassemblement Démocratique et Social Européen",
+        "afkorting": "Groupe du RDSE",
+        "naam": "Groupe du RDSE",
+        "naamVoluit": "Groupe du RDSE",
         "statusOfficieel": null,
         "statusOfficieelBron": null
        },
@@ -39206,7 +39206,7 @@
        "fractie": {
         "id": "LREM",
         "codeBron": "LREM",
-        "afkorting": "RDPI",
+        "afkorting": "Groupe Rassemblement des démocrates, progressistes et indépendants",
         "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants",
         "naamVoluit": "Groupe Rassemblement des démocrates, progressistes et indépendants",
         "statusOfficieel": null,
@@ -39221,7 +39221,7 @@
        "fractie": {
         "id": "UNT",
         "codeBron": "UNT",
-        "afkorting": "UNT",
+        "afkorting": "Groupe Union Nationale pour les Territoires",
         "naam": "Groupe Union Nationale pour les Territoires",
         "naamVoluit": "Groupe Union Nationale pour les Territoires",
         "statusOfficieel": null,
@@ -39236,7 +39236,7 @@
        "fractie": {
         "id": "GEST",
         "codeBron": "GEST",
-        "afkorting": "GEST",
+        "afkorting": "Groupe Écologiste - Solidarité et Territoires",
         "naam": "Groupe Écologiste - Solidarité et Territoires",
         "naamVoluit": "Groupe Écologiste - Solidarité et Territoires",
         "statusOfficieel": null,
@@ -39251,7 +39251,7 @@
        "fractie": {
         "id": "RTLI",
         "codeBron": "RTLI",
-        "afkorting": "Les Indépendants",
+        "afkorting": "Groupe Les Indépendants - République et Territoires",
         "naam": "Groupe Les Indépendants - République et Territoires",
         "naamVoluit": "Groupe Les Indépendants - République et Territoires",
         "statusOfficieel": null,
@@ -39266,9 +39266,9 @@
        "fractie": {
         "id": "NI",
         "codeBron": "NI",
-        "afkorting": "NI",
-        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe",
-        "naamVoluit": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe",
+        "afkorting": "Réunion administrative des non-inscrits",
+        "naam": "Réunion administrative des non-inscrits",
+        "naamVoluit": "Réunion administrative des non-inscrits",
         "statusOfficieel": null,
         "statusOfficieelBron": null
        },
@@ -40082,7 +40082,7 @@
        "fractie": {
         "id": "UMP",
         "codeBron": "UMP",
-        "afkorting": "Les Républicains",
+        "afkorting": "Groupe Les Républicains",
         "naam": "Groupe Les Républicains",
         "naamVoluit": "Groupe Les Républicains",
         "statusOfficieel": null,
@@ -40097,7 +40097,7 @@
        "fractie": {
         "id": "UC",
         "codeBron": "UC",
-        "afkorting": "UCI",
+        "afkorting": "Groupe Union Centriste et Indépendants",
         "naam": "Groupe Union Centriste et Indépendants",
         "naamVoluit": "Groupe Union Centriste et Indépendants",
         "statusOfficieel": null,
@@ -40112,7 +40112,7 @@
        "fractie": {
         "id": "SOC",
         "codeBron": "SOC",
-        "afkorting": "SER",
+        "afkorting": "Groupe Socialiste, Écologiste et Républicain",
         "naam": "Groupe Socialiste, Écologiste et Républicain",
         "naamVoluit": "Groupe Socialiste, Écologiste et Républicain",
         "statusOfficieel": null,
@@ -40127,9 +40127,9 @@
        "fractie": {
         "id": "RDSE",
         "codeBron": "RDSE",
-        "afkorting": "RDSE",
-        "naam": "Groupe du Rassemblement Démocratique et Social Européen",
-        "naamVoluit": "Groupe du Rassemblement Démocratique et Social Européen",
+        "afkorting": "Groupe du RDSE",
+        "naam": "Groupe du RDSE",
+        "naamVoluit": "Groupe du RDSE",
         "statusOfficieel": null,
         "statusOfficieelBron": null
        },
@@ -40142,9 +40142,9 @@
        "fractie": {
         "id": "CRC",
         "codeBron": "CRC",
-        "afkorting": "CRCE-K",
-        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
-        "naamVoluit": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+        "afkorting": "Groupe CRCE - Kanaky",
+        "naam": "Groupe CRCE - Kanaky",
+        "naamVoluit": "Groupe CRCE - Kanaky",
         "statusOfficieel": null,
         "statusOfficieelBron": null
        },
@@ -40157,7 +40157,7 @@
        "fractie": {
         "id": "GEST",
         "codeBron": "GEST",
-        "afkorting": "GEST",
+        "afkorting": "Groupe Écologiste - Solidarité et Territoires",
         "naam": "Groupe Écologiste - Solidarité et Territoires",
         "naamVoluit": "Groupe Écologiste - Solidarité et Territoires",
         "statusOfficieel": null,
@@ -40172,7 +40172,7 @@
        "fractie": {
         "id": "UNT",
         "codeBron": "UNT",
-        "afkorting": "UNT",
+        "afkorting": "Groupe Union Nationale pour les Territoires",
         "naam": "Groupe Union Nationale pour les Territoires",
         "naamVoluit": "Groupe Union Nationale pour les Territoires",
         "statusOfficieel": null,
@@ -40187,7 +40187,7 @@
        "fractie": {
         "id": "LREM",
         "codeBron": "LREM",
-        "afkorting": "RDPI",
+        "afkorting": "Groupe Rassemblement des démocrates, progressistes et indépendants",
         "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants",
         "naamVoluit": "Groupe Rassemblement des démocrates, progressistes et indépendants",
         "statusOfficieel": null,
@@ -40202,7 +40202,7 @@
        "fractie": {
         "id": "RTLI",
         "codeBron": "RTLI",
-        "afkorting": "Les Indépendants",
+        "afkorting": "Groupe Les Indépendants - République et Territoires",
         "naam": "Groupe Les Indépendants - République et Territoires",
         "naamVoluit": "Groupe Les Indépendants - République et Territoires",
         "statusOfficieel": null,
@@ -40217,9 +40217,9 @@
        "fractie": {
         "id": "NI",
         "codeBron": "NI",
-        "afkorting": "NI",
-        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe",
-        "naamVoluit": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe",
+        "afkorting": "Réunion administrative des non-inscrits",
+        "naam": "Réunion administrative des non-inscrits",
+        "naamVoluit": "Réunion administrative des non-inscrits",
         "statusOfficieel": null,
         "statusOfficieelBron": null
        },
@@ -41128,7 +41128,6 @@
    "kamer": "Senaat",
    "kamerCode": "SN"
   },
-  "stemverklaringenBronversie": "Sun, 06 Dec 2026 03:05:43 GMT",
   "stemverklaringen": {
    "VTANR5L17V9759": {
     "regelVersie": 6,
@@ -41467,7 +41466,8 @@
     ],
     "meldingen": [],
     "status": "ok",
-    "sectieRef": "4222508"
+    "sectieRef": "4222508",
+    "behouden": true
    }
   },
   "voorTegenKeuze": {
@@ -41480,7 +41480,7 @@
    "hoofdstemmingId": "VTANR5L17V9759",
    "meldingNl": null
   },
-  "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 7 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt. De laatste vastgelegde stemming is van 6 december 2026 (Senaat); de procedurestappen lopen daarop achter.",
+  "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 8 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt. De laatste vastgelegde stemming is van 6 december 2026 (Senaat); de procedurestappen lopen daarop achter.",
   "standMeldingRedenen": [
    "stemming-recenter"
   ],

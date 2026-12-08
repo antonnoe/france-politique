@@ -1,13 +1,13 @@
 {
  "naam": "assembly",
  "bron": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
- "gecontroleerdOp": "2026-12-07T03:32:47.321Z",
+ "gecontroleerdOp": "2026-12-08T03:30:07.181Z",
  "geldigheidsdatum": null,
  "data": {
   "rows": [
    {
     "name": "Rassemblement National",
-    "seats": 120
+    "seats": 119
    },
    {
     "name": "Ensemble pour la République",
@@ -51,7 +51,7 @@
    },
    {
     "name": "Non inscrit",
-    "seats": 12
+    "seats": 13
    }
   ],
   "vacant": 3,

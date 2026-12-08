@@ -1,8 +1,8 @@
 {
  "naam": "programmes",
  "bron": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
- "gecontroleerdOp": "2026-12-07T03:32:53.546Z",
- "geldigheidsdatum": "2026-12-03",
+ "gecontroleerdOp": "2026-12-08T03:30:17.441Z",
+ "geldigheidsdatum": "2026-12-07",
  "data": {
   "columns": [
    "identifiant_candidat",
@@ -122,16 +122,16 @@
     "candidat": "Delphine Batho",
     "parti": "Génération écologie",
     "candidature": "déclarée",
-    "statut_programme": "aucun",
-    "titre_programme": "",
+    "statut_programme": "premieres-propositions",
+    "titre_programme": "Priorités : la pleine santé, la sécurité climatique et la paix, la beauté pour vivre mieux, la République terrestre",
     "publie_le": "",
-    "adresse_programme": "",
-    "format": "",
+    "adresse_programme": "https://www.delphinebatho.fr/priorites/",
+    "format": "site (4 pages de priorités, 24 propositions)",
     "publication_annoncee": "",
-    "source_url": "https://www.delphinebatho.fr/la-politique-de-la-beaute-une-nouvelle-ecologie/",
+    "source_url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/delphine-batho",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "dominique-de-villepin",
@@ -170,13 +170,13 @@
     "candidat": "Éric Zemmour",
     "parti": "Reconquête",
     "candidature": "déclarée",
-    "statut_programme": "aucun",
-    "titre_programme": "",
+    "statut_programme": "premieres-propositions",
+    "titre_programme": "Nos priorités pour les Français",
     "publie_le": "",
-    "adresse_programme": "",
-    "format": "",
+    "adresse_programme": "https://www.ericzemmour.fr/priorites",
+    "format": "site (5 priorités et leurs mesures)",
     "publication_annoncee": "",
-    "source_url": "https://leprogrammepourlafrance.fr/",
+    "source_url": "https://www.ericzemmour.fr/priorites",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/eric-zemmour",
     "verifie_le": "2026-12-03"
@@ -186,16 +186,16 @@
     "candidat": "Fabien Roussel",
     "parti": "Parti communiste français",
     "candidature": "déclarée",
-    "statut_programme": "aucun",
-    "titre_programme": "",
+    "statut_programme": "premieres-propositions",
+    "titre_programme": "Vivre mieux ! En 20 mesures — Nos propositions",
     "publie_le": "",
-    "adresse_programme": "",
-    "format": "",
+    "adresse_programme": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+    "format": "site (20 mesures, une page chacune)",
     "publication_annoncee": "",
-    "source_url": "",
+    "source_url": "https://www.fabienroussel2027.fr/",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/fabien-roussel",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "florian-philippot",
@@ -227,7 +227,7 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/francis-lalanne",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "francois-asselineau",
@@ -243,7 +243,7 @@
     "source_url": "https://upr.fr/notre-programme",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/francois-asselineau",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "gabriel-attal",
@@ -275,7 +275,7 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/gilles-platret",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "jean-luc-melenchon",
@@ -291,7 +291,7 @@
     "source_url": "https://lafranceinsoumise.fr/2026/11/02/avenir-en-commun-nouvelle-france/",
     "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/jean-luc-melenchon",
     "page_candidat": "https://swipeyourpresident.com/candidats/jean-luc-melenchon",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "juan-branco",
@@ -314,16 +314,16 @@
     "candidat": "Marine Le Pen",
     "parti": "Rassemblement national",
     "candidature": "déclarée",
-    "statut_programme": "aucun",
-    "titre_programme": "",
+    "statut_programme": "premieres-propositions",
+    "titre_programme": "Le journal de campagne — plans pour le budget, la protection de l'enfance, l'Europe, les retraites, le logement et l'Outre-mer",
     "publie_le": "",
-    "adresse_programme": "",
-    "format": "",
+    "adresse_programme": "https://marinelepen.com/actualites",
+    "format": "site (un article du journal de campagne par plan) et tract PDF (plan énergétique)",
     "publication_annoncee": "",
-    "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
-    "analyse_swipe_your_president": "",
+    "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+    "analyse_swipe_your_president": "https://swipeyourpresident.com/programmes/marine-le-pen",
     "page_candidat": "https://swipeyourpresident.com/candidats/marine-le-pen",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "marine-tondelier",
@@ -346,16 +346,16 @@
     "candidat": "Natacha Polony",
     "parti": "Nous sommes la France",
     "candidature": "déclarée",
-    "statut_programme": "aucun",
-    "titre_programme": "",
+    "statut_programme": "premieres-propositions",
+    "titre_programme": "Le Projet « Nous sommes la France » — livres Outre-mer et Handicap, et 16 propositions",
     "publie_le": "",
-    "adresse_programme": "",
-    "format": "",
+    "adresse_programme": "https://www.npolony.fr/projet",
+    "format": "site (livres thématiques avec PDF : Outre-mer, Handicap ; 16 propositions en présentations animées)",
     "publication_annoncee": "",
-    "source_url": "https://natachapolony2027.fr",
+    "source_url": "https://www.npolony.fr/projet",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/natacha-polony",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "nathalie-arthaud",
@@ -371,7 +371,7 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/nathalie-arthaud",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "nicolas-dupont-aignan",
@@ -379,15 +379,15 @@
     "parti": "Debout la France",
     "candidature": "déclarée",
     "statut_programme": "premieres-propositions",
-    "titre_programme": "Projet économique 2027 — Produire en France et récompenser le travail",
-    "publie_le": "2026-11-12",
-    "adresse_programme": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf",
-    "format": "PDF (livret économie, avec un cahier de financement : Cahier-rouge-2026_11-12.pdf)",
+    "titre_programme": "Projet 2027 en cours d'actualisation — livrets thématiques (économie et financement, produire en France, logement…)",
+    "publie_le": "",
+    "adresse_programme": "https://www.debout-la-france.fr/notre-projet/",
+    "format": "site du parti (projet par thèmes) et livrets PDF",
     "publication_annoncee": "",
-    "source_url": "https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/",
+    "source_url": "https://www.debout-la-france.fr/notre-projet/",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "raphael-glucksmann",
@@ -419,7 +419,7 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/selma-labib",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "teddy-riner",
@@ -435,7 +435,7 @@
     "source_url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/teddy-riner",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    },
    {
     "identifiant_candidat": "xavier-bertrand",
@@ -451,10 +451,10 @@
     "source_url": "",
     "analyse_swipe_your_president": "",
     "page_candidat": "https://swipeyourpresident.com/candidats/xavier-bertrand",
-    "verifie_le": "2026-11-30"
+    "verifie_le": "2026-12-03"
    }
   ],
-  "updated": "2026-12-03T21:58:01.376000+00:00",
+  "updated": "2026-12-07T06:11:06.466000+00:00",
   "licence": "Licence Ouverte 2.0"
  }
 }
