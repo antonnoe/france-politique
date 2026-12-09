@@ -1,8 +1,8 @@
 {
  "naam": "dossier-DLR5L17N50453",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-08T03:40:04.940Z",
- "geldigheidsdatum": "2026-12-08",
+ "gecontroleerdOp": "2026-12-09T03:41:45.015Z",
+ "geldigheidsdatum": "2026-12-09",
  "data": {
   "schemaVersie": 1,
   "id": "DLR5L17N50453",
@@ -84,7 +84,7 @@
   "afgerondOp": "2024-10-31",
   "actiefTot": "2025-05-01",
   "procedureStand": {
-   "bronversie": "2026-12-08",
+   "bronversie": "2026-12-09",
    "bronOud": false,
    "laatsteStapInBron": {
     "code": "AN1",
