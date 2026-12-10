@@ -1,17 +1,17 @@
 {
  "naam": "assembly",
  "bron": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
- "gecontroleerdOp": "2026-12-09T03:34:38.419Z",
+ "gecontroleerdOp": "2026-12-10T03:35:33.245Z",
  "geldigheidsdatum": null,
  "data": {
   "rows": [
    {
     "name": "Rassemblement National",
-    "seats": 119
+    "seats": 120
    },
    {
     "name": "Ensemble pour la République",
-    "seats": 90
+    "seats": 89
    },
    {
     "name": "La France insoumise - Nouveau Front Populaire",
@@ -23,7 +23,7 @@
    },
    {
     "name": "Droite Républicaine",
-    "seats": 46
+    "seats": 47
    },
    {
     "name": "Écologiste et Social",
@@ -51,7 +51,7 @@
    },
    {
     "name": "Non inscrit",
-    "seats": 13
+    "seats": 12
    }
   ],
   "vacant": 3,

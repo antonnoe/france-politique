@@ -1,7 +1,7 @@
 {
  "naam": "candidates",
  "bron": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
- "gecontroleerdOp": "2026-12-09T03:34:45.594Z",
+ "gecontroleerdOp": "2026-12-10T03:35:40.958Z",
  "geldigheidsdatum": "2026-12-07",
  "data": {
   "columns": [

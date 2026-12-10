@@ -1,14 +1,14 @@
 {
  "naam": "dossiers",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-09T03:41:45.015Z",
- "geldigheidsdatum": "2026-12-09",
+ "gecontroleerdOp": "2026-12-10T03:36:27.915Z",
+ "geldigheidsdatum": null,
  "data": {
   "dossiers": {
    "DLR5L17N52428": {
     "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
     "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "geslaagd",
+    "laatsteVerversing": "mislukt",
     "laatsteStapDatum": "2026-02-19",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -22,12 +22,14 @@
      "code": "PROM",
      "datum": "2026-02-19"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z"
+    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
+    "laatsteFout": "bronnen niet beschikbaar: terminated",
+    "laatstePoging": "2026-12-10T03:36:27.915Z"
    },
    "DLR5L17N50453": {
     "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
     "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "geslaagd",
+    "laatsteVerversing": "mislukt",
     "laatsteStapDatum": "2024-10-31",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -41,12 +43,14 @@
      "code": "AN1",
      "datum": "2024-10-31"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z"
+    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
+    "laatsteFout": "bronnen niet beschikbaar: terminated",
+    "laatstePoging": "2026-12-10T03:36:27.915Z"
    },
    "DLR5L17N55122": {
     "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
     "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "geslaagd",
+    "laatsteVerversing": "mislukt",
     "laatsteStapDatum": "2026-12-02",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -60,12 +64,14 @@
      "code": "SN1",
      "datum": "2026-12-02"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z"
+    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
+    "laatsteFout": "bronnen niet beschikbaar: terminated",
+    "laatstePoging": "2026-12-10T03:36:27.915Z"
    },
    "DLR5L17N51039": {
     "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
     "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "geslaagd",
+    "laatsteVerversing": "mislukt",
     "laatsteStapDatum": "2025-05-12",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -79,12 +85,14 @@
      "code": "PROM",
      "datum": "2025-05-12"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z"
+    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
+    "laatsteFout": "bronnen niet beschikbaar: terminated",
+    "laatstePoging": "2026-12-10T03:36:27.915Z"
    },
    "DLR5L17N54608": {
     "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
     "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "geslaagd",
+    "laatsteVerversing": "mislukt",
     "laatsteStapDatum": "2026-12-04",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -98,12 +106,14 @@
      "code": "ANNLEC",
      "datum": "2026-12-04"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z"
+    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
+    "laatsteFout": "bronnen niet beschikbaar: terminated",
+    "laatstePoging": "2026-12-10T03:36:27.915Z"
    },
    "DLR5L17N54629": {
     "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
     "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "geslaagd",
+    "laatsteVerversing": "mislukt",
     "laatsteStapDatum": "2026-11-19",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -117,12 +127,14 @@
      "code": "SN1",
      "datum": "2026-11-19"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z"
+    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
+    "laatsteFout": "bronnen niet beschikbaar: terminated",
+    "laatstePoging": "2026-12-10T03:36:27.915Z"
    },
    "DLR5L17N54951": {
     "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
     "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "geslaagd",
+    "laatsteVerversing": "mislukt",
     "laatsteStapDatum": "2026-12-08",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -136,19 +148,11 @@
      "code": "ANNLEC",
      "datum": "2026-12-08"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z"
+    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
+    "laatsteFout": "bronnen niet beschikbaar: terminated",
+    "laatstePoging": "2026-12-10T03:36:27.915Z"
    }
   },
-  "bronVersie": {
-   "dossiers": "Wed, 09 Dec 2026 01:16:36 GMT",
-   "scrutins": "Tue, 08 Dec 2026 23:27:04 GMT",
-   "amendementen": "Wed, 09 Dec 2026 01:25:02 GMT",
-   "acteurs": "Wed, 09 Dec 2026 01:34:43 GMT",
-   "dosleg": "Tue, 08 Dec 2026 02:46:43 GMT",
-   "ameli": "Tue, 08 Dec 2026 03:43:59 GMT",
-   "histogroupes": "Wed, 09 Dec 2026 02:09:33 GMT",
-   "sengroepen": "Wed, 09 Dec 2026 03:00:00 GMT",
-   "verslagen": null
-  }
+  "bronVersie": {}
  }
 }
