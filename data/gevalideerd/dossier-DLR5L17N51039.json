@@ -1,8 +1,8 @@
 {
  "naam": "dossier-DLR5L17N51039",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-09T03:41:45.015Z",
- "geldigheidsdatum": "2026-12-09",
+ "gecontroleerdOp": "2026-12-11T03:41:15.735Z",
+ "geldigheidsdatum": "2026-12-11",
  "data": {
   "schemaVersie": 1,
   "id": "DLR5L17N51039",
@@ -232,7 +232,7 @@
   "afgerondOp": "2025-05-12",
   "actiefTot": "2025-11-12",
   "procedureStand": {
-   "bronversie": "2026-12-09",
+   "bronversie": "2026-12-11",
    "bronOud": false,
    "laatsteStapInBron": {
     "code": "PROM",
@@ -1371,6 +1371,7 @@
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditions_acces_nationalite_francaise_mayotte"
   },
+  "stemverklaringenBronversie": "Thu, 10 Dec 2026 03:05:38 GMT",
   "stemverklaringen": {
    "VTANR5L17V738": {
     "regelVersie": 6,
@@ -1710,8 +1711,7 @@
     ],
     "meldingen": [],
     "status": "ok",
-    "sectieRef": "3623867",
-    "behouden": true
+    "sectieRef": "3623867"
    },
    "VTANR5L17V1308": {
     "regelVersie": 6,
@@ -1787,8 +1787,7 @@
     "meldingen": [
      "Het verslag bevat geen sectie 'Explications de vote' voor deze stemming."
     ],
-    "status": "geen-sectie",
-    "behouden": true
+    "status": "geen-sectie"
    }
   },
   "voorTegenKeuze": {

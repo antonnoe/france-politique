@@ -1,14 +1,14 @@
 {
  "naam": "dossiers",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-10T03:36:27.915Z",
- "geldigheidsdatum": null,
+ "gecontroleerdOp": "2026-12-11T03:41:15.735Z",
+ "geldigheidsdatum": "2026-12-11",
  "data": {
   "dossiers": {
    "DLR5L17N52428": {
-    "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
-    "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "mislukt",
+    "laatsteGeslaagdeControle": "2026-12-11T03:41:15.735Z",
+    "geldigheidsdatum": "2026-12-11",
+    "laatsteVerversing": "geslaagd",
     "laatsteStapDatum": "2026-02-19",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -22,14 +22,12 @@
      "code": "PROM",
      "datum": "2026-02-19"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
-    "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-10T03:36:27.915Z"
+    "inhoudGewijzigdOp": "2026-12-11T03:41:15.735Z"
    },
    "DLR5L17N50453": {
-    "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
-    "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "mislukt",
+    "laatsteGeslaagdeControle": "2026-12-11T03:41:15.735Z",
+    "geldigheidsdatum": "2026-12-11",
+    "laatsteVerversing": "geslaagd",
     "laatsteStapDatum": "2024-10-31",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -43,14 +41,12 @@
      "code": "AN1",
      "datum": "2024-10-31"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
-    "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-10T03:36:27.915Z"
+    "inhoudGewijzigdOp": "2026-12-11T03:41:15.735Z"
    },
    "DLR5L17N55122": {
-    "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
-    "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "mislukt",
+    "laatsteGeslaagdeControle": "2026-12-11T03:41:15.735Z",
+    "geldigheidsdatum": "2026-12-11",
+    "laatsteVerversing": "geslaagd",
     "laatsteStapDatum": "2026-12-02",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -64,14 +60,12 @@
      "code": "SN1",
      "datum": "2026-12-02"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
-    "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-10T03:36:27.915Z"
+    "inhoudGewijzigdOp": "2026-12-11T03:41:15.735Z"
    },
    "DLR5L17N51039": {
-    "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
-    "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "mislukt",
+    "laatsteGeslaagdeControle": "2026-12-11T03:41:15.735Z",
+    "geldigheidsdatum": "2026-12-11",
+    "laatsteVerversing": "geslaagd",
     "laatsteStapDatum": "2025-05-12",
     "controleStatus": "ok",
     "afwijkingen": 0,
@@ -85,74 +79,76 @@
      "code": "PROM",
      "datum": "2025-05-12"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
-    "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-10T03:36:27.915Z"
+    "inhoudGewijzigdOp": "2026-12-11T03:41:15.735Z"
    },
    "DLR5L17N54608": {
-    "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
-    "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "mislukt",
-    "laatsteStapDatum": "2026-12-04",
+    "laatsteGeslaagdeControle": "2026-12-11T03:41:15.735Z",
+    "geldigheidsdatum": "2026-12-11",
+    "laatsteVerversing": "geslaagd",
+    "laatsteStapDatum": "2026-12-09",
     "controleStatus": "ok",
     "afwijkingen": 0,
     "stemmingen": 142,
     "mogelijkVerouderd": false,
     "stand": "Nog geen wet: nieuwe lezing in de Nationale Assemblee",
-    "standMelding": null,
+    "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 11 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
     "afgerondOp": null,
     "actiefTot": null,
     "laatsteStapInBron": {
      "code": "ANNLEC",
-     "datum": "2026-12-04"
+     "datum": "2026-12-09"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
-    "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-10T03:36:27.915Z"
+    "inhoudGewijzigdOp": "2026-12-11T03:41:15.735Z"
    },
    "DLR5L17N54629": {
-    "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
-    "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "mislukt",
-    "laatsteStapDatum": "2026-11-19",
+    "laatsteGeslaagdeControle": "2026-12-11T03:41:15.735Z",
+    "geldigheidsdatum": "2026-12-11",
+    "laatsteVerversing": "geslaagd",
+    "laatsteStapDatum": "2026-12-11",
     "controleStatus": "ok",
     "afwijkingen": 0,
-    "stemmingen": 818,
+    "stemmingen": 820,
     "mogelijkVerouderd": false,
-    "stand": "Nog geen wet: eerste lezing in de Senaat (laatste stemming 7 december 2026)",
-    "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 9 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt. De laatste vastgelegde stemming is van 7 december 2026 (Senaat); de procedurestappen lopen daarop achter.",
+    "stand": "Nog geen wet: nieuwe lezing in de Nationale Assemblee",
+    "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 11 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
     "afgerondOp": null,
     "actiefTot": null,
     "laatsteStapInBron": {
-     "code": "SN1",
-     "datum": "2026-11-19"
+     "code": "ANNLEC",
+     "datum": "2026-12-11"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
-    "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-10T03:36:27.915Z"
+    "inhoudGewijzigdOp": "2026-12-11T03:41:15.735Z"
    },
    "DLR5L17N54951": {
-    "laatsteGeslaagdeControle": "2026-12-09T03:41:45.015Z",
-    "geldigheidsdatum": "2026-12-09",
-    "laatsteVerversing": "mislukt",
-    "laatsteStapDatum": "2026-12-08",
+    "laatsteGeslaagdeControle": "2026-12-11T03:41:15.735Z",
+    "geldigheidsdatum": "2026-12-11",
+    "laatsteVerversing": "geslaagd",
+    "laatsteStapDatum": "2026-12-11",
     "controleStatus": "ok",
     "afwijkingen": 0,
     "stemmingen": 266,
     "mogelijkVerouderd": false,
     "stand": "Nog geen wet: nieuwe lezing in de Nationale Assemblee",
-    "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 9 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
+    "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 11 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
     "afgerondOp": null,
     "actiefTot": null,
     "laatsteStapInBron": {
      "code": "ANNLEC",
-     "datum": "2026-12-08"
+     "datum": "2026-12-11"
     },
-    "inhoudGewijzigdOp": "2026-12-09T03:41:45.015Z",
-    "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-10T03:36:27.915Z"
+    "inhoudGewijzigdOp": "2026-12-11T03:41:15.735Z"
    }
   },
-  "bronVersie": {}
+  "bronVersie": {
+   "dossiers": "Fri, 11 Dec 2026 01:16:37 GMT",
+   "scrutins": "Thu, 10 Dec 2026 23:27:25 GMT",
+   "amendementen": "Fri, 11 Dec 2026 01:22:12 GMT",
+   "acteurs": "Fri, 11 Dec 2026 01:34:35 GMT",
+   "dosleg": "Fri, 11 Dec 2026 02:27:58 GMT",
+   "ameli": "Fri, 11 Dec 2026 03:30:26 GMT",
+   "histogroupes": "Fri, 11 Dec 2026 02:52:16 GMT",
+   "sengroepen": "Fri, 11 Dec 2026 03:00:01 GMT",
+   "verslagen": "Thu, 10 Dec 2026 03:05:38 GMT"
+  }
  }
 }

@@ -1,8 +1,8 @@
 {
  "naam": "dossier-DLR5L17N54608",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-09T03:41:45.015Z",
- "geldigheidsdatum": "2026-12-09",
+ "gecontroleerdOp": "2026-12-11T03:41:15.735Z",
+ "geldigheidsdatum": "2026-12-11",
  "data": {
   "schemaVersie": 1,
   "id": "DLR5L17N54608",
@@ -130,8 +130,8 @@
     }
    },
    {
-    "stapDatum": "2026-12-04",
-    "stapDatumNl": "4 december 2026",
+    "stapDatum": "2026-12-09",
+    "stapDatumNl": "9 december 2026",
     "stapDatumSoort": "laatste-handeling",
     "code": "ANNLEC",
     "naamFr": "Nouvelle Lecture",
@@ -148,7 +148,7 @@
     },
     "depotDatum": "2026-12-04",
     "eersteDatum": "2026-12-04",
-    "laatsteDatum": "2026-12-04",
+    "laatsteDatum": "2026-12-09",
     "besluiten": [],
     "bron": {
      "naam": "Assemblée nationale, dossier législatif",
@@ -160,7 +160,7 @@
    "fr": "Nouvelle Lecture",
    "senaatFr": "en cours de discussion",
    "onzeker": false,
-   "nl": "Laatste vastgelegde stap: Nieuwe lezing, Nationale Assemblee (4 december 2026); nog geen besluit in de bron. Laatste vastgelegde besluit daarvoor: Gezamenlijke commissie van beide kamers (commission mixte paritaire), geen akkoord op 3 december 2026. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
+   "nl": "Laatste vastgelegde stap: Nieuwe lezing, Nationale Assemblee (9 december 2026); nog geen besluit in de bron. Laatste vastgelegde besluit daarvoor: Gezamenlijke commissie van beide kamers (commission mixte paritaire), geen akkoord op 3 december 2026. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
@@ -171,11 +171,11 @@
   "afgerondOp": null,
   "actiefTot": null,
   "procedureStand": {
-   "bronversie": "2026-12-09",
+   "bronversie": "2026-12-11",
    "bronOud": false,
    "laatsteStapInBron": {
     "code": "ANNLEC",
-    "datum": "2026-12-04"
+    "datum": "2026-12-09"
    },
    "mogelijkVerouderd": false,
    "afgeleideStatus": null,
@@ -43297,8 +43297,8 @@
     "soort": "stap-loopt",
     "stap": "ANNLEC",
     "act": null,
-    "datum": "2026-12-04",
-    "datumNl": "4 december 2026",
+    "datum": "2026-12-09",
+    "datumNl": "9 december 2026",
     "kamerCode": "ANNLEC",
     "kamer": "Nationale Assemblee",
     "kamerFr": "Assemblée nationale",
@@ -43350,6 +43350,7 @@
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
   },
+  "stemverklaringenBronversie": "Thu, 10 Dec 2026 03:05:38 GMT",
   "stemverklaringen": {
    "VTANR5L17V10102": {
     "regelVersie": 6,
@@ -43711,8 +43712,7 @@
     ],
     "meldingen": [],
     "status": "ok",
-    "sectieRef": "4237892",
-    "behouden": true
+    "sectieRef": "4237892"
    }
   },
   "voorTegenKeuze": {
@@ -43725,8 +43725,10 @@
    "hoofdstemmingId": "VTANR5L17V10102",
    "meldingNl": null
   },
-  "standMelding": null,
-  "standMeldingRedenen": [],
+  "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 11 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
+  "standMeldingRedenen": [
+   "lopende-stap"
+  ],
   "standMeldingNieuws": null
  }
 }

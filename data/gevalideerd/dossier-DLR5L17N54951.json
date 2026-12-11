@@ -1,8 +1,8 @@
 {
  "naam": "dossier-DLR5L17N54951",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-09T03:41:45.015Z",
- "geldigheidsdatum": "2026-12-09",
+ "gecontroleerdOp": "2026-12-11T03:41:15.735Z",
+ "geldigheidsdatum": "2026-12-11",
  "data": {
   "schemaVersie": 1,
   "id": "DLR5L17N54951",
@@ -140,8 +140,8 @@
     }
    },
    {
-    "stapDatum": "2026-12-08",
-    "stapDatumNl": "8 december 2026",
+    "stapDatum": "2026-12-11",
+    "stapDatumNl": "11 december 2026",
     "stapDatumSoort": "laatste-handeling",
     "code": "ANNLEC",
     "naamFr": "Nouvelle Lecture",
@@ -151,14 +151,14 @@
     "lezing": "nieuwe lezing",
     "cmpRapport": false,
     "geplandeZittingen": {
-     "eerste": "2026-12-11",
-     "laatste": "2026-12-11",
-     "eersteNl": "11 december 2026",
-     "laatsteNl": "11 december 2026"
+     "eerste": "2026-12-14",
+     "laatste": "2026-12-14",
+     "eersteNl": "14 december 2026",
+     "laatsteNl": "14 december 2026"
     },
     "depotDatum": "2026-11-20",
     "eersteDatum": "2026-11-20",
-    "laatsteDatum": "2026-12-08",
+    "laatsteDatum": "2026-12-11",
     "besluiten": [],
     "bron": {
      "naam": "Assemblée nationale, dossier législatif",
@@ -170,7 +170,7 @@
    "fr": "Nouvelle Lecture",
    "senaatFr": "en cours de discussion",
    "onzeker": false,
-   "nl": "Laatste vastgelegde stap: Nieuwe lezing, Nationale Assemblee (8 december 2026); nog geen besluit in de bron. Laatste vastgelegde besluit daarvoor: Gezamenlijke commissie van beide kamers (commission mixte paritaire), geen akkoord op 26 november 2026. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
+   "nl": "Laatste vastgelegde stap: Nieuwe lezing, Nationale Assemblee (11 december 2026); nog geen besluit in de bron. Laatste vastgelegde besluit daarvoor: Gezamenlijke commissie van beide kamers (commission mixte paritaire), geen akkoord op 26 november 2026. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
@@ -181,11 +181,11 @@
   "afgerondOp": null,
   "actiefTot": null,
   "procedureStand": {
-   "bronversie": "2026-12-09",
+   "bronversie": "2026-12-11",
    "bronOud": false,
    "laatsteStapInBron": {
     "code": "ANNLEC",
-    "datum": "2026-12-08"
+    "datum": "2026-12-11"
    },
    "mogelijkVerouderd": false,
    "afgeleideStatus": null,
@@ -237,12 +237,12 @@
   ],
   "amendementen": {
    "assembleeNationale": {
-    "totaal": 7008,
+    "totaal": 7016,
     "perStatus": [
      {
       "fr": "En traitement",
       "nl": "in behandeling",
-      "aantal": 2794
+      "aantal": 2636
      },
      {
       "fr": "Rejeté",
@@ -257,7 +257,7 @@
      {
       "fr": "Irrecevable 40",
       "nl": "onontvankelijk (artikel 40)",
-      "aantal": 730
+      "aantal": 820
      },
      {
       "fr": "Adopté",
@@ -272,12 +272,12 @@
      {
       "fr": "Irrecevable",
       "nl": "onontvankelijk",
-      "aantal": 302
+      "aantal": 374
      },
      {
       "fr": "Retiré",
       "nl": "ingetrokken",
-      "aantal": 225
+      "aantal": 229
      },
      {
       "fr": "A discuter",
@@ -14872,8 +14872,8 @@
     "soort": "stap-loopt",
     "stap": "ANNLEC",
     "act": null,
-    "datum": "2026-12-08",
-    "datumNl": "8 december 2026",
+    "datum": "2026-12-11",
+    "datumNl": "11 december 2026",
     "kamerCode": "ANNLEC",
     "kamer": "Nationale Assemblee",
     "kamerFr": "Assemblée nationale",
@@ -14925,6 +14925,8 @@
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027"
   },
+  "stemverklaringenBronversie": "Thu, 10 Dec 2026 03:05:38 GMT",
+  "stemverklaringen": {},
   "voorTegenKeuze": {
    "stemmingId": null,
    "isHoofdstemming": null,
@@ -14932,7 +14934,7 @@
    "reden": "Bij de hoofdstemming zijn geen stemverklaringen gevonden en er is geen eerdere stemming over het geheel met stemverklaringen.",
    "meldingNl": null
   },
-  "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 9 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
+  "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 11 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
   "standMeldingRedenen": [
    "lopende-stap"
   ],
