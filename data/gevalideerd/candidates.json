@@ -1,8 +1,8 @@
 {
  "naam": "candidates",
  "bron": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
- "gecontroleerdOp": "2026-12-11T03:35:30.779Z",
- "geldigheidsdatum": "2026-12-10",
+ "gecontroleerdOp": "2026-12-12T03:34:18.641Z",
+ "geldigheidsdatum": "2026-12-11",
  "data": {
   "columns": [
    "candidat",
@@ -49,7 +49,7 @@
     "famille_politique": "Les écologistes",
     "wikidata": "",
     "annee_de_naissance": "",
-    "positions_sourcees": "32",
+    "positions_sourcees": "36",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/antoine-mikolajczak"
    },
@@ -113,7 +113,7 @@
     "famille_politique": "La droite républicaine",
     "wikidata": "Q3018298",
     "annee_de_naissance": "1969",
-    "positions_sourcees": "79",
+    "positions_sourcees": "80",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/david-lisnard"
    },
@@ -129,7 +129,7 @@
     "famille_politique": "Les écologistes",
     "wikidata": "Q291385",
     "annee_de_naissance": "1973",
-    "positions_sourcees": "58",
+    "positions_sourcees": "59",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/delphine-batho"
    },
@@ -161,7 +161,7 @@
     "famille_politique": "Le centre et l'héritage macroniste",
     "wikidata": "Q3579995",
     "annee_de_naissance": "1970",
-    "positions_sourcees": "69",
+    "positions_sourcees": "71",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/edouard-philippe"
    },
@@ -177,7 +177,7 @@
     "famille_politique": "La droite nationale et les souverainistes",
     "wikidata": "Q288477",
     "annee_de_naissance": "1958",
-    "positions_sourcees": "82",
+    "positions_sourcees": "83",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/eric-zemmour"
    },
@@ -193,7 +193,7 @@
     "famille_politique": "La gauche radicale",
     "wikidata": "Q30388733",
     "annee_de_naissance": "1969",
-    "positions_sourcees": "78",
+    "positions_sourcees": "79",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/fabien-roussel"
    },
@@ -209,7 +209,7 @@
     "famille_politique": "La droite nationale et les souverainistes",
     "wikidata": "Q3074223",
     "annee_de_naissance": "1981",
-    "positions_sourcees": "72",
+    "positions_sourcees": "75",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/florian-philippot"
    },
@@ -225,7 +225,7 @@
     "famille_politique": "Hors des familles constituées",
     "wikidata": "Q3081533",
     "annee_de_naissance": "1958",
-    "positions_sourcees": "16",
+    "positions_sourcees": "18",
     "classe_dans_le_test": "non",
     "page_candidat": "https://swipeyourpresident.com/candidats/francis-lalanne"
    },
@@ -273,7 +273,7 @@
     "famille_politique": "Le centre et l'héritage macroniste",
     "wikidata": "Q30339350",
     "annee_de_naissance": "1989",
-    "positions_sourcees": "75",
+    "positions_sourcees": "74",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/gabriel-attal"
    },
@@ -289,7 +289,7 @@
     "famille_politique": "Hors des familles constituées",
     "wikidata": "Q33103460",
     "annee_de_naissance": "1973",
-    "positions_sourcees": "15",
+    "positions_sourcees": "16",
     "classe_dans_le_test": "non",
     "page_candidat": "https://swipeyourpresident.com/candidats/gilles-platret"
    },
@@ -305,7 +305,7 @@
     "famille_politique": "La gauche radicale",
     "wikidata": "Q5829",
     "annee_de_naissance": "1951",
-    "positions_sourcees": "98",
+    "positions_sourcees": "103",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/jean-luc-melenchon"
    },
@@ -337,7 +337,7 @@
     "famille_politique": "Hors des familles constituées",
     "wikidata": "Q21890311",
     "annee_de_naissance": "1989",
-    "positions_sourcees": "38",
+    "positions_sourcees": "39",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/juan-branco"
    },
@@ -385,7 +385,7 @@
     "famille_politique": "La droite nationale et les souverainistes",
     "wikidata": "Q12927",
     "annee_de_naissance": "1968",
-    "positions_sourcees": "88",
+    "positions_sourcees": "89",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/marine-le-pen"
    },
@@ -401,7 +401,7 @@
     "famille_politique": "Les écologistes",
     "wikidata": "Q29917987",
     "annee_de_naissance": "1986",
-    "positions_sourcees": "90",
+    "positions_sourcees": "94",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/marine-tondelier"
    },
@@ -417,8 +417,8 @@
     "famille_politique": "Hors des familles constituées",
     "wikidata": "Q941949",
     "annee_de_naissance": "1975",
-    "positions_sourcees": "16",
-    "classe_dans_le_test": "non",
+    "positions_sourcees": "31",
+    "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/natacha-polony"
    },
    {
@@ -449,7 +449,7 @@
     "famille_politique": "La droite nationale et les souverainistes",
     "wikidata": "Q12961",
     "annee_de_naissance": "1961",
-    "positions_sourcees": "87",
+    "positions_sourcees": "88",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan"
    },
@@ -497,7 +497,7 @@
     "famille_politique": "La gauche sociale-démocrate",
     "wikidata": "Q556149",
     "annee_de_naissance": "1979",
-    "positions_sourcees": "65",
+    "positions_sourcees": "68",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/raphael-glucksmann"
    },
@@ -529,7 +529,7 @@
     "famille_politique": "La gauche radicale",
     "wikidata": "Q125755264",
     "annee_de_naissance": "1995",
-    "positions_sourcees": "51",
+    "positions_sourcees": "54",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/selma-labib"
    },
@@ -545,7 +545,7 @@
     "famille_politique": "Hors des familles constituées",
     "wikidata": "Q353514",
     "annee_de_naissance": "1989",
-    "positions_sourcees": "5",
+    "positions_sourcees": "8",
     "classe_dans_le_test": "non",
     "page_candidat": "https://swipeyourpresident.com/candidats/teddy-riner"
    },
@@ -566,7 +566,7 @@
     "page_candidat": "https://swipeyourpresident.com/candidats/xavier-bertrand"
    }
   ],
-  "updated": "2026-12-10T20:56:54.482000+00:00",
+  "updated": "2026-12-11T15:36:24.561000+00:00",
   "licence": "Licence Ouverte 2.0"
  }
 }

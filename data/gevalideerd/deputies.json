@@ -1,8 +1,8 @@
 {
  "naam": "deputies",
  "bron": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
- "gecontroleerdOp": "2026-12-09T03:34:39.779Z",
- "geldigheidsdatum": "2026-12-08",
+ "gecontroleerdOp": "2026-12-12T03:34:13.632Z",
+ "geldigheidsdatum": "2026-12-11",
  "data": {
   "rows": [
    {
@@ -794,8 +794,8 @@
     "region": "Occitanie",
     "department": "Gard",
     "district": "2",
-    "group": "Non inscrit",
-    "abbreviation": "NI"
+    "group": "Rassemblement National",
+    "abbreviation": "RN"
    },
    {
     "id": "794670",
@@ -4520,8 +4520,8 @@
     "region": "Hauts-de-France",
     "department": "Nord",
     "district": "5",
-    "group": "Ensemble pour la République",
-    "abbreviation": "EPR"
+    "group": "Droite Républicaine",
+    "abbreviation": "DR"
    },
    {
     "id": "793708",
@@ -5173,7 +5173,7 @@
    }
   ],
   "legislatuur": 17,
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "fractiecontrole": {
    "ok": true,
    "gecontroleerdeFracties": 12,
