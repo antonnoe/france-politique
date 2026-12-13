@@ -1,8 +1,8 @@
 {
  "naam": "deputies",
  "bron": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
- "gecontroleerdOp": "2026-12-12T03:34:13.632Z",
- "geldigheidsdatum": "2026-12-11",
+ "gecontroleerdOp": "2026-12-13T03:36:01.589Z",
+ "geldigheidsdatum": "2026-12-12",
  "data": {
   "rows": [
    {
@@ -5173,7 +5173,7 @@
    }
   ],
   "legislatuur": 17,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "fractiecontrole": {
    "ok": true,
    "gecontroleerdeFracties": 12,
