@@ -1,8 +1,8 @@
 {
  "naam": "dossier-DLR5L17N55122",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-11T03:41:15.735Z",
- "geldigheidsdatum": "2026-12-11",
+ "gecontroleerdOp": "2026-12-14T03:47:49.559Z",
+ "geldigheidsdatum": "2026-12-13",
  "data": {
   "schemaVersie": 1,
   "id": "DLR5L17N55122",
@@ -64,7 +64,7 @@
   "afgerondOp": null,
   "actiefTot": null,
   "procedureStand": {
-   "bronversie": "2026-12-11",
+   "bronversie": "2026-12-13",
    "bronOud": false,
    "laatsteStapInBron": {
     "code": "SN1",
@@ -81,12 +81,12 @@
     "reden": "Geen amendementen in de bron voor dit dossier."
    },
    "senat": {
-    "totaal": 27,
+    "totaal": 28,
     "perStatus": [
      {
       "fr": "zonder sort",
       "nl": "nog geen uitkomst vastgelegd",
-      "aantal": 22
+      "aantal": 23
      },
      {
       "fr": "Adopté",
@@ -179,8 +179,6 @@
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
   },
-  "stemverklaringenBronversie": "Thu, 10 Dec 2026 03:05:38 GMT",
-  "stemverklaringen": {},
   "voorTegenKeuze": {
    "stemmingId": null,
    "isHoofdstemming": null,
