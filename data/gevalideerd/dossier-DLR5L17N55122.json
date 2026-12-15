@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N55122",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-14T03:47:49.559Z",
+ "gecontroleerdOp": "2026-12-15T03:43:41.345Z",
  "geldigheidsdatum": "2026-12-13",
  "data": {
   "schemaVersie": 1,
@@ -52,27 +52,27 @@
   "status": {
    "fr": "1ère lecture (1ère assemblée saisie)",
    "senaatFr": "en cours de discussion",
-   "onzeker": false,
-   "nl": "Laatste vastgelegde stap: Eerste lezing, Senaat (2 december 2026); nog geen besluit in de bron. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
+   "onzeker": true,
+   "nl": "Stand onzeker: de open data kunnen achterlopen op de officiële dossierpagina's van de Nationale Assemblee en de Senaat. Laatste vastgelegde stap: Eerste lezing, Senaat (2 december 2026); nog geen besluit in de bron. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
    }
   },
-  "stand": "Nog geen wet: eerste lezing in de Senaat",
+  "stand": "Nog geen wet: stand onzeker (laatste stemming 14 december 2026)",
   "afgerondOp": null,
   "actiefTot": null,
   "procedureStand": {
    "bronversie": "2026-12-13",
-   "bronOud": false,
+   "bronOud": true,
    "laatsteStapInBron": {
     "code": "SN1",
     "datum": "2026-12-02"
    },
-   "mogelijkVerouderd": false,
-   "afgeleideStatus": null,
-   "toelichting": null
+   "mogelijkVerouderd": true,
+   "afgeleideStatus": "stand-onzeker",
+   "toelichting": "Het bronbestand van de Assemblée nationale is van 13 december 2026 en de laatste stap heeft nog geen besluit; de dossierpagina kan nieuwer zijn. Controleer de bronlink."
   },
   "besluitenTijdlijn": [],
   "amendementen": {
@@ -81,17 +81,27 @@
     "reden": "Geen amendementen in de bron voor dit dossier."
    },
    "senat": {
-    "totaal": 28,
+    "totaal": 32,
     "perStatus": [
      {
-      "fr": "zonder sort",
-      "nl": "nog geen uitkomst vastgelegd",
-      "aantal": 23
+      "fr": "Rejeté",
+      "nl": "verworpen",
+      "aantal": 19
      },
      {
       "fr": "Adopté",
       "nl": "aangenomen",
-      "aantal": 5
+      "aantal": 8
+     },
+     {
+      "fr": "zonder sort",
+      "nl": "nog geen uitkomst vastgelegd",
+      "aantal": 4
+     },
+     {
+      "fr": "Retiré",
+      "nl": "ingetrokken",
+      "aantal": 1
      }
     ],
     "somKlopt": true,
@@ -102,15 +112,216 @@
    }
   },
   "stemmingen": {
-   "aantal": 0,
+   "aantal": 1,
    "afwijkingen": 0,
    "hoofdstemmingId": null,
    "hoofdstemmingSenaat": {
     "id": null,
     "reden": "Geen stemming over het geheel (of over het geheel van een deel) van het Sénat in de open data."
    },
-   "lijst": [],
-   "opmerking": "Geen stemmingen in de bron voor dit dossier."
+   "lijst": [
+    {
+     "id": "senat-2026-262",
+     "kamerCode": "SN",
+     "kamer": "Senaat",
+     "kamerFr": "Sénat",
+     "ledenNl": "senatoren",
+     "datum": "2026-12-14",
+     "titelFr": "sur lamendement n° 17, présenté par M. Fabien Gay et les membres du groupe Communiste Républicain Citoyen et Écologiste - Kanaky, à l'article 4 du projet de loi portant diverses dispositions relatives au secteur nucléaire",
+     "rol": "gekoppeld",
+     "totaal": {
+      "voor": 113,
+      "tegen": 231,
+      "onthouding": 0,
+      "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 344,
+      "uitgebracht": 344,
+      "vereist": 173,
+      "voor": 113,
+      "tegen": 231,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "113 van 344 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 173 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
+     "bron": {
+      "naam": "Sénat, scrutins publics",
+      "url": "https://www.senat.fr/scrutin-public/2026/scr2026-262.html"
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "fractieOpStemdatum": {
+      "status": "bevestigd",
+      "senatorenZonderFractieOpDatum": 0
+     },
+     "berekend": true,
+     "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
+     "fracties": [
+      {
+       "fractie": {
+        "id": "UMP",
+        "codeBron": "UMP",
+        "afkorting": "Les Républicains",
+        "naam": "Groupe Les Républicains",
+        "naamVoluit": "Groupe Les Républicains",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 123,
+       "onthouding": 0,
+       "nietStemmend": 1
+      },
+      {
+       "fractie": {
+        "id": "UC",
+        "codeBron": "UC",
+        "afkorting": "UCI",
+        "naam": "Groupe Union Centriste et Indépendants",
+        "naamVoluit": "Groupe Union Centriste et Indépendants",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 63,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "SOC",
+        "codeBron": "SOC",
+        "afkorting": "SER",
+        "naam": "Groupe Socialiste, Écologiste et Républicain",
+        "naamVoluit": "Groupe Socialiste, Écologiste et Républicain",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 62,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "CRC",
+        "codeBron": "CRC",
+        "afkorting": "CRCE-K",
+        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+        "naamVoluit": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 18,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "RDSE",
+        "codeBron": "RDSE",
+        "afkorting": "RDSE",
+        "naam": "Groupe du Rassemblement Démocratique et Social Européen",
+        "naamVoluit": "Groupe du Rassemblement Démocratique et Social Européen",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 18,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "LREM",
+        "codeBron": "LREM",
+        "afkorting": "RDPI",
+        "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+        "naamVoluit": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 16,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "UNT",
+        "codeBron": "UNT",
+        "afkorting": "UNT",
+        "naam": "Groupe Union Nationale pour les Territoires",
+        "naamVoluit": "Groupe Union Nationale pour les Territoires",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 15,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "RTLI",
+        "codeBron": "RTLI",
+        "afkorting": "Les Indépendants",
+        "naam": "Groupe Les Indépendants - République et Territoires",
+        "naamVoluit": "Groupe Les Indépendants - République et Territoires",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 14,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "GEST",
+        "codeBron": "GEST",
+        "afkorting": "GEST",
+        "naam": "Groupe Écologiste - Solidarité et Territoires",
+        "naamVoluit": "Groupe Écologiste - Solidarité et Territoires",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 14,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 1
+      },
+      {
+       "fractie": {
+        "id": "NI",
+        "codeBron": "NI",
+        "afkorting": "NI",
+        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe",
+        "naamVoluit": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 1,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 2
+      }
+     ],
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, Senaat",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "uitkomstFr": null,
+     "uitkomstNl": null
+    }
+   ]
   },
   "uitkomst": {
    "onbekend": true,
@@ -133,7 +344,12 @@
     "kamerFr": "Sénat",
     "tekstNl": "Eerste lezing, Senaat",
     "uitkomstFr": null,
-    "uitkomstNl": null
+    "uitkomstNl": null,
+    "laatsteStemming": {
+     "datum": "2026-12-14",
+     "datumNl": "14 december 2026",
+     "kamer": "Senaat"
+    }
    }
   ],
   "afkondiging": {
@@ -179,14 +395,23 @@
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
   },
+  "laatsteStemming": {
+   "datum": "2026-12-14",
+   "datumNl": "14 december 2026",
+   "kamer": "Senaat",
+   "kamerCode": "SN"
+  },
   "voorTegenKeuze": {
    "stemmingId": null,
    "isHoofdstemming": null,
    "reden": "Het dossier heeft geen hoofdstemming in de bron.",
    "meldingNl": null
   },
-  "standMelding": null,
-  "standMeldingRedenen": [],
+  "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 13 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt. De laatste vastgelegde stemming is van 14 december 2026 (Senaat); de procedurestappen lopen daarop achter.",
+  "standMeldingRedenen": [
+   "bron-oud",
+   "stemming-recenter"
+  ],
   "standMeldingNieuws": null
  }
 }

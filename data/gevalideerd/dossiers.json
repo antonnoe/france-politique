@@ -1,12 +1,12 @@
 {
  "naam": "dossiers",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-14T03:47:49.559Z",
+ "gecontroleerdOp": "2026-12-15T03:43:41.345Z",
  "geldigheidsdatum": "2026-12-13",
  "data": {
   "dossiers": {
    "DLR5L17N52428": {
-    "laatsteGeslaagdeControle": "2026-12-14T03:47:49.559Z",
+    "laatsteGeslaagdeControle": "2026-12-15T03:43:41.345Z",
     "geldigheidsdatum": "2026-12-13",
     "laatsteVerversing": "geslaagd",
     "laatsteStapDatum": "2026-02-19",
@@ -22,10 +22,10 @@
      "code": "PROM",
      "datum": "2026-02-19"
     },
-    "inhoudGewijzigdOp": "2026-12-14T03:47:49.559Z"
+    "inhoudGewijzigdOp": "2026-12-15T03:43:41.345Z"
    },
    "DLR5L17N50453": {
-    "laatsteGeslaagdeControle": "2026-12-14T03:47:49.559Z",
+    "laatsteGeslaagdeControle": "2026-12-15T03:43:41.345Z",
     "geldigheidsdatum": "2026-12-13",
     "laatsteVerversing": "geslaagd",
     "laatsteStapDatum": "2024-10-31",
@@ -41,29 +41,29 @@
      "code": "AN1",
      "datum": "2024-10-31"
     },
-    "inhoudGewijzigdOp": "2026-12-14T03:47:49.559Z"
+    "inhoudGewijzigdOp": "2026-12-15T03:43:41.345Z"
    },
    "DLR5L17N55122": {
-    "laatsteGeslaagdeControle": "2026-12-14T03:47:49.559Z",
+    "laatsteGeslaagdeControle": "2026-12-15T03:43:41.345Z",
     "geldigheidsdatum": "2026-12-13",
     "laatsteVerversing": "geslaagd",
     "laatsteStapDatum": "2026-12-02",
     "controleStatus": "ok",
     "afwijkingen": 0,
-    "stemmingen": 0,
-    "mogelijkVerouderd": false,
-    "stand": "Nog geen wet: eerste lezing in de Senaat",
-    "standMelding": null,
+    "stemmingen": 1,
+    "mogelijkVerouderd": true,
+    "stand": "Nog geen wet: stand onzeker (laatste stemming 14 december 2026)",
+    "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 13 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt. De laatste vastgelegde stemming is van 14 december 2026 (Senaat); de procedurestappen lopen daarop achter.",
     "afgerondOp": null,
     "actiefTot": null,
     "laatsteStapInBron": {
      "code": "SN1",
      "datum": "2026-12-02"
     },
-    "inhoudGewijzigdOp": "2026-12-14T03:47:49.559Z"
+    "inhoudGewijzigdOp": "2026-12-15T03:43:41.345Z"
    },
    "DLR5L17N51039": {
-    "laatsteGeslaagdeControle": "2026-12-14T03:47:49.559Z",
+    "laatsteGeslaagdeControle": "2026-12-15T03:43:41.345Z",
     "geldigheidsdatum": "2026-12-13",
     "laatsteVerversing": "geslaagd",
     "laatsteStapDatum": "2025-05-12",
@@ -79,37 +79,37 @@
      "code": "PROM",
      "datum": "2025-05-12"
     },
-    "inhoudGewijzigdOp": "2026-12-14T03:47:49.559Z"
+    "inhoudGewijzigdOp": "2026-12-15T03:43:41.345Z"
    },
    "DLR5L17N54608": {
-    "laatsteGeslaagdeControle": "2026-12-14T03:47:49.559Z",
+    "laatsteGeslaagdeControle": "2026-12-15T03:43:41.345Z",
     "geldigheidsdatum": "2026-12-13",
     "laatsteVerversing": "geslaagd",
-    "laatsteStapDatum": "2026-12-09",
+    "laatsteStapDatum": "2026-12-15",
     "controleStatus": "ok",
     "afwijkingen": 0,
     "stemmingen": 142,
-    "mogelijkVerouderd": false,
-    "stand": "Nog geen wet: nieuwe lezing in de Nationale Assemblee",
-    "standMelding": null,
+    "mogelijkVerouderd": true,
+    "stand": "Nog geen wet: stand onzeker",
+    "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 13 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
     "afgerondOp": null,
     "actiefTot": null,
     "laatsteStapInBron": {
      "code": "ANNLEC",
-     "datum": "2026-12-09"
+     "datum": "2026-12-15"
     },
-    "inhoudGewijzigdOp": "2026-12-14T03:47:49.559Z"
+    "inhoudGewijzigdOp": "2026-12-15T03:43:41.345Z"
    },
    "DLR5L17N54629": {
-    "laatsteGeslaagdeControle": "2026-12-14T03:47:49.559Z",
+    "laatsteGeslaagdeControle": "2026-12-15T03:43:41.345Z",
     "geldigheidsdatum": "2026-12-13",
     "laatsteVerversing": "geslaagd",
     "laatsteStapDatum": "2026-12-14",
     "controleStatus": "ok",
     "afwijkingen": 0,
     "stemmingen": 820,
-    "mogelijkVerouderd": false,
-    "stand": "Nog geen wet: nieuwe lezing in de Nationale Assemblee",
+    "mogelijkVerouderd": true,
+    "stand": "Nog geen wet: stand onzeker",
     "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 13 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
     "afgerondOp": null,
     "actiefTot": null,
@@ -117,18 +117,18 @@
      "code": "ANNLEC",
      "datum": "2026-12-14"
     },
-    "inhoudGewijzigdOp": "2026-12-14T03:47:49.559Z"
+    "inhoudGewijzigdOp": "2026-12-15T03:43:41.345Z"
    },
    "DLR5L17N54951": {
-    "laatsteGeslaagdeControle": "2026-12-14T03:47:49.559Z",
+    "laatsteGeslaagdeControle": "2026-12-15T03:43:41.345Z",
     "geldigheidsdatum": "2026-12-13",
     "laatsteVerversing": "geslaagd",
     "laatsteStapDatum": "2026-12-14",
     "controleStatus": "ok",
     "afwijkingen": 0,
     "stemmingen": 266,
-    "mogelijkVerouderd": false,
-    "stand": "Nog geen wet: nieuwe lezing in de Nationale Assemblee",
+    "mogelijkVerouderd": true,
+    "stand": "Nog geen wet: stand onzeker",
     "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 13 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
     "afgerondOp": null,
     "actiefTot": null,
@@ -136,18 +136,18 @@
      "code": "ANNLEC",
      "datum": "2026-12-14"
     },
-    "inhoudGewijzigdOp": "2026-12-14T03:47:49.559Z"
+    "inhoudGewijzigdOp": "2026-12-15T03:43:41.345Z"
    }
   },
   "bronVersie": {
    "dossiers": "Sun, 13 Dec 2026 01:16:41 GMT",
-   "scrutins": "Sun, 13 Dec 2026 05:26:58 GMT",
+   "scrutins": "Mon, 14 Dec 2026 23:26:00 GMT",
    "amendementen": "Sun, 13 Dec 2026 01:23:39 GMT",
-   "acteurs": "Mon, 14 Dec 2026 01:34:38 GMT",
-   "dosleg": "Sun, 13 Dec 2026 02:44:35 GMT",
-   "ameli": "Sun, 13 Dec 2026 03:44:29 GMT",
-   "histogroupes": "Mon, 14 Dec 2026 02:33:33 GMT",
-   "sengroepen": null,
+   "acteurs": "Tue, 15 Dec 2026 01:34:40 GMT",
+   "dosleg": "Tue, 15 Dec 2026 02:24:44 GMT",
+   "ameli": "Tue, 15 Dec 2026 03:25:37 GMT",
+   "histogroupes": "Tue, 15 Dec 2026 02:48:45 GMT",
+   "sengroepen": "Tue, 15 Dec 2026 03:00:01 GMT",
    "verslagen": null
   }
  }

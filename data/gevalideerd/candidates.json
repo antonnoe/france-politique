@@ -1,8 +1,8 @@
 {
  "naam": "candidates",
  "bron": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
- "gecontroleerdOp": "2026-12-14T03:38:10.207Z",
- "geldigheidsdatum": "2026-12-11",
+ "gecontroleerdOp": "2026-12-15T03:35:06.003Z",
+ "geldigheidsdatum": "2026-12-14",
  "data": {
   "columns": [
    "candidat",
@@ -394,16 +394,16 @@
     "nom": "Marine Tondelier",
     "parti": "Les Écologistes",
     "sigle": "Écologistes",
-    "statut": "candidature pressentie",
-    "etat_de_la_candidature": "Accord avec LFI derrière Jean-Luc Mélenchon annoncé le 30 novembre 2026, soumis au vote des militants des Écologistes (résultat le 13 décembre 2026)",
-    "date_etat": "2026-11-30",
+    "statut": "retiré",
+    "etat_de_la_candidature": "Candidature retirée le 13 décembre 2026, au profit de Jean-Luc Mélenchon",
+    "date_etat": "2026-12-13",
     "precision_date_etat": "jour",
-    "famille_politique": "Les écologistes",
-    "wikidata": "Q29917987",
-    "annee_de_naissance": "1986",
-    "positions_sourcees": "94",
-    "classe_dans_le_test": "oui",
-    "page_candidat": "https://swipeyourpresident.com/candidats/marine-tondelier"
+    "famille_politique": "",
+    "wikidata": "",
+    "annee_de_naissance": "",
+    "positions_sourcees": "",
+    "classe_dans_le_test": "non",
+    "page_candidat": ""
    },
    {
     "candidat": "natacha-polony",
@@ -566,7 +566,7 @@
     "page_candidat": "https://swipeyourpresident.com/candidats/xavier-bertrand"
    }
   ],
-  "updated": "2026-12-11T15:36:24.561000+00:00",
+  "updated": "2026-12-14T10:29:58.398000+00:00",
   "licence": "Licence Ouverte 2.0"
  }
 }
