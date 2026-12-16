@@ -232,9 +232,11 @@ test("procedurestand: een lopende stap is normaal; onzeker alleen als het bronbe
 // Herstelronde 1, gegevens
 // ---------------------------------------------------------------------------
 const opgeslagen = (id) => JSON.parse(fs.readFileSync(new URL(`../data/gevalideerd/dossier-${id}.json`, import.meta.url), "utf8")).data;
+// Vaste momentopname van 4 december 2026: deze toetsen noemen een stand op die dag, terwijl data/gevalideerd elke nacht ververst.
+const vast = (id) => JSON.parse(fs.readFileSync(new URL(`./fixtures/momentopname-2026-12-04/dossier-${id}.json`, import.meta.url), "utf8")).data;
 
 test("woningbouw: de bron kent de CMP-uitkomst (geen akkoord) en de nieuwe lezing; stand en één datum per stap", () => {
-  const d = opgeslagen("DLR5L17N54608");
+  const d = vast("DLR5L17N54608");
   assert.equal(d.stand, "Nog geen wet: nieuwe lezing in de Nationale Assemblee");
   assert.equal(d.procedureStand.mogelijkVerouderd, false);
   assert.equal(d.status.onzeker, false);
@@ -345,7 +347,7 @@ test("Légifrance: alleen het huidige formaat op basis van een JORFTEXT-id uit d
 
 test("stand en geldigheidsperiode: korte zin (max 120 tekens) uit de procedurestand; afgerond plus 6 maanden", () => {
   const verwacht = { DLR5L17N51039: "Wet sinds 12 mei 2025", DLR5L17N52428: "Wet sinds 19 februari 2026", DLR5L17N50453: "Geen wet: verworpen in eerste lezing (31 oktober 2024)", DLR5L17N54608: "Nog geen wet: nieuwe lezing in de Nationale Assemblee" };
-  for (const [id, stand] of Object.entries(verwacht)) assert.equal(opgeslagen(id).stand, stand);
+  for (const [id, stand] of Object.entries(verwacht)) assert.equal((id === "DLR5L17N54608" ? vast(id) : opgeslagen(id)).stand, stand);
   assert.equal(opgeslagen("DLR5L17N51039").actiefTot, "2025-11-12");
   assert.equal(opgeslagen("DLR5L17N50453").actiefTot, "2025-05-01");
   for (const id of DOSSIER_IDS) assert.ok(opgeslagen(id).stand.length <= 120);

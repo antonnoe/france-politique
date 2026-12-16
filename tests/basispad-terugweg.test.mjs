@@ -10,6 +10,8 @@ import { DOSSIER_IDS } from "../lib/dossiers/catalogus.mjs";
 import { bouwRegister } from "../lib/context/register.mjs";
 
 const laad = (id) => JSON.parse(fs.readFileSync(new URL(`../data/gevalideerd/dossier-${id}.json`, import.meta.url), "utf8")).data;
+// Vaste momentopname van 4 december 2026: deze toetsen noemen een stand op die dag, terwijl data/gevalideerd elke nacht ververst.
+const laadVast = (id) => JSON.parse(fs.readFileSync(new URL(`./fixtures/momentopname-2026-12-04/dossier-${id}.json`, import.meta.url), "utf8")).data;
 
 test("basePath: /politiek, en alle interne paden gaan via metBasis", async () => {
   assert.equal(config.basePath, "/politiek");
@@ -72,8 +74,8 @@ test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; al
     assert.equal(/stemverklaringen/.test(l), !gevuld && (k.stemming ? true : d.stemmingen.aantal > 0), id);
   }
   // Sinds herstelronde 2 is een lopende stap zonder besluit normaal; "onzeker" (mogelijkVerouderd) geldt alleen bij een te oud bronbestand.
-  assert.equal(laad("DLR5L17N54608").procedureStand.mogelijkVerouderd, false);
-  const lopend = onzekerVan(laad("DLR5L17N54608"));
+  assert.equal(laadVast("DLR5L17N54608").procedureStand.mogelijkVerouderd, false);
+  const lopend = onzekerVan(laadVast("DLR5L17N54608"));
   assert.equal(lopend.procedureStand.mogelijkVerouderd, true);
   assert.match(onbekendLijst(lopend).join("\n"), /stand van de officiële gegevens op 4 december 2026, recentere stappen kunnen nog ontbreken/);
   assert.match(onbekendLijst(lopend).join("\n"), /Of en wanneer dit wet wordt/);
@@ -86,14 +88,14 @@ test("onbekend-blok: gevuld uit de onbekend-markeringen en mogelijkVerouderd; al
 });
 
 test("dossierscherm: drie regels, stappenlijn met grijze vervolgstappen, hoofdstemming en sortering per fractie", () => {
-  const d = onzekerVan(laad("DLR5L17N54608"));
+  const d = onzekerVan(laadVast("DLR5L17N54608"));
   const k = drieRegels(d, "Wat");
   assert.match(k.stand, /^Nog geen wet\./);
   assert.match(k.stand, /recentere stappen kunnen nog ontbreken/);
   const st = stappenlijn(d);
   // Stand onzeker (mogelijkVerouderd): nooit "Loopt" tonen, alleen de laatste stap uit de bron.
   assert.deepEqual(st.map(s => s.soort).slice(0, 4), ["klaar", "klaar", "mis", "onzeker"]); // CMP: geen akkoord; nieuwe lezing loopt (hier met een te oud bronbestand)
-  assert.deepEqual(stappenlijn(laad("DLR5L17N54608")).map(s => s.soort).slice(0, 4), ["klaar", "klaar", "mis", "nu"]);
+  assert.deepEqual(stappenlijn(laadVast("DLR5L17N54608")).map(s => s.soort).slice(0, 4), ["klaar", "klaar", "mis", "nu"]);
   assert.ok(!st.some(s => /Loopt/.test(s.sub)));
   assert.match(k.stand, /stand is onzeker/);
   assert.ok(st.some(s => s.soort === "later" && /artikel 45/.test(s.sub)));
@@ -117,7 +119,7 @@ test("schermen: kamerwoorden, Nederlandse namen, opschrift uit kamer en lezing, 
   assert.equal(w.ledenWoord({ kamer: "Sénat" }), "senatoren");
   assert.equal(w.ledenWoord({ kamer: "Assemblée nationale" }), "afgevaardigden");
   assert.equal(w.kamerNl("Assemblée nationale"), "Nationale Assemblee");
-  const d = onzekerVan(laad("DLR5L17N54608"));
+  const d = onzekerVan(laadVast("DLR5L17N54608"));
   assert.equal(w.stemOpschrift(hoofdStemmingen(d)[0], d), "Eindstemming over het hele wetsontwerp, eerste lezing, Nationale Assemblee");
   assert.match(w.senaatNoot(d), /senatoren per fractie/);
   assert.ok(w.onbekendLijst(d).some(t => /senatoren per fractie/.test(t)));
@@ -138,7 +140,7 @@ test("herstelronde 2: 49.3-markering, meerderheidstekst, grammatica Senaatsnoot,
   const ng = w.nietGestemd(ps);
   assert.equal(ng.aantal, 241); assert.deepEqual(ng.hele.map(x => [x.afkorting, x.leden]), [["LFI-NFP", 71]]);
   assert.match(w.drieRegels(pens, "x").stand, /^Geen wet: verworpen in eerste lezing \(31 oktober 2024\)\./);
-  assert.match(w.drieRegels(laad("DLR5L17N54608"), "x").stand, /^Nog geen wet: nieuwe lezing in de Nationale Assemblee\./);
+  assert.match(w.drieRegels(laadVast("DLR5L17N54608"), "x").stand, /^Nog geen wet: nieuwe lezing in de Nationale Assemblee\./);
   const vt = w.voorTegen(pens, ps);
   assert.deepEqual(vt.groepen.map(g => g.richting), ["voor", "tegen", "geen"]);
   assert.equal(vt.groepen[0].fracties[0].afkorting, "RN"); assert.equal(vt.groepen[0].fracties[0].geenCitaat, true); // regelversie 4: geen zin die aan alle uitsluitingen voldoet, dus alleen de spreker en de link

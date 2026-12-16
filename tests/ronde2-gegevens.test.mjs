@@ -112,7 +112,7 @@ test("Herstelronde 2: CMP-datum is de rapportdatum, de tekst zegt dat eerlijk (v
 });
 
 test("Herstelronde 2: begroting 2027: stemming nieuwer dan de laatste stap geeft standMelding (stemming-recenter), stand en tijdlijn noemen de datum", () => {
-  const d = structuredClone(leesGevalideerd("dossier-DLR5L17N54629").data);
+  const d = structuredClone(fx("momentopname-2026-12-04/dossier-DLR5L17N54629.json").data); // vaste momentopname, data/gevalideerd ververst elke nacht
   const r = bepaalStandMelding(d, { nu: NU });
   assert.ok(r.standMeldingRedenen.includes("stemming-recenter"));
   assert.match(r.standMelding, /haar website heeft bijgewerkt/);

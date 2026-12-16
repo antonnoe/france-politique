@@ -35,7 +35,7 @@ test("register 1.5.0: dossier-items hebben laatsteStapDatum (ISO-datum), zodat d
   const dossiers = reg.items.filter((i) => i.type === "dossier");
   assert.ok(dossiers.length >= 7);
   for (const d of dossiers) assert.match(d.laatsteStapDatum, /^\d{4}-\d{2}-\d{2}$/, d.id);
-  assert.equal(dossiers.find((d) => d.id === "DLR5L17N54629").laatsteStapDatum, "2026-11-19");
+  assert.ok(dossiers.find((d) => d.id === "DLR5L17N54629").laatsteStapDatum >= "2026-11-19"); // schuift mee met de nachtelijke verversing
 });
 
 test("het artikel-49.3-scherm en de wet-totstandkoming-link geven het dossier mee, zodat de terugbalk bericht én dossier bewaart", () => {
