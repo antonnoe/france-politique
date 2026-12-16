@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N52428",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-15T03:43:41.345Z",
+ "gecontroleerdOp": "2026-12-16T03:35:23.523Z",
  "geldigheidsdatum": "2026-12-13",
  "data": {
   "schemaVersie": 1,
@@ -14819,6 +14819,7 @@
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2026"
   },
+  "stemverklaringenBronversie": "Tue, 15 Dec 2026 03:05:40 GMT",
   "stemverklaringen": {
    "VTANR5L17V4241": {
     "regelVersie": 6,
@@ -15157,8 +15158,7 @@
     ],
     "meldingen": [],
     "status": "ok",
-    "sectieRef": "3938120",
-    "behouden": true
+    "sectieRef": "3938120"
    }
   },
   "voorTegenKeuze": {

@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N55122",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-15T03:43:41.345Z",
+ "gecontroleerdOp": "2026-12-16T03:35:23.523Z",
  "geldigheidsdatum": "2026-12-13",
  "data": {
   "schemaVersie": 1,
@@ -127,7 +127,7 @@
      "kamerFr": "Sénat",
      "ledenNl": "senatoren",
      "datum": "2026-12-14",
-     "titelFr": "sur lamendement n° 17, présenté par M. Fabien Gay et les membres du groupe Communiste Républicain Citoyen et Écologiste - Kanaky, à l'article 4 du projet de loi portant diverses dispositions relatives au secteur nucléaire",
+     "titelFr": "sur lamendement n° 17, présenté par M. Fabien Gay et les membres du groupe Communiste Républicain Citoyen et Écologiste - Kanaky, à l'article 3 du projet de loi portant diverses dispositions relatives au secteur nucléaire",
      "rol": "gekoppeld",
      "totaal": {
       "voor": 113,
@@ -401,6 +401,8 @@
    "kamer": "Senaat",
    "kamerCode": "SN"
   },
+  "stemverklaringenBronversie": "Tue, 15 Dec 2026 03:05:40 GMT",
+  "stemverklaringen": {},
   "voorTegenKeuze": {
    "stemmingId": null,
    "isHoofdstemming": null,

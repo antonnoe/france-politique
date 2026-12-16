@@ -1,8 +1,8 @@
 {
  "naam": "deputies",
  "bron": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
- "gecontroleerdOp": "2026-12-15T03:35:02.280Z",
- "geldigheidsdatum": "2026-12-14",
+ "gecontroleerdOp": "2026-12-16T03:26:55.859Z",
+ "geldigheidsdatum": "2026-12-15",
  "data": {
   "rows": [
    {
@@ -1681,7 +1681,7 @@
    },
    {
     "id": "642734",
-    "name": "Éric Gérard",
+    "name": "Éric Gerard",
     "region": "Centre-Val de Loire",
     "department": "Eure-et-Loir",
     "district": "3",
@@ -5173,7 +5173,7 @@
    }
   ],
   "legislatuur": 17,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "fractiecontrole": {
    "ok": true,
    "gecontroleerdeFracties": 12,
