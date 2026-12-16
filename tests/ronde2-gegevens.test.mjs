@@ -129,3 +129,12 @@ test("Herstelronde 2: toelichtingen staan niet in het citaat maar apart (toelich
   assert.equal(met.length, 6); // PLF en CMP, droit du sol, DPE en CMP, CMP, navette parlementaire, niches fiscales
   for (const x of Object.values(v)) assert.doesNotMatch(x.vertalingNl, /\(/, x.vertalingNl.slice(0, 60));
 });
+
+test("krantentermen (16-12-2026): echte koppen over de begroting 2027 en de sociale zekerheid koppelen aan het juiste wetsdossier", () => {
+  const nu = new Date("2026-12-16T12:00:00Z");
+  const treft = (tekst) => contextItemsVoor(tekst, nu).filter((i) => /^DLR5L17N/.test(i.id)).map((i) => i.id);
+  const PLF = "DLR5L17N54629", PLFSS = "DLR5L17N54951";
+  for (const t of ["Franse begroting 2027 bijna rond na stemmingen", "Budget 2027 : l’Assemblée valide une forte hausse des impôts", "Budgets 2027 : journée marathon au Parlement", "De Senaat nam de begroting voor 2027 aan"]) assert.deepEqual(treft(t), [PLF], t);
+  for (const t of ["Lecornu zet sociale zekerheidsbegroting door met concessies", "Lecornu zet 49.3 in voor begroting sociale zekerheid", "Le budget de la Sécurité sociale à nouveau étudié à l'Assemblée", "Budget de la « Sécu » : contraint à des concessions"]) assert.deepEqual(treft(t), [PLFSS], t);
+  for (const t of ["Het agentschap ANAH verlaagt het budget voor 2027 naar 3 miljard euro", "Budget de l’UE : vive passe d’armes", "Budget de la Gironde, la chambre des comptes demande 12 millions", "Présidentielle 2027 : Marine Le Pen"]) assert.deepEqual(treft(t), [], t);
+});
