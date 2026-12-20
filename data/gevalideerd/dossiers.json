@@ -1,7 +1,7 @@
 {
  "naam": "dossiers",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-19T03:28:03.216Z",
+ "gecontroleerdOp": "2026-12-20T03:57:12.733Z",
  "geldigheidsdatum": null,
  "data": {
   "dossiers": {
@@ -24,7 +24,7 @@
     },
     "inhoudGewijzigdOp": "2026-12-16T03:35:23.523Z",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-19T03:28:03.216Z"
+    "laatstePoging": "2026-12-20T03:57:12.733Z"
    },
    "DLR5L17N50453": {
     "laatsteGeslaagdeControle": "2026-12-16T03:35:23.523Z",
@@ -45,7 +45,7 @@
     },
     "inhoudGewijzigdOp": "2026-12-16T03:35:23.523Z",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-19T03:28:03.216Z"
+    "laatstePoging": "2026-12-20T03:57:12.733Z"
    },
    "DLR5L17N55122": {
     "laatsteGeslaagdeControle": "2026-12-16T03:35:23.523Z",
@@ -66,7 +66,7 @@
     },
     "inhoudGewijzigdOp": "2026-12-16T03:35:23.523Z",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-19T03:28:03.216Z"
+    "laatstePoging": "2026-12-20T03:57:12.733Z"
    },
    "DLR5L17N51039": {
     "laatsteGeslaagdeControle": "2026-12-16T03:35:23.523Z",
@@ -87,7 +87,7 @@
     },
     "inhoudGewijzigdOp": "2026-12-16T03:35:23.523Z",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-19T03:28:03.216Z"
+    "laatstePoging": "2026-12-20T03:57:12.733Z"
    },
    "DLR5L17N54608": {
     "laatsteGeslaagdeControle": "2026-12-16T03:35:23.523Z",
@@ -108,7 +108,7 @@
     },
     "inhoudGewijzigdOp": "2026-12-16T03:35:23.523Z",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-19T03:28:03.216Z"
+    "laatstePoging": "2026-12-20T03:57:12.733Z"
    },
    "DLR5L17N54629": {
     "laatsteGeslaagdeControle": "2026-12-16T03:35:23.523Z",
@@ -129,7 +129,7 @@
     },
     "inhoudGewijzigdOp": "2026-12-16T03:35:23.523Z",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-19T03:28:03.216Z"
+    "laatstePoging": "2026-12-20T03:57:12.733Z"
    },
    "DLR5L17N54951": {
     "laatsteGeslaagdeControle": "2026-12-16T03:35:23.523Z",
@@ -150,7 +150,7 @@
     },
     "inhoudGewijzigdOp": "2026-12-16T03:35:23.523Z",
     "laatsteFout": "bronnen niet beschikbaar: terminated",
-    "laatstePoging": "2026-12-19T03:28:03.216Z"
+    "laatstePoging": "2026-12-20T03:57:12.733Z"
    }
   },
   "bronVersie": {}
