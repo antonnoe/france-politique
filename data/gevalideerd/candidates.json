@@ -1,8 +1,8 @@
 {
  "naam": "candidates",
  "bron": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
- "gecontroleerdOp": "2026-12-20T03:28:28.638Z",
- "geldigheidsdatum": "2026-12-14",
+ "gecontroleerdOp": "2026-12-21T03:31:09.092Z",
+ "geldigheidsdatum": "2026-12-20",
  "data": {
   "columns": [
    "candidat",
@@ -49,7 +49,7 @@
     "famille_politique": "Les écologistes",
     "wikidata": "",
     "annee_de_naissance": "",
-    "positions_sourcees": "36",
+    "positions_sourcees": "38",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/antoine-mikolajczak"
    },
@@ -58,16 +58,16 @@
     "nom": "Bernard Cazeneuve",
     "parti": "La Convention",
     "sigle": "La Convention",
-    "statut": "candidature déclarée",
-    "etat_de_la_candidature": "Candidature déclarée le 16 juillet 2026",
-    "date_etat": "2026-07-16",
+    "statut": "retiré",
+    "etat_de_la_candidature": "Ne se présente plus : soutient Raphaël Glucksmann depuis le 18 décembre 2026",
+    "date_etat": "2026-12-18",
     "precision_date_etat": "jour",
-    "famille_politique": "La gauche sociale-démocrate",
-    "wikidata": "Q560890",
-    "annee_de_naissance": "1963",
-    "positions_sourcees": "31",
-    "classe_dans_le_test": "oui",
-    "page_candidat": "https://swipeyourpresident.com/candidats/bernard-cazeneuve"
+    "famille_politique": "",
+    "wikidata": "",
+    "annee_de_naissance": "",
+    "positions_sourcees": "",
+    "classe_dans_le_test": "non",
+    "page_candidat": ""
    },
    {
     "candidat": "bruno-retailleau",
@@ -113,7 +113,7 @@
     "famille_politique": "La droite républicaine",
     "wikidata": "Q3018298",
     "annee_de_naissance": "1969",
-    "positions_sourcees": "80",
+    "positions_sourcees": "81",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/david-lisnard"
    },
@@ -161,7 +161,7 @@
     "famille_politique": "Le centre et l'héritage macroniste",
     "wikidata": "Q3579995",
     "annee_de_naissance": "1970",
-    "positions_sourcees": "71",
+    "positions_sourcees": "72",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/edouard-philippe"
    },
@@ -305,7 +305,7 @@
     "famille_politique": "La gauche radicale",
     "wikidata": "Q5829",
     "annee_de_naissance": "1951",
-    "positions_sourcees": "103",
+    "positions_sourcees": "104",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/jean-luc-melenchon"
    },
@@ -454,6 +454,22 @@
     "page_candidat": "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan"
    },
    {
+    "candidat": "olivier-becht",
+    "nom": "Olivier Becht",
+    "parti": "Sans étiquette",
+    "sigle": "Sans étiquette",
+    "statut": "candidature déclarée",
+    "etat_de_la_candidature": "Candidature déclarée le 24 septembre 2026 dans Paris Match",
+    "date_etat": "2026-09-24",
+    "precision_date_etat": "jour",
+    "famille_politique": "Hors des familles constituées",
+    "wikidata": "Q30348845",
+    "annee_de_naissance": "1976",
+    "positions_sourcees": "31",
+    "classe_dans_le_test": "oui",
+    "page_candidat": "https://swipeyourpresident.com/candidats/olivier-becht"
+   },
+   {
     "candidat": "olivier-faure",
     "nom": "Olivier Faure",
     "parti": "Parti socialiste",
@@ -561,12 +577,12 @@
     "famille_politique": "La droite républicaine",
     "wikidata": "Q203793",
     "annee_de_naissance": "1965",
-    "positions_sourcees": "58",
+    "positions_sourcees": "59",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/xavier-bertrand"
    }
   ],
-  "updated": "2026-12-14T10:29:58.398000+00:00",
+  "updated": "2026-12-20T18:27:42.347000+00:00",
   "licence": "Licence Ouverte 2.0"
  }
 }
