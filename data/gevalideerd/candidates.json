@@ -1,8 +1,8 @@
 {
  "naam": "candidates",
  "bron": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
- "gecontroleerdOp": "2026-12-21T03:31:09.092Z",
- "geldigheidsdatum": "2026-12-20",
+ "gecontroleerdOp": "2026-12-22T03:28:15.413Z",
+ "geldigheidsdatum": "2026-12-21",
  "data": {
   "columns": [
    "candidat",
@@ -582,7 +582,7 @@
     "page_candidat": "https://swipeyourpresident.com/candidats/xavier-bertrand"
    }
   ],
-  "updated": "2026-12-20T18:27:42.347000+00:00",
+  "updated": "2026-12-21T06:06:34.766000+00:00",
   "licence": "Licence Ouverte 2.0"
  }
 }

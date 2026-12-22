@@ -1,8 +1,8 @@
 {
  "naam": "programmes",
  "bron": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
- "gecontroleerdOp": "2026-12-21T03:31:09.566Z",
- "geldigheidsdatum": "2026-12-20",
+ "gecontroleerdOp": "2026-12-22T03:28:15.875Z",
+ "geldigheidsdatum": "2026-12-21",
  "data": {
   "columns": [
    "identifiant_candidat",
@@ -438,7 +438,7 @@
     "verifie_le": "2026-12-20"
    }
   ],
-  "updated": "2026-12-20T18:27:50.500000+00:00",
+  "updated": "2026-12-21T06:06:53.607000+00:00",
   "licence": "Licence Ouverte 2.0"
  }
 }
