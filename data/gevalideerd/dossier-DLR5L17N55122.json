@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N55122",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-16T03:35:23.523Z",
+ "gecontroleerdOp": "2026-12-25T03:37:37.000Z",
  "geldigheidsdatum": "2026-12-13",
  "data": {
   "schemaVersie": 1,
@@ -401,8 +401,6 @@
    "kamer": "Senaat",
    "kamerCode": "SN"
   },
-  "stemverklaringenBronversie": "Tue, 15 Dec 2026 03:05:40 GMT",
-  "stemverklaringen": {},
   "voorTegenKeuze": {
    "stemmingId": null,
    "isHoofdstemming": null,

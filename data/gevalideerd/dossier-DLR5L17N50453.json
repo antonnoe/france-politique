@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N50453",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-16T03:35:23.523Z",
+ "gecontroleerdOp": "2026-12-25T03:37:37.000Z",
  "geldigheidsdatum": "2026-12-13",
  "data": {
   "schemaVersie": 1,
@@ -560,7 +560,6 @@
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/restaurer_systeme_retraite_juste_annulation_dernieres_reformes"
   },
-  "stemverklaringenBronversie": "Tue, 15 Dec 2026 03:05:40 GMT",
   "stemverklaringen": {
    "VTANR5L17V217": {
     "regelVersie": 6,
@@ -854,7 +853,8 @@
     ],
     "meldingen": [],
     "status": "ok",
-    "sectieRef": "3546942"
+    "sectieRef": "3546942",
+    "behouden": true
    }
   },
   "voorTegenKeuze": {

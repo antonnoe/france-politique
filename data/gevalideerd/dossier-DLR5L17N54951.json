@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N54951",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-16T03:35:23.523Z",
+ "gecontroleerdOp": "2026-12-25T03:37:37.000Z",
  "geldigheidsdatum": "2026-12-13",
  "data": {
   "schemaVersie": 1,
@@ -286,7 +286,7 @@
     }
    },
    "senat": {
-    "totaal": 3298,
+    "totaal": 3306,
     "perStatus": [
      {
       "fr": "zonder sort",
@@ -301,7 +301,7 @@
      {
       "fr": "Adopté",
       "nl": "aangenomen",
-      "aantal": 310
+      "aantal": 311
      },
      {
       "fr": "Retiré",
@@ -311,7 +311,7 @@
      {
       "fr": "Tombé",
       "nl": "vervallen",
-      "aantal": 95
+      "aantal": 102
      },
      {
       "fr": "Non soutenu",
@@ -327,7 +327,7 @@
    }
   },
   "stemmingen": {
-   "aantal": 266,
+   "aantal": 267,
    "afwijkingen": 0,
    "hoofdstemmingId": "senat-2026-118",
    "hoofdstemmingSenaat": {
@@ -982,7 +982,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1031,7 +1031,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1080,7 +1080,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1129,7 +1129,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1178,7 +1178,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1227,7 +1227,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1276,7 +1276,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1325,7 +1325,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1374,7 +1374,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1423,7 +1423,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1472,7 +1472,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1521,7 +1521,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1570,7 +1570,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1619,7 +1619,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1668,7 +1668,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1717,7 +1717,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1766,7 +1766,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1815,7 +1815,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1864,7 +1864,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1913,7 +1913,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1962,7 +1962,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2011,7 +2011,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2060,7 +2060,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2109,7 +2109,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2158,7 +2158,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2207,7 +2207,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2256,7 +2256,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2305,7 +2305,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2354,7 +2354,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2403,7 +2403,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2452,7 +2452,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2501,7 +2501,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2550,7 +2550,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2599,7 +2599,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2648,7 +2648,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2697,7 +2697,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2746,7 +2746,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2795,7 +2795,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2844,7 +2844,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2893,7 +2893,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2942,7 +2942,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2991,7 +2991,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3040,7 +3040,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3089,7 +3089,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3138,7 +3138,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3187,7 +3187,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3236,7 +3236,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3285,7 +3285,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3334,7 +3334,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3383,7 +3383,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3432,7 +3432,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3481,7 +3481,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3530,7 +3530,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3579,7 +3579,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3628,7 +3628,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3677,7 +3677,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3726,7 +3726,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3775,7 +3775,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3824,7 +3824,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3873,7 +3873,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3922,7 +3922,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3971,7 +3971,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4020,7 +4020,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4069,7 +4069,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4118,7 +4118,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4167,7 +4167,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4216,7 +4216,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4265,7 +4265,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4314,7 +4314,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4363,7 +4363,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4412,7 +4412,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4461,7 +4461,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4510,7 +4510,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4559,7 +4559,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4608,7 +4608,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4657,7 +4657,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4706,7 +4706,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4755,7 +4755,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4804,7 +4804,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4853,7 +4853,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4902,7 +4902,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4951,7 +4951,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5000,7 +5000,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5049,7 +5049,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5098,7 +5098,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5147,7 +5147,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5196,7 +5196,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5245,7 +5245,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5294,7 +5294,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5343,7 +5343,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5392,7 +5392,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5441,7 +5441,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5490,7 +5490,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5539,7 +5539,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5588,7 +5588,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5637,7 +5637,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5686,7 +5686,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5735,7 +5735,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5784,7 +5784,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5833,7 +5833,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5882,7 +5882,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5931,7 +5931,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5980,7 +5980,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6029,7 +6029,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6078,7 +6078,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6127,7 +6127,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6176,7 +6176,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6225,7 +6225,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6274,7 +6274,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6323,7 +6323,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6372,7 +6372,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6421,7 +6421,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6470,7 +6470,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6519,7 +6519,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6568,7 +6568,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6617,7 +6617,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6666,7 +6666,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6715,7 +6715,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6764,7 +6764,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6813,7 +6813,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6862,7 +6862,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6911,7 +6911,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6960,7 +6960,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7009,7 +7009,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7058,7 +7058,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7107,7 +7107,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7156,7 +7156,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7205,7 +7205,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7254,7 +7254,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7303,7 +7303,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7352,7 +7352,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7401,7 +7401,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7450,7 +7450,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7499,7 +7499,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7548,7 +7548,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7597,7 +7597,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7646,7 +7646,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7695,7 +7695,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7744,7 +7744,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7793,7 +7793,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7842,7 +7842,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7891,7 +7891,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7940,7 +7940,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7989,7 +7989,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8038,7 +8038,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8087,7 +8087,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8136,7 +8136,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8185,7 +8185,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8234,7 +8234,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8283,7 +8283,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8332,7 +8332,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8381,7 +8381,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8430,7 +8430,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8479,7 +8479,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8528,7 +8528,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8577,7 +8577,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8626,7 +8626,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8675,7 +8675,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8724,7 +8724,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8773,7 +8773,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8822,7 +8822,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8871,7 +8871,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8920,7 +8920,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -8969,7 +8969,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9018,7 +9018,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9067,7 +9067,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9116,7 +9116,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9165,7 +9165,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9214,7 +9214,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9263,7 +9263,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9312,7 +9312,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9361,7 +9361,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9410,7 +9410,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9459,7 +9459,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9508,7 +9508,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9557,7 +9557,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9606,7 +9606,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9655,7 +9655,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9704,7 +9704,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9753,7 +9753,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9802,7 +9802,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9851,7 +9851,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9900,7 +9900,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9949,7 +9949,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -9998,7 +9998,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10047,7 +10047,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10096,7 +10096,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10145,7 +10145,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10194,7 +10194,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10243,7 +10243,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10292,7 +10292,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10341,7 +10341,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10390,7 +10390,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10439,7 +10439,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10488,7 +10488,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10537,7 +10537,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10586,7 +10586,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10635,7 +10635,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10684,7 +10684,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10733,7 +10733,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -10782,7 +10782,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -11345,7 +11345,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -11395,7 +11395,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -11646,7 +11646,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -11696,7 +11696,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -11746,7 +11746,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -11796,7 +11796,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -11846,7 +11846,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -11896,7 +11896,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -11946,7 +11946,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -11996,7 +11996,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12046,7 +12046,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12096,7 +12096,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12146,7 +12146,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Senaat",
@@ -12196,7 +12196,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12246,7 +12246,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12296,7 +12296,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12346,7 +12346,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12396,7 +12396,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12446,7 +12446,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12496,7 +12496,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12546,7 +12546,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12596,7 +12596,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12646,7 +12646,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12696,7 +12696,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Senaat",
@@ -12947,7 +12947,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -12997,7 +12997,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13047,7 +13047,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13097,7 +13097,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13147,7 +13147,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Senaat",
@@ -13197,7 +13197,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13247,7 +13247,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13297,7 +13297,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Senaat",
@@ -13347,7 +13347,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13397,7 +13397,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13447,7 +13447,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Senaat",
@@ -13497,7 +13497,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13547,7 +13547,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Senaat",
@@ -13597,7 +13597,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13647,7 +13647,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13697,7 +13697,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Senaat",
@@ -13747,7 +13747,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13797,7 +13797,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13847,7 +13847,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13897,7 +13897,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13947,7 +13947,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -13997,7 +13997,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14047,7 +14047,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14097,7 +14097,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14147,7 +14147,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14197,7 +14197,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14247,7 +14247,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14297,7 +14297,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14347,7 +14347,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14397,7 +14397,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14447,7 +14447,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14497,7 +14497,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14547,7 +14547,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14597,7 +14597,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (266 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (267 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -14810,6 +14810,207 @@
       "naam": "Besluit van het Sénat volgens het dossier législatif (AN)",
       "act": "SN1-DEBATS-DEC"
      }
+    },
+    {
+     "id": "senat-2026-274",
+     "kamerCode": "SN",
+     "kamer": "Senaat",
+     "kamerFr": "Sénat",
+     "ledenNl": "senatoren",
+     "datum": "2026-12-16",
+     "titelFr": "sur la motion n° 2, présentée par M. Olivier Henno au nom de la commission des affaires sociales, tendant à opposer la question préalable au projet de loi de financement de la sécurité sociale pour 2027 (nouvelle lecture)",
+     "rol": "gekoppeld",
+     "totaal": {
+      "voor": 185,
+      "tegen": 49,
+      "onthouding": 14,
+      "nietStemmend": null
+     },
+     "meerderheid": {
+      "votanten": 248,
+      "uitgebracht": 234,
+      "vereist": 118,
+      "voor": 185,
+      "tegen": 49,
+      "onthoudingen": 14,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": true,
+      "uitlegNl": "185 van 234 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 118 stemmen voor nodig. Onthoudingen (14) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Sénat, scrutins publics (suffrages exprimés); het vereiste aantal is berekend"
+     },
+     "bron": {
+      "naam": "Sénat, scrutins publics",
+      "url": "https://www.senat.fr/scrutin-public/2026/scr2026-274.html"
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "fractieOpStemdatum": {
+      "status": "bevestigd",
+      "senatorenZonderFractieOpDatum": 0
+     },
+     "berekend": true,
+     "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
+     "fracties": [
+      {
+       "fractie": {
+        "id": "UMP",
+        "codeBron": "UMP",
+        "afkorting": "Les Républicains",
+        "naam": "Groupe Les Républicains",
+        "naamVoluit": "Groupe Les Républicains",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 123,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 1
+      },
+      {
+       "fractie": {
+        "id": "UC",
+        "codeBron": "UC",
+        "afkorting": "UCI",
+        "naam": "Groupe Union Centriste et Indépendants",
+        "naamVoluit": "Groupe Union Centriste et Indépendants",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 62,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 1
+      },
+      {
+       "fractie": {
+        "id": "RDSE",
+        "codeBron": "RDSE",
+        "afkorting": "RDSE",
+        "naam": "Groupe du Rassemblement Démocratique et Social Européen",
+        "naamVoluit": "Groupe du Rassemblement Démocratique et Social Européen",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 18,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "LREM",
+        "codeBron": "LREM",
+        "afkorting": "RDPI",
+        "naam": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+        "naamVoluit": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 16,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "UNT",
+        "codeBron": "UNT",
+        "afkorting": "UNT",
+        "naam": "Groupe Union Nationale pour les Territoires",
+        "naamVoluit": "Groupe Union Nationale pour les Territoires",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 15,
+       "onthouding": 0,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "RTLI",
+        "codeBron": "RTLI",
+        "afkorting": "Les Indépendants",
+        "naam": "Groupe Les Indépendants - République et Territoires",
+        "naamVoluit": "Groupe Les Indépendants - République et Territoires",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 0,
+       "onthouding": 14,
+       "nietStemmend": 0
+      },
+      {
+       "fractie": {
+        "id": "CRC",
+        "codeBron": "CRC",
+        "afkorting": "CRCE-K",
+        "naam": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+        "naamVoluit": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 18
+      },
+      {
+       "fractie": {
+        "id": "SOC",
+        "codeBron": "SOC",
+        "afkorting": "SER",
+        "naam": "Groupe Socialiste, Écologiste et Républicain",
+        "naamVoluit": "Groupe Socialiste, Écologiste et Républicain",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 62
+      },
+      {
+       "fractie": {
+        "id": "GEST",
+        "codeBron": "GEST",
+        "afkorting": "GEST",
+        "naam": "Groupe Écologiste - Solidarité et Territoires",
+        "naamVoluit": "Groupe Écologiste - Solidarité et Territoires",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 15
+      },
+      {
+       "fractie": {
+        "id": "NI",
+        "codeBron": "NI",
+        "afkorting": "NI",
+        "naam": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe",
+        "naamVoluit": "Réunion administrative des Sénateurs ne figurant sur la liste d'aucun groupe",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 3
+      }
+     ],
+     "omvang": "motie",
+     "opschriftNl": "Stemming over een motie, nieuwe lezing, Senaat",
+     "onderwerpNl": "Of de Senaat het wetsontwerp helemaal niet behandelt (voorafgaande vraag, question préalable).",
+     "uitkomstFr": null,
+     "uitkomstNl": null
     }
    ]
   },
@@ -14919,8 +15120,6 @@
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027"
   },
-  "stemverklaringenBronversie": "Tue, 15 Dec 2026 03:05:40 GMT",
-  "stemverklaringen": {},
   "voorTegenKeuze": {
    "stemmingId": null,
    "isHoofdstemming": null,
@@ -14930,8 +15129,7 @@
   },
   "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 13 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
   "standMeldingRedenen": [
-   "bron-oud",
-   "lopende-stap"
+   "bron-oud"
   ],
   "standMeldingNieuws": null
  }

@@ -1,7 +1,7 @@
 {
  "naam": "dossier-DLR5L17N54608",
  "bron": "Assemblée nationale en Sénat, open data",
- "gecontroleerdOp": "2026-12-16T03:35:23.523Z",
+ "gecontroleerdOp": "2026-12-25T03:37:37.000Z",
  "geldigheidsdatum": "2026-12-13",
  "data": {
   "schemaVersie": 1,
@@ -130,8 +130,8 @@
     }
    },
    {
-    "stapDatum": "2026-12-16",
-    "stapDatumNl": "16 december 2026",
+    "stapDatum": "2026-12-18",
+    "stapDatumNl": "18 december 2026",
     "stapDatumSoort": "laatste-handeling",
     "code": "ANNLEC",
     "naamFr": "Nouvelle Lecture",
@@ -140,15 +140,9 @@
     "instellingFr": "Assemblée nationale",
     "lezing": "nieuwe lezing",
     "cmpRapport": false,
-    "geplandeZittingen": {
-     "eerste": "2026-12-17",
-     "laatste": "2026-12-18",
-     "eersteNl": "17 december 2026",
-     "laatsteNl": "18 december 2026"
-    },
     "depotDatum": "2026-12-04",
     "eersteDatum": "2026-12-04",
-    "laatsteDatum": "2026-12-16",
+    "laatsteDatum": "2026-12-18",
     "besluiten": [],
     "bron": {
      "naam": "Assemblée nationale, dossier législatif",
@@ -160,7 +154,7 @@
    "fr": "Nouvelle Lecture",
    "senaatFr": "en cours de discussion",
    "onzeker": true,
-   "nl": "Stand onzeker: de open data kunnen achterlopen op de officiële dossierpagina's van de Nationale Assemblee en de Senaat. Laatste vastgelegde stap: Nieuwe lezing, Nationale Assemblee (16 december 2026); nog geen besluit in de bron. Laatste vastgelegde besluit daarvoor: Gezamenlijke commissie van beide kamers (commission mixte paritaire), geen akkoord op 3 december 2026. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
+   "nl": "Stand onzeker: de open data kunnen achterlopen op de officiële dossierpagina's van de Nationale Assemblee en de Senaat. Laatste vastgelegde stap: Nieuwe lezing, Nationale Assemblee (18 december 2026); nog geen besluit in de bron. Laatste vastgelegde besluit daarvoor: Gezamenlijke commissie van beide kamers (commission mixte paritaire), geen akkoord op 3 december 2026. Status volgens het Sénat: wordt behandeld. Niet afgekondigd in de bron.",
    "afgeleidUit": "vastgelegde procedurestappen en het statusveld van het Sénat (de Assemblée nationale publiceert geen statusveld)",
    "bron": {
     "naam": "Afgeleid uit dossier législatif (AN) en dosleg (Sénat)",
@@ -175,7 +169,7 @@
    "bronOud": true,
    "laatsteStapInBron": {
     "code": "ANNLEC",
-    "datum": "2026-12-16"
+    "datum": "2026-12-18"
    },
    "mogelijkVerouderd": true,
    "afgeleideStatus": "stand-onzeker",
@@ -284,12 +278,12 @@
     }
    },
    "senat": {
-    "totaal": 1016,
+    "totaal": 1018,
     "perStatus": [
      {
       "fr": "zonder sort",
       "nl": "nog geen uitkomst vastgelegd",
-      "aantal": 699
+      "aantal": 701
      },
      {
       "fr": "Rejeté",
@@ -330,9 +324,9 @@
    }
   },
   "stemmingen": {
-   "aantal": 172,
+   "aantal": 211,
    "afwijkingen": 0,
-   "hoofdstemmingId": "VTANR5L17V10102",
+   "hoofdstemmingId": "VTANR5L17V10502",
    "hoofdstemmingSenaat": {
     "id": null,
     "reden": "Geen stemming over het geheel (of over het geheel van een deel) van het Sénat in de open data."
@@ -565,7 +559,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -615,7 +609,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -665,7 +659,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -715,7 +709,7 @@
      "berekeningNl": "Het Sénat publiceert geen fractietotalen in de open data; ze zijn berekend uit de individuele stemmen en het groepslidmaatschap op de stemdatum.",
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Senaat",
@@ -766,7 +760,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -815,7 +809,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -864,7 +858,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -913,7 +907,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -962,7 +956,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1011,7 +1005,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1060,7 +1054,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1109,7 +1103,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1158,7 +1152,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1207,7 +1201,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1256,7 +1250,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1305,7 +1299,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1354,7 +1348,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1403,7 +1397,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1452,7 +1446,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1501,7 +1495,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1550,7 +1544,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1599,7 +1593,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1648,7 +1642,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1697,7 +1691,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1746,7 +1740,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1795,7 +1789,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1844,7 +1838,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1893,7 +1887,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1942,7 +1936,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -1991,7 +1985,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2040,7 +2034,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2089,7 +2083,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2138,7 +2132,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2187,7 +2181,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2236,7 +2230,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2285,7 +2279,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2334,7 +2328,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2383,7 +2377,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2432,7 +2426,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2481,7 +2475,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2530,7 +2524,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2579,7 +2573,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2628,7 +2622,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2677,7 +2671,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2726,7 +2720,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2775,7 +2769,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2824,7 +2818,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2873,7 +2867,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2922,7 +2916,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -2971,7 +2965,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3020,7 +3014,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3069,7 +3063,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3118,7 +3112,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3167,7 +3161,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3216,7 +3210,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3265,7 +3259,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3314,7 +3308,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3363,7 +3357,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3412,7 +3406,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3461,7 +3455,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3510,7 +3504,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3559,7 +3553,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3608,7 +3602,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3657,7 +3651,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3706,7 +3700,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3755,7 +3749,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3804,7 +3798,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3853,7 +3847,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3902,7 +3896,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -3951,7 +3945,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4000,7 +3994,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4049,7 +4043,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4098,7 +4092,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4147,7 +4141,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4196,7 +4190,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4245,7 +4239,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4294,7 +4288,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4343,7 +4337,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4392,7 +4386,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4441,7 +4435,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4490,7 +4484,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4539,7 +4533,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4588,7 +4582,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4637,7 +4631,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4686,7 +4680,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4735,7 +4729,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4784,7 +4778,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4833,7 +4827,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4882,7 +4876,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4931,7 +4925,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -4980,7 +4974,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5029,7 +5023,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5078,7 +5072,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5127,7 +5121,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5176,7 +5170,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5225,7 +5219,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5274,7 +5268,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5323,7 +5317,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5372,7 +5366,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5421,7 +5415,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5470,7 +5464,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5519,7 +5513,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5568,7 +5562,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5617,7 +5611,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5666,7 +5660,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5715,7 +5709,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5764,7 +5758,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5813,7 +5807,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5862,7 +5856,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5911,7 +5905,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -5960,7 +5954,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6009,7 +6003,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6058,7 +6052,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6107,7 +6101,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6156,7 +6150,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6205,7 +6199,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6254,7 +6248,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6303,7 +6297,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6352,7 +6346,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6401,7 +6395,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6450,7 +6444,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6499,7 +6493,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6548,7 +6542,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6597,7 +6591,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6646,7 +6640,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6695,7 +6689,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6744,7 +6738,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6793,7 +6787,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6842,7 +6836,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6891,7 +6885,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6940,7 +6934,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -6989,7 +6983,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7038,7 +7032,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7087,7 +7081,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7136,7 +7130,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7185,7 +7179,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7234,7 +7228,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7283,7 +7277,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7332,7 +7326,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7381,7 +7375,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, eerste lezing, Nationale Assemblee",
@@ -7731,7 +7725,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -7780,7 +7774,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -7829,7 +7823,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -7878,7 +7872,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -7927,7 +7921,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -7976,7 +7970,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8025,7 +8019,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8074,7 +8068,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8123,7 +8117,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8172,7 +8166,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8221,7 +8215,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8270,7 +8264,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8319,7 +8313,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8368,7 +8362,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8417,7 +8411,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8466,7 +8460,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8515,7 +8509,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8564,7 +8558,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8613,7 +8607,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8662,7 +8656,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8711,7 +8705,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8760,7 +8754,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8809,7 +8803,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "artikel",
      "opschriftNl": "Stemming over een artikel van het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8858,7 +8852,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8907,7 +8901,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -8956,7 +8950,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -9005,7 +8999,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -9054,7 +9048,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -9103,7 +9097,7 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
@@ -9152,12 +9146,2175 @@
      },
      "fracties": {
       "onbekend": true,
-      "reden": "Bij dit grote dossier (172 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
      },
      "omvang": "amendement",
      "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
      "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
      "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10464",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 180 de M. Peu et les amendements identiques suivants de suppression de l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 46,
+      "tegen": 203,
+      "onthouding": 0,
+      "nietStemmend": 1
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 249,
+      "uitgebracht": 249,
+      "vereist": 125,
+      "voor": 46,
+      "tegen": 203,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "46 van 249 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 125 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10464"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10465",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 280 (rect.) de M. Michou à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 75,
+      "tegen": 128,
+      "onthouding": 10,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 213,
+      "uitgebracht": 203,
+      "vereist": 102,
+      "voor": 75,
+      "tegen": 128,
+      "onthoudingen": 10,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "75 van 203 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 102 stemmen voor nodig. Onthoudingen (10) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10465"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10466",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 30 de M. Falcon à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 76,
+      "tegen": 169,
+      "onthouding": 11,
+      "nietStemmend": 1
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 256,
+      "uitgebracht": 245,
+      "vereist": 123,
+      "voor": 76,
+      "tegen": 169,
+      "onthoudingen": 11,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "76 van 245 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 123 stemmen voor nodig. Onthoudingen (11) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10466"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10467",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 295 (rect.) de Mme Le Meur à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 143,
+      "tegen": 79,
+      "onthouding": 20,
+      "nietStemmend": 1
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 242,
+      "uitgebracht": 222,
+      "vereist": 112,
+      "voor": 143,
+      "tegen": 79,
+      "onthoudingen": 20,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "143 van 222 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 112 stemmen voor nodig. Onthoudingen (20) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10467"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10468",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 32 de M. Falcon à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 71,
+      "tegen": 155,
+      "onthouding": 1,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 227,
+      "uitgebracht": 226,
+      "vereist": 114,
+      "voor": 71,
+      "tegen": 155,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "71 van 226 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 114 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10468"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10469",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 256 de Mme Bentorki et l'amendement identique suivant à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 38,
+      "tegen": 174,
+      "onthouding": 2,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 214,
+      "uitgebracht": 212,
+      "vereist": 107,
+      "voor": 38,
+      "tegen": 174,
+      "onthoudingen": 2,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "38 van 212 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 107 stemmen voor nodig. Onthoudingen (2) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10469"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10470",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 255 de Mme Le Meur à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 99,
+      "tegen": 110,
+      "onthouding": 4,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 213,
+      "uitgebracht": 209,
+      "vereist": 105,
+      "voor": 99,
+      "tegen": 110,
+      "onthoudingen": 4,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "99 van 209 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 105 stemmen voor nodig. Onthoudingen (4) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10470"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10471",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 186 de M. Peu et les amendements identiques suivants à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 32,
+      "tegen": 176,
+      "onthouding": 0,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 208,
+      "uitgebracht": 208,
+      "vereist": 105,
+      "voor": 32,
+      "tegen": 176,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "32 van 208 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 105 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10471"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10472",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 110 de M. Echaniz à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 41,
+      "tegen": 144,
+      "onthouding": 0,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 185,
+      "uitgebracht": 185,
+      "vereist": 93,
+      "voor": 41,
+      "tegen": 144,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "41 van 185 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 93 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10472"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10473",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 287 de M. Jean-René Cazeneuve à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 79,
+      "tegen": 83,
+      "onthouding": 8,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 170,
+      "uitgebracht": 162,
+      "vereist": 82,
+      "voor": 79,
+      "tegen": 83,
+      "onthoudingen": 8,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "79 van 162 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 82 stemmen voor nodig. Onthoudingen (8) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10473"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10474",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 288 de M. Jean-René Cazeneuve à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 75,
+      "tegen": 98,
+      "onthouding": 5,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 178,
+      "uitgebracht": 173,
+      "vereist": 87,
+      "voor": 75,
+      "tegen": 98,
+      "onthoudingen": 5,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "75 van 173 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 87 stemmen voor nodig. Onthoudingen (5) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10474"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10475",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 187 de M. Peu et les amendements identiques suivants à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 49,
+      "tegen": 135,
+      "onthouding": 0,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 184,
+      "uitgebracht": 184,
+      "vereist": 93,
+      "voor": 49,
+      "tegen": 135,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "49 van 184 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 93 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10475"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10476",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 254 (rect.) de Mme Le Meur à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 97,
+      "tegen": 59,
+      "onthouding": 27,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 183,
+      "uitgebracht": 156,
+      "vereist": 79,
+      "voor": 97,
+      "tegen": 59,
+      "onthoudingen": 27,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "97 van 156 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 79 stemmen voor nodig. Onthoudingen (27) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10476"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10477",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 274 de Mme Bentorki à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 56,
+      "tegen": 154,
+      "onthouding": 2,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 212,
+      "uitgebracht": 210,
+      "vereist": 106,
+      "voor": 56,
+      "tegen": 154,
+      "onthoudingen": 2,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "56 van 210 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 106 stemmen voor nodig. Onthoudingen (2) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10477"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10478",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 127,
+      "tegen": 99,
+      "onthouding": 1,
+      "nietStemmend": 1
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 227,
+      "uitgebracht": 226,
+      "vereist": 114,
+      "voor": 127,
+      "tegen": 99,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "127 van 226 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 114 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10478"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een artikel van het wetsontwerp wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10479",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 233 (rect.) de Mme Nosbé à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 33,
+      "tegen": 100,
+      "onthouding": 2,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 135,
+      "uitgebracht": 133,
+      "vereist": 67,
+      "voor": 33,
+      "tegen": 100,
+      "onthoudingen": 2,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "33 van 133 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 67 stemmen voor nodig. Onthoudingen (2) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10479"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10480",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 234 de M. Ratenon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 38,
+      "tegen": 109,
+      "onthouding": 1,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 148,
+      "uitgebracht": 147,
+      "vereist": 74,
+      "voor": 38,
+      "tegen": 109,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "38 van 147 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 74 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10480"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10481",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 235 de M. Ratenon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 40,
+      "tegen": 119,
+      "onthouding": 1,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 160,
+      "uitgebracht": 159,
+      "vereist": 80,
+      "voor": 40,
+      "tegen": 119,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "40 van 159 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 80 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10481"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10482",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 108 de M. Echaniz et les amendements identiques suivants à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 86,
+      "tegen": 61,
+      "onthouding": 16,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 163,
+      "uitgebracht": 147,
+      "vereist": 74,
+      "voor": 86,
+      "tegen": 61,
+      "onthoudingen": 16,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "86 van 147 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 74 stemmen voor nodig. Onthoudingen (16) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10482"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10483",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 237 de M. Ratenon à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 43,
+      "tegen": 129,
+      "onthouding": 0,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 172,
+      "uitgebracht": 172,
+      "vereist": 87,
+      "voor": 43,
+      "tegen": 129,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "43 van 172 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 87 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10483"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10484",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 128,
+      "tegen": 35,
+      "onthouding": 9,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 172,
+      "uitgebracht": 163,
+      "vereist": 82,
+      "voor": 128,
+      "tegen": 35,
+      "onthoudingen": 9,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "128 van 163 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 82 stemmen voor nodig. Onthoudingen (9) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10484"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een artikel van het wetsontwerp wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10485",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 123 de Mme Bentorki à l'article 5 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 28,
+      "tegen": 131,
+      "onthouding": 8,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 167,
+      "uitgebracht": 159,
+      "vereist": 80,
+      "voor": 28,
+      "tegen": 131,
+      "onthoudingen": 8,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "28 van 159 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 80 stemmen voor nodig. Onthoudingen (8) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10485"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10486",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'article 5 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 93,
+      "tegen": 19,
+      "onthouding": 57,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 169,
+      "uitgebracht": 112,
+      "vereist": 57,
+      "voor": 93,
+      "tegen": 19,
+      "onthoudingen": 57,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "93 van 112 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 57 stemmen voor nodig. Onthoudingen (57) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10486"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "artikel",
+     "opschriftNl": "Stemming over een artikel van het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een artikel van het wetsontwerp wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10487",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 124 de M. Piquemal et l'amendement identique suivant de suppression de l'article 6 bis B du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 41,
+      "tegen": 128,
+      "onthouding": 1,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 170,
+      "uitgebracht": 169,
+      "vereist": 85,
+      "voor": 41,
+      "tegen": 128,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "41 van 169 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 85 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10487"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10488",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 279 de M. Piquemal à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 44,
+      "tegen": 131,
+      "onthouding": 0,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 175,
+      "uitgebracht": 175,
+      "vereist": 88,
+      "voor": 44,
+      "tegen": 131,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "44 van 175 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 88 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10488"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10489",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 248 de M. Nicolas Bonnet à l'article 6 bis du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 93,
+      "tegen": 70,
+      "onthouding": 9,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 172,
+      "uitgebracht": 163,
+      "vereist": 82,
+      "voor": 93,
+      "tegen": 70,
+      "onthoudingen": 9,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "93 van 163 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 82 stemmen voor nodig. Onthoudingen (9) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10489"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10490",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 125 de Mme Nosbé de suppression de l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 19,
+      "tegen": 133,
+      "onthouding": 29,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 181,
+      "uitgebracht": 152,
+      "vereist": 77,
+      "voor": 19,
+      "tegen": 133,
+      "onthoudingen": 29,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "19 van 152 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 77 stemmen voor nodig. Onthoudingen (29) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10490"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10491",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 278 (rect.) de M. Echaniz à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 58,
+      "tegen": 129,
+      "onthouding": 1,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 188,
+      "uitgebracht": 187,
+      "vereist": 94,
+      "voor": 58,
+      "tegen": 129,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "58 van 187 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 94 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10491"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10492",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 238 de M. Ratenon à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 51,
+      "tegen": 137,
+      "onthouding": 1,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 189,
+      "uitgebracht": 188,
+      "vereist": 95,
+      "voor": 51,
+      "tegen": 137,
+      "onthoudingen": 1,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "51 van 188 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 95 stemmen voor nodig. Onthoudingen (1) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10492"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10493",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 239 de M. Piquemal à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 49,
+      "tegen": 138,
+      "onthouding": 0,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 187,
+      "uitgebracht": 187,
+      "vereist": 94,
+      "voor": 49,
+      "tegen": 138,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "49 van 187 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 94 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10493"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10494",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "le sous-amendement n° 313 de Mme Carteron à l'amendement n° 112 de Mme Le Meur à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 136,
+      "tegen": 55,
+      "onthouding": 6,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 197,
+      "uitgebracht": 191,
+      "vereist": 96,
+      "voor": 136,
+      "tegen": 55,
+      "onthoudingen": 6,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "136 van 191 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 96 stemmen voor nodig. Onthoudingen (6) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10494"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10495",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 112 de Mme Le Meur à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 127,
+      "tegen": 75,
+      "onthouding": 0,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 202,
+      "uitgebracht": 202,
+      "vereist": 102,
+      "voor": 127,
+      "tegen": 75,
+      "onthoudingen": 0,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "127 van 202 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 102 stemmen voor nodig. Onthoudingen (0) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10495"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10496",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 181 de M. Peu et les amendements identiques suivants à l'article 9 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 55,
+      "tegen": 142,
+      "onthouding": 2,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 199,
+      "uitgebracht": 197,
+      "vereist": 99,
+      "voor": 55,
+      "tegen": 142,
+      "onthoudingen": 2,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "55 van 197 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 99 stemmen voor nodig. Onthoudingen (2) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10496"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10497",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'amendement n° 273 de Mme Le Meur à l'article 9 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 113,
+      "tegen": 56,
+      "onthouding": 18,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 187,
+      "uitgebracht": 169,
+      "vereist": 85,
+      "voor": 113,
+      "tegen": 56,
+      "onthoudingen": 18,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "113 van 169 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 85 stemmen voor nodig. Onthoudingen (18) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10497"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10498",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "le sous-amendement n° 300 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 92,
+      "tegen": 119,
+      "onthouding": 10,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 221,
+      "uitgebracht": 211,
+      "vereist": 106,
+      "voor": 92,
+      "tegen": 119,
+      "onthoudingen": 10,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "92 van 211 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 106 stemmen voor nodig. Onthoudingen (10) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10498"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10499",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "le sous-amendement n° 301 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 46,
+      "tegen": 119,
+      "onthouding": 44,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 209,
+      "uitgebracht": 165,
+      "vereist": 83,
+      "voor": 46,
+      "tegen": 119,
+      "onthoudingen": 44,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "46 van 165 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 83 stemmen voor nodig. Onthoudingen (44) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10499"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10500",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "le sous-amendement n° 303 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 76,
+      "tegen": 118,
+      "onthouding": 20,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 214,
+      "uitgebracht": 194,
+      "vereist": 98,
+      "voor": 76,
+      "tegen": 118,
+      "onthoudingen": 20,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "76 van 194 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 98 stemmen voor nodig. Onthoudingen (20) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10500"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10501",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "le sous-amendement n° 302 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "gekoppeld",
+     "uitkomstFr": "L'Assemblée nationale n'a pas adopté",
+     "uitkomstCode": "rejeté",
+     "uitkomstNl": "verworpen",
+     "totaal": {
+      "voor": 29,
+      "tegen": 152,
+      "onthouding": 26,
+      "nietStemmend": 2
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "meerderheid": {
+      "votanten": 207,
+      "uitgebracht": 181,
+      "vereist": 91,
+      "voor": 29,
+      "tegen": 152,
+      "onthoudingen": 26,
+      "onthoudingenTellenMee": false,
+      "gehaald": false,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "29 van 181 uitgebrachte stemmen (voor en tegen): dat is niet genoeg, er waren 91 stemmen voor nodig. Onthoudingen (26) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10501"
+     },
+     "fracties": {
+      "onbekend": true,
+      "reden": "Bij dit grote dossier (211 stemmingen) worden voor amendementen en artikelen geen fractietotalen bewaard; de totalen staan er wel."
+     },
+     "omvang": "amendement",
+     "opschriftNl": "Stemming over een amendement op het wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of een voorstel (amendement) om een onderdeel van het wetsontwerp te wijzigen wordt aangenomen.",
+     "gecomprimeerd": true
+    },
+    {
+     "id": "VTANR5L17V10502",
+     "kamerCode": "AN",
+     "kamer": "Nationale Assemblee",
+     "kamerFr": "Assemblée nationale",
+     "ledenNl": "afgevaardigden",
+     "datum": "2026-12-16",
+     "titelFr": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+     "rol": "besluit",
+     "uitkomstFr": "l'Assemblée nationale a adopté",
+     "uitkomstCode": "adopté",
+     "uitkomstNl": "aangenomen",
+     "totaal": {
+      "voor": 239,
+      "tegen": 54,
+      "onthouding": 122,
+      "nietStemmend": 1
+     },
+     "reconciliatie": {
+      "status": "ok"
+     },
+     "fractieOpStemdatum": {
+      "status": "bevestigd",
+      "bevestigd": 12,
+      "afwijkend": 0,
+      "onbekend": 0,
+      "nietGecontroleerd": 0
+     },
+     "meerderheid": {
+      "votanten": 415,
+      "uitgebracht": 293,
+      "vereist": 147,
+      "voor": 239,
+      "tegen": 54,
+      "onthoudingen": 122,
+      "onthoudingenTellenMee": false,
+      "gehaald": true,
+      "uitgebrachtKlopt": true,
+      "vereistBerekend": false,
+      "uitlegNl": "239 van 293 uitgebrachte stemmen (voor en tegen): dat is genoeg, er waren 147 stemmen voor nodig. Onthoudingen (122) tellen niet mee.",
+      "regelNl": "Gewone meerderheid: meer dan de helft van de uitgebrachte stemmen, zonder de onthoudingen.",
+      "bron": "Assemblée nationale, Scrutins (syntheseVote)"
+     },
+     "bron": {
+      "naam": "Assemblée nationale, Scrutins",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10502"
+     },
+     "nietGestemd": {
+      "fractiesZonderStem": [],
+      "aantalZonderStemTotaal": 159,
+      "ledenTotaal": 574,
+      "nonVotantsBron": 1,
+      "uitlegNl": "Leden die geen stem uitbrachten (voor, tegen of onthouding) staan niet in de uitslag; non-votants zijn leden die volgens de bron niet konden of mochten stemmen (bijvoorbeeld de voorzitter van de zitting).",
+      "bron": "Assemblée nationale, Scrutins (nombreMembresGroupe, nonVotants)"
+     },
+     "fracties": [
+      {
+       "fractie": {
+        "id": "PO845401",
+        "afkorting": "RN",
+        "naam": "Rassemblement National",
+        "naamVoluit": "Rassemblement National",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 0,
+       "onthouding": 98,
+       "nietStemmend": 0,
+       "leden": 120,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 22,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845407",
+        "afkorting": "EPR",
+        "naam": "Ensemble pour la République",
+        "naamVoluit": "Ensemble pour la République",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 73,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 1,
+       "leden": 89,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 16,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845413",
+        "afkorting": "LFI-NFP",
+        "naam": "La France insoumise - Nouveau Front Populaire",
+        "naamVoluit": "La France insoumise - Nouveau Front Populaire",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 47,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "leden": 70,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 23,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845419",
+        "afkorting": "SOC",
+        "naam": "Socialistes et apparentés",
+        "naamVoluit": "Socialistes et apparentés",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 34,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "leden": 67,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 33,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845425",
+        "afkorting": "DR",
+        "naam": "Droite Républicaine",
+        "naamVoluit": "Droite Républicaine",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 39,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "leden": 47,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 8,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845439",
+        "afkorting": "ECOS",
+        "naam": "Écologiste et Social",
+        "naamVoluit": "Écologiste et Social",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 3,
+       "onthouding": 15,
+       "nietStemmend": 0,
+       "leden": 39,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 21,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845454",
+        "afkorting": "DEM",
+        "naam": "Les Démocrates",
+        "naamVoluit": "Les Démocrates",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 36,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "leden": 37,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 1,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845470",
+        "afkorting": "HOR",
+        "naam": "Horizons & Indépendants",
+        "naamVoluit": "Horizons & Indépendants",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 32,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "leden": 35,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 3,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845485",
+        "afkorting": "LIOT",
+        "naam": "Libertés, Indépendants, Outre-mer et Territoires",
+        "naamVoluit": "Libertés, Indépendants, Outre-mer et Territoires",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 22,
+       "tegen": 0,
+       "onthouding": 0,
+       "nietStemmend": 0,
+       "leden": 24,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 2,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO845514",
+        "afkorting": "GDR",
+        "naam": "Gauche Démocrate et Républicaine",
+        "naamVoluit": "Gauche Démocrate et Républicaine",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 4,
+       "onthouding": 2,
+       "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 11,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO872880",
+        "afkorting": "UDR",
+        "naam": "Union des droites pour la République",
+        "naamVoluit": "Union des droites pour la République",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 0,
+       "tegen": 0,
+       "onthouding": 6,
+       "nietStemmend": 0,
+       "leden": 17,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 11,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      },
+      {
+       "fractie": {
+        "id": "PO840056",
+        "afkorting": "NI",
+        "naam": "Non inscrit",
+        "naamVoluit": "Non inscrit",
+        "statusOfficieel": null,
+        "statusOfficieelBron": null
+       },
+       "voor": 3,
+       "tegen": 0,
+       "onthouding": 1,
+       "nietStemmend": 0,
+       "leden": 12,
+       "geenStemUitgebracht": false,
+       "aantalZonderStem": 8,
+       "fractieOpStemdatum": {
+        "status": "bevestigd"
+       }
+      }
+     ],
+     "omvang": "geheel",
+     "opschriftNl": "Eindstemming over het hele wetsontwerp, nieuwe lezing, Nationale Assemblee",
+     "onderwerpNl": "Of de Nationale Assemblee het hele wetsontwerp aanneemt, in nieuwe lezing."
     }
    ]
   },
@@ -9214,8 +11371,8 @@
     "soort": "stap-loopt",
     "stap": "ANNLEC",
     "act": null,
-    "datum": "2026-12-16",
-    "datumNl": "16 december 2026",
+    "datum": "2026-12-18",
+    "datumNl": "18 december 2026",
     "kamerCode": "ANNLEC",
     "kamer": "Nationale Assemblee",
     "kamerFr": "Assemblée nationale",
@@ -9267,7 +11424,6 @@
    "naam": "Assemblée nationale, dossier législatif",
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
   },
-  "stemverklaringenBronversie": "Tue, 15 Dec 2026 03:05:40 GMT",
   "stemverklaringen": {
    "VTANR5L17V10102": {
     "regelVersie": 6,
@@ -9629,7 +11785,8 @@
     ],
     "meldingen": [],
     "status": "ok",
-    "sectieRef": "4237892"
+    "sectieRef": "4237892",
+    "behouden": true
    }
   },
   "voorTegenKeuze": {
@@ -9638,14 +11795,13 @@
    "datum": "2026-11-24",
    "datumNl": "24 november 2026",
    "kamerNl": "Nationale Assemblee",
-   "isHoofdstemming": true,
-   "hoofdstemmingId": "VTANR5L17V10102",
-   "meldingNl": null
+   "isHoofdstemming": false,
+   "hoofdstemmingId": "VTANR5L17V10502",
+   "meldingNl": "Bij de laatste stemming (Eindstemming over het hele wetsontwerp, nieuwe lezing, Nationale Assemblee, 16 december 2026) zijn in het verslag geen stemverklaringen gehouden. Hieronder staan de stemverklaringen bij een eerdere stemming: Eindstemming over het hele wetsontwerp, eerste lezing, Nationale Assemblee, 24 november 2026."
   },
   "standMelding": "Dit is de achtergrond volgens de officiële gegevens van 13 december 2026. Een actuele stand volgt zodra de Assemblée nationale haar website heeft bijgewerkt.",
   "standMeldingRedenen": [
-   "bron-oud",
-   "lopende-stap"
+   "bron-oud"
   ],
   "standMeldingNieuws": null
  }
