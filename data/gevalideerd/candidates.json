@@ -1,8 +1,8 @@
 {
  "naam": "candidates",
  "bron": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
- "gecontroleerdOp": "2026-12-28T03:32:36.744Z",
- "geldigheidsdatum": "2026-12-25",
+ "gecontroleerdOp": "2026-12-29T03:35:46.067Z",
+ "geldigheidsdatum": "2026-12-28",
  "data": {
   "columns": [
    "candidat",
@@ -113,7 +113,7 @@
     "famille_politique": "La droite républicaine",
     "wikidata": "Q3018298",
     "annee_de_naissance": "1969",
-    "positions_sourcees": "85",
+    "positions_sourcees": "86",
     "classe_dans_le_test": "oui",
     "page_candidat": "https://swipeyourpresident.com/candidats/david-lisnard"
    },
@@ -630,7 +630,7 @@
     "page_candidat": "https://swipeyourpresident.com/candidats/xavier-bertrand"
    }
   ],
-  "updated": "2026-12-25T17:16:57.885000+00:00",
+  "updated": "2026-12-28T12:37:50.553000+00:00",
   "licence": "Licence Ouverte 2.0"
  }
 }
