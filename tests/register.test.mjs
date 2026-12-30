@@ -31,7 +31,7 @@ test("terugknop: alleen een gevalideerd nieuws-id, nooit een vrije url", async (
 import fs from "node:fs";
 test("register 1.5.0: dossier-items hebben laatsteStapDatum (ISO-datum), zodat de nieuwssite kan zien of een bericht is ingehaald", () => {
   const reg = bouwRegister(new Date("2026-12-04T12:00:00Z"));
-  assert.equal(reg.registerVersie, "1.5.0");
+  assert.equal(reg.registerVersie, "1.6.0");
   const dossiers = reg.items.filter((i) => i.type === "dossier");
   assert.ok(dossiers.length >= 7);
   for (const d of dossiers) assert.match(d.laatsteStapDatum, /^\d{4}-\d{2}-\d{2}$/, d.id);
@@ -41,4 +41,12 @@ test("register 1.5.0: dossier-items hebben laatsteStapDatum (ISO-datum), zodat d
 test("het artikel-49.3-scherm en de wet-totstandkoming-link geven het dossier mee, zodat de terugbalk bericht én dossier bewaart", () => {
   const src = fs.readFileSync(new URL("../app/dossier/[id]/page.js", import.meta.url), "utf8");
   for (const a of ["artikel-49-3", "wet-totstandkoming"]) for (const m of src.matchAll(new RegExp(`eigen\\(([^)]*${a}[^)]*)\\)`, "g"))) assert.match(m[1], /\?dossier=\$\{id\}#abc\//, a);
+});
+
+test("register 1.6.0: afkondiging van wetten hoort bij 'Hoe een wet tot stand komt', zonder losse woorden", () => {
+  const t = bouwRegister().items.find((i) => i.id === "wet-totstandkoming").herkenningstermen;
+  for (const x of ["lois promulguées", "loi promulguée"]) assert.ok(t.fr.includes(x), x);
+  for (const x of ["wetten bekendgemaakt", "wet afgekondigd"]) assert.ok(t.nl.includes(x), x);
+  // Besluiten (décrets, arrêtés) staan ook in het Journal officiel: elke term noemt dus de wet of een andere specifieke uitdrukking.
+  for (const x of [...t.fr, ...t.nl]) assert.match(x, /\bloi|\blois|\bwet|\bwetten|paritaire|législative/, x);
 });
