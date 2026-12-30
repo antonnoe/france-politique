@@ -44,3 +44,5 @@ if (process.env.DOSSIERS !== "0") {
 }
 
 console.log(uit.join("\n"));
+// Alarm: is er iets niet bewaard, dan wordt de run rood (GitHub meldt dat). De workflow bewaart de geslaagde delen eerst nog.
+if (uit.some((r) => r.includes("NIET bewaard"))) process.exitCode = 1;

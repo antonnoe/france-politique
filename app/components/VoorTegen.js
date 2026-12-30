@@ -3,6 +3,7 @@
 // Zonder gevonden aankondiging: spreker, verslaglink en een vaste melding. Een fractie die niet sprak: "Sprak niet in de stemverklaringen." De regel op het scherm is REGEL_TEKST (verklaringen.mjs).
 import { voorTegen, datumNl, stemOpschrift } from "../../lib/dossiers/weergave.mjs";
 import { REGEL_TEKST, GEEN_AANKONDIGING } from "../../lib/dossiers/verklaringen.mjs";
+import Uit from "./Uit.js";
 
 /** Hoofdschakelaar (regie 04-12-2026): uit tot de regisseur hem aanzet na keuring van de selectie en vertaling. */
 export const VOOR_TEGEN_AAN = true;
@@ -42,7 +43,7 @@ export default function VoorTegen({ dossier, stemming, anker = false, melding = 
       <summary><i className={"sw " + g.kleur} />{g.titel} <span className="teller">{g.fracties.length} {g.fracties.length === 1 ? "fractie" : "fracties"}</span></summary>
       {g.fracties.map((f) => {
         const url = f.verslagUrl ?? verslag?.url;
-        const verslagLink = url ? <p className="klein"><a href={url}>Verslag van de zitting van {datumNl(verslag?.datum)}, alinea van de spreker</a> (compte rendu {verslag?.id})</p> : null;
+        const verslagLink = url ? <p className="klein"><Uit href={url}>Verslag van de zitting van {datumNl(verslag?.datum)}, alinea van de spreker</Uit> (compte rendu {verslag?.id})</p> : null;
         return <details className={"citaat fr-uitklap " + g.kleur + (f.geenLetterlijk || f.geenCitaat ? " zonderaank" : "")} key={f.afkorting}>
           <summary><span className="fkop"><b>{f.afkorting}</b> <span className="fnaam">{naam(f)}</span></span>
             <small>{f.spreker?.naam ? `${f.spreker.naam}, namens de fractie` : "namens de fractie"}</small>
@@ -56,12 +57,12 @@ export default function VoorTegen({ dossier, stemming, anker = false, melding = 
             {verslagLink}
           </> : <>
             <Aankondiging a={f} verslagLink={verslagLink} />
-            {f.tweede && <div className="tweede"><Aankondiging a={f.tweede} verslagLink={f.tweede.verslagUrl ? <p className="klein"><a href={f.tweede.verslagUrl}>Verslag van de zitting van {datumNl(verslag?.datum)}, alinea van de spreker</a> (compte rendu {verslag?.id})</p> : null} /></div>}
+            {f.tweede && <div className="tweede"><Aankondiging a={f.tweede} verslagLink={f.tweede.verslagUrl ? <p className="klein"><Uit href={f.tweede.verslagUrl}>Verslag van de zitting van {datumNl(verslag?.datum)}, alinea van de spreker</Uit> (compte rendu {verslag?.id})</p> : null} /></div>}
           </>}
         </details>;
       })}
     </details>)}</div>
     {vt.ontbreekt.length > 0 && <div className="klein"><p><b>Sprak niet in de stemverklaringen:</b></p><ul>{vt.ontbreekt.map((f) => <li key={f.afkorting}>{naam(f) ? `${naam(f)} (${f.afkorting})` : f.afkorting}</li>)}</ul></div>}
-    <p className="bronregel">Bron: {verslag?.naam ?? "Nationale Assemblee (Assemblée nationale), compte rendu"}{verslag?.url ? <>, <a href={verslag.url}>{verslag.id}</a></> : null}. De fractie staat bij wat zij in de stemming feitelijk meestemde.{vt.behouden ? " Dit blok is de laatste gecontroleerde versie; de verslagen waren bij de laatste verversing niet bereikbaar." : ""}</p>
+    <p className="bronregel">Bron: {verslag?.naam ?? "Nationale Assemblee (Assemblée nationale), compte rendu"}{verslag?.url ? <>, <Uit href={verslag.url}>{verslag.id}</Uit></> : null}. De fractie staat bij wat zij in de stemming feitelijk meestemde.{vt.behouden ? " Dit blok is de laatste gecontroleerde versie; de verslagen waren bij de laatste verversing niet bereikbaar." : ""}</p>
   </div>;
 }

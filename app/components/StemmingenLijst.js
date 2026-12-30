@@ -2,6 +2,7 @@
 // Doorzoekbare, ingeklapte lijst van alle stemmingen (ook amendementen) van een dossier. Geen lange lijst open:
 // eerst een klein aantal, de rest achter "Toon meer". De titels zijn de Franse officiële titels uit de bron.
 import { useMemo, useState } from "react";
+import Uit from "./Uit.js";
 
 const STAP = 25;
 import { datumNl } from "../../lib/dossiers/weergave.mjs";
@@ -20,7 +21,7 @@ export default function StemmingenLijst({ regels }) {
     <ul>{zichtbaar.map(r => <li key={r.id}>
       <b>{nl(r.datum)} · {r.kamer}{r.uitkomst ? ` · ${r.uitkomst}` : ""}</b>
       <span lang="fr">{r.titelFr}</span>
-      <small>{r.voor} voor, {r.tegen} tegen, {r.onthouding} onthouden{r.url ? <> · <a href={r.url}>bron</a></> : null}</small>
+      <small>{r.voor} voor, {r.tegen} tegen, {r.onthouding} onthouden{r.url ? <> · <Uit href={r.url}>bron</Uit></> : null}</small>
     </li>)}</ul>
     {gefilterd.length > zichtbaar.length && <button type="button" className="meerknop" onClick={() => setAantal(a => a + STAP)}>Toon meer</button>}
   </div>;

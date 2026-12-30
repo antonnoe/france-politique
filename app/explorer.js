@@ -15,6 +15,7 @@ import Bronnen from "./components/schermen/Bronnen.js";
 import Achtergrond from "./components/Achtergrond.js";
 import { institutions, glossary } from "../lib/knowledge.mjs";
 import { metBasis } from "../lib/pad.mjs";
+import { BRONSTOP_AAN, BRONSTOP_MELDING } from "../lib/gedeeld/bronstop.mjs";
 
 // [sleutel, titel, ondertitel]
 const tabs = [
@@ -63,6 +64,7 @@ export default function Explorer({ dossiers = [] }) {
       <a href="#home" className="brand"><span className="emblem">FP</span><span>France Politique<small>De Franse politiek begrijpen</small></span></a>
       <span className="edition">FR · EU</span>
     </header>
+    {BRONSTOP_AAN && <p className="status warn" role="status">{BRONSTOP_MELDING}</p>}
     {tab === "home" && dossiers.length > 0 && <section className="wetsdossiers" aria-labelledby="wd-kop">
       <h2 id="wd-kop">Wetsdossiers</h2>
       <p className="small">Wetten die nu lopen en wetten uit de afgelopen jaren, als voorbeeld van hoe een wet verloopt. Per dossier staat de procedure en de stemmingen per fractie. Lopende dossiers staan bovenaan. Het is geen selectie van wat het belangrijkst is en geen advies.</p>

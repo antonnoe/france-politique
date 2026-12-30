@@ -1,8 +1,10 @@
 "use client";
 import { date } from "./hulp.js";
+import { isGestopt } from "../../lib/gedeeld/bronstop.mjs";
 
 /** Link naar een bron, altijd in een nieuw tabblad. */
 export function Source({ href, children }) {
+  if (isGestopt(href)) return <span className="linkuit">{children} (link tijdelijk uit)</span>;
   return <a className="source" href={href} target="_blank" rel="noopener noreferrer">{children} ↗</a>;
 }
 

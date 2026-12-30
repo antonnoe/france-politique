@@ -299,7 +299,7 @@ test("stemmingOmvang en opschrift: vaste regels, Nederlands, kamer en juiste woo
   assert.equal(stemmingOmvang("la motion de censure déposée en application de l'article 49, alinéa 3"), "motie");
   const w = opgeslagen("DLR5L17N54608");
   const h = w.stemmingen.lijst.find((s) => s.id === w.stemmingen.hoofdstemmingId);
-  assert.equal(h.opschriftNl, "Eindstemming over het hele wetsontwerp, eerste lezing, Nationale Assemblee");
+  assert.match(h.opschriftNl, /^Eindstemming over het hele wetsontwerp, (eerste|nieuwe) lezing, Nationale Assemblee$/); // de stand loopt mee met de bron
   assert.equal(h.kamer, "Nationale Assemblee"); assert.equal(h.kamerFr, "Assemblée nationale"); assert.equal(h.ledenNl, "afgevaardigden");
   assert.match(h.titelFr, /l'ensemble du projet de loi/); // de Franse titel blijft beschikbaar
 });

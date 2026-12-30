@@ -27,6 +27,7 @@ jobs:
         env:
           NODE_OPTIONS: --max-old-space-size=4096
       - name: Bewaar wijzigingen
+        if: always()
         run: |
           if [ -n "$(git status --porcelain data/gevalideerd)" ]; then
             git config user.name "france-politique-bot"
